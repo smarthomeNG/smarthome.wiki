@@ -1,6 +1,5 @@
 * Installation
 * Konfiguration
-** 
+ 
 * Plugins
-** test
-* Logiken
+* Logic
