@@ -1,4 +1,4 @@
-* [Home](wiki/Home)
+* [[Home|Home]]
 * [Installation](wiki/Installation)
 * [Configuration](wiki/Configuration)
 * [Plugins](wiki/Plugins)
