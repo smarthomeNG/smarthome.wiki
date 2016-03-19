@@ -1,5 +1,5 @@
-* Installation
-* Konfiguration
- 
-* Plugins
-* Logic
+* [Home](wiki/Home)
+* [Installation](wiki/Installation)
+* [Configuration](wiki/Configuration)
+* [Plugins](wiki/Plugins)
+* [Logic](wiki/Logic)
