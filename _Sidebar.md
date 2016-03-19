@@ -2,4 +2,5 @@
 * [Installation](wiki/Installation)
 * [Configuration](wiki/Configuration)
 * [Plugins](wiki/Plugins)
-* [Logic](wiki/Logic)
+* [Logics](wiki/Logic)
+* [Development](wiki/Development)
