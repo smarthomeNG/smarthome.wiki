@@ -1,3 +1,3 @@
 # Plugins
 
-*[DWD](wiki/DWD)
+* [DWD](wiki/DWD)
