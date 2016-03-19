@@ -6,16 +6,3 @@ There is however a strong user basis for smarthome.py already where many individ
 Feel free to contribute in any way you want and can.
 
 And not to forget: Chapeau for mknx to give the community such an excellent basis!
-
-
-## Konfiguration
-[Python](wiki/Python)
-
-[Logiken](wiki/Logiken)
-
-[Items und Eval](wiki/Items-und-Eval)
-
-[UZSU (Universelle Zeitschaltuhr)](wiki/UZSU-(Universelle-Zeitschaltuhr))
-
-[FAQ](wiki/faq)
-
