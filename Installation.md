@@ -1,3 +1,4 @@
+
 # Installation
 
 ## Download
@@ -15,7 +16,12 @@
 
 ## Installation knxd
 
-    sudo apt-get install debhelper cdbs automake libtool libusb-1.0-0-dev git-core build-essential 
+Zuerst werden die notwendigen Abhängigkeiten installiert: 
+
+    sudo apt-get install debhelper cdbs automake libtool libusb-1.0-0-dev git-core build-essential libsystemd-daemon-dev dh-systemd 
+
+Pthsem herunterladen, bauen und installieren:
+
     wget https://www.auto.tuwien.ac.at/~mkoegler/pth/pthsem_2.0.8.tar.gz
     tar xzf pthsem_2.0.8.tar.gz
     cd pthsem-2.0.8
@@ -23,8 +29,8 @@
     cd ..
     sudo dpkg -i libpthsem*.deb 
 
+knxd herunterladen, bauen und installieren:
 
-    sudo apt-get install libsystemd-daemon-dev dh-systemd 
     git clone https://github.com/knxd/knxd.git
     cd knxd
     dpkg-buildpackage -b -uc
