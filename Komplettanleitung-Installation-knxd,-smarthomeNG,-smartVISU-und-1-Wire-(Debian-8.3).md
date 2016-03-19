@@ -1,0 +1,485 @@
+#Achtung: Work in Progress!!!!
+Diese Anleitung funktioniert noch nicht komplett, da einige Patches für das Schreiben von PID fehlen. Erst nach Ergänzung sollte jemand nach dieser Anleitung sein System installieren!!!!
+
+
+##Ziel dieser Anleitung
+Diese Anleitung beschreibt ein komplettes Installieren von SmarthomeNG inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.3 64bit (Jessie).
+Debian 8.x (Jessie) nutzt als init System den Systemd. Das hat den Effekt, das die Scripte zum Start der Services wegfallen und stattdessen nur Konfig-Dateien genutzt werden. Für einige optionale Module wie den knxd, ofws sind bereits entsprechende config-Dateien in den Paketen enthalten.
+Es bietet sich an die allererste Installation einfach in einer virtuellen Maschine (VirtualBox, VMWare, etc.) durchzuführen um den Ablauf einmal gesehen und erlebt zu haben. Beim Installieren als VM solltet Ihr darauf achten, das die neue VM auch eine IP aus dem internen Netzwerk bekommt. Bei VirtualBox geht das z.B. über den Verbindungsmodus "bridged".
+
+##Installieren von Debian
+Die genaue Step-by-Step Installation des Betriebsystemes wird hier nicht beschrieben, das hier ist der falsche Ort dafür. Jedoch werden als Referenz die Paketauswahlen während der Installation hier beschrieben. 
+Am kompaktesten ist die Netinstall ISO-Datei. Wenn ihr auf einem externen Rechner (z.B. NUC o.ä.) installiert, kann die ISO-Datei mit Tools wie z.B. [Linux Live USB Creator](http://www.linuxliveusb.com/), [Universal-USB-Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) oder [UNetbootin](https://unetbootin.github.io/) auf einen USB Stick übertragen werden.
+
+Im allgemeinen braucht ein Server keine grafische Benutzeroberfläche, also ganz normale Installation wählen. Einige Einstellungen die jetzt vorgenommen werden sind
+* Sprache, Tastaturlayout 
+* Rechnername z.B. sh
+* Das root Passwort bitte leer lassen.
+* Benutzer "smarthome" anlegen
+* Zeitzone (z.B. Berlin)
+* Festplatte geführt partitionieren und alles verwenden, Änderungen auf Platten schreiben
+
+Jetzt erfolgt die Grundinstallation des Systems aus dem Netinst Basispaket. Anschließend wird aufgrund der Landesvorwahl der Spiegelserver für die weiteren Dateien festgelegt. 
+Nach der Festlegung konfiguriert das System apt und lädt Pakete aus dem Spiegelserver nach. Das ist die Gelegenheit sich ein Heiß- oder Kaltgetränk nach Wahl zu holen da der Vorgang je nach Hardware und Netzwerkgeschwindigkeit  zwischen 4 und 8 Minuten dauert.
+Die Rückmeldung des Systems an die Entwicklung darf abgelehnt werden.
+
+###Softwareauswahl:
+
+Wenn ihre keine grafische Benutzeroberfläche braucht, dann bitte **abwählen**:
+
+* Debian Desktop Environment 
+
+Den
+
+* Druckserver 
+
+könnt ihr für smarthome auch **abwählen**.
+
+**auswählen**:
+
+* Web Server
+* SSH Server (wird für SSH z.B. via PuTTY oder Bitvise SSH client benötigt)
+* Standard-Systemwerkzeuge
+
+Nun ist es Zeit für das nächste Getränk, das nachladen der zu installierenden Pakete dauert jetzt wiederum 5 bis 20 Minuten. 
+Die angebotene  Installation von GRUB wird akzeptiert und anschließend neu gestartet.
+
+###Einloggen via SSH  oder an der Konsole
+
+Mit einem **SSH Client** jetzt auf den frisch installierten smarthome Server einloggen:
+Unter OSX dazu einfach eine Kommandozeile öffnen und folgendes eintippen: `ssh <ip_des_servers>`.  
+Unter Linux genau das gleiche, Kommandozeile öffnen und folgendes eintippen: `ssh <ip_des_servers>`.  
+Unter Windows gibt es Putty als SSH Client, [download hier](http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe). Noch komfortabler ist [Kitty](http://www.9bis.net/kitty/?page=Download). Einfach zunächst Putty installieren und umbenennen in Putty.exe.bak. Dann Kitty ins Verzeichnis vom Putty schreiben und umbenennen als Putty.exe.
+Natürlich `<ip_des_servers>` ersetzen durch die IP Adresse oder den Namen des neuen smarthome Servers.
+
+Oder alternativ direkt an der **Konsole** anmelden.
+
+Benutzer zum Anmelden ist "smarthome" und das weiter oben erstellte Passwort für diesen User.
+
+### Systemaktualisierung
+
+Nach der Anmeldung ist zunächst mit 
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+das frisch installierte System mit den neuesten Systemupdates zu versorgen. Eigentlich sollte dabei nix zu installieren sein aber sicher ist sicher.
+
+Für den Fall einer virtuellen Maschine ist jetzt eine gute Gelegenheit einen Snapshot zu erstellen um einen definierten Punkt zur Rückkehr zu haben falls im weiteren etwas schiefläuft. Alternativ kann der Snapshot auch nach Abschluß der Restarbeiten weiter unten ausgeführt werden.
+
+### Optional: System herunterfahren für Snapshop
+
+```
+sudo poweroff
+```
+
+### Optional: alternative Netzwerk Konfiguration für feste IP
+Hierfür sei [auf diese Seite verwiesen](https://wiki.debian.org/NetworkConfiguration)
+
+
+### Restarbeiten am System
+
+Wenn kein Passwort für root vergeben wurde, dann wird der bei der Installation erstellte User (hier: smarthome) automatisch in die Gruppe für sudo aufgenommen.
+
+Den Benutzer **smarthome** in die **www-data**  Gruppe hinzufügen:
+
+```
+sudo usermod -aG www-data  smarthome
+```
+
+Der Benutzer **smarthome** muß nun abgemeldet und neu angemeldet werden, damit die Rechte neu eingelesen werden. Dies ist eine gute Gelegenheit 
+um einen alternativen Snapshop zu erstellen. Dazu dann wiederum das System ausschalten mit:
+
+```
+sudo poweroff
+```
+
+
+#knxd installieren
+
+Es kann natürlich nach wie vor auch der eibd installiert werden. Da aber der knxd einige Weiterentwicklungen und Bugfixes erfahren hat, wird der knxd installiert.
+Grundsätzlich findet sich auf der [knxd-Seite](https://github.com/knxd/knxd) die Anleitung für die Installation. Für den Fall, das die knxd Installation ausgelassen wird, kann es sein, das für weitere Module wie smarthomeNG einige Pakete fehlen. Diese müßten dann per **sudo apt-get install paketname** nachinstalliert werden.
+
+Zunächst einige grundlegende Tools installieren:
+
+```
+sudo apt-get install git-core build-essential cdbs
+```
+
+Für pthsem-2.0.8 brauchen wir noch ein wenig Hilfe durch debhelper
+
+```
+sudo apt-get install debhelper
+```
+
+Download der Quellen für pthsem:
+
+```
+wget https://www.auto.tuwien.ac.at/~mkoegler/pth/pthsem_2.0.8.tar.gz
+tar xzf pthsem_2.0.8.tar.gz
+cd pthsem-2.0.8
+```
+
+Das Paket erstellen lassen:
+```
+dpkg-buildpackage -b -uc
+```
+
+Bei der Paketerstellung scrollen jede Menge Meldungen über den Bildschirm. 
+Wichtig ist, das am Ende der Paketerstellung keine Fehler gemeldet wurden. Nun müssen die Pakete noch installiert werden:
+
+```
+cd ..
+sudo dpkg -i libpthsem*.deb
+```
+
+Nun die Dateien für den knxd laden:
+
+```
+git clone https://github.com/knxd/knxd.git
+```
+
+```
+cd knxd
+```
+
+<!---
+install maybe also these: libusb-1.0-0
+--->
+
+
+Erstellt automatisch configure-Skripte
+
+```
+sudo apt-get install autoconf 
+```
+
+<!---
+Werkzeug zum Erzeugen von Makefiles, die den GNU-Standards folgen 
+(ist hier bereits installiert worden)
+
+```
+sudo apt-get install automake 
+```
+
+--->
+
+
+Generisches Skript zur Unterstützung von Bibliotheken 
+
+```
+sudo apt-get install libtool 
+```
+
+Bibliothek zum Programmieren von USB-Anwendungen ohne  Kenntnis der Linux-Kernel-Interna 
+
+```
+sudo apt-get install libusb-1.0-0-dev
+```
+
+Pkg-config ist ein System zur Verwaltung von Schaltern für die Übersetzung und Verknüpfung von Bibliotheken,
+das mit automake und autoconf arbeitet.
+
+```
+sudo apt-get install pkg-config
+```
+
+Die Bibliothek sd-daemon stellt eine Referenzimplementierung mehrerer APIs für neuartige Daemons bereit, 
+wie sie vom Initialisierungssystem systemd implementiert werden 
+
+```
+sudo apt-get install libsystemd-daemon-dev
+```
+
+debhelper-Erweiterung zur Behandlung von systemd-Dateien 
+
+```
+sudo apt-get install dh-systemd
+```
+
+Jetzt noch übersetzen und das Paket schnüren:
+
+```
+dpkg-buildpackage -b -uc
+```
+
+Wichtig ist ebenfalls, das am Ende der Paketerstellung keine Fehler gemeldet wurden. Nun noch installieren:
+```
+cd ..
+sudo dpkg -i knxd_*.deb knxd-tools_*.deb
+```
+
+Jetzt sollte noch der knxd auf die verwendete Schnittstelle angepasst werden. Dazu muß die Datei /etc/knxd.conf bearbeitet werden:
+
+```
+sudo nano /etc/knxd.conf
+```
+
+Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** auskommentieren und in der Zeile darunter **KNXD_OPTS="-u /tmp/eib -b ipt:<IP der knx Schnittstelle>"** eintragen. Wenn ein Router vorhanden ist oder eine USB-Schnittstelle, dann bitte an dieser Stelle in der Originalanleitung nach alternativen Anweisungen suchen.
+
+Jetzt muß der knxd noch neu gestartet werden:
+
+```
+sudo systemctl stop knxd
+sudo systemctl start kndx
+```
+
+Nun kann mittels 
+
+```
+sudo systemctl status knxd
+```
+
+geprüft werden, ob der knxd mit den korrekten Parametern läuft (active).
+Die Funktion des knxd läßt sich z.B.  testen mit einer Gruppenadresse (hier: 1/0/170) für einen Schaltaktor mit 1 oder 0.
+
+```
+knxtool groupswrite ip:localhost 1/0/170 1
+```
+
+Sollte sich jetzt nichts tun, dann gibt es irgendwo einen Fehler und alles muß noch einmal geprüft werden. Vielleicht ist der Neustart des knxd vergessen oder ein Build-Fehler übersehen worden.
+
+#smarthomeNG installieren
+
+Zunächst einige Vorbedingungen erfüllen:
+<!---
+apt-get update nicht notwendig
+openssh-server apache2  git-core wget bereits installiert
+--->
+
+```
+sudo apt-get -y install dialog php5 php5-json openntpd python3 python3-dev python3-setuptools unzip libawl-php php5-curl
+sudo easy_install3 pip
+sudo pip install ephem
+```
+
+pip ist der Python Package Manager,
+ephem ist für Astronomie-Berechnung via Python
+
+SmarthomeNG  Dateien vom github holen
+```
+cd /usr/local
+sudo git clone git://github.com/smarthomeNG/smarthome.git
+sudo chown -R smarthome:smarthome /usr/local/smarthome
+cd /usr/local/smarthome/etc
+touch logic.conf
+```
+Folgende Kommandos immer von der "cat" Zeile an bis zur Zeile unter "EOL" auswählen und an einem Stück ins ssh pasten.
+Alternativ die Dateien mit "nano" oder sonst einem Editor erstellen.
+Die smarthome.conf ist natürlich anzupassen. Diese lat / lon Werte werden gebraucht, um unter anderem Sonnenaufgang / -untergang zu berechnen [Koordinaten ermitteln](http://www.mapcoordinates.net/de)
+Der [knx] Teil kann weggelassen werden, falls kein KNX benutzt wird.
+Der [ow] Teil kann weggelassen werden, falls kein 1-Wire benutzt wird.
+```
+cat >smarthome.conf <<EOL
+# smarthome.conf
+lat = 52.52
+lon = 13.40
+elev = 36
+tz = 'Europe/Berlin'
+EOL
+```
+```
+cat >plugin.conf <<EOL
+# plugin.conf
+[knx]
+   class_name = KNX
+   class_path = plugins.knx
+   host = 127.0.0.1
+   port = 6720
+#   send_time = 600 # update date/time every 600 seconds, default none
+#   time_ga = 1/1/1 # default none
+#   date_ga = 1/1/2 # default none
+[ow]
+    class_name = OneWire
+    class_path = plugins.onewire
+[visu]
+    class_name = WebSocket
+    class_path = plugins.visu
+    smartvisu_dir = /var/www/html/smartVISU
+[cli]
+    class_name = CLI
+    class_path = plugins.cli
+    ip = 0.0.0.0
+    update = True
+[sql]
+    class_name = SQL
+    class_path = plugins.sqlite
+EOL
+```
+
+Nun muß noch eine Startup-Datei für systemd erstellt werden. Dazu den Texteditor anwerfen mit
+```
+sudo nano /lib/systemd/system/smarthome.service
+```
+
+und folgenden Text hineinkopieren:
+
+```
+[Unit]
+Description=smarthomeNG daemon
+After=network.target
+
+[Service]
+Type=forking
+ExecStart=/usr/bin/python3 /usr/local/smarthome/bin/smarthome.py
+User=smarthome
+PIDFile=/usr/local/smarthome/var/run/smarthome.pid
+Restart=on-abort
+
+[Install]
+WantedBy=default.target
+```
+
+##Todo: Patchen der aktuellen smarthome.py für schreiben von PID-Datei in var/run
+
+
+#SmartVISU installieren
+
+SmartVISU web Dateien installieren. Beim Erstellen dieser Anleitung war SmartVISU 2.7b die letzte verfügbare Master-Version. Es existiert noch ein Beta-Branch in dem einige Bugfixes sind. Wir nehmen hier nur den Master.
+Vor dem Installieren [auf der Projektseite](http://code.google.com/p/smartvisu/downloads/list) nachschauen und den Pfad gegebenfalls anpassen.
+
+```
+cd /var/www/html
+sudo rm index.html
+sudo wget http://smartvisu.de/download/smartVISU_2.7.zip
+sudo unzip smartVISU_2.7.zip
+sudo rm smartVISU_2.7.zip
+```
+
+Rechte und Benutzer richtig setzen
+```
+sudo chown -R www-data:www-data smartVISU
+sudo chmod -R 775 smartVISU
+```
+
+Im Log schauen, ob keine Fehlermeldung beim Starten geschrieben wurde.
+
+```
+tail /usr/local/smarthome/var/log/smarthome.log
+```
+Dann versuchen, mit einem Browser von einem anderen Rechner aus auf SmartVISU zuzugreifen.
+<ip-des-servers> natürlich mit der IP oder dem Name deines SmartVISU Servers ersetzen: `http://<ip-des-servers>/smartVISU`
+Bei "Checking your configuration" sollte alles mit einem grünen Häckchen versehen sein.
+Jetzt auf den "Config" Knopf drücken. Damit müsstest du in das SmartVISU Interface gelangen, direkt auf die Config Seite.
+Bei I/O Connection "Smarthome.py" auswählen. ACHTUNG: Bei Adresse (URL / IP) die Interface Adresse des Servers eingeben oder den DNS Namen.
+Hier NICHT localhost oder 127.0.0.1 eingeben, denn diese Adresse wird vom Client Browser benutzt (Javascripts). Somit muss die Verbindung nicht nur vom SmartVISU Server funktionieren, sondern auch von all deinen Geräten, von denen aus du SmartVISU benutzen willst.
+Wenn du mit dem Autogenerator arbeiten willst, dann stelle noch im Tab "Interfaces" die Auswahl "Pages" auf "Smarthome".
+Dann ganz unten auf "Save" drücken.  
+
+#Installation Onewire
+
+Damit Onewire von smarthome.py genutzt werden kann müsst ihr in der plugin.conf den Paragraphen für [ow] eingefügt haben (siehe weiter oben in dieser Anleitung) und die benötigten Komponenten nachinstallieren:
+```
+apt-get -y install owhttpd owserver
+```
+Evtl. muss die owfs Konfigurationsdatei noch auf den verwendeten Adapter angepasst werden:
+```
+nano /etc/owfs.conf
+```
+Eine Beispieldatei für einen USB-Adapter wie den weit verbreiteten DS9490R kann z.B. so aussehen:
+```
+######################## SOURCES ########################
+#
+# With this setup, any client (but owserver) uses owserver on the
+# local machine...
+! server: server = 127.0.0.1:4304
+#
+# ...and owserver uses the real hardware, by default fake devices
+# This part must be changed on real installation
+#server: FAKE = DS18S20,DS2405
+#
+# USB device: DS9490
+server: usb = all
+#
+# Serial port: DS9097
+#server: device = /dev/ttyS1
+#
+# owserver tcp address
+#server: server = 192.168.10.1:3131
+#
+# random simulated device
+#server: FAKE = DS18S20,DS2405
+#
+######################### OWFS ##########################
+#
+mountpoint = /mnt/1wire
+allow_other
+#
+####################### OWHTTPD #########################
+http: port = 2121
+####################### OWFTPD ##########################
+ftp: port = 2120
+####################### OWSERVER ########################
+server: port = 127.0.0.1:4304
+```
+Wichtig dabei ist vor allem das in der Config nicht localhost steht sondern 127.0.0.1 explizit angegeben wird. Dadurch wird eine Bindung des Ports 4304 an eine normale IP erreicht und nicht an tcp6 wie es sonst der Fall wäre. Mit tcp6 wiederum könnte das Smarthome.py derzeit nichts anfangen.
+
+Bei der Installation werden owserver und owhttp automatisch gestartet. Wenn wir die Konfiguration wie oben angepaßt haben, müssen wir also für einen Neustart dieser Dienste sorgen:
+```
+sudo systemctl restart owserver
+```
+
+#Samba einrichten
+Es macht Sinn, SAMBA richtig einzurichten, damit man von seinem Rechner auf die Configuration des Smarthome / SmartVISU zugreifen kann.
+
+```
+sudo apt-get install samba
+```
+
+Dann die smb.conf sichern und editieren:
+```
+sudo mv /etc/samba/smb.conf /etc/samba/smb.conf.bak
+sudo nano /etc/samba/smb.conf
+```
+In die Datei folgendes einfügen:
+```
+[global]
+    workgroup = WORKGROUP
+    server string = SmartHome
+    domain master = no
+    security = share
+    syslog only = no
+    syslog = 10
+    panic action = /usr/share/samba/panic-action %d
+    encrypt passwords = true
+    passdb backend = tdbsam
+    obey pam restrictions = yes
+    unix password sync = yes
+    unix extensions = no
+    passwd program = /usr/bin/passwd %u
+    passwd chat = *Enter\snew\s*\spassword:* %n\n *Retype\snew\s*\spassword:* %n\n *password\supdated\ssuccessfully* .
+    pam password change = yes
+    map to guest = bad user
+    invalid users = root
+    guest ok = no
+    usershare allow guests = no
+    # disable printing
+    load printers = no
+    printing = bsd
+    printcap name = /dev/null
+    disable spoolss = yes
+
+[SmartHome.py]
+    path = /usr/local/smarthome
+    comment = SmartHome.py Directories
+    available = yes
+    browseable = yes
+    writable = yes
+    force user = smarthome
+    force group = smarthome
+    create mask = 0664
+    directory mask = 0775
+    security = share
+
+[smartVISU]
+    path = /var/www/html/smartVISU
+    comment = smartVISU Directories
+    available = yes
+    browseable = yes
+    writable = yes
+    force user = www-data
+    force group = www-data
+    create mask = 0775
+    directory mask = 0775
+```
+Jetzt müsste alles installiert sein und alles funktionieren.
