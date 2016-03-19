@@ -1,6 +1,6 @@
-*Installation
-*Konfiguration
-**
-*Plugins
-**test
-*Logiken
+* Installation
+* Konfiguration
+** 
+* Plugins
+** test
+* Logiken
