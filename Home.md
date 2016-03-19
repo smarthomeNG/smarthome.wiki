@@ -31,10 +31,3 @@ And not to forget: Chapeau for mknx to give the community such an excellent basi
 
 [FAQ](wiki/faq)
 
-## Entwicklung
-
-[PyCharm zum Debuggen von Logiken und Plugins](wiki/Einrichtung-von-PyCharm--und-Smarthome.py)
-
-[Eclipse zum Debuggen von Logiken und Plugins](Logik-Programmierung-mit-Eclipse-und-Remote-Debug-auf-Smarthome.py)
-
-[Write a Plugin in 5 minutes](Write-a-plugin-5-minutes)
