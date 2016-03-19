@@ -6,7 +6,7 @@
 
 [[Items und Eval|Items-und-Eval]]
 
-[[UZSU (Universelle Zeitschaltuhr)|UZSU-(Universelle-Zeitschaltuhr]]
+[[UZSU (Universelle Zeitschaltuhr)|UZSU-(Universelle-Zeitschaltuhr)]]
 
 [[FAQ|faq]]
 
