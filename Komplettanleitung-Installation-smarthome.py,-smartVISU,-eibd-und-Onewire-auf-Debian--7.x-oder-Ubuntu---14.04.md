@@ -82,7 +82,7 @@ usermod -G www-data,sudo -a smarthome
 Smarthome.py Dateien auschecken
 ```
 cd /usr/local
-git clone git://github.com/mknx/smarthome.git
+git clone git://github.com/smarthomeNG/smarthome.git
 chown -R smarthome:smarthome /usr/local/smarthome
 ```
 Zu smarthome Benutzer wechseln und smarthome.py konfigurieren
