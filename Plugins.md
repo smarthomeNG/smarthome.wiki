@@ -1,4 +1,51 @@
 # Plugins
+The already rich feature set of smarthome.py can be expanded by plugins. There are already plugins for a wide variety of smart home appliances.
+If you want to connect a system to smarthom.py, please feel free to take a look at the plugin development documentation and consider making your plugin public.
+
+Currently not all plugins are part of the smarthome.py repository.
+
+## Plugins as part of the repository ##
+* artnet
+* asterisk
+* boxcar
+* cli
+* dlms
+* dmx
+* dwd
+* easymeter
+* ebus
+* ecmd
+* eta_pu
+* fritzbox
+* hue
+* iaqstick
+* ical
+* knx
+* kostal
+* luxtronic2
+* mail
+* mpd
+* netio230b
+* network
+* nma
+* onewire
+* prowl
+* rrd
+* russound
+* skeleton
+* sma
+* smarttv
+* snom
+* solarlog
+* sqlite
+* squeezebox
+* visu
+* vr100
+* wettercom
+* xbmc
+
+
+## Plugins outside of the repository ##
 
 ## Weather 
 * [DWD](wiki/DWD)
