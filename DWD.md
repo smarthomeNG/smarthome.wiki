@@ -1,7 +1,7 @@
 This logic uses the DWD plugin to receive weather warnings and forecast from Deutscher Wetterdienst (DWD).
 Therefore I'm not going to translate the item and variable names and describe the logic in german. 
 
-Note: Due to changes which were made on side of DWD since mid of March 2016, the Plugin had to be adjusted and currently is part of the development branch. The information below was adjusted according to this Version. Especially the logic for "current", "uvi", and "pollen" will only work with the development version.
+**Note:** Due to changes which were made on side of DWD since mid of March 2016, the Plugin had to be adjusted and currently is part of the development branch. The information below was adjusted according to this Version. Especially the logic for "current", "uvi", and "pollen" will only work with the development version.
 
 ### Vorarbeiten:
 
