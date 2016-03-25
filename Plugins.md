@@ -48,5 +48,5 @@ Currently not all plugins are part of the smarthome.py repository.
 ## Plugins outside of the repository ##
 
 ## Weather 
-* [DWD](wiki/DWD)
+* [[DWD|DWD]]
 * [[Weather-Underground|Weather-Underground-(wunderground)]]
