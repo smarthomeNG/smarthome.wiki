@@ -1,5 +1,7 @@
 This logic uses the DWD plugin to receive weather warnings and forecast from Deutscher Wetterdienst (DWD).
-Therefore I'm not going to translate the item and variable names and describe the logic in german.
+Therefore I'm not going to translate the item and variable names and describe the logic in german. 
+
+Note: Due to changes which were made on side of DWD since mid of March 2016, the Plugin had to be adjusted and currently is part of the development branch. The information below was adjusted according to this Version. Especially the logic for "current", "uvi", and "pollen" will only work with the development version.
 
 ### Vorarbeiten:
 
@@ -45,6 +47,10 @@ Deswegen ist die item conf und die entsprechenden Logiken dafür etwas länger..
         unit = mm
         visu = rrd
         rrd = yes
+    [[relluftfeuchte]]
+        name = Relative Luftfeuchte
+        sqlite = init
+        type = num
     [[wetter]]
         name = Wetter/Wolken
         type = str
@@ -59,6 +65,12 @@ Deswegen ist die item conf und die entsprechenden Logiken dafür etwas länger..
         visu = div
     [[windgeschwindigkeit]]
         name = Windgeschwindigkeit
+        type = num
+        unit = km/h
+        visu = div
+    [[windspitzen]]
+        name = Windspitzen
+        sqlite = yes
         type = num
         unit = km/h
         visu = div
@@ -270,24 +282,35 @@ d1 = (sh.now() + dateutil.relativedelta.relativedelta(days=1)).date()
 d2 = (sh.now() + dateutil.relativedelta.relativedelta(days=2)).date()
 d3 = (sh.now() + dateutil.relativedelta.relativedelta(days=3)).date()
 
-# Current
-if "TT" in current:
-    sh.wetter.temperatur(current["TT"])
+# Current (Anpassungen an HTML Dateien auf FTP des DWD
+# Bestandsimplementierung funktioniert hier auf Grund von Änderungen des DWD nicht mehr 
+# -> Aktueller Stand des Plugins im DEV
+if "TEMP." in current:
+    sh.dwd_weather.temperatur(current["TEMP."])
+elif "Temp." in current:
+    sh.dwd_weather.temperatur(current["Temp."])
 if "RR1" in current:
-    sh.wetter.niederschlag(current["RR1"])
-if "Luftd." in current:
-    sh.wetter.luftdruck(current["Luftd."])
+    sh.dwd_weather.niederschlag(current["RR1"])
+if "LUFTD." in current:
+    sh.dwd_weather.luftdruck(current["LUFTD."])
+elif "Luftd." in current:
+    sh.dwd_weather.luftdruck(current["Luftd."])
+if "U%" in current:
+    sh.dwd_weather.relluftfeuchte(current["U%"])
 if "FF" in current:
-    sh.wetter.windgeschwindigkeit(current["FF"])
+    sh.dwd_weather.windgeschwindigkeit(current["FF"])
+if "FX" in current:
+    if current["FX"] != '---':
+        sh.dwd_weather.windspitzen(current["FX"])
 if "DD" in current:
-    sh.wetter.windrichtung(current["DD"])
-if "Wetter/Wolken" in current:
-    sh.wetter.wetter(current["Wetter/Wolken"])
-if "Böen" in current:
-    if current["Böen"] == '---':
-        sh.wetter.boen('')
+    sh.dwd_weather.windrichtung(current["DD"])
+if "Wetter+Wolken" in current:
+    sh.dwd_weather.wetter(current["Wetter+Wolken"])
+if "B&ouml;en" in current:
+    if current["B&ouml;en"] == '---':
+        sh.dwd_weather.boen('')
     else:
-        sh.wetter.boen(current["Böen"])
+        sh.dwd_weather.boen(current["B&ouml;en"])`
 
 # Forecast
 items = { d0: sh.wetter.vorhersage.d0, d1: sh.wetter.vorhersage.d1, d2: sh.wetter.vorhersage.d2, d3: sh.wetter.vorhersage.d3}
