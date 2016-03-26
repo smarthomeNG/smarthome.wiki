@@ -4,3 +4,4 @@
 * [[Plugins|Plugins]]
 * [[Logics|Logic]]
 * [[Development|Development]]
+* [[Got stuck?|SolveProblems]]
