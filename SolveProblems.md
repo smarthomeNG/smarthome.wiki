@@ -177,7 +177,7 @@ Die häufigsten Fehler sind:
 | Ursache | Fehlerbild | Behebungsansatz
 | :--- | :--- | :--- |
 | Dateiformat der Item-Datei ist nicht im UTF-8 ohne BOM angelegt. | Beim Start von smarthome bricht der Einlesevorgang für die Items in der betreffenden Datei ab und die Items werden nicht angelegt.  |  Per Telnet verbinden und Items auflisten lassen |
-| In der Smartvisu werden bei den Widgets doppelte ID vergeben oder Itemname und ID vertauscht. | Keine Funktion bei einigen Widgets bzw. merkwürdige Seiteneffekte  |  Debugausgabe zeigt zu ändernde Items an, diese auf Plausibilität prüfen|
+| In der Smartvisu werden bei den Widgets doppelte ID vergeben oder Itemname und ID vertauscht oder aber Leerzeichen innerhalb der ID oder des Itemnamen | Keine Funktion bei einigen Widgets bzw. merkwürdige Seiteneffekte  |  Debugausgabe zeigt zu ändernde Items an, diese auf Plausibilität prüfen|
 | Zugriff auf ein Item ist über die Visu nicht gegeben | Kein Schalten möglich, Werte werden nicht aktualisiert |  visu_acl = rw oder visu = yes fehlt bei einem Item |
   
  
