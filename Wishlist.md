@@ -5,4 +5,4 @@ Bitte hier die Featurewünsche und sonstige Änderungswünsche notieren:
 * Benutzerverwaltung für Webseitenzugriff durch SmartVISU 
 * aufgebohrtes CLI mit interaktiven Möglichkeiten wie Interaktiven Modus
 * Items oder Teile davon während der Laufzeit neu einlesen
-
+* Logger je Plugin konfigurierbar machen, Loglevel zur Laufzeit änderbar
