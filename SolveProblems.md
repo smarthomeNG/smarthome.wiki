@@ -1,6 +1,13 @@
 #Checkliste für Problemlösung
 
-Wenn etwas nach erfolgter Installation nicht funktioniert, kann anhand folgender Punkte geprüft werden, was nicht klappt.
+Wenn etwas nach erfolgter Installation nicht funktioniert, kann anhand folgender Punkte geprüft werden, was nicht klappt. Hilfe gibt es auch im KNX-User-Forum unter [Smarthome.py](https://knx-user-forum.de/forum/supportforen/smarthome-py). Aber bitte erstmal alles durchdenken und prüfen. Wenn andere Euch weiterhelfen sollen, dann müsst ihr Informationen beisteuern:
+
+* Debug Ausgabe anhängen, mindestens bis das Problem ersichtlich geloggt wird. (Dazu SmartHome.py mit '-d' starten) 
+* Error und Warnings soweit möglich bereits vorher beseitigen
+* evtl. die etc/plugin.conf und die items mit denen Euer Problem zusammenhängt
+* Wichtig ist auch u.U. die verwendete Hardware (VM oder Raspi 1, 2, 3) das Betriebssystem (Raspbian, Ubuntu x.y, Debian x.y) und ob eibd oder knxd genutzt werden.
+
+Davor bitte einmal durch diese Liste durcharbeiten.
 
 ## Läuft smarthomeNG?
 
