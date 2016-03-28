@@ -5,6 +5,6 @@ Englische Seiten:
 
 Deutsche Seiten:
 
-[Python 2/3 Tutorial](http://www.python-kurs.eu/kurs.php)
+[Tutorials für Python 2 und Python 3](http://www.python-kurs.eu/kurs.php)
 
-[Python 3 Tutorial](http://tutorial.pocoo.org/)
+[Ein weiterers Python 3 Tutorial](http://http://py-tutorial-de.readthedocs.org/de/)
