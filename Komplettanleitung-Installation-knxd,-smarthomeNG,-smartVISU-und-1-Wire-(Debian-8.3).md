@@ -76,6 +76,22 @@ sudo poweroff
 ### Optional: alternative Netzwerk Konfiguration für feste IP
 Hierfür sei [auf diese Seite verwiesen](https://wiki.debian.org/NetworkConfiguration)
 
+### Optional: Installation der Open VM Tools bei Verwendung als virtuelle Maschine unter VMWare Workstation oder ESXi
+
+Wenn die Installation virtuelle Maschine erfolgt ist, wird von [VMWare empfohlen](https://kb.vmware.com/kb/2073803)die Open VM Tools zu installieren:
+
+Für die reine Servervariante vom Debian geht das über
+
+```
+sudo apt-get install open-vm-tools
+```
+
+bei Vorhandensein einer GUI dann alternativ mit 
+
+```
+sudo apt-get install open-vm-tools-desktop
+```
+
 
 ### Restarbeiten am System
 
@@ -215,7 +231,7 @@ Jetzt sollte noch der knxd auf die verwendete Schnittstelle angepasst werden. Da
 sudo nano /etc/knxd.conf
 ```
 
-Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** auskommentieren und in der Zeile darunter **KNXD_OPTS="-u /tmp/eib -b ipt:<IP der knx Schnittstelle>"** eintragen. Wenn ein Router vorhanden ist oder eine USB-Schnittstelle, dann bitte an dieser Stelle in der Originalanleitung nach alternativen Anweisungen suchen.
+Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** auskommentieren und in der Zeile darunter **KNXD_OPTS="-u /tmp/eib -b ipt:_IP der knx Schnittstelle_"** eintragen. Wenn ein Router vorhanden ist oder eine USB-Schnittstelle, dann bitte an dieser Stelle in der Originalanleitung nach alternativen Anweisungen suchen.
 
 Jetzt muß der knxd noch neu gestartet werden:
 
@@ -437,7 +453,6 @@ In die Datei folgendes einfügen:
     workgroup = WORKGROUP
     server string = SmartHome
     domain master = no
-    security = share
     syslog only = no
     syslog = 10
     panic action = /usr/share/samba/panic-action %d
@@ -469,7 +484,6 @@ In die Datei folgendes einfügen:
     force group = smarthome
     create mask = 0664
     directory mask = 0775
-    security = share
 
 [smartVISU]
     path = /var/www/html/smartVISU
@@ -482,4 +496,6 @@ In die Datei folgendes einfügen:
     create mask = 0775
     directory mask = 0775
 ```
+
+Nun muß der User smarthome noch bekannt gemacht werden mit ```sudo smbpasswd -a smarthome```
 Jetzt müsste alles installiert sein und alles funktionieren.
