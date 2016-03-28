@@ -6,3 +6,4 @@ Bitte hier die Featurewünsche und sonstige Änderungswünsche notieren:
 * aufgebohrtes CLI mit interaktiven Möglichkeiten wie Interaktiven Modus
 * Items oder Teile davon während der Laufzeit neu einlesen
 * Logger je Plugin konfigurierbar machen, Loglevel zur Laufzeit änderbar
+* JavaDoc-artige Dokumentation des Cores und der Libs (http://danishmujeeb.com/blog/2012/10/how-to-generate-javadoc-style-documentation-for-python)
