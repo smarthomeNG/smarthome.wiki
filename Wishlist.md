@@ -8,3 +8,4 @@ Bitte hier die Featurewünsche und sonstige Änderungswünsche notieren:
 * Logger je Plugin konfigurierbar machen, Loglevel zur Laufzeit änderbar
 * JavaDoc-artige Dokumentation des Cores und der Libs (http://danishmujeeb.com/blog/2012/10/how-to-generate-javadoc-style-documentation-for-python)
 * Multi-Instanz Fähigkeit, speziell für Plugins
+* Möglichkeit Alias-Namen für Items einzurichten, um z.B. mehrere Sichten auf die Items darzustellen (Gebäude-Struktur und Topologie)
