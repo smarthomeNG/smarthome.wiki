@@ -48,13 +48,13 @@ Currently not all plugins are part of the smarthome.py repository.
 ## Plugins outside of the repository ##
 * hue   [github repository](https://github.com/mworion/hue)   (a more powerful plugin for philips hue)
 * vdr   [github repository](https://github.com/mworion/vdr)
-* shTwitter   [github repository](https://github.com/pfischi/shTwitter)
-* shSonos   [github repository](https://github.com/pfischi/shSonos)
+* Twitter   [github repository](https://github.com/pfischi/shTwitter)
+* Sonos   [github repository](https://github.com/pfischi/shSonos)
 
 
 ## Plugins outside of the repository (still in BETA) ##
 * denon    [github repository](https://github.com/mworion/denon)   (for DENON AVR)
-* shmlgw    [github repository](https://github.com/msinn/shmlgw)   (Bang & Olufsen Masterlink Gateway)
+* mlgw    [github repository](https://github.com/msinn/shmlgw)   (Bang & Olufsen Masterlink Gateway)
 
 
 ## Weather 
