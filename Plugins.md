@@ -46,6 +46,13 @@ Currently not all plugins are part of the smarthome.py repository.
 
 
 ## Plugins outside of the repository ##
+* hue   [github repository](https://github.com/mworion/hue)   (a more powerful plugin for philips hue)
+* vdr   [github repository](https://github.com/mworion/vdr)
+
+
+## Plugins outside of the repository (still in BETA) ##
+* denon    [github repository](https://github.com/mworion/denon)
+
 
 ## Weather 
 * [[DWD|DWD]]
