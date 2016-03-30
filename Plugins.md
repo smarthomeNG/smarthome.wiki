@@ -55,6 +55,8 @@ Currently not all plugins are part of the smarthome.py repository.
 ## Plugins outside of the repository (still in BETA) ##
 * denon    [github repository](https://github.com/mworion/denon)   (for DENON AVR)
 * mlgw    [github repository](https://github.com/msinn/shmlgw)   (Bang & Olufsen Masterlink Gateway)
+* [NibeUplink](https://github.com/SgtSeppel/nibeuplink)
+* [influxdata](https://github.com/rthill/influxdata)
 
 
 ## Weather 
