@@ -8,8 +8,8 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 ##New Features##
 ###Core###
 - Generic REST API for generic interfacing with other applications (i.e. Visualisations)
-- Migration to database backend other than sqlite
 ###Plugins###
 ##Changes##
 ###Core###
+- Migration to database backend other than sqlite
 ###Plugins###
