@@ -13,4 +13,5 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 ##Changes##
 ###Core###
 - Migration to database backend other than sqlite
+
 ###Plugins###
