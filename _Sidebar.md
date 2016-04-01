@@ -5,4 +5,4 @@
 * [[Logics|Logic]]
 * [[Development|Development]]
 * [[Got stuck? - Checklist to get it up running|SolveProblems]]
-* [[Wishlist|Wishlist]]
+* [[Wishlist|Feature development]]
