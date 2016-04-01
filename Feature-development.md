@@ -1,4 +1,4 @@
-#Introduction  - aka: What's this page about?# 
+#Introduction  - aka: What's this page about?#
 This page is intented to collect ideas for upcoming features and todos for improvements or neccessary fixes in the current implementation.
 
 This list is not a list of actual features or a list of features that can be taken for granted in upcoming releases.
