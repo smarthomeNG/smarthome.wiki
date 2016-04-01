@@ -8,10 +8,35 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 ##New Features##
 ###Core###
 - Generic REST API for generic interfacing with other applications (i.e. Visualisations)
+- multiple instances
+- Alias names for items for a more detailed structuring and different building views
+- support for multi-line items in item.conf for better readability
+- relative item paths
 
 ###Plugins###
+- user management for external access (i.e. visus)
+- REST Plugin (might also be a core feature)
+
 ##Changes##
 ###Core###
 - Migration to database backend other than sqlite
+  - evaluation of influxDB (can not save strings!)
+- Refactoring of logging mechanisms
+ - per-plugin logger configuration
+ - change log-level during run-time
+  - on-the-fly logger creation from inside of logics
+- improved CLI with more interactive features 
+ - core changes neccessary! 
+ - changes to the plugin interface
+- reloading of items and/or item parts during runtime
 
 ###Plugins###
+- influxDB as a possible replacement for sqlite
+- Improved generation mechanisms for smartVISU pages
+ - i.e. generation of different widgets
+
+## Tools ##
+- Item designer
+
+## Documentation ## 
+- JavaDoc-like documentation for core and libs
