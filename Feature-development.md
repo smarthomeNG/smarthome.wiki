@@ -1,24 +1,24 @@
-#Introduction  - aka: What's this page about?#
+#Introduction  - aka: What's this page about?
 This page is intented to collect ideas for upcoming features and todos for improvements or neccessary fixes in the current implementation.
 
 This list is not a list of actual features or a list of features that can be taken for granted in upcoming releases.
 Individual items from this list might be taken over to the issue tracker for planning, further discussion and implementation.
 
 Please feel free to take over one of this items to the issue-tracker, **but only if you take care of the implementation and/or at least contribute to it.**
-##New Features##
-###Core###
+##New Features
+###Core
 - Generic REST API for generic interfacing with other applications (i.e. Visualisations)
 - multiple instances
 - Alias names for items for a more detailed structuring and different building views
 - support for multi-line items in item.conf for better readability
 - relative item paths
 
-###Plugins###
+###Plugins
 - user management for external access (i.e. visus)
 - REST Plugin (might also be a core feature)
 
-##Changes##
-###Core###
+##Changes
+###Core
 - Migration to database backend other than sqlite
   - evaluation of influxDB (can not save strings!)
 - Refactoring of logging mechanisms
@@ -30,13 +30,13 @@ Please feel free to take over one of this items to the issue-tracker, **but only
  - changes to the plugin interface
 - reloading of items and/or item parts during runtime
 
-###Plugins###
+###Plugins
 - influxDB as a possible replacement for sqlite
 - Improved generation mechanisms for smartVISU pages
  - i.e. generation of different widgets
 
-## Tools ##
+##Tools
 - Item designer
 
-## Documentation ## 
+##Documentation
 - JavaDoc-like documentation for core and libs
