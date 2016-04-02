@@ -1,4 +1,4 @@
-**[[Home|Home]]**
+**[[Übersicht|Home]]**
 * [[Installation|Installation]]
 * [[Konfiguration|Configuration]]
 * [[Fehlersuche|SolveProblems]]
