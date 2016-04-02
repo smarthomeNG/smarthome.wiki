@@ -1,3 +1,5 @@
+#Komplettanleitung Installation knxd, smarthomeNG, smartVISU, 1-Wire (Debian 8.3)
+
 ##Ziel dieser Anleitung
 Diese Anleitung beschreibt ein komplettes Installieren von SmarthomeNG inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.3 64bit (Jessie).
 Debian 8.x (Jessie) nutzt als init System den Systemd. Das hat den Effekt, das die Scripte zum Start der Services wegfallen und stattdessen nur Konfig-Dateien genutzt werden. Für einige optionale Module wie den knxd, ofws sind bereits entsprechende config-Dateien in den Paketen enthalten.
