@@ -1,7 +1,3 @@
-#Achtung: Work in Progress!!!!
-Diese Anleitung funktioniert noch nicht komplett, da einige Patches für das Schreiben von PID fehlen. Erst nach Ergänzung sollte jemand nach dieser Anleitung sein System installieren!!!!
-
-
 ##Ziel dieser Anleitung
 Diese Anleitung beschreibt ein komplettes Installieren von SmarthomeNG inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.3 64bit (Jessie).
 Debian 8.x (Jessie) nutzt als init System den Systemd. Das hat den Effekt, das die Scripte zum Start der Services wegfallen und stattdessen nur Konfig-Dateien genutzt werden. Für einige optionale Module wie den knxd, ofws sind bereits entsprechende config-Dateien in den Paketen enthalten.
@@ -346,9 +342,6 @@ Restart=on-abort
 WantedBy=default.target
 ```
 
-##Todo: Patchen der aktuellen smarthome.py für schreiben von PID-Datei in var/run
-
-
 #SmartVISU installieren
 
 SmartVISU web Dateien installieren. Beim Erstellen dieser Anleitung war SmartVISU 2.7b die letzte verfügbare Master-Version. Es existiert noch ein Beta-Branch in dem einige Bugfixes sind. Wir nehmen hier nur den Master.
@@ -497,5 +490,6 @@ In die Datei folgendes einfügen:
     directory mask = 0775
 ```
 
-Nun muß der User smarthome noch bekannt gemacht werden mit ```sudo smbpasswd -a smarthome```
-Jetzt müsste alles installiert sein und alles funktionieren.
+Nun muß der User smarthome noch bekannt gemacht werden mit ```sudo smbpasswd -a smarthome```.
+
+Jetzt müsste alles installiert sein und alles funktionieren. Wenn nicht, dann bitte prüfen, ob wirklich alles so durchgeführt wurde wie beschrieben. Ansonsten siehe Fehlersuche[Fehlersuche](https://github.com/smarthomeNG/smarthome/wiki/SolveProblems).
