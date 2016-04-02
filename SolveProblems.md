@@ -14,7 +14,7 @@ Davor bitte einmal durch diese Liste durcharbeiten.
 Dazu öffnet ihr (per SSH) eine shell auf den Rechner auf dem alles laufen soll. Gebt an der Shell ein:
 
 ```
-ps ax | smarthome
+ps ax | grep smarthome
 ```
 
 In der Ausgabe darauf sollte in etwa folgendes zu finden sein:
