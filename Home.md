@@ -1,8 +1,19 @@
-# Welcome to the smarthomeNG wiki
+# Übersicht über smarthomeNG
+
+Smarthome.py ist eine tolles System für Heimautomation von Marcus Popp. Leider hat sich Marcus entschieden, seine weiteren Entwicklungsanstrengungen in ein neues Projekt _[callidomus](https://www.callidomus.com)_ zu stecken. Das ist ein Professionelles System was auf der Basis von Smarthome.py entwickelt wurde. Es sieht toll aus, ist aber kein Open Source mehr und bietet nur eine beschränkte Hardwareauswahl.
+
+Viele haben in die Konfiguration Ihres smarthome.py Systems viel Arbeit gesteckt und wollen das jetzt nicht aufgeben und wieder etwas komplett neues machen. So wurde ein Fork **smarthomeNG** erstellt um die Fortentwicklungen im System wieder zusammenzuführen und eine Basis für Weiterentwicklungen zu stellen.
+
+Hilfe gibt es im [KNX-User-Forum](https://knx-user-forum.de/forum/supportforen/smarthome-py).
+
+Natürlich lebt dieses Projekt wie alles an Open Source vom mitmachen und alle sind eingeladen, das im Rahmen ihrer Möglichkeiten zu tun. Das z.B. kann gerne die Erweiterung eines How-To, die Kommentierung bestehenden Codes oder auch Beispiele sein.
+
+# Overview of smarthomeNG
 
 Smarthome.py is a very cool basis for a home automation server initiated by mknx. He decided to create a new project named _[callidomus](https://www.callidomus.com)_ which will be a professional and supported basis with origins in smarthome.py. 
-Plugins and configuration for _callidomus_ seem to be the same in the beginning but it might well be that they will differ in future.
-There is however a strong user basis for smarthome.py already where many individuals put huge efforts into configuring their systems and they like the idea of an open systems. Thus the project smarthome.py was forked here and this serves as a starting point for ongoing development. To distinguish between the two the foorked project was named smarthomeNG.
+
+There is a strong user basis for smarthome.py already where many individuals put huge efforts into configuring their systems and they like the idea of an open systems. Thus the project smarthome.py was forked here and this serves as a starting point for ongoing development. To distinguish between the two, the forked project was named **smarthomeNG**.
+The most pages in this wiki will be in German but the documentation within the code shall be kept in English. If you are a user with a special problem where you will need a document of this wiki in English please contact the support forum at [KNX-User-Forum](https://knx-user-forum.de/forum/supportforen/smarthome-py).
 Feel free to contribute in any way you want and can.
 
-And not to forget: Chapeau for mknx to give the community such an excellent basis!
+
