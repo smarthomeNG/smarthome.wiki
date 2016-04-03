@@ -39,4 +39,4 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - Item designer
 
 ##Documentation
-- JavaDoc-like documentation for core and libs
+- JavaDoc-like documentation for core and libs: http://epydoc.sourceforge.net/manual-epytext.html
