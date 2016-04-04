@@ -387,11 +387,11 @@ Dann ganz unten auf "Save" drücken.
 
 Damit Onewire von smarthome.py genutzt werden kann müsst ihr in der plugin.conf den Paragraphen für [ow] eingefügt haben (siehe weiter oben in dieser Anleitung) und die benötigten Komponenten nachinstallieren:
 ```
-apt-get -y install owhttpd owserver
+sudo apt-get -y install owhttpd owserver
 ```
 Evtl. muss die owfs Konfigurationsdatei noch auf den verwendeten Adapter angepasst werden:
 ```
-nano /etc/owfs.conf
+sudo nano /etc/owfs.conf
 ```
 Eine Beispieldatei für einen USB-Adapter wie den weit verbreiteten DS9490R kann z.B. so aussehen:
 ```
