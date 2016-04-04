@@ -235,6 +235,7 @@ Jetzt muß der knxd noch neu gestartet werden:
 
 ```
 sudo systemctl stop knxd
+sudo systemctl disable knxd.socket
 sudo systemctl start kndx
 ```
 
