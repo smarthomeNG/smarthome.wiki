@@ -343,6 +343,16 @@ Restart=on-abort
 [Install]
 WantedBy=default.target
 ```
+#smarthomeNG starten
+Der Dienst kann über den systemctl Befehl gestartet werden.
+```
+sudo systemctl start smarthome.service
+```
+Im Log schauen, ob keine Fehlermeldung beim Starten geschrieben wurde.
+
+```
+tail /usr/local/smarthome/var/log/smarthome.log
+```
 
 #SmartVISU installieren
 
@@ -363,11 +373,7 @@ sudo chown -R www-data:www-data smartVISU
 sudo chmod -R 775 smartVISU
 ```
 
-Im Log schauen, ob keine Fehlermeldung beim Starten geschrieben wurde.
 
-```
-tail /usr/local/smarthome/var/log/smarthome.log
-```
 Dann versuchen, mit einem Browser von einem anderen Rechner aus auf SmartVISU zuzugreifen.
 <ip-des-servers> natürlich mit der IP oder dem Name deines SmartVISU Servers ersetzen: `http://<ip-des-servers>/smartVISU`
 Bei "Checking your configuration" sollte alles mit einem grünen Häckchen versehen sein.
