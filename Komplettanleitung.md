@@ -343,6 +343,8 @@ Restart=on-abort
 [Install]
 WantedBy=default.target
 ```
+
+
 #smarthomeNG starten
 Der Dienst kann über den systemctl Befehl gestartet werden.
 ```
@@ -353,7 +355,10 @@ Im Log schauen, ob keine Fehlermeldung beim Starten geschrieben wurde.
 ```
 tail /usr/local/smarthome/var/log/smarthome.log
 ```
-
+Autostart aktivieren:
+```
+sudo systemctl enable smarthome.service
+```
 #SmartVISU installieren
 
 SmartVISU web Dateien installieren. Beim Erstellen dieser Anleitung war SmartVISU 2.7b die letzte verfügbare Master-Version. Es existiert noch ein Beta-Branch in dem einige Bugfixes sind. Wir nehmen hier nur den Master.
