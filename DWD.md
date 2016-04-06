@@ -298,7 +298,8 @@ elif "Luftd." in current:
 if "U%" in current:
     sh.dwd_weather.relluftfeuchte(current["U%"])
 if "FF" in current:
-    sh.dwd_weather.windgeschwindigkeit(current["FF"])
+    if current["FF"] != '---':
+        sh.dwd_weather.windgeschwindigkeit(current["FF"])
 if "FX" in current:
     if current["FX"] != '---':
         sh.dwd_weather.windspitzen(current["FX"])
