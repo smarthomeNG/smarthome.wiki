@@ -285,18 +285,25 @@ d3 = (sh.now() + dateutil.relativedelta.relativedelta(days=3)).date()
 # Current (Anpassungen an HTML Dateien auf FTP des DWD
 # Bestandsimplementierung funktioniert hier auf Grund von Änderungen des DWD nicht mehr 
 # -> Aktueller Stand des Plugins im DEV
+# Current
 if "TEMP." in current:
-    sh.dwd_weather.temperatur(current["TEMP."])
+    if current["TEMP."] != '---':
+        sh.dwd_weather.temperatur(current["TEMP."])
 elif "Temp." in current:
-    sh.dwd_weather.temperatur(current["Temp."])
+    if current["Temp."] != '---':
+        sh.dwd_weather.temperatur(current["Temp."])
 if "RR1" in current:
-    sh.dwd_weather.niederschlag(current["RR1"])
+    if current["RR1"] != '---':
+        sh.dwd_weather.niederschlag(current["RR1"])
 if "LUFTD." in current:
-    sh.dwd_weather.luftdruck(current["LUFTD."])
+    if current["LUFTD."] != '---':
+        sh.dwd_weather.luftdruck(current["LUFTD."])
 elif "Luftd." in current:
-    sh.dwd_weather.luftdruck(current["Luftd."])
+    if current["Luftd."] != '---':
+        sh.dwd_weather.luftdruck(current["Luftd."])
 if "U%" in current:
-    sh.dwd_weather.relluftfeuchte(current["U%"])
+    if current["U%"] != '---':
+        sh.dwd_weather.relluftfeuchte(current["U%"])
 if "FF" in current:
     if current["FF"] != '---':
         sh.dwd_weather.windgeschwindigkeit(current["FF"])
@@ -311,7 +318,7 @@ if "B&ouml;en" in current:
     if current["B&ouml;en"] == '---':
         sh.dwd_weather.boen('')
     else:
-        sh.dwd_weather.boen(current["B&ouml;en"])`
+        sh.dwd_weather.boen(current["B&ouml;en"])
 
 # Forecast
 items = { d0: sh.wetter.vorhersage.d0, d1: sh.wetter.vorhersage.d1, d2: sh.wetter.vorhersage.d2, d3: sh.wetter.vorhersage.d3}
