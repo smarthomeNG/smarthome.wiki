@@ -16,11 +16,12 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 ###Plugins
 - user management for external access (i.e. visus)
 - REST Plugin (might also be a core feature)
+- develop a [Blockly-Plugin](https://github.com/google/blockly) with integrated HTTP-Server for user friendly logic engine development
 
 ##Changes
 ###Core
 - Migration to database backend other than sqlite
-  - evaluation of influxDB (can not save strings!)
+  - evaluation of influxDB 
 - Refactoring of logging mechanisms
  - per-plugin logger configuration
  - change log-level during run-time
