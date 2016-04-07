@@ -12,6 +12,7 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - Alias names for items for a more detailed structuring and different building views
 - support for multi-line items in item.conf for better readability
 - relative item paths
+- item templates for plugins
 
 ###Plugins
 - user management for external access (i.e. visus)
