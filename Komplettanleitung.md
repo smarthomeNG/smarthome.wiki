@@ -76,7 +76,7 @@ Hierfür sei [auf diese Seite verwiesen](https://wiki.debian.org/NetworkConfigur
 
 ### Optional: Installation der Open VM Tools bei Verwendung als virtuelle Maschine unter VMWare Workstation oder ESXi
 
-Wenn die Installation virtuelle Maschine erfolgt ist, wird von [VMWare empfohlen](https://kb.vmware.com/kb/2073803)die Open VM Tools zu installieren:
+Wenn die Installation virtuelle Maschine erfolgt ist, wird von [VMWare empfohlen](https://kb.vmware.com/kb/2073803) die Open VM Tools zu installieren:
 
 Für die reine Servervariante vom Debian geht das über
 
@@ -90,6 +90,14 @@ bei Vorhandensein einer GUI dann alternativ mit
 sudo apt-get install open-vm-tools-desktop
 ```
 
+### Optional: Installation der Gästeerweiterungen bei Verwendung als virtuelle Maschine unter Oracle VM VirtualBox
+Um die Gästeerweiterungen zu installieren zuerst unter "Geräte" -> "Gästeerweiterungen einlegen" anklicken. Diese nun via Terminal/Shell ausführen und den Anweisungen folgen: 
+
+```
+sudo sh /media/cdrom/VBoxLinuxAdditions.run
+```
+
+Nach einem Neustart passt sich nun bspw. bei Verwendung einer GUI die Auflösung dynamisch an.
 
 ### Restarbeiten am System
 
