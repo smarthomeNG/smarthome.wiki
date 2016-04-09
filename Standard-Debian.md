@@ -30,11 +30,11 @@ cd /usr/local
 </pre>
 Im git Repository stehen mehrere Versionen zur Verfügung. Die aktuelle, stabile Version wird wie folgt festgelegt.
 <pre>
-git clone git://github.com/mknx/smarthome.git  
+git clone https://github.com/smarthomeNG/smarthome/
 </pre>
 Alternativ kann die Entwicklungsversion ausgewählt werden.
 <pre>
-git clone -b develop git://github.com/mknx/smarthome.git
+git clone -b develop https://github.com/smarthomeNG/smarthome/
 </pre>
 Anschliessend wird der Code er festgelegten Version in das lokale Verzeichnis kopiert.
 <pre>
