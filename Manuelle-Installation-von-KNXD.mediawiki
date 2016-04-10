@@ -1,6 +1,7 @@
 '''Manueller Build von knxd'''
 
-Basis: Debian 8.4
+Basis für den Build: Debian 8.4
+Zielsystem (mit dem das Beispiel lief): Synology RS815+ (Avoton) mit DSM 6
 
 Zuerst die notwendigen Abhängigkeiten installieren: 
 
