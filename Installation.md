@@ -6,6 +6,8 @@
 
 [[Installation von knxd|Installation_knxd]]
 
+[[Manueller Build von knxd, genutzt für Synology RS815+ (Avoton CPU)|Manuelle-Installation-von-KNXD]]
+
 #Veraltete Anleitungen
 
 hier sind nicht mehr alle Daten aktuell und müssen ggf. auf neue Pfade und Gegebenheiten angepaßt werden
