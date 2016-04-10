@@ -1,3 +1,3 @@
 # Übersicht
 
-### [[Beispiele|examples]]
+### [[Beispiele|Logik-Beispiele]]
