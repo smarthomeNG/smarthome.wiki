@@ -30,7 +30,7 @@ knxd herunterladen, bauen und installieren:
 libpthsem.* findet sich nun unter /usr/local/lib
 Die Binaries (bcuaddrtab, bcuread, eibnetdescribe, eibnetsearch, knxd, knxtool, pthsem-config) zu knxd unter /usr/local/bin
 
-Abgewandelt sollte dieser Ansatz auch für x-compiling für andere Plattformen funktionieren. Unter Synology (RS815+, Avoton CPU) konnte ich direkt die Binaries, die ich auf dem amd64 Debian Image gebaut hatte, verwenden. Dazu mit SCP in die identischen Locations auf dem Zielsystem kopieren und das 
+Abgewandelt sollte dieser Ansatz auch für x-compiling für andere Plattformen funktionieren. Unter Synology (RS815+, Avoton CPU) konnte ich direkt die Binaries, die ich auf dem amd64 Debian Image gebaut hatte, verwenden. Dazu mit SCP libpthsem und die knxd-Binaries in die identischen Locations auf dem Zielsystem kopieren und das 
     export LD_LIBRARY_PATH=/usr/local/lib
 laufen lassen.
 
