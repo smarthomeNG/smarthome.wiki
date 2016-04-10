@@ -1,5 +1,7 @@
 '''Manueller Build von knxd'''
 
+Basis: Debian 8.4
+
 Zuerst die notwendigen Abhängigkeiten installieren: 
 
     sudo apt-get install debhelper cdbs pkg-config automake libtool libusb-1.0-0-dev git-core build-essential libsystemd-daemon-dev dh-systemd 
