@@ -37,5 +37,7 @@ Unter Synology (RS815+, Avoton CPU) konnte ich direkt die Binaries, die ich auf 
 laufen lassen.
 
 Start erfolgt bei mir mit 
-    /usr/local/bin/knxd -d -i --no-tunnel-client-queuing -b ipt:$ip
+    /usr/local/bin/knxd -d -i --no-tunnel-client-queuing --GroupCache -b ipt:$ip
     # $ip IP des Zielsystems
+
+Ohne --GroupCache hatte ich das Problem, dass bei GADs auf die ich nur lesend zugreife (bspw. der Status meines Tores) der gecachte Wert weg war und knx_cache Mist geliefert hat.
