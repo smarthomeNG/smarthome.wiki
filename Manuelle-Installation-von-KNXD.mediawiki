@@ -1,4 +1,4 @@
-# Manueller Build von knxd
+'''Manueller Build von knxd'''
 
 Zuerst die notwendigen Abhängigkeiten installieren: 
 
