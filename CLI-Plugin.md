@@ -1,4 +1,15 @@
-# Zugriff auf die Commandline via Windows / Putty
+# Konfiguration
+
+## Beispiel: 192.168.178.100, Port 2323
+
+[cli]<br/>
+    class_name = CLI<br/>
+    class_path = plugins.cli<br/>
+    ip = 192.168.178.100<br/>
+    port = 2323<br/>
+    update = True<br/>
+
+## Zugriff auf die Commandline via Windows / Putty
 
 In Putty bitte folgende Settings beachten, damit der Zugriff auf das CLI Plugin funktioniert:
 
