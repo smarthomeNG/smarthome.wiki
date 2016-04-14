@@ -50,7 +50,8 @@ Am Ende der Datei, dies hier einfügen:
 [Quelle](https://github.com/mworion/uzsu_widget). Stable auf master, develop ist develop !
 Aktuell Stand: 
 master branch: v2.01
-develop branch v3 RC1
+develop branch v 3.01
+develop responsive v4.9
 
 visu.js in eigene visu.js einfügen (falls schon eine vorhanden), oder ins eigene visu-Verzeichnis (pages/MeineVisu) kopieren.
 
@@ -71,6 +72,7 @@ Weitere Dokumentation findet sich in der widget_uzsu.html.
 Die UZSU kann in drei Modi angezeigt werden (bis v2.0)
 * default = '0', 
 * profi mode = '1'  (value, time, rrule direct input)
+  (entfällt für responsive) 
 * mixed mode = '2' features of '0' design of 1
 
 Ab Version 3 entfällt der mixed mode zugunsten einer einblendbaren Expertenzeile
