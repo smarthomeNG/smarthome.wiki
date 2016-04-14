@@ -19,6 +19,7 @@ The MonitoringService (a dedicated thread of this plugin, which listens to the C
 
 Logik (fritzbox_7490 ist der Name der Plugin-Instanz):
  import csv
+ 
  with open('/var/run/list.csv', 'w') as csvfile:
      fieldnames = ['Device', 'Duration', 'Port', 'CalledNumber', 'Name', 'Date', 'Numbertype', 'Caller', 'Type', 'Id', 'Called']
      writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
