@@ -1,3 +1,3 @@
 # Zugriff auf die Commandline via Windows / Putty
 
-kbjngjk
+In Putty bitte folgende Settings beachten:
