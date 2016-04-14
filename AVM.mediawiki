@@ -89,7 +89,7 @@ PHP Code (lib/phone/service/avm_sv.php) -> muss via Konfig dann ausgewählt werd
  				'pos' => $i++,
  				'dir' => (trim($parts[8]) == 1 ? 1 : (trim($parts[8]) == 2 ? 0 : -1)),
  				'date' => $date,
- 				'number' => $parts[7],
+ 				'number' => (trim($parts[8]) == 1 ? $parts[7] : (trim($parts[8]) == 2 ? $parts[7] : $parts[10])),
  				'name' => $parts[4],
  				'called' => $parts[10],
  				'duration' => $parts[1]
