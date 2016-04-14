@@ -1,6 +1,7 @@
 # Konfiguration
 
 ## Beispiel: 192.168.178.100, Port 2323
+etc/plugins.conf
 
 [cli]<br/>
     class_name = CLI<br/>
