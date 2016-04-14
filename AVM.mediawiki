@@ -17,7 +17,7 @@ README.md: [README.md](https://github.com/smarthomeNG/smarthome/tree/develop/plu
 
 '''Weitere Möglichkeiten: Integration Calllist in SmartVISU'''
 
-Logik:
+Logik (fritzbox_7490 ist der Name der Plugin-Instanz):
  import csv
  with open('/var/run/list.csv', 'w') as csvfile:
      fieldnames = ['Device', 'Duration', 'Port', 'CalledNumber', 'Name', 'Date', 'Numbertype', 'Caller', 'Type', 'Id', 'Called']
