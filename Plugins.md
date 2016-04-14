@@ -8,7 +8,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * artnet
 * asterisk
 * boxcar
-* cli
+* [[cli|cli]]
 * dlms
 * dmx
 * dwd
