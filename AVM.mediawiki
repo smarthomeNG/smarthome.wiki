@@ -18,6 +18,11 @@ The MonitoringService (a dedicated thread of this plugin, which listens to the C
 '''Further possibilities: Integration of calllist into SmartVISU:'''
 
 Logik (fritzbox_7490 ist der Name der Plugin-Instanz):
+ [CallListCSVLogic]
+     filename = calllist_csv_logic.py
+     watch_item = avm.monitor.newest.event
+
+calllist_csv_logic.py:
  import csv 
  with open('/var/run/list.csv', 'w') as csvfile:
      fieldnames = ['Device', 'Duration', 'Port', 'CalledNumber', 'Name', 'Date', 'Numbertype', 'Caller', 'Type', 'Id', 'Called']
