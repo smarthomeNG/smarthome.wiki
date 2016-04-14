@@ -26,7 +26,7 @@ Logik:
      for element in sh.fritzbox_7490.get_calllist():
          writer.writerow(element)
 
-PHP Code (lib/phone/service/arm_sv.php) -> muss via Konfig dann ausgewählt werden!
+PHP Code (lib/phone/service/avm_sv.php) -> muss via Konfig dann ausgewählt werden!
 
  <?php
  require_once '../../../lib/includes.php';
