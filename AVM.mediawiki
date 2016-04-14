@@ -1,5 +1,6 @@
-# AVM
-## Requirements
+'''AVM'''
+
+'''Requirements'''
 
 This plugin has no requirements or dependencies. It is completely based on the TR-064 interface from AVM (http://avm.de/service/schnittstellen/)
 
@@ -14,7 +15,7 @@ The MonitoringService (a dedicated thread of this plugin, which listens to the C
 
 README.md: [README.md](https://github.com/smarthomeNG/smarthome/tree/develop/plugins/avm#avm)
 
-Weitere Möglichkeiten: Integration Calllist in SmartVISU
+'''Weitere Möglichkeiten: Integration Calllist in SmartVISU'''
 
 Logik:
  import csv
