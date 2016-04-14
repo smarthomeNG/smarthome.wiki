@@ -82,11 +82,8 @@ PHP Code (lib/phone/service/avm_sv.php) -> muss via Konfig dann ausgewählt werd
  		foreach ($this->csv as $parts)
  		{
                          
-                         $date = trim($parts[5]);
+                        $date = trim($parts[5]);
  			$date = substr($date, 0, 16);                        
-                         if ($parts[8] == 3) {
-                             $parts[8] = 4;
-                         }
                     
  			$this->data[] = array(
  				'pos' => $i++,
