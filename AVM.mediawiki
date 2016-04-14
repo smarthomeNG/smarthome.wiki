@@ -71,17 +71,7 @@ PHP Code (lib/phone/service/avm_sv.php) -> muss via Konfig dann ausgewählt werd
  	 */
  	private function handlecsv()
  	{
- 		/*
- 		[0] => Typ
- 		[1] => Datum
- 		[2] => Name
- 		[3] => Rufnummer
- 		[4] => Nebenstelle
- 		[5] => Eigene Rufnummer
- 		[6] => Dauer
- 		*/ 
- 
- 		// cut off the first two header lines
+ 		// cut off the first header line
  		$this->csv = preg_replace("/^(.*\n){1}/", "", $this->csv);
  
  		// convert into array
