@@ -187,7 +187,7 @@ Die häufigsten Fehler sind:
 | In der Smartvisu werden bei den Widgets doppelte ID vergeben oder Itemname und ID vertauscht oder aber Leerzeichen innerhalb der ID oder des Itemnamen | Keine Funktion bei einigen Widgets bzw. merkwürdige Seiteneffekte  |  Debugausgabe zeigt zu ändernde Items an, diese auf Plausibilität prüfen|
 | Zugriff auf ein Item ist über die Visu nicht gegeben | Kein Schalten möglich, Werte werden nicht aktualisiert |  visu_acl = rw oder visu = yes fehlt bei einem Item |
   
- ## Zugriff auf SH.py via CLI Plugin aus Windows mit putty oder kitty
+##Zugriff auf SH.py via CLI Plugin aus Windows mit putty oder kitty
 
 Für den Zugriff via Telnet auf das CLI Plugin aus Windows, sind einige Dinge zu beachten:
 
