@@ -204,4 +204,4 @@ Connection - Telnet:<br/>
 - Keyboard sends Telnet special commands -> Haken setzen<br/>
 - Return key sends Telnet New Line instead of ^M -> Haken entfernen<br/>
 
-Mehr Informationen unter: https://github.com/smarthomeNG/smarthome/wiki/CLI-Plugin/
+Mehr Informationen unter: [CLI-Plugin](CLI-Plugin)
