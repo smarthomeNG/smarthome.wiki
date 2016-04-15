@@ -187,4 +187,21 @@ Die häufigsten Fehler sind:
 | In der Smartvisu werden bei den Widgets doppelte ID vergeben oder Itemname und ID vertauscht oder aber Leerzeichen innerhalb der ID oder des Itemnamen | Keine Funktion bei einigen Widgets bzw. merkwürdige Seiteneffekte  |  Debugausgabe zeigt zu ändernde Items an, diese auf Plausibilität prüfen|
 | Zugriff auf ein Item ist über die Visu nicht gegeben | Kein Schalten möglich, Werte werden nicht aktualisiert |  visu_acl = rw oder visu = yes fehlt bei einem Item |
   
- 
+ ## Zugriff auf SH.py via CLI Plugin aus Windows mit putty oder kitty
+
+Für den Zugriff via Telnet auf das CLI Plugin aus Windows, sind einige Dinge zu beachten:
+
+In Putty bitte folgende Settings beachten, damit der Zugriff auf das CLI Plugin funktioniert:
+
+Session:<br/>
+- Connection type -> RAW wählen (nicht Telnet!)<br/>
+- Host Namen des Servers eintragen, Port 2323 (oder wie er in der plugin.conf konfiguriert ist)<br/>
+
+Terminal:<br/>
+- Implicit CR in every LF -> Haken setzen<br/>
+
+Connection - Telnet:<br/>
+- Keyboard sends Telnet special commands -> Haken setzen<br/>
+- Return key sends Telnet New Line instead of ^M -> Haken entfernen<br/>
+
+Mehr Informationen unter: https://github.com/smarthomeNG/smarthome/wiki/CLI-Plugin/
