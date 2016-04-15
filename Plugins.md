@@ -1,6 +1,6 @@
 # Plugins
 The already rich feature set of smarthome.py can be expanded by plugins. There are already plugins for a wide variety of smart home appliances.
-If you want to connect a system to smarthom.py, please feel free to take a look at the plugin development documentation and consider making your plugin public.
+If you want to connect a system to smarthome.py, please feel free to take a look at the plugin development documentation and consider making your plugin public.
 
 Currently not all plugins are part of the smarthome.py repository.
 
@@ -9,6 +9,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * asterisk
 * boxcar
 * [[cli|CLI Plugin]]
+* comfoair
 * dlms
 * dmx
 * dwd
