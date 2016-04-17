@@ -1,6 +1,6 @@
 # Tankerkoenig
 
-# Requirements
+# Requirements / Basic Information (location of README)
 This plugin requires lib requests. You can install this lib with: 
 <pre>
 sudo pip3 install requests --upgrade
@@ -10,7 +10,9 @@ You need your own personal API key for TankerKoenig. For your own key register t
 
 README.md: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/tankerkoenig
 
-'''Further possibilities: Integration of station list into SmartVISU:'''
+## Further possibilities: Integration of station list into SmartVISU:
+
+### sh.py
 
 logic.conf:
 <pre>
