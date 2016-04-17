@@ -6,4 +6,5 @@ This plugin requires lib requests. You can install this lib with:
 sudo pip3 install requests --upgrade
 </pre>
 
+You need your own personal API key for TankerKoenig. For your own key register to https://creativecommons.tankerkoenig.de
 README.md: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/tankerkoenig
