@@ -268,7 +268,7 @@ Neues Widget fuel.html:
 	</script>
 {% endmacro %}
 ```
-New localized texts, e.g. in lang_de.txt:
+New localized texts, e.g. in lang\lang_de.txt:
 
 ```php
 // ----- Fuel -----------------------------------------------------------------
@@ -279,7 +279,7 @@ $lang['fuel']['closed']			= 'geschlossen';
 Store Logos (named as <brand>.png or .jpg) in \pics\fuel<br/>
 Store two images for closed (closed.png) and open (open.png) - e.g. a small red and green circle - in \lib\fuel\pics
 
-Usage, e.g. in \lang\index.html:
+Usage, e.g. in index.html:
 
 ```php
 {% import "fuel.html" as fuel %}
