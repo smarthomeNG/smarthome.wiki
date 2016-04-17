@@ -1,0 +1,1 @@
+README.md: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/tankerkoenig
