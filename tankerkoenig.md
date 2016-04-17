@@ -75,7 +75,7 @@ class fuel_tankerkoenig extends fuel
 	 */
 	private function handlecsv()
 	{
-		// cut off the first two header lines
+		// cut off the first header line
 		$this->csv = preg_replace("/^(.*\n){1}/", "", $this->csv);
 
 		// convert into array
