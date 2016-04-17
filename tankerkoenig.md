@@ -213,16 +213,6 @@ Neues Widget fuel.html:
 
 ```php
 /**
-* -----------------------------------------------------------------------------
-* @package     smartVISU
-* @author      René Frieß
-* @copyright   2016
-* @license     GPL [http://www.gnu.de]
-* -----------------------------------------------------------------------------
-*/
-
-
-/**
 * Displays the list of petrol stations from a fuel data provided
 *
 * @param unique id for this widget
