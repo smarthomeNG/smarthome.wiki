@@ -12,7 +12,7 @@ README.md: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/tankerk
 
 '''Further possibilities: Integration of station list into SmartVISU:'''
 
-Logic:
+Logic "petrol_station_csv_logic.py":
 <pre>
 import csv
 
