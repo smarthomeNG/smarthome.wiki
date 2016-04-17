@@ -224,14 +224,14 @@ Neues Widget fuel.html:
 {% macro list(id, title, count, repeat) %}
 	{% set uid = uid(page, id) %}
 
-	<div id="{{ uid }}-phonelist" data-widget="phone.list" class="phonelist" data-repeat="{{ repeat|default('15m') }}">
+	<div id="{{ uid }}-phonelist" data-widget="fuel.list" class="phonelist" data-repeat="{{ repeat|default('15m') }}">
 		{% if title %} <h2>{{ title }}</h2> {% endif %}
 		<ul data-role="listview">
 		</ul>
 	</div>
 
 	<script type="text/javascript">
-		$(document).delegate('div[data-widget="phone.list"]', {
+		$(document).delegate('div[data-widget="fuel.list"]', {
 			'init' : function (event) {
 				$.getJSON('lib/fuel/service/fuel_tankerkoenig.php', function (data) {
 					var ret;
