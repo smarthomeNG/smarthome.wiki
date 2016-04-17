@@ -9,3 +9,18 @@ sudo pip3 install requests --upgrade
 You need your own personal API key for TankerKoenig. For your own key register to https://creativecommons.tankerkoenig.de
 
 README.md: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/tankerkoenig
+
+'''Further possibilities: Integration of station list into SmartVISU:'''
+
+Logic:
+<pre>
+import csv
+
+with open('/var/run/petrol_stations.csv', 'w') as csvfile:
+    fieldnames = ['place', 'brand', 'houseNumber', 'street', 'id', 'lng', 'name', 'lat', 'price', 'dist', 'isOpen', 'postCode']
+    writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+
+    writer.writeheader()
+    for element in sh.tankerkoenig.get_petrol_stations(sh._lat, sh._lon, 'diesel', 'price', rad='10'):
+        writer.writerow(element)
+</pre>
