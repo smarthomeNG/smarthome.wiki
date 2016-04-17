@@ -13,11 +13,21 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - support for multi-line items in item.conf for better readability
 - relative item paths
 - item templates for plugins
+- Multihost Modus
 
 ###Plugins
 - user management for external access (i.e. visus)
 - REST Plugin (might also be a core feature)
 - develop a [Blockly-Plugin](https://github.com/google/blockly) with integrated HTTP-Server for user friendly logic engine development
+- Ping Plugin
+- Geofency http://www.geofency.com/
+- Owntracks
+- yr yr.no 
+- Deutsche Bahn - departure time of the next for the given connection
+- system monitoring - https://nicolargo.github.io/glances/ 
+- Raspberry GPIO Plugin (in development)
+- Z-Wave
+- ZigBee
 
 ##Changes
 ###Core
