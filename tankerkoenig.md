@@ -187,20 +187,18 @@ class fuel extends service
                                 }
                                 $ds['gmaps_link'] = "http://www.google.com/maps/place/".$ds['lat'].",".$ds['lng'];
                                
-				// dir > 0 incomming
 				if ($ds['isOpen'] == 'True')
 				{
 					$ds['openpic'] = 'open.png';
 					$ds['openalt'] = trans('fuel', 'open');
-				}                                
-                                $ds['address'] = $ds['place'].", ".$ds['street']." ".$ds['housenumber'];
-				// dir < 0 outgoing
-				if ($ds['dir'] < 0)
+				} else
 				{
 					$ds['openpic'] = 'closed.png';
-                                        
 					$ds['openalt'] = trans('fuel', 'closed');
-				}
+				}   
+                           
+                                $ds['address'] = $ds['place'].", ".$ds['street']." ".$ds['housenumber'];
+				
 				$ret[] = $ds;
 			}
 		}
