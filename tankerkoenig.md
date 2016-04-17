@@ -37,7 +37,7 @@ with open('/var/run/petrol_stations.csv', 'w') as csvfile:
 ### SmartVisu:
 
 New file in lib/fuel/fuel.php
-<pre>
+```php
 <?php
 require_once const_path_system.'service.php';
 
@@ -110,4 +110,4 @@ class fuel extends service
 	}
 }
 ?>
-</pre>
+</php>
