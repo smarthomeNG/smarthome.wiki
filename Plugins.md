@@ -47,7 +47,7 @@ Currently not all plugins are part of the smarthome.py repository.
 
 
 ## Plugins in develop ##
-* [[AVM|AVM]]
+* [[AVM - Ansteuerung von AVM FRITZ!boxen, WLAN-Repeatern etc.|AVM]]
 * [[Tankerkoenig - Benzinpreise|tankerkoenig]]
 
 
