@@ -11,7 +11,7 @@ You need your own personal API key for TankerKoenig. For your own key register t
 **BASIC Information on Configuration etc see:**<br/>
 README.md: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/tankerkoenig
 
-## Further possibilities: Integration of station list into SmartVISU:
+## Further possibilities: Integration of petrol station list into SmartVISU:
 
 ### sh.py
 
