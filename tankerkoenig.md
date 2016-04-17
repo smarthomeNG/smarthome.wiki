@@ -94,10 +94,8 @@ class fuel extends service
 				{
 					$ds['openpic'] = 'open.png';
 					$ds['openalt'] = trans('fuel', 'open');
-				}
-                                
+				}                                
                                 $ds['address'] = $ds['place'].", ".$ds['street']." ".$ds['housenumber'];
-
 				// dir < 0 outgoing
 				if ($ds['dir'] < 0)
 				{
@@ -105,14 +103,11 @@ class fuel extends service
                                         
 					$ds['openalt'] = trans('fuel', 'closed');
 				}
-
 				$ret[] = $ds;
 			}
 		}
 		$this->data = $ret;
 	}
-
 }
-
 ?>
 </pre>
