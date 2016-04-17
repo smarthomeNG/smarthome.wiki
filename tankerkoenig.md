@@ -8,7 +8,7 @@ sudo pip3 install requests --upgrade
 
 You need your own personal API key for TankerKoenig. For your own key register to https://creativecommons.tankerkoenig.de
 
-**BASIC Information on Configuration etc see:**
+**BASIC Information on Configuration etc see:**<br/>
 README.md: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/tankerkoenig
 
 ## Further possibilities: Integration of station list into SmartVISU:
