@@ -267,6 +267,13 @@ Neues Widget fuel.html:
 	</script>
 {% endmacro %}
 ```
+Neue Übersetzungs-Keys in der lang_de.txt:
+
+```php
+// ----- Fuel -----------------------------------------------------------------
+$lang['fuel']['open']			= 'offen';
+$lang['fuel']['closed']			= 'geschlossen';
+```
 
 Aufruf bspw. in der index.html:
 
