@@ -36,13 +36,110 @@ with open('/var/run/petrol_stations.csv', 'w') as csvfile:
 
 ### SmartVisu:
 
+New file: lib/fuel/service/fuel_tankerkoenig.php
+```php
+<?php
+require_once '../../../lib/includes.php';
+require_once const_path_system.'fuel/fuel.php';
+
+
+/**
+ * This class reads the petrol station list
+ */
+class fuel_tankerkoenig extends fuel
+{
+	private $csv;
+
+	/**
+	 *
+	 */
+	private function my_str_getcsv($input, $delimiter = ',', $enclosure = '"', $escape = null, $eol = null)
+	{
+		$temp = fopen("php://memory", "rw");
+		fwrite($temp, $input);
+		fseek($temp, 0);
+		$r = array();
+		while (($data = fgetcsv($temp, 4096, $delimiter, $enclosure)) !== false)
+		{
+			$r[] = $data;
+		}
+
+		fclose($temp);
+
+		return $r;
+	}
+
+	/**
+	 *
+	 */
+	private function handlecsv()
+	{
+		// cut off the first two header lines
+		$this->csv = preg_replace("/^(.*\n){1}/", "", $this->csv);
+
+		// convert into array
+		$this->csv = $this->my_str_getcsv($this->csv);   
+		$this->debug($this->csv, "csv");
+
+		$i = 1;
+		foreach ($this->csv as $parts)
+		{
+                        $this->data[] = array(
+                            'pos' => $i++,
+                            'place' => $parts[0],
+                            'brand' => $parts[1],
+                            'housenumber' => $parts[2],
+                            'street' => $parts[3],
+                            'id' => $parts[4],
+                            'lng' => $parts[5],
+                            'name' => $parts[6],
+                            'lat' => $parts[7],
+                            'price' => round($parts[8],3),
+                            'dist' => $parts[9],
+                            'isOpen' => $parts[10],
+                            'postCode' => $parts[11]
+			);
+        	}
+                
+	}
+
+	/**
+	 *
+	 */
+	public function run()
+	{		
+		// get csv
+		$this->csv = file_get_contents('/var/run/petrol_stations.csv');
+
+		// handle csv
+		if (strlen($this->csv) > 10)
+			$this->handlecsv();
+
+		// free vals	
+		$this->csv = '';
+	}
+
+} // class end
+
+
+// -----------------------------------------------------------------------------
+// call the service
+// -----------------------------------------------------------------------------
+
+$service = new fuel_tankerkoenig(array_merge($_GET, $_POST));
+echo $service->json();
+
+?>
+```
+
 New file in lib/fuel/fuel.php
+
 ```php
 <?php
 require_once const_path_system.'service.php';
 
 /**
- * This class is the base class of all phone systems
+ * This class is the base class of all fuel data systems
  */
 class fuel extends service
 {
