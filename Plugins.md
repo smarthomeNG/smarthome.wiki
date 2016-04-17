@@ -48,6 +48,7 @@ Currently not all plugins are part of the smarthome.py repository.
 
 ## Plugins in develop ##
 * [[AVM|AVM]]
+* [[Tankerkoenig - Benzinpreise|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/tankerkoenig]]
 
 
 ## Plugins outside of the repository ##
