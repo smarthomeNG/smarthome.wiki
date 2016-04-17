@@ -208,3 +208,11 @@ class fuel extends service
 }
 ?>
 </php>
+```
+
+Aufruf bspw. in der index.html:
+
+```php
+{% import "fuel.html" as fuel %}
+{{ fuel.list('fuellist', 'Benzinpreise (Diesel)', 3) }}
+```
