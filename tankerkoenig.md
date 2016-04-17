@@ -209,6 +209,74 @@ class fuel extends service
 ?>
 </php>
 ```
+Neues Widget fuel.html:
+
+```php
+/**
+* -----------------------------------------------------------------------------
+* @package     smartVISU
+* @author      René Frieß
+* @copyright   2016
+* @license     GPL [http://www.gnu.de]
+* -----------------------------------------------------------------------------
+*/
+
+
+/**
+* Displays the list of petrol stations from a fuel data provided
+*
+* @param unique id for this widget
+* @param a title to display
+* @param the number of displayed lines, default 10
+* @param the refresh interval for this widget (using relative time format), default 15m
+*/
+{% macro list(id, title, count, repeat) %}
+	{% set uid = uid(page, id) %}
+
+	<div id="{{ uid }}-phonelist" data-widget="phone.list" class="phonelist" data-repeat="{{ repeat|default('15m') }}">
+		{% if title %} <h2>{{ title }}</h2> {% endif %}
+		<ul data-role="listview">
+		</ul>
+	</div>
+
+	<script type="text/javascript">
+		$(document).delegate('div[data-widget="phone.list"]', {
+			'init' : function (event) {
+				$.getJSON('lib/fuel/service/fuel_tankerkoenig.php', function (data) {
+					var ret;
+					var line = '';
+					var sum = 1;
+
+					for (var i in data) {
+						ret = '<img class="icon" src="pics/fuel/' + data[i].pic + '" />';
+						ret += '<img class="dir" src="lib/fuel/pics/' + data[i].openpic + '" />';
+						ret += '<h3>' + data[i].text + '&nbsp;</h3>';
+						ret += '<p>' + data[i].address + '&nbsp;</p>';
+						ret += '<span class="ui-li-count">' + data[i].price + ' €</span>';
+						ret = '<a ' + (data[i].gmaps_link ? 'href="' + data[i].gmaps_link : '') + '">' + ret + '</a>';
+
+						line += '<li data-icon="false">' + ret + '</li>';
+						if (sum++ == {{ count|default(10) }}) {
+							break;
+						}
+					}
+
+					$('#{{ uid }}-phonelist ul').html(line).trigger('prepare').listview('refresh').trigger('redraw');
+				})
+				.error(notify.json);
+			},
+
+			'repeat': function(event) {
+				$('#{{ uid }}-phonelist').trigger('init');
+			}
+		});
+
+		$('#{{ page }}').on('pagecreate', function (event, ui) {
+			$('#{{ uid }}-phonelist').trigger('init');
+		});
+	</script>
+{% endmacro %}
+```
 
 Aufruf bspw. in der index.html:
 
