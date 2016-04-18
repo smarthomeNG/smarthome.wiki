@@ -161,11 +161,13 @@ class fuel extends service
 		{
 			if ($ds['name'] != '')
 			{
-                                if ($ds['brand'] == '' || $ds['brand'] == 'Freie') {
+                                if ($ds['brand'] == '' || $ds['brand'] == 'Freie' || $ds['brand'] == 'Freie Tankstelle') {
                                     if (strpos($ds['name'], "BK-Tankstelle") !== false ) {                          
                                         $ds['brand'] = 'BK';
                                     } else if (strpos($ds['name'], "AEZ") !== false ) {                          
                                         $ds['brand'] = 'aez';
+                                    } else if (strpos($ds['name'], "Sued") !== false ) {                          
+                                        $ds['brand'] = 'ST';
                                     }
                                 }
 				if ($ds['brand'] != '' and is_file(const_path.'pics/fuel/'.$ds['brand'].'.jpg'))
