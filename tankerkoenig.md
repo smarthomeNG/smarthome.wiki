@@ -26,7 +26,7 @@ Logic "petrol_station_csv_logic.py":
 <pre>
 import csv
 
-with open('/var/run/petrol_stations.csv', 'w') as csvfile:
+with open('/var/www/smartvisu/temp/petrol_stations.csv', 'w') as csvfile:
     fieldnames = ['place', 'brand', 'houseNumber', 'street', 'id', 'lng', 'name', 'lat', 'price', 'dist', 'isOpen', 'postCode']
     writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
 
@@ -37,7 +37,7 @@ with open('/var/run/petrol_stations.csv', 'w') as csvfile:
 
 ### SmartVisu:
 
-New file: lib/fuel/service/fuel_tankerkoenig.php
+New file: /var/www/smartvisu/lib/fuel/service/fuel_tankerkoenig.php
 ```php
 <?php
 require_once '../../../lib/includes.php';
@@ -110,7 +110,7 @@ class fuel_tankerkoenig extends fuel
 	public function run()
 	{		
 		// get csv
-		$this->csv = file_get_contents('/var/run/petrol_stations.csv');
+		$this->csv = file_get_contents('/var/www/smartvisu/temp/petrol_stations.csv');
 
 		// handle csv
 		if (strlen($this->csv) > 10)
@@ -133,7 +133,7 @@ echo $service->json();
 ?>
 ```
 
-New file in lib/fuel/fuel.php
+New file in /var/www/smartvisu/lib/fuel.php
 
 ```php
 <?php
