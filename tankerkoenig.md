@@ -150,11 +150,6 @@ class fuel extends service
 	public function init($request)
 	{
 		$this->debug = ($request['debug'] == 1);
-
-		$this->server = config_phone_server;
-		$this->port = config_phone_port;
-		$this->user = config_phone_user;
-		$this->pass = config_phone_pass;
 	}
 
 	/**
