@@ -37,11 +37,11 @@ In addition you need to write your own functions for the plugin. Normally those 
     import logging
     from datetime import datetime, timedelta
 
-    logger = logging.getLogger('')
+    logger = logging.getLogger(__name__)
 
     class Myplugin():
 
-    def __init__(self, smarthome, Paraeter1= False):
+    def __init__(self, smarthome, Parameter1= False):
         logger.info('Init MyPlugin')
 	self._sh=smarthome
 	…
