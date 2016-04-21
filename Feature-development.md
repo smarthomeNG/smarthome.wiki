@@ -51,4 +51,4 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - Item designer
 
 ##Documentation
-- JavaDoc-like documentation for core and libs: http://epydoc.sourceforge.net/manual-epytext.html
+- Code documentation for core and libs withz SPHINX: http://www.sphinx-doc.org/en/stable/index.html
