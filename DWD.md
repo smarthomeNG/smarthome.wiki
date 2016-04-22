@@ -1,3 +1,5 @@
+Thread for the Plugin: https://knx-user-forum.de/forum/supportforen/smarthome-py/34390-dwd-plugin
+
 This logic uses the DWD plugin to receive weather warnings and forecast from Deutscher Wetterdienst (DWD).
 Therefore I'm not going to translate the item and variable names and describe the logic in german. 
 
