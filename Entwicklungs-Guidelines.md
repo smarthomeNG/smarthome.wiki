@@ -3,3 +3,6 @@ Guidelines (mind. für den smarthomeNG Core):
 - Funktions-, Attributs- / Klassenbezeichnungen (etc.) und Kommentare bitte in Englisch
 
 Für die Plugin-Entwicklung werden die o.g. Guidelines empfohlen.
+
+Weitere Tipps:
+- [Python Performance Tipps](https://wiki.python.org/moin/PythonSpeed/PerformanceTips)
