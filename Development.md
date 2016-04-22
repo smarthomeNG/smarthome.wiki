@@ -1,5 +1,10 @@
 # Development
 
+[[Entwicklungs-Guidelines]]
+
+[[Frameworks]]
+
+***
 
 
 [[PyCharm zum Debuggen von Logiken und Plugins|Einrichtung-von-PyCharm--und-Smarthome.py]]
