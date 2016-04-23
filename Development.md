@@ -1,6 +1,6 @@
 # Development
 
-[[Entwicklungs-Guidelines]]
+[[Entwicklungs-Richtlinien]]
 
 [[Frameworks]]
 
