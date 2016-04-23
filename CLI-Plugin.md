@@ -1,4 +1,4 @@
-# CLI Plugin 
+# CLI Plugin (!Doku wird überarbeitet) 
 
 Das CLI Plugin bietet einen Zugriff über Telnet auf SmartHomeNG.
 
