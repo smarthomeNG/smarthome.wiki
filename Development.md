@@ -1,4 +1,4 @@
-# Development
+# Entwicklung
 
 [[Entwicklungs-Richtlinien]]
 
