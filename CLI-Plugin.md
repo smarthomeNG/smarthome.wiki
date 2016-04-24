@@ -8,24 +8,25 @@ Das CLI Plugin bietet einen Zugriff über Telnet auf SmartHomeNG.
 ## Plugin Konfigurationsparameter
 Das Plugin kann über die folgende Konfiguration in der Datei etc/plugins.conf akitviert werden:
 
-`
-[cli]
+```
+ [cli]
     class_name = CLI
     class_path = plugins.cli
     ip = 0.0.0.0
     port = 2323
     update = True
-`
+```
+
 ### Parameter 
   * class_name = CLI : Name der Plugin Klasse, für das CLI Plugin muss hier CLI stehen
-  * class_path = plugins.cli : 
+  * class_path = plugins.cli : Pfad zum Plugin 
   * ip: Netzwerk an das das CLI Plugin gebunden werden soll.
-  * port: Port das auf Verbindungen lauschen soll.
-  * update: Steuert ob die Daten über das CLI Plugin geändert werden dürfen.
+  * port: Port der auf Verbindungen lauschen soll.
+  * update: Wenn der Parameter True konfiguriert wird, dürfen über das CLI-Plugin Daten geändert werden.
 
 ## Zugriff auf die CLI 
 ### Linux
-telnet localhost 2323 
+`telnet localhost 2323` 
 ### Zugriff auf die Commandline via Windows / Putty
 
 In Putty bitte folgende Settings beachten, damit der Zugriff auf das CLI Plugin funktioniert:
@@ -41,4 +42,6 @@ Connection - Telnet:<br/>
 - Keyboard sends Telnet special commands -> Haken setzen<br/>
 - Return key sends Telnet New Line instead of ^M -> Haken entfernen<br/>
 
-
+## CLI Befehle 
+* ls
+* la
