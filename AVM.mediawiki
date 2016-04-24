@@ -26,7 +26,7 @@ logics.conf:
 
 logics/calllist_csv_logic.py:
  import csv
- with open('/volume1/web/smartVISU/temp/calllist.csv', 'w') as csvfile:
+ with open('/www/smartVISU/temp/calllist.csv', 'w') as csvfile:
      fieldnames = ['Device', 'Duration', 'Port', 'CalledNumber', 'Name', 'Date', 'Numbertype', 'Caller', 'Type', 'Id', 'Called']
      writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
      writer.writeheader()
@@ -109,7 +109,7 @@ PHP Code (lib/phone/service/avm_sv.php) -> muss via Konfig dann ausgewählt werd
  	public function run()
  	{		
  		// get csv
- 		$this->csv = file_get_contents('/var/run/list.csv');
+ 		$this->csv = file_get_contents('/www/smartVISU/temp/calllist.csv');
  
  		// handle csv
  		if (strlen($this->csv) > 10)
