@@ -26,7 +26,6 @@ logics.conf:
 
 logics/calllist_csv_logic.py:
  import csv
-
  with open('/volume1/web/smartVISU/temp/calllist.csv', 'w') as csvfile:
      fieldnames = ['Device', 'Duration', 'Port', 'CalledNumber', 'Name', 'Date', 'Numbertype', 'Caller', 'Type', 'Id', 'Called']
      writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
