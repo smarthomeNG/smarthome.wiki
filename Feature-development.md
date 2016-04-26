@@ -14,6 +14,8 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - relative item paths
 - item templates for plugins
 - Multihost Modus
+- health check with notification
+- fail over
 
 ###Plugins
 - user management for external access (i.e. visus)
