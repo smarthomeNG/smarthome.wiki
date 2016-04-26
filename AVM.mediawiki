@@ -26,16 +26,18 @@ logics.conf:
 
 logics/calllist_csv_logic.py:
  import csv
- with open('/var/www/smartvisu/temp/calllist.csv', 'w') as csvfile:
-     fieldnames = ['Device', 'Duration', 'Port', 'CalledNumber', 'Name', 'Date', 'Numbertype', 'Caller', 'Type', 'Id', 'Called']
-     writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
-     writer.writeheader()
-     calllist = sh.fritzbox_7490.get_calllist()
-     if not calllist is None:
-         if len(calllist) > 0:
-             if not calllist[0] is None:
-                 for element in calllist:
-                     writer.writerow(element)
+ 
+ if sh.avm.monitor.newest.event() == 'disconnect':
+     with open('/var/www/smartvisu/temp/calllist.csv', 'w') as csvfile:
+         fieldnames = ['Device', 'Duration', 'Port', 'CalledNumber', 'Name', 'Date', 'Numbertype', 'Caller', 'Type', 'Id', 'Called']
+         writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+         writer.writeheader()
+         calllist = sh.fritzbox_7490.get_calllist()
+         if not calllist is None:
+             if len(calllist) > 0:
+                 if not calllist[0] is None:
+                     for element in calllist:
+                         writer.writerow(element)
 
 PHP Code (lib/phone/service/avm_sv.php) -> muss via Konfig dann ausgewählt werden!
 
