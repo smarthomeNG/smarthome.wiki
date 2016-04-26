@@ -25,8 +25,7 @@ logics.conf:
      watch_item = avm.monitor.newest.event # am Beispiel des neusten Events im Callmonitor (incoming oder outgoing)
 
 logics/calllist_csv_logic.py:
- import csv
- 
+ import csv 
  if sh.avm.monitor.newest.event() == 'disconnect':
      with open('/var/www/smartvisu/temp/calllist.csv', 'w') as csvfile:
          fieldnames = ['Device', 'Duration', 'Port', 'CalledNumber', 'Name', 'Date', 'Numbertype', 'Caller', 'Type', 'Id', 'Called']
