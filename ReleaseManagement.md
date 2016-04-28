@@ -20,13 +20,14 @@ Wenn die Sourcen im develop Zweig einen stabilen Zustand erreichen wird daraus e
 Jedes mal wenn Änderungen in den master Zweig aus einem anderen gemergt werden, führt dies zu einer neuen Version.
 Diese Änderungen auf dem master Zweig haben eine hohe Qualität die bedenkenlos in die Produktivumgebung übernommen werden können. Daher finden die Änderungen auf den master Zweig in größeren Abständen die etnsprechende Tests voraussetzen.
 
-Unterstützende Zweige 
+###Unterstützende Zweige 
 
 Zusätzlich zu den Haupt-Zweigen master und develop werden mehrere unterstützende Zweige mit beschränkter Lebensdauer verwendet.
 Diese Zweige sind notwendig um eine Parallelentwicklung, die Erzeugung stabiler Versionen und bugfixes zu ermöglichen.
 Sie können nur zur bestimmten Zeiten existieren und auch ganz gelöscht werden. 
 
 Diese Zweige bestehen aus:
+
     Feature Zweige
     Release Zweig
     Bugfix Zweig
