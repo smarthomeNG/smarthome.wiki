@@ -6,9 +6,8 @@ Dieser Artikel beschreibt das Release Manegement von sh.py und die Branching-Str
 
 ###Die Haupt-Zweige(branch) im git 
 Die wichtigsten Zweige von sh.py bestehen aus zwei endlos existierenden Zweigen: 
-
-    master
-    develop
+* master
+* develop
 
 Der master Zweig sollte allen bekannt sein und enthält die stabile Version von sh.py. Parallel zum master Zweig existiert ein weiterer Zweig genannt develop.
 
@@ -27,10 +26,9 @@ Diese Zweige sind notwendig um eine Parallelentwicklung, die Erzeugung stabiler 
 Sie können nur zur bestimmten Zeiten existieren und auch ganz gelöscht werden. 
 
 Diese Zweige bestehen aus:
-
-    Feature Zweige
-    Release Zweig
-    Bugfix Zweig
+*    Feature Zweige
+*    Release Zweig
+*    Bugfix Zweig
 
 Jeder dieser Zweige hat, auch wenn sie technisch identisch sind, einen bestimmtem Verwendungszweck und seine eigenen Regeln.
 Auch werden diese Zweige nur aus den master und develop Zweigen erzeugt und auch wieder zurück in 
