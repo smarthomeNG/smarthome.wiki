@@ -18,5 +18,21 @@ Der develop Zweig enthält in der aktuellen Version(HEAD) den letzten Stand der 
 Wenn die Sourcen im develop Zweig einen stabilen Zustand erreichen wird daraus eine neue stabile Version im master Zweig erzeugt. Die neue Version im master Zweig wird mit einem 'tag' versehen, der die neue Versionsnummer enthält.
 
 Jedes mal wenn Änderungen in den master Zweig aus einem anderen gemergt werden, führt dies zu einer neuen Version.
-Diese Änderungen auf dem master Zweig haben eine hohe Qualität die bedenkenlos in die Produktivumgebung übernommen werden können. Daher finden die Änderungen auf den master Zweit in größeren Abständen die etnsprechende Tests voraussetzen.
+Diese Änderungen auf dem master Zweig haben eine hohe Qualität die bedenkenlos in die Produktivumgebung übernommen werden können. Daher finden die Änderungen auf den master Zweig in größeren Abständen die etnsprechende Tests voraussetzen.
+
+Unterstützende Zweige 
+
+Zusätzlich zu den Haupt-Zweigen master und develop werden mehrere unterstützende Zweige mit beschränkter Lebensdauer verwendet.
+Diese Zweige sind notwendig um eine Parallelentwicklung, die Erzeugung stabiler Versionen und bugfixes zu ermöglichen.
+Sie können nur zur bestimmten Zeiten existieren und auch ganz gelöscht werden. 
+
+Diese Zweige bestehen aus:
+    Feature Zweige
+    Release Zweig
+    Bugfix Zweig
+
+Jeder dieser Zweige hat, auch wenn sie technisch identisch sind, einen bestimmtem Verwendungszweck und seine eigenen Regeln.
+Auch werden diese Zweige nur aus den master und develop Zweigen erzeugt und auch wieder zurück in 
+diese überführt.    
+
 
