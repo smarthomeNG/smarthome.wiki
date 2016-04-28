@@ -54,6 +54,7 @@ diese überführt.
 
     develop
 * Müssen wieder in den Zweig gemergt werden:
+
     develop und master
 * Namenskonvention:
     release-*
