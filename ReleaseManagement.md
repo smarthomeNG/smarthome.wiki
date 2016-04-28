@@ -27,8 +27,8 @@ Sie können nur zur bestimmten Zeiten existieren und auch ganz gelöscht werden.
 
 Diese Zweige bestehen aus:
 *    Feature Zweige
-*    Release Zweig
-*    Bugfix Zweig
+*    Release Zweige
+*    Hotfix Zweige
 
 Jeder dieser Zweige hat, auch wenn sie technisch identisch sind, einen bestimmtem Verwendungszweck und seine eigenen Regeln.
 Auch werden diese Zweige nur aus den master und develop Zweigen erzeugt und auch wieder zurück in 
