@@ -18,4 +18,5 @@ Der develop Zweig enthält in der aktuellen Version(HEAD) den letzten Stand der 
 Wenn die Sourcen im develop Zweig einen stabilen Zustand erreichen wird daraus eine neue stabile Version im master Zweig erzeugt. Die neue Version im master Zweig wird mit einem 'tag' versehen, der die neue Versionsnummer enthält.
 
 Jedes mal wenn Änderungen in den master Zweig aus einem anderen gemergt werden, führt dies zu einer neuen Version.
-Diese Änderungen auf dem master Zweig
+Diese Änderungen auf dem master Zweig haben eine hohe Qualität die bedenkenlos in die Produktivumgebung übernommen werden können. Daher finden die Änderungen auf den master Zweit in größeren Abständen die etnsprechende Tests voraussetzen.
+
