@@ -35,3 +35,33 @@ Auch werden diese Zweige nur aus den master und develop Zweigen erzeugt und auch
 diese überführt.    
 
 
+####Feature Zweige
+
+Werden erzeugt aus dem Zweig:
+    develop 
+Müssen wieder in den Zweig gemergt werden:
+    develop 
+Namenskonvention:
+    alles außer master, develop, release-*, oder hotfix-* 
+
+####Release Zweige
+
+Werden erzeugt aus dem Zweig:
+    develop
+Müssen wieder in den Zweig gemergt werden:
+    develop und master
+Namenskonvention:
+    release-*
+
+
+####Hotfix Zweige
+
+Werden erzeugt aus dem Zweig:
+    master
+Müssen wieder in den Zweig gemergt werden:
+    master und develop
+Namenskonvention:
+    hotfix-*   
+
+
+
