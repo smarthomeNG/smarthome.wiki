@@ -1,6 +1,10 @@
 ##Release Management 
 
+For english version see: [git workflows](https://www.atlassian.com/git/tutorials/comparing-workflows/)
+
 Dieser Artikel beschreibt das Release Management von sh.py und die Branching-Strategie in git.
+
+
 
 ![](release_management.png)
 
