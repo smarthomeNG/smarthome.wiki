@@ -15,7 +15,7 @@ Natürlich lebt dieses Projekt wie alles an Open Source vom mitmachen und alle s
 Smarthome.py is a very cool basis for a home automation server initiated by mknx. He decided to create a new project named _[callidomus](https://www.callidomus.com)_ which will be a professional and supported basis with origins in smarthome.py. 
 
 There is a strong user basis for smarthome.py already where many individuals put huge efforts into configuring their systems and they like the idea of an open systems. Thus the project smarthome.py was forked here and this serves as a starting point for ongoing development. To distinguish between the two, the forked project was named **smarthomeNG**.
-The most pages in this wiki will be in German but the documentation within the code shall be kept in English. If you are a user with a special problem where you will need a document of this wiki in English please contact the support forum at [KNX-User-Forum](https://knx-user-forum.de/forum/supportforen/smarthome-py).
+The most pages in this wiki will be in German but the documentation within the code shall be kept in English. If you are a user with a special problem where you will need a document of this wiki in English please contact the support forum at [KNX-User-Forum](https://knx-user-forum.de/forum/supportforen/smarthome-py) or the chat on [gitter.im.](https://gitter.im/smarthomeNG/smarthome?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 Feel free to contribute in any way you want and can.
 
 
