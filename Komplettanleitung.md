@@ -274,6 +274,7 @@ openssh-server apache2  git-core wget bereits installiert
 sudo apt-get -y install dialog php5 php5-json openntpd python3 python3-dev python3-setuptools unzip libawl-php php5-curl
 sudo easy_install3 pip
 sudo pip install ephem
+sudo pip install pyyaml
 ```
 
 pip ist der Python Package Manager,
