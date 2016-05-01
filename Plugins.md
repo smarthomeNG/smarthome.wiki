@@ -50,6 +50,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * [[AVM - Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc.|AVM]]
 * [[Tankerkoenig - Benzinpreise|tankerkoenig]]
 * [[Simulation - Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
+* [[Enigma2 - Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]
 
 
 ## Plugins outside of the repository ##
