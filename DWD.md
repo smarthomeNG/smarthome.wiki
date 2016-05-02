@@ -22,6 +22,7 @@ In der Datei wetter.py unten bei "forecast = sh.dwd.forecast('Mitte', 'Würzburg
 
 **UV-Index:**
 Jetzt in  "gds/specials/alerts/health/s_b31fg.xml for available locations" suchen. Warnings gibt es nicht mehr!
+
 Nach /gds/specials/warnings/FG/ wechseln und die Datei u_vindex12.xml öffnen, hier im XLM den gewünschten Ort aussuchen und unten in der Datei wetter.py bei "uvi = sh.dwd.uvi('Würzburg')" das "Würzburg" damit ersetzen.
 
 **Pollenvorhersage:**
