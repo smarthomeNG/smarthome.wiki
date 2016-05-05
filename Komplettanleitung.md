@@ -242,15 +242,15 @@ Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** auskommentieren und in der 
 Jetzt muß der knxd noch neu gestartet werden:
 
 ```
-sudo systemctl stop knxd
+sudo systemctl stop knxd.service
 sudo systemctl disable knxd.socket
-sudo systemctl start kndx
+sudo systemctl start knxd.service
 ```
 
 Nun kann mittels 
 
 ```
-sudo systemctl status knxd
+sudo systemctl status knxd.service
 ```
 
 geprüft werden, ob der knxd mit den korrekten Parametern läuft (active).
