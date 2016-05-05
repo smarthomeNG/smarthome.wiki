@@ -1,7 +1,9 @@
 ## SmartHomeNG
-Der SmartHomeNG Kern verwendet für die Versionsnummern das Schema "x.y". Wobei x für die major-Version und y für die minor Version stehen. 
+Der SmartHomeNG Kern verwendet für die Versionsnummern das Schema "x.y.z". Wobei x für die major-Version und y für die minor Version stehen. z wird nur für Patches des Kerns verwendet. 
 
-Die major-Version 
+Die major-Version  
+
+Die Patch-Versionen werden nur bei Bugfixes nach einem Release verwendet.
 
 ## Versionsnummern in Plugins
 
