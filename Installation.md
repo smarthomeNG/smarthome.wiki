@@ -8,13 +8,15 @@
 
 [[Manueller Build von knxd, genutzt für Synology RS815+ (Avoton CPU)|Manueller-Build-von-libpthsem-KNXD]]
 
-[[Installation-InfluxDB,-Grafana-und-Plugin|Installation-InfluxDB,-Grafana-und-Plugin]]
+[[Installation der InfluxDB Datenbank|Installation_InfluxDB]]
 
 #Veraltete Anleitungen
 
 hier sind nicht mehr alle Daten aktuell und müssen ggf. auf neue Pfade und Gegebenheiten angepaßt werden
 
 [[Komplettanleitung Installation smarthome.py, smartVISU, eibd und 1-Wire (Debian 7.x oder Ubuntu 14.x)|Komplettanleitung-Installation-smarthome.py,-smartVISU,-eibd-und-Onewire-auf-Debian--7.x-oder-Ubuntu---14.04]]
+
+[[Installation-InfluxDB,-Grafana-und-Plugin|Installation-InfluxDB,-Grafana-und-Plugin]]
 
 [[Raspberry Pi (deutsch)|Installation-SmartHome.pi]]
 
