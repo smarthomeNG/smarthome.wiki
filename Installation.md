@@ -8,6 +8,8 @@
 
 [[Manueller Build von knxd, genutzt für Synology RS815+ (Avoton CPU)|Manueller-Build-von-libpthsem-KNXD]]
 
+[[Installation-InfluxDB,-Grafana-und-Plugin|Installation-InfluxDB,-Grafana-und-Plugin]]
+
 #Veraltete Anleitungen
 
 hier sind nicht mehr alle Daten aktuell und müssen ggf. auf neue Pfade und Gegebenheiten angepaßt werden
