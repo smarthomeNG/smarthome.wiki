@@ -8,7 +8,9 @@
 
 [[Manueller Build von knxd, genutzt für Synology RS815+ (Avoton CPU)|Manueller-Build-von-libpthsem-KNXD]]
 
-[[Installation der InfluxDB Datenbank|Installation_InfluxDB]]
+[[InfluxDB Datenbank|Installation_InfluxDB]]
+
+[[Grafana Server|Installation_Grafana]]
 
 #Veraltete Anleitungen
 
