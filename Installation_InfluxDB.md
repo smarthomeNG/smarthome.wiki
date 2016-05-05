@@ -69,9 +69,16 @@ sudo pip install influxdb
 
 ## Installieren des Plugins
 
-Am einfachsten ladet ihr Euch das Plugin als [ZIP](https://github.com/SgtSeppel/smarthome-influxdb/archive/master.zip) runter und kopiert den Inhalt in ein neues Unterverzeichnis `/smarthome.py/plugins/influx`
+In den nächsten Versionen von SmarthomeNG (> V1.1) wird das Plugin sicher Bestandteil des Masters werden. Bis es soweit ist, muss es nachinstalliert werden:
 
-In den nächsten Versionen von SmarthomeNG (> V1.1) wird das Plugin sicher Bestandteil des Masters werden.
+```
+cd /usr/local/smarthome/plugins
+mkdir influx
+cd influx
+wget https://github.com/SgtSeppel/smarthome-influxdb/archive/master.zip
+unzip -j master.zip
+rm master.zip
+```
 
 ## Konfiguration des Plugins
 ### plugin.conf
