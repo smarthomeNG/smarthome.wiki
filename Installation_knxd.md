@@ -29,7 +29,7 @@ Die Konfigurationsdatei für knxd anpassen:
 
 dann die Parameter anpassen:
 
-    KNXD_OPTS=="-u /tmp/eib -i -b ipt:192.168.0.XX"
+    KNXD_OPTS="-u /tmp/eib -i -b ipt:192.168.0.XX"
 
 knxd Status kann man mit dem Befehl überprüfen:
 
