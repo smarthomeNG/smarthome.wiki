@@ -17,9 +17,7 @@ From this moment you can use in your item config the `wol_mac` attribute.
 As separator in the mac adress you can use `-`, `:` and spaces ` ` 
 ```
 wol_mac = 01:02:03:04:05:06
-
 ```
-
 ```
 wol_mac = 01-02-03-04-05-06
 ```
