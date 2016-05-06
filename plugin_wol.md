@@ -13,6 +13,7 @@ From this moment you can use in your item config the `wol_mac` attribute.
     type = bool
     wol_mac = 01:02:03:04:05:06
 ```
+On change of the item value to `True` SmartHomeNG sends a magic packet to this mac and wake up your device.  
 
 As separator in the mac adress you can use `-`, `:` and spaces ` ` 
 ```
