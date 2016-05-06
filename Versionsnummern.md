@@ -9,17 +9,20 @@ Die minor-Version bedeutet eine Erweiterung des SmartHomeNG (neue Plugins, neue 
 Die Patch-Versionen werden nur bei Bugfixes nach einem Release verwendet. (siehe Releasemanagement)
 
 ## Versionsnummern in Plugins
+
 Innerhalb der Plugins wird das gleiche Schema für die Versionsnummern verwendet wie im Kern("x.y.z").
 Allerding ist hier die Bedeutung der einzelnen Zahlen eine andere: 
 X und y stehen für die Version des SmartHomeNG mit der das Plugin getestet wurde. z ist die fortlaufende Versionsnummer des Plugins. 
 X und y werden beim Release von SmartHomeNG auf die Version erhöht wenn das Plugin mit der neuen Version des Kerns getestet und lauffähig ist. 
 
-Beispiel: 
- Kern 1.1. 
- Plugin 1.1.42 
+Beispiel:
+- Kern 1.1.
+- Plugin 1.1.42
+
 wird nach einem Kern update zu 
- Kern 1.2. 
- Plugin 1.2.42 
+- Kern 1.2. 
+- Plugin 1.2.42 
+
 wird dann an dem Plugin weitergearbeitet, so erhöht sich die letzte Stelle der Versionsnummer.
- Kern 1.2. 
- Plugin 1.2.43 
+- Kern 1.2. 
+- Plugin 1.2.43 
