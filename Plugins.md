@@ -43,6 +43,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * visu
 * vr100
 * wettercom
+* [[wol - Wake on LAN|plugin_wol]]
 * xbmc
 
 
