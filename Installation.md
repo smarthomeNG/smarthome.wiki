@@ -25,4 +25,5 @@ hier sind nicht mehr alle Daten aktuell und müssen ggf. auf neue Pfade und Gege
 [[Raspberry Pi (englisch)|Installation-SmartHome.pi-(english)]]
 [[Raspberry B+ Model|SmartHome.pi-auf-B-Plus-model]]
 
+[[Raspberry 3 mit Image von 2013|Raspberry3_OldImage]]
 [[Standard Debian System|Standard-Debian]]
