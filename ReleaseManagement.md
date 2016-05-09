@@ -40,40 +40,40 @@ diese überführt.
 
 
 
-####Feature Zweige
+####Feature-Zweige
 
-* Werden erzeugt aus dem Zweig:
+* Werden erzeugt aus dem Zweig: **develop**
+* Müssen wieder in den Zweig gemergt werden: **develop**
+* Namenskonvention: **alles außer master, develop, release-*, oder hotfix-***
 
-    develop  
-* Müssen wieder in den Zweig gemergt werden:
+Feature-Zweige werden für die Entwicklung von Features für eines der nächsten Releases verwendet und müssen nicht zwingend in das origin Repository geschoben werden.
 
-    develop 
-* Namenskonvention:
+Erstellt werden kann ein Feature-Zweig wie folgt:
 
-    alles außer master, develop, release-*, oder hotfix-* 
+`$ git checkout -b new_feature develop` 
 
-####Release Zweige
+Um so den Feature-Zweig wieder mit dem develop-Zweig zusammen zu führen wird wie folgt verfahren. Dabei wird der Feature-Zweig wieder gelöscht: 
+```
+$ git checkout develop
 
-* Werden erzeugt aus dem Zweig:
+$ git merge --no-ff new_feature
 
-    develop
-* Müssen wieder in den Zweig gemergt werden:
+$ git branch -d new_feature
 
-    develop und master
-* Namenskonvention:
-    release-*
+$ git push origin develop
+```
+
+####Release-Zweige
+
+* Werden erzeugt aus dem Zweig: **develop**
+* Werden wieder in den Zweig gemergt werden: **develop und master**
+* Namenskonvention: **release-***
 
 ####Hotfix Zweige
 
-* Werden erzeugt aus dem Zweig:
-
-    master
-* Müssen wieder in den Zweig gemergt werden:
-
-    master und develop
-* Namenskonvention:
-
-    hotfix-*   
+* Werden erzeugt aus dem Zweig: **master**
+* Müssen wieder in den Zweig gemergt werden: **master und develop**
+* Namenskonvention: **hotfix-**
 
 
 
