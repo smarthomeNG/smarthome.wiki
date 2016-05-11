@@ -4,5 +4,6 @@
 * [[Fehlersuche|SolveProblems]]
 * [[Plugins|Plugins]]
 * [[Logiken|Logic]]
+* [[FAQ|FAQ]]
 * [[Entwicklung|Development]]
 * [[Wunschliste|Feature development]]
