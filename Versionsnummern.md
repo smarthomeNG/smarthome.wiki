@@ -26,3 +26,11 @@ wird nach einem Kern update zu
 wird dann an dem Plugin weitergearbeitet, so erhöht sich die letzte Stelle der Versionsnummer.
 - Kern 1.2. 
 - Plugin 1.2.43 
+
+Damit die Versionsnummer auslesbar ist, muss diese in einer Variable `PLUGIN_VERSION` der Klasse gespeichert werden:
+```
+class MyPlugin(lib.model.SmartPlugin):
+   PLUGIN_VERSION="1.1.22"
+
+```
+Diese Versionsnummer wird beim laden des Plugins automatisch ausgelesen, geprüft und in den Plugin-Items hinterlegt. 
