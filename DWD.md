@@ -295,37 +295,37 @@ d3 = (sh.now() + dateutil.relativedelta.relativedelta(days=3)).date()
 # Current
 if "TEMP." in current:
     if current["TEMP."] != '---':
-        sh.dwd_weather.temperatur(current["TEMP."])
+        sh.wetter.temperatur(current["TEMP."])
 elif "Temp." in current:
     if current["Temp."] != '---':
-        sh.dwd_weather.temperatur(current["Temp."])
+        sh.wetter.temperatur(current["Temp."])
 if "RR1" in current:
     if current["RR1"] != '---':
-        sh.dwd_weather.niederschlag(current["RR1"])
+        sh.wetter.niederschlag(current["RR1"])
 if "LUFTD." in current:
     if current["LUFTD."] != '---':
-        sh.dwd_weather.luftdruck(current["LUFTD."])
+        sh.wetter.luftdruck(current["LUFTD."])
 elif "Luftd." in current:
     if current["Luftd."] != '---':
-        sh.dwd_weather.luftdruck(current["Luftd."])
+        sh.wetter.luftdruck(current["Luftd."])
 if "U%" in current:
     if current["U%"] != '---':
-        sh.dwd_weather.relluftfeuchte(current["U%"])
+        sh.wetter.relluftfeuchte(current["U%"])
 if "FF" in current:
     if current["FF"] != '---':
-        sh.dwd_weather.windgeschwindigkeit(current["FF"])
+        sh.wetter.windgeschwindigkeit(current["FF"])
 if "FX" in current:
     if current["FX"] != '---':
-        sh.dwd_weather.windspitzen(current["FX"])
+        sh.wetter.windspitzen(current["FX"])
 if "DD" in current:
-    sh.dwd_weather.windrichtung(current["DD"])
+    sh.wetter.windrichtung(current["DD"])
 if "Wetter+Wolken" in current:
-    sh.dwd_weather.wetter(current["Wetter+Wolken"])
+    sh.wetter.wetter(current["Wetter+Wolken"])
 if "B&ouml;en" in current:
     if current["B&ouml;en"] == '---':
-        sh.dwd_weather.boen('')
+        sh.wetter.boen('')
     else:
-        sh.dwd_weather.boen(current["B&ouml;en"])
+        sh.wetter.boen(current["B&ouml;en"])
 
 # Forecast
 items = { d0: sh.wetter.vorhersage.d0, d1: sh.wetter.vorhersage.d1, d2: sh.wetter.vorhersage.d2, d3: sh.wetter.vorhersage.d3}
