@@ -133,6 +133,11 @@ Für pthsem-2.0.8 brauchen wir noch ein wenig Hilfe durch debhelper
 ```
 sudo apt-get install debhelper
 ```
+Bei Neuinstallation von Raspbian "2016-05-10-raspbian-jessie-lite" wird noch folgedes Paket benötigt:
+```
+sudo apt-get install debsums
+```
+
 
 Download der Quellen für pthsem:
 
