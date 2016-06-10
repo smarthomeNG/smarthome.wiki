@@ -48,7 +48,7 @@ Currently not all plugins are part of the smarthome.py repository.
 
 
 ## smarthomeNG Plugins in develop ##
-* [[Backend - Mini Webanwendungen zur Anzeige von Informationen zum System und SmartHomePY Backend-Daten|BackendServer]]
+* [[Backend - Mini Webanwendungen zur Anzeige von Informationen zum System und SmartHomePY Backend-Daten|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]
 * [[AVM - Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc.|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]
 * [[Tankerkoenig - Benzinpreise|tankerkoenig]]
 * [[Simulation - Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
