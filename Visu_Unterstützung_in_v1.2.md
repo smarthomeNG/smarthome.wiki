@@ -11,7 +11,7 @@ Im Release 1.2 wurde die Unterstützung für die smartVISU weiterentwickelt. Dab
 
 ## Änderungen in der Konfiguration im Release 1.2 von smarthomeNG
 
-Bisher wurde die Visualisierungsunterstützung in der Datei ``/etc/plugin.conf`` folgendermaßen konfiguriert:
+In den bisherigen Releases von smarthome bzw. smarthomeNG wurde die Visualisierungsunterstützung in der Datei ``/etc/plugin.conf`` folgendermaßen konfiguriert:
 
 ```
 [visu]
@@ -22,3 +22,28 @@ Bisher wurde die Visualisierungsunterstützung in der Datei ``/etc/plugin.conf``
     smartvisu_dir = /var/www/smartvisu
 #    acl = rw
 ```
+
+Im Release 1.2 sind für die vollständige smartVISU Unterstützung zwei Plugins zu konfigurieren.
+
+```
+[visu]
+    class_name = WebSocket
+    class_path = plugins.visu_websocket
+#    ip = 0.0.0.0
+#    port = 2424
+#    tls = no
+#    wsproto = 4
+    acl = rw
+
+[smartvisu]
+    class_name = SmartVisu
+    class_path = plugins.visu_smartvisu
+    smartvisu_dir = /var/www/smartvisu
+#    generate_pages = True
+#    handle_widgets = True
+#    overwrite_templates = Yes
+#    visu_style = blk
+```
+
+Für die vollständige Dokumentation der Parameter für das visu_websocket Plugin bitte in der [README](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md) des Plugins nachlesen.
+
