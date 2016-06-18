@@ -54,4 +54,4 @@ Falls die Funktionalitäten zur automatischen Generierung von smartVISU Seiten u
 
 ## Weitere Informationen
 
-Die Mglichkeiten der automatischen Generierung von smartVISU Seiten verden auf der Seite [Visu: smartVISU Autogeneration](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_in_v1.2) aufgezeigt.
+Die Möglichkeiten der automatischen Generierung von smartVISU Seiten verden auf der Seite [Visu: smartVISU Autogeneration](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_in_v1.2) aufgezeigt.
