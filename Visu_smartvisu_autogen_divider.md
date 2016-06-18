@@ -2,7 +2,7 @@
 
 ## Möglichkeiten
 
-Das folgende Beispiel zeigt die Möglichkeiten zur Anzeige von Trennern in der Navigation. Zwischen den Navigationseinträgen können mehrere Trenner angezeigt werden.
+Das folgende Beispiel zeigt die Möglichkeiten zur Anzeige von Trennern in der Navigation. Zwischen den Navigationseinträgen können mehrere Trenner angezeigt werden. Das Beispiel zeigt nicht die Raum-Navigation, sondern die Navigation auf der Konfigurationsseite.
 
 <img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/divider.jpg" width="350">
 
@@ -13,28 +13,24 @@ Das Beispiel zeigt folgende Trenner:
 Am Beispiel der Küche zeigt die folgende Konfiguration, wie die zusätzlichen Informationen konfiguriert werden:
 
 ```
-[wohnung]
+[config]
+    [[verteilung]]
+        name = Verteilung
+        sv_page = category
+        sv_img = measure_current.png
 
-    [[kochen]]
-        name = Kochen
-        sv_page = room
-        sv_img = scene_cooking.png
-	sv_nav_aside = {{ basic.float('m_kochen.ist', 'wohnung.kochen.heizung.ist', '°') }}
-        sv_nav_aside2 = {{ basic.symbol('m_kochen_kaffee2', 'wohnung.kochen.kaffeeautomat.status', '', 'icons/ws/scene_coffee_maker_automatic.png', '2') }} {{ basic.symbol('m_kochen_kaffee3', 'wohnung.kochen.kaffeeautomat.status', '', 'icons/or/scene_coffee_maker_automatic.png', '3') }} {{ basic.symbol('m_kochen_heizen', 'wohnung.kochen.heizung.heizen', '', icon1~'sani_heating.png') }}
+    [[seperator_test]]
+        name = Tests
+        sv_page = cat_seperator
+
+[config]
+	[[fritzboxen]]
+		name = Fritzboxen
+		sv_page = category
+		sv_img = it_router.png
+
 ```
 
-Wie in den bisherigen Releases:
-- ``sv_page`` zeigt an, dass [wohnung.kochen] ein Raum ist und für diesen ein Navigationseintrag und eine Seite generiert werden soll.
-- ``sv_img``gibt an, welches Icon in der Navigation und auf der Seite angezeigt werden soll.
-
-Neu:
-- ``sv_nav_aside``spezifiziert, was an der Seite in der oberen Zeile angezeigt werden soll. In diesem Fall ist das die aktuelle Raumtemperatur.
-- ``sv_nav_aside2``spezifiziert,was an der Seite in der unteren Zeile angezeigt werden soll. In diesem Fall ist das eine Reihe von Symbolen:
--- Kaffeemautomat im Standby
--- Kaffeeautomat heizt
--- Die Heizung heizt
-
-Wenn die Stati nicht aktiv sind, werden die jeweiligen Icons nicht angezeigt. Da der Kaffeeautomat nur entweder im Standby sein kann oder heizt, wird nur eines der Icons angezeigt. Wenn der Kaffeeautomat ausgeschaltet ist, wird kein Icon angezeigt.
 
 
 ### Weitere Seiten
