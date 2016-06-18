@@ -20,6 +20,10 @@ In der Navigation können eine Reihe zusätzlicher Informationen angezeigt werde
 
 (Beschreibung folgt)
 
+### Unterschiedliche Blockgrößen
+
+(Beschreibung folgt)
+
 ### Unterschiedliche Blocktypen
 
 (Beschreibung folgt)
