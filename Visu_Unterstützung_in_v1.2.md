@@ -6,8 +6,8 @@
 
 Im Release 1.2 wurde die Unterstützung für die smartVISU weiterentwickelt. Dabei wurde das visu Plugin durch zwei neue Plugins ersetzt. 
 
-- Das erste Plugin (visu_websocket) implementiert das Websocket Protokoll über das smartVISU mit smarthomeNG kommunziert. 
-- Das zweite Plugin (visu_smartvisu) implementiert die aus den bisherigen Releases bekannte Möglichkeit zur automatischen Generierung von smartVISU Seiten. Diese Funktion wurde stark erweitert. Weiterhin ermöglicht dieses Plugin die Installation von Widgets in die smartVISU, die die Entwickler von smarthomeNG Plugins geschrieben und ihren Plugins beigefügt haben.
+- Das erste Plugin (**``visu_websocket``**) implementiert das Websocket Protokoll über das smartVISU mit smarthomeNG kommunziert. 
+- Das zweite Plugin (**``visu_smartvisu``**) implementiert die aus den bisherigen Releases bekannte Möglichkeit zur automatischen Generierung von smartVISU Seiten. Diese Funktion wurde stark erweitert. Weiterhin ermöglicht dieses Plugin die Installation von Widgets in die smartVISU, die die Entwickler von smarthomeNG Plugins geschrieben und ihren Plugins beigefügt haben.
 
 ## Änderungen in der Konfiguration im Release 1.2 von smarthomeNG
 
@@ -46,7 +46,8 @@ Im Release 1.2 sind für die vollständige smartVISU Unterstützung zwei Plugins
 ```
 
 Für die vollständige Dokumentation der Parameter 
-- für das **visu_websocket** Plugin bitte in der [README](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md) des Plugins nachlesen.
+- für das **``visu_websocket``** Plugin bitte in der [README des Plugins](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md) nachlesen.
 
-- für das **visu_smartvisu** Plugin bitte in der [README](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md) des Plugins nachlesen.
+- für das **``visu_smartvisu``** Plugin bitte in der [README des Plugins](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md) nachlesen.
 
+Falls die Funktionalitäten zur automatischen Generierung von smartVISU Seiten und zur Installation von Widgets in die smartVISU nicht benötigt werden, ist es hinreichend das Plugin **``visu_websocket``** zu konfigurieren.
