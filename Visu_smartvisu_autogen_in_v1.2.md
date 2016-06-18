@@ -20,7 +20,7 @@ Die Navigation kann durch Trenner unterteilt werden, um die Übersichtlichkeit z
 
 Die Details sind auf der Seite [Anzeige von Trennern in der Navigation](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_divider)
 
-### Generierung einer Konfigurartions-Navigation
+### Generierung einer Konfigurations-Navigation
 
 Zusätzlich zum Aufbau einer Navigation über die Seiten der Räume, kann eine Navigation über mehrere Konfigurationsseiten aufgebaut werden.
 
