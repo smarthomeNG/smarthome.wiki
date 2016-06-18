@@ -45,7 +45,8 @@ Im Release 1.2 sind für die vollständige smartVISU Unterstützung zwei Plugins
 #    visu_style = blk
 ```
 
-Für die vollständige Dokumentation der Parameter für das **visu_websocket** Plugin bitte in der [README](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md) des Plugins nachlesen.
+Für die vollständige Dokumentation der Parameter 
+- für das **visu_websocket** Plugin bitte in der [README](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md) des Plugins nachlesen.
 
-Für die vollständige Dokumentation der Parameter für das **visu_smartvisu** Plugin bitte in der [README](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md) des Plugins nachlesen.
+- für das **visu_smartvisu** Plugin bitte in der [README](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md) des Plugins nachlesen.
 
