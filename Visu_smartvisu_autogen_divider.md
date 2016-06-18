@@ -10,7 +10,7 @@ Das Beispiel zeigt folgende Trenner:
 - Tests
 - Kategorien
 
-Am Beispiel der Küche zeigt die folgende Konfiguration, wie die zusätzlichen Informationen konfiguriert werden:
+Am Beispiel des Trenners **``Test``** zeigt die folgende Konfiguration, wie Trenner konfiguriert werden:
 
 ```
 [config]
@@ -31,7 +31,9 @@ Am Beispiel der Küche zeigt die folgende Konfiguration, wie die zusätzlichen I
 
 ```
 
-
+``sv_page`` ist zum generieren eines Trenners auf einen speziellen Seitentyp einzustellen. 
+- Wenn ein Trenner in die normale Raumnavigation eingefügt werden soll, so muss **``sv_page = seperator``** angegeben werden.
+- Wenn ein Trenner in die Konfigurationsnavigation eingefügt werden soll, so muss **``sv_page = cat_seperator``** angegeben werden.
 
 ### Weitere Seiten
 
