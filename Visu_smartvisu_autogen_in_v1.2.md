@@ -14,17 +14,25 @@ In der Navigation können eine Reihe zusätzlicher Informationen angezeigt werde
 
 ### Trenner in der Navigation
 
+Die Navigation kann durch Trenner unterteilt werden, um die Übersichtlichkeit zu erhöhen.
+
 (Beschreibung folgt)
 
 ### Unterschiedliche Visu-Styles
+
+Zusätzlich zum von bisherigen Releases unterstützen Standard-Style, wird der Style ``black`` unterstützt.
 
 (Beschreibung folgt)
 
 ### Unterschiedliche Blockgrößen
 
+Die Blöcke in denen Widgets angezeigt werden, hatten in den bisherigen Releases eine fest definierte (Mindest-)Größe. Jetzt stehen drei unterschiedliche Mindestgrößen zur Verfügung.
+
 (Beschreibung folgt)
 
 ### Unterschiedliche Blocktypen
+
+Die Blöcke in denen Widgets angezeigt werden, hatten in den bisherigen Releases einen festen Typ. Nun ist ein Typ "Dual" hinzugekommen.
 
 (Beschreibung folgt)
 
