@@ -10,7 +10,7 @@ Das Beispiel zeigt folgende Trenner:
 - Tests
 - Kategorien
 
-Am Beispiel des Trenners **``Test``** zeigt die folgende Konfiguration, wie Trenner konfiguriert werden:
+Am Beispiel des Trenners **``Tests``** zeigt die folgende Konfiguration, wie Trenner konfiguriert werden:
 
 ```
 [config]
