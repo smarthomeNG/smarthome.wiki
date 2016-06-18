@@ -23,11 +23,10 @@ Am Beispiel des Trenners **``Test``** zeigt die folgende Konfiguration, wie Tren
         name = Tests
         sv_page = cat_seperator
 
-[config]
-	[[fritzboxen]]
-		name = Fritzboxen
-		sv_page = category
-		sv_img = it_router.png
+    [[fritzboxen]]
+        name = Fritzboxen
+        sv_page = category
+        sv_img = it_router.png
 
 ```
 
