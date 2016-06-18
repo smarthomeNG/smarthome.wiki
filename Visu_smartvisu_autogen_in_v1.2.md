@@ -12,6 +12,14 @@ Diese Seite und die zugehörien Unterseiten sollen einige der Möglichkeiten auf
 
 In der Navigation können eine Reihe zusätzlicher Informationen angezeigt werden. Die Details sind auf der Seite [Anzeige von zusätzlichen Informationen in der Navigation](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_navigation) beschrieben.
 
+### Unterschiedliche Visu-Styles
+
+(Beschreibung folgt)
+
+### Unterschiedliche Blocktypen
+
+(Beschreibung folgt)
+
 
 
 ### Weitere Seiten
