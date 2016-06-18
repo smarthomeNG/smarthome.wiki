@@ -18,7 +18,7 @@ Die Details sind auf der Seite [Anzeige von zusätzlichen Informationen in der N
 
 Die Navigation kann durch Trenner unterteilt werden, um die Übersichtlichkeit zu erhöhen.
 
-(Beschreibung folgt)
+Die Details sind auf der Seite [Anzeige von Trennern in der Navigation](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_divider)
 
 ### Unterschiedliche Visu-Styles
 
