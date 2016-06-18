@@ -12,6 +12,10 @@ Diese Seite und die zugehörien Unterseiten sollen einige der Möglichkeiten auf
 
 In der Navigation können eine Reihe zusätzlicher Informationen angezeigt werden. Die Details sind auf der Seite [Anzeige von zusätzlichen Informationen in der Navigation](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_navigation) beschrieben.
 
+### Trenner in der Navigation
+
+(Beschreibung folgt)
+
 ### Unterschiedliche Visu-Styles
 
 (Beschreibung folgt)
