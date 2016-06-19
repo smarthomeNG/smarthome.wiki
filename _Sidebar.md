@@ -2,6 +2,7 @@
 * [[Installation|Installation]]
 * [[Konfiguration|Configuration]]
 * [[Fehlersuche|SolveProblems]]
+* [[Items|Items]]
 * [[Plugins|Plugins]]
 * [[Logiken|Logic]]
 * [[FAQ|FAQ]]
