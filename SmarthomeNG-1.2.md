@@ -38,6 +38,7 @@
 # Noch offen
 * Feiertage Plugin
 * Datenbank-Abstraktions Plugin
+* Python Mindestlevel (geht das Backend-Plugin auf Py3.2 jetzt?)
 
 # Todo für Doku
 * Pluginentwicklung mit SmartPlugin
