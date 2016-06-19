@@ -40,7 +40,7 @@ Die Details sind auf der Seite [Unterschiedliche Visu-Styles](https://github.com
 
 Die Blöcke in denen Widgets angezeigt werden, hatten in den bisherigen Releases eine fest definierte (Mindest-)Größe. Jetzt stehen drei unterschiedliche Mindestgrößen zur Verfügung.
 
-Die Details sind auf der Seite [Unterschiedliche Blocktypen](https://github.com/smarthomeNG/smarthome/wiki/visu_smartvisu_autogen_blocksizes) beschrieben.
+Die Details sind auf der Seite [Unterschiedliche Blockgrößen](https://github.com/smarthomeNG/smarthome/wiki/visu_smartvisu_autogen_blocksizes) beschrieben.
 
 
 ### Unterschiedliche Blocktypen
