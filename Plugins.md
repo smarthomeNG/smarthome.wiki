@@ -24,7 +24,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * knx - Anbindung von KNX Bussystemen via EIBD/KNXD
 * kostal
 * luxtronic2
-* mail - Integration von E-Mail-Accounts
+* [[mail - Integration von E-Mail-Accounts|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]
 * mpd
 * netio230b
 * network
