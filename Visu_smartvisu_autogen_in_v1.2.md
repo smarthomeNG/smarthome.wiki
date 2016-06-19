@@ -19,21 +19,21 @@ Die Details sind auf der Seite [Anzeige von zusätzlichen Informationen in der N
 
 Zusätzlich zum Aufbau einer Navigation über die Seiten der Räume, kann eine Navigation über mehrere Konfigurationsseiten aufgebaut werden.
 
-Die Details sind auf der Seite [Generierung einer Konfigurations-Navigation](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_category_navigation)
+Die Details sind auf der Seite [Generierung einer Konfigurations-Navigation](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_category_navigation) beschrieben.
 
 
 ### Trenner in der Navigation
 
 Die Navigation kann durch Trenner unterteilt werden, um die Übersichtlichkeit zu erhöhen.
 
-Die Details sind auf der Seite [Anzeige von Trennern in der Navigation](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_divider)
+Die Details sind auf der Seite [Anzeige von Trennern in der Navigation](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_divider) beschrieben.
 
 
 ### Unterschiedliche Visu-Styles
 
 Zusätzlich zum von bisherigen Releases unterstützen Standard-Style, wird der Style ``black`` unterstützt.
 
-Die Details sind auf der Seite [Unterschiedliche Visu-Styles](https://github.com/smarthomeNG/smarthome/wiki/visu_smartvisu_autogen_styles)
+Die Details sind auf der Seite [Unterschiedliche Visu-Styles](https://github.com/smarthomeNG/smarthome/wiki/visu_smartvisu_autogen_styles) beschrieben.
 
 
 ### Unterschiedliche Blockgrößen
