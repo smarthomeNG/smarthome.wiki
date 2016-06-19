@@ -23,7 +23,7 @@ So wie die Items oben stehen, erfüllen Sie noch keine Funktion außer einer gew
 
 |Attribut|Beschreibung|
 | ---     | :--- |
-|    type| Um Werte zu speichern, muß ein Typ vorgegeben werden. Unterstützte Typen sind 
+|    type| Um Werte zu speichern, muß ein Typ vorgegeben werden. Unterstützte Typen sind bool, num, str
 |    value| Ein Startwert für dieses Item
 |   name| ein optionaler Name für das Item
 |    cache| Wenn 'On', dann wird der Wert des Items zwischengespeichert und beim erneuten Start von SmarthomeNG wird der alte Wert aus dem Zwischenspeicher geladen (So was wie der Remanentspeicher vom HS)
