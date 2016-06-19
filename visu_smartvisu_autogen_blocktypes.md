@@ -16,6 +16,10 @@ Zweite Seite des Dual-Blocks
 
 Ein solcher Dual-Block hat immer die Größe eines großen Blocks. Damit die Visu-Seite "aufgeräumt" aussieht, sollte für den daneben liegenden Block die große Form gewählt werden (``sv_blocksize = 1``). Diehe dazu auch Seite [Unterschiedliche Blockgrößen](https://github.com/smarthomeNG/smarthome/wiki/visu_smartvisu_autogen_blocksizes).
 
+Hier ist ein Beispiel auf einer Visu Seite:
+
+<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/blocktype_dual_visu.jpg" width="600">
+
 
 ### Weitere Seiten
 
