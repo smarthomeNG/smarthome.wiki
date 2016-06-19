@@ -8,7 +8,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * artnet
 * asterisk
 * boxcar
-* [[cli|CLI Plugin]]
+* [[cli - Command Line Interface für SmarthomeNG |CLI Plugin]]
 * comfoair
 * dlms
 * dmx
