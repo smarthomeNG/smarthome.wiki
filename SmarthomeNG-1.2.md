@@ -29,7 +29,7 @@
 * [[tankerkoenig: Benzinpreise|tankerkoenig]]
 * [[simulation: Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
 * [[enigma2: Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]
-* Trennung VISU und WebSocket Plugin
+* [[Auftrennung des VISU Plugins in zwei Plugins|https://github.com/smarthomeNG/smarthome/wiki/Visu_Unterstützung_in_v1.2)]]
 
 ## Entfallene Plugins
 
@@ -42,6 +42,7 @@
 * Python Mindestlevel (geht das Backend-Plugin auf Py3.2 jetzt?)
 * Bug in is_ip (Utils)
 * systemd Abhängigkeiten im Backend Plugin
+* Prüfen ob ``object_refcount``rausfliegt (six.py Problem bei der _maintenance Routine)
 
 # Todo für Doku
 * Pluginentwicklung mit SmartPlugin
