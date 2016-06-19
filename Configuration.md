@@ -1,12 +1,179 @@
-# Configuration
+# Konfiguration
 
-[[Python|Python]]
+Die Codebasis von SmarthomeNG ist in der Programmiersprache Python geschrieben. Python ist 
 
-[[Logiken|Logiken]]
+* kostenlos
+* einfach zu erlernen
+* elegant in der Anwendung
+* objektorientiert
+* Open-Source-Software
+* plattformunabhängig 
+(allerdings werden derzeit bei SmarthomeNG Linux-Besonderheiten genutzt so daß Windows nicht genutzt werden kann)
 
-[[Items und Eval|Items-und-Eval]]
+Wichtig für den Einsteiger ist es zu wissen, das Python peinlich genau auf Einrückungen achtet. Etwas wie
+```
+def foo(a):
+   bar = a
+ d = a
+   x = a
+```
+führt unweigerlich zu Fehlern. Auch ist ein Mischen von TAB und Leerzeichen oftmals eine Fehlerquelle. Um diese Quellen von Ärgernissen auszuschalten, macht es Sinn einen Editor zu nehmen, den man von vorne herein auf **UTF-8 ohne BOM** und umwandeln von TAB in 4 Leerzeichen einstellen kann. Unter Windows erfüllt z.B. [Notepad++](www.notepad-plus-plus.org) diese Anforderung. So ein Editor unterstützt dann auch mit der richtigen Syntaxeinfärbung.
+
+```
+def foo(a):
+   bar = a
+   d = a
+   x = a
+```
+
+Gute Einführungen zu Python sind [[hier|Python]] zu finden. 
+
+# Verzeichnisse in SmarthomeNG
+| Verzeichnis| Beschreibung / Inhalt |
+| ---     | :--- |
+|bin 	  | Hauptmodul von SmarthomeNG |
+|dev 	  | Grundgerüst für ein Plugin zu finden |
+|doc 	  | Wird einmal die Dokumentation enthalten |
+|etc 	  | enthält mindestens **smarthome.conf**, **plugin.conf** und **logic.conf**. In diesen Dateien befindet sich die Konfiguration des Grundsystems |
+|examples | Beispiele für Items|
+|items 	  | Items |
+|lib 	  | Modulbibliothek für das Hauptprogramm
+|logics   | Jede Logik bekommt hier eine kleine Datei mit Python Code
+|plugins  | Modulbibliothek für die Plugins. Jedes Plugin hat sein eigenes Unterverzeichnis
+|scenes   | Gespeicherte Szenen
+|tests    | Hilfsprogramme zum Test von Modulen des Systems
+|tools    | Hilfsprogramme 
+|var 	  | Daten die vom SmarthomeNG gespeichert und gelesen werden zur Laufzeit also z.B. Logdateien, cache, sqlite Datenbank, etc.
+
+## Dateien in etc
+
+Während der Installation sind im Unterverzeichnis **etc** bereits drei Dateien erstellt worden: **smarthome.conf**, **plugin.conf** und **logic.conf**. 
+
+### smarthome.conf
+In der **smarthome.conf** wird notiert, wo sich die Installation befindet und welche Zeitzone als Basis genommen werden soll:
+```
+# smarthome.conf
+lat = 50.123
+lon = 14.67
+elev = 36
+tz = 'Europe/Berlin'
+```
+### plugin.conf
+
+Die **plugin.conf** enthält die Konfigurationsanweisungen für alle Plugins die benutzt werden sollen.
+
+```
+# plugin.conf
+[knx]
+   class_name = KNX
+   class_path = plugins.knx
+   host = 127.0.0.1
+   port = 6720
+#   send_time = 600 # update date/time every 600 seconds, default none
+#   time_ga = 1/1/1 # default none
+#   date_ga = 1/1/2 # default none
+[visu]
+    class_name = WebSocket
+    class_path = plugins.visu
+    smartvisu_dir = /var/www/html/smartVISU
+[cli]
+    class_name = CLI
+    class_path = plugins.cli
+    ip = 0.0.0.0
+    update = True
+[sql]
+    class_name = SQL
+    class_path = plugins.sqlite
+```
+
+Ab Version 1.2 gibt es ein neues Plugin für das Backend. Dabei kann man dann über einen Browser das gleiche erreichen wie über das CLI-Plugin, nur etwas komfortabler. Das Backend bindet man dann ein über:
+
+```
+[BackendServer]
+    class_name = BackendServer
+    class_path = plugins.backend
+    updates_allowed = True
+    user = admin
+    password = xxxx
+    language = de    
+    threads = 8
+    #ip = 0.0.0.0
+    #port = 8383
+```
+
+Für die weitere Einrichtung und Konfiguration von Plugins geht es [[hier|Plugins]] weiter.
+
+### logic.conf
+
+In der **logic.conf** dann werden die Logiken eingetragen. Der Name jeder Logik kommt zwischen zwei eckige Klammern, der Eintrag **filename** verweist auf die Python-Datei die dann aufgerufen wird, wenn die Logik abgearbeitet werden soll. **crontab** schreibt fest, das die Logik zu bestimmten Zeiten ausgeführt werden soll:
+
+```
+# logic.conf
+[InitSmarthome]
+    filename = InitSmarthome.py
+    crontab = init
+    
+[Beispiellogik]
+    # Umgebungsvariablen des Systems werden aktualisiert, z.B. Diskusage
+    filename = Beispiel.py
+    crontab = init | 0,5,10,15,20,25,30,35,40,45,50,55 * * * # run every 5 minutes
+```
+
+Für die weitere Konfiguration von Logiken geht es [[hier|Logiken]] weiter.
+
+### Weitere Dateien
+
+Zusätzlich sind ab der Version 1.2 auch noch **logging.yaml**, **plugin.conf.default** und **smarthome.conf.default** zu finden.
+Während sich der Inhalt der **.default** Dateien als Beispieldatei selbst erklärt, ist die **logging.yaml** noch erklärungsbedürftig: 
+Im gesamten Programmcode sind Anweisungen verteilt, die bestimmte Programmzustände loggen, also mitnotieren. Im einfachsten Fall sind das einfache Meldungen die z.B. den Start eines Plugins melden oder aber das setzen eines Items durch die Visu oder aber das Ausführen einer Datenbankkomprimierung. Es sind aber auch Meldungen dabei, die über Fehler berichten, z.B. wenn ein Item das über die Visu akualisiert werden soll gar nicht existiert oder wenn zum Beispiel ein Plugin einen Fehler bei der Abfrage von Daten eines Stromzählers meldet.
+Mit der **logging.yaml** kann man ziemlich fein steuern von welchen Modulen man welche Meldungen bekommen möchte.
+Sucht man beispielsweise einen hartnäckigen Fehler in einem neuen Plugin **Foo**, dann kann man das Logging für alle anderen Plugins gezielt reduzieren so das man sich aufs wesentliche konzentrieren kann.
+
+```
+version: 1
+disable_existing_loggers: False
+formatters:
+  simple:
+    format: '%(asctime)s %(levelname)-8s %(threadName)-12s %(message)s'
+    datefmt: '%Y-%m-%d  %H:%M:%S'
+  detail:
+    format: '%(asctime)s %(levelname)-8s M:%(module)-14s T:%(threadName)-16s %(message)s -- %(filename)s:%(funcName)s:%(lineno)d'
+    datefmt: '%Y-%m-%d %H:%M:%S'
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    formatter: detail
+    stream: ext://sys.stdout
+  file:
+    class: logging.handlers.TimedRotatingFileHandler
+    level: DEBUG
+    formatter: detail
+    when: midnight
+    backupCount: 7
+    filename: ./var/log/smarthome.log
+loggers:
+  plugins.knx:
+    handlers: [file, console]
+    level: INFO
+#  lib.scheduler:
+#    handlers: [file, console]
+#    level: DEBUG
+#  plugins.cli:
+#    handlers: [console]
+#    level: DEBUG
+root:
+    level: INFO
+    handlers: [file, console]
+```
+
+## Dateien in items
+
+Hier finden sich die Dateien mit den Items. Es ist egal, wie viele Dateien hier abgelegt wurden. Alle Dateien die die Endung .conf besitzen werden beim Start von SmarthomeNG gelesen und in die Struktur von SmarthomeNG eingebaut.
+Eine genaue Beschreibung des Aufbaus findet sich [[hier|Items-und-Eval]].
+
+**Wichtig: Wenn eine Item-Datei oder eine Logic-Datei neu erstellt oder geändert worden ist, muß SmarthomeNG neu gestartet werden.**
+
+## Weiterführende Themen
 
 [[UZSU (Universelle Zeitschaltuhr)|UZSU-(Universelle-Zeitschaltuhr)]]
-
-[[FAQ|faq]]
-
