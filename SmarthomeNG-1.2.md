@@ -5,7 +5,7 @@
 * SmartPlugin
  * Grundlegende Prüfungen / Konvertierungen von Pluginattributen  und Werten auf Datentypen via Utils.py nun direkt im Plugin verfügbar
  * Versionsnummern für SmartPlugins (Attribut PLUGIN_VERSION beim SmartPlugin mandatory)
- * Mutliinstanzfähigkeit von Plugins (instance Attribut in etc/plugin.conf, Binding von Items mit item@\<instance_name\> (Attribut ALLOW_MULTIINSTANCE=False|True mandatory)
+ * Multiinstanzfähigkeit von Plugins (instance Attribut in etc/plugin.conf, Binding von Items mit item@\<instance_name\> (Attribut ALLOW_MULTIINSTANCE=False|True mandatory)
 
 ## Entfallene CORE Bestandteile
 
