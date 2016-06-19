@@ -1,11 +1,17 @@
-**[[Übersicht|Home]]**
+### [[Übersicht|Home]]
 * [[Installation|Installation]]
 * [[Konfiguration|Configuration]]
    * [[Items|Items]]
    * [[Plugins|Plugins]]
    * [[Logiken|Logic]]
 * [[Fehlersuche|SolveProblems]]
+* [[FAQ|FAQ]]
+
+***
+
 * [[Entwicklung|Development]]
 * [[Wunschliste|Feature development]]
-* [[Release-Steckbrief DEV Version|SmarthomeNG 1.2]]
-* [[FAQ|FAQ]]
+
+### Release Notes
+
+* [[Steckbrief Development Version 1.2|SmarthomeNG 1.2]]
