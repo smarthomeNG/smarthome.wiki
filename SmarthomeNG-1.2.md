@@ -18,6 +18,10 @@
 
 ## Entfallene Plugins
 
+
+***
+
+
 # Todo für Doku
 * Pluginentwicklung mit SmartPlugin
 * Nutzung der Multiinstanzfähigkeit (Plugin- / Itemanpassungen)
