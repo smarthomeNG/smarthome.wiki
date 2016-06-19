@@ -47,7 +47,7 @@ Die Details sind auf der Seite [Unterschiedliche Blockgrößen](https://github.c
 
 Die Blöcke in denen Widgets angezeigt werden, hatten in den bisherigen Releases einen festen Typ. Nun ist ein Typ "Dual" hinzugekommen.
 
-(Beschreibung folgt)
+Die Details sind auf der Seite [Unterschiedliche Blocktypen](https://github.com/smarthomeNG/smarthome/wiki/visu_smartvisu_autogen_blocktypes) beschrieben.
 
 
 
