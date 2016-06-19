@@ -40,6 +40,8 @@
 * Feiertage Plugin
 * Datenbank-Abstraktions Plugin
 * Python Mindestlevel (geht das Backend-Plugin auf Py3.2 jetzt?)
+* Bug in is_ip (Utils)
+* systemd Abhängigkeiten im Backend Plugin
 
 # Todo für Doku
 * Pluginentwicklung mit SmartPlugin
