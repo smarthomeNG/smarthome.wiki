@@ -23,7 +23,7 @@ So wie die Items oben stehen, erfüllen Sie noch keine Funktion außer einer gew
 
 |Attribut|Beschreibung|
 | ---     | :--- |
-|    type| Um Werte zu speichern, muß ein Typ vorgegeben werden. Unterstützte Typen sind bool, num, str
+|    type| Um Werte zu speichern, muß ein Typ vorgegeben werden. Unterstützte Typen sind bool, num, str, list, dict, foo, scene (siehe Tabelle unten)
 |    value| Ein Startwert für dieses Item
 |   name| ein optionaler Name für das Item
 |    cache| Wenn 'On', dann wird der Wert des Items zwischengespeichert und beim erneuten Start von SmarthomeNG wird der alte Wert aus dem Zwischenspeicher geladen (So was wie der Remanentspeicher vom HS)
@@ -44,11 +44,36 @@ So wie die Items oben stehen, erfüllen Sie noch keine Funktion außer einer gew
 | foo| allgemeiner Typ der nirgendwo hineinpasst
 | scene| Spezialtyp für Szenen
 
-### [[Items erstellen|Items_Create]]
+## Attribut eval
+Wenn ein Item einen neue Wert zugewiesen bekommen soll (z.B. vom KNX oder Logik) wird der neue Wert zunächst in **value** zwischengespeichert. Wenn ein Attribut **eval** existiert, so wird der Ausdruck hinter **eval = ...** ausgeführt und das Ergebnis dieses Ausdrucks als neuer Wert ins Item übernommen.
+Sollten alter und neuer Wert des Items unterschiedlich sein oder ist das Attribut **enforce_updates** vorhanden und auf **True** gesetzt, dann werden abhängige Logiken getriggert. 
 
-### [[Standardattribute von Items im Detail|Items_Attributes]]
+Im folgenden Beispiel liefert ein Sensor die Temperatur in Fahrenheit. Das Item soll aber die Temperatur in °Celsius speichern. 
 
-### [[Items und Plugins|Items_Plugins]]
+```
+# items/sensor.conf
+[Temperatur]
+    # Formel (°F  -  32)  x  5/9 = °C
+    type = num
+    eval = (value - 32 ) * 5 / 9  # Aus 68°F werden somit 20°C
+```
+
+## Attribut eval_trigger
+
+Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald sich diese im Wert ändern, wird eine Neuberechnung gestartet. Das obige Beispiel erweitert könnte sein:
+
+```
+# items/sensor.conf
+[TemperaturFahrenheit]
+    type = num
+[TemperaturCelsius]
+    # Formel (°F  -  32)  x  5/9 = °C
+    type = num
+    eval = (sh.TemperaturFahrenheit() - 32 ) * 5 / 9  # Aus 68°F werden somit 20°C
+    eval_trigger = TemperaturFahrenheit
+```
+
+Hier gibt es nun ein Attribut **eval_trigger** mit dem Item Namen **TemperaturFahrenheit**. Sobald sich dieses Item ändert, wird auch der Wert von **TemperaturCelsius** neu berechnet.
 
 ### [[Standard env-Items (System-, Umgebungs- und Ortswerte)|env]]
 
