@@ -21,7 +21,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * hue
 * iaqstick
 * ical
-* knx - Anbindung von KNX Bussystemen via EIBD/KNXD
+* [[knx - Anbindung von KNX Bussystemen via EIBD/KNXD|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]
 * kostal
 * luxtronic2
 * [[mail - Integration von E-Mail-Accounts|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]
