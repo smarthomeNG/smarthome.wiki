@@ -16,7 +16,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * easymeter
 * ebus
 * ecmd
-* eta_pu - Anbindung der REST-Schnittstelle von ETA Heizungen
+* [[eta_pu - Anbindung der REST-Schnittstelle von ETA Heizungen|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]
 * fritzbox - Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin)
 * hue
 * iaqstick
