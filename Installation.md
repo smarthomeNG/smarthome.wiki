@@ -1,5 +1,36 @@
-
 # Installation
+
+Um SmarthomeNG nutzen zu können, braucht es nicht viel. Für jemanden, der erstmalig SmarthomeNG installiert bietet es sich an zum Kennenlernen eine virtuelle Maschine zu erstellen und dort als Betriebssystem ein aktuelles Debian (>= 8.3) oder Ubuntu (>= 15.x) zu verwenden. Da SmarthomeNG in den meisten Fällen im Hintergrund laufen wird, benötigt das System keine grafische Benutzeroberfläche und kann entsprechend schlank installiert werden.
+
+Eine brauchbare Grundlage wäre eine VM mit 512MB RAM und zwischen 20GB und 60GB Plattenplatz.
+
+Wenn man schon weiter ist und sich dazu entschieden hat das System dauerhaft zu installieren und für das eigene Eigenheim zu nutzen kann man auf verschiedene Hardware setzen:
+## Raspberry Pi
+Vorteile: 
+* recht günstig im Einstieg, auch gebraucht zu bekommen
+* weit verbreitet
+Nachteile: 
+* Standardmäßig wird nur eine SD-Karte als Massenspeicher unterstützt
+* Empfindlich, braucht eine sehr stabile Spannungsversorgung
+* ARM Plattform, es gibt nicht für alles fertige Pakete zum Download
+
+## NAS wie z.B. Synology
+Vorteile:
+* zumeist bereits vorhanden
+* Leistung reicht für SmarthomeNG meist aus.
+Nachteile:
+* Es sind nicht immer alle Pakete verfügbar, abhängig von der Plattform und vom Prozessortyp
+* Bei Systemsoftware Updates des NAS werden zusätzliche Einstellungen oft wieder überschrieben
+
+## Intel NUC (z.B. DN2820FYKH0) oder vergleichbar
+Vorteile:
+* verschiedene Hardwareausstattungen möglich
+* niedriger Verbrauch
+* SSD kann verwendet werden (60GB oder 120GB macht Sinn)
+Nachteile:
+* teurer (z.B. bei 4GB RAM, 60GB SSD um 200 EUR)
+
+Wenn nun die Hardware beschafft ist bzw. die Entscheidung für eine VM getroffen wurde, kann es losgehen mit der Installation.
 
 #Aktuell für Debian 8.3
 [[Komplettanleitung Installation knxd, smarthomeNG, smartVISU, 1-Wire (Debian 8.3)|https://github.com/smarthomeNG/smarthome/wiki/Komplettanleitung]]
