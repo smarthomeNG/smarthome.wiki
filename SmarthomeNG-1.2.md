@@ -2,6 +2,19 @@
 
 ## Neue CORE Features
 * Erweitertes Logging (Konfiguration via etc/logging.yaml)
+* Neue env.location Itemwerte: 
+ * env.location.sunrise.azimut.degrees
+ * env.location.sunrise.azimut.radians
+ * env.location.sunrise.elevation.degrees
+ * env.location.sunrise.elevation.radians
+ * env.location.sunset.azimut.degrees
+ * env.location.sunset.azimut.radians
+ * env.location.sunset.elevation.degrees
+ * env.location.sunset.elevation.radians
+ * env.location.sun_position.azimut.degrees
+ * env.location.sun_position.azimut.radians
+ * env.location.sun_position.elevation.degrees
+ * env.location.sun_position.elevation.radians
 * SmartPlugin
  * Grundlegende Prüfungen / Konvertierungen von Pluginattributen  und Werten auf Datentypen via Utils.py nun direkt im Plugin verfügbar
  * Versionsnummern für SmartPlugins (Attribut PLUGIN_VERSION beim SmartPlugin mandatory)
