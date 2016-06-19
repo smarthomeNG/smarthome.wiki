@@ -3,7 +3,7 @@
 ## Neue CORE Features
 * Erweitertes Logging (Konfiguration via etc/logging.yaml)
 * SmartPlugin
-** Mutliinstanzfähigkeit von Plugins (instance Attribut in etc/plugin.conf, Binding von Items mit item@\<instance_name\>
+ * Mutliinstanzfähigkeit von Plugins (instance Attribut in etc/plugin.conf, Binding von Items mit item@\<instance_name\>
 
 ## Entfallene CORE Bestandteile
 
