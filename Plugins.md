@@ -38,7 +38,8 @@ Currently not all plugins are part of the smarthome.py repository.
 * [[smarttv - Anbdindung (Remote Control) von SmartTV Geräten|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]
 * snom
 * solarlog
-* sqlite - Integration einer SQLite Datenbank
+* sqlite - Integration einer SQLite Datenbank (kompatibel mit SmartVisu 2.7)|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite
+* sqlite_visu2_8 - Integration einer SQLite Datenbank (zu verwenden für SmartVisu 2.8)| https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite_visu2_8
 * squeezebox
 * visu
 * vr100
