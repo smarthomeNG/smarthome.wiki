@@ -12,19 +12,19 @@ Currently not all plugins are part of the smarthome.py repository.
 * comfoair
 * dlms
 * dmx
-* dwd
+* dwd - Anbindung des FTP Servers des Deutschen Wetterdienst
 * easymeter
 * ebus
 * ecmd
-* eta_pu
-* fritzbox
+* eta_pu - Anbindung der REST-Schnittstelle von ETA Heizungen
+* fritzbox - Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin)
 * hue
 * iaqstick
 * ical
-* knx
+* knx - Anbindung von KNX Bussystemen via EIBD/KNXD
 * kostal
 * luxtronic2
-* mail
+* mail - Integration von E-Mail-Accounts
 * mpd
 * netio230b
 * network
@@ -38,11 +38,11 @@ Currently not all plugins are part of the smarthome.py repository.
 * smarttv
 * snom
 * solarlog
-* sqlite
+* sqlite - Integration einer SQLite Datenbank
 * squeezebox
 * visu
 * vr100
-* wettercom
+* wettercom - Integration von Wetter.COM
 * [[wol - Wake on LAN|plugin_wol]]
 * xbmc
 
