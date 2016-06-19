@@ -42,7 +42,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * squeezebox
 * visu
 * vr100
-* wettercom - Integration von Wetter.COM
+* [[wettercom - Integration von Wetter.COM|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]
 * [[wol - Wake on LAN|plugin_wol]]
 * xbmc
 
