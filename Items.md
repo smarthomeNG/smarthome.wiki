@@ -1,2 +1,5 @@
-Standard-Items zu System-, Umgebungs- und Ortswerten:
-https://github.com/smarthomeNG/smarthome/wiki/env
+
+# Übersicht
+
+### [[env-Items|env]]
+Standard-Items zu System-, Umgebungs- und Ortswerten
