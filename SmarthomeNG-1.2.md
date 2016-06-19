@@ -35,6 +35,9 @@
 
 ***
 
+# Noch offen
+* Feiertage Plugin
+* Datenbank-Abstraktions Plugin
 
 # Todo für Doku
 * Pluginentwicklung mit SmartPlugin
