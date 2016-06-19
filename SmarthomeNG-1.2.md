@@ -28,6 +28,7 @@
 * [[tankerkoenig: Benzinpreise|tankerkoenig]]
 * [[simulation: Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
 * [[enigma2: Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]
+* Trennung VISU und WebSocket Plugin
 
 ## Entfallene Plugins
 
