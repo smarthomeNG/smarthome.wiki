@@ -18,7 +18,7 @@ def foo(a):
  d = a
    x = a
 ```
-führt unweigerlich zu Fehlern. Auch ist ein Mischen von TAB und Leerzeichen oftmals eine Fehlerquelle. Um diese Quellen von Ärgernissen auszuschalten, macht es Sinn einen Editor zu nehmen, den man von vorne herein auf **UTF-8 ohne BOM** und umwandeln von TAB in 4 Leerzeichen einstellen kann. Unter Windows erfüllt z.B. [Notepad++](www.notepad-plus-plus.org) diese Anforderung. So ein Editor unterstützt dann auch mit der richtigen Syntaxeinfärbung.
+führt unweigerlich zu Fehlern. Auch ist ein Mischen von TAB und Leerzeichen oftmals eine Fehlerquelle. Um diese Quellen von Ärgernissen auszuschalten, macht es Sinn einen Editor zu nehmen, den man von vorne herein auf **UTF-8 ohne BOM** und umwandeln von TAB in 4 Leerzeichen einstellen kann. Unter Windows erfüllt z.B. [Notepad++](www.notepad-plus-plus.org) diese Anforderung, unter Linux z.B. emacs (nano oder vi ginge zur Not auch). Ein guter Editor unterstützt dann auch mit der richtigen Syntaxeinfärbung.
 
 ```
 def foo(a):
