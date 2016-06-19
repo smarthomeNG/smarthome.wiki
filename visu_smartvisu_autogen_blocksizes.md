@@ -1,5 +1,4 @@
-# Unterschiedliche Blocktypen
-
+# Unterschiedliche Blockgrößen
 ## Möglichkeiten
 
 Die smartVISU unterstützt Blöcke mit drei unterschiedlichen Größen. Gemeint ist hierbei die Mindestgröße des Blocks. Wenn in dem Block Widgets platziert werden, die mit dem Platz nicht auskommen, wird der Block automatisch höher. Die Blockhöhen unterscheiden sich in etwa um die Höhe der Heading-Zeile.
