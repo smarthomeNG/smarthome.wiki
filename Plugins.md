@@ -35,7 +35,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * russound
 * skeleton
 * sma
-* smarttv
+* [[smarttv - Anbdindung (Remote Control) von SmartTV Geräten|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]
 * snom
 * solarlog
 * sqlite - Integration einer SQLite Datenbank
