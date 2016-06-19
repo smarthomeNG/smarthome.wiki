@@ -45,3 +45,4 @@
 * env.core.update
 * env.core.upgrade 
 * altes Fritzbox-Plugin
+* Altes VISU Plugin (jetzt ja getrennt - der Wechsel sollte dann aber dokumentiert werden)
