@@ -7,6 +7,7 @@ Das einfachste Item ist eines nur mit dem Itemnamen:
 # myitem.conf
 [One]
 ```
+Für den Itemnamen sollten nur die Zeichen A-Z und a-z verwendet werden. Ein Unterstrich oder eine Ziffer kann innerhalb des Itemnamens vorkommen. Etwas wie `[1w_Bus]' oder '[_Bus]' sollte man nicht machen.
 
 Items können Hierarchisch aufgebaut sein, ein Item kann Kinder Items haben, die ihrerseits wiederum Kinderitems haben. Zur Kennzeichnung der Hierarchieebene werden eckige Klammern um den Itemnamen gesetzt. Dabei werden Kinderitems aber immer mit ihrem vollen Pfad angesprochen. Beispiel:
 
