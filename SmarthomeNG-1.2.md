@@ -20,6 +20,7 @@
  * Versionsnummern für SmartPlugins (Attribut PLUGIN_VERSION beim SmartPlugin mandatory)
  * Multiinstanzfähigkeit von Plugins (instance Attribut in etc/plugin.conf, Binding von Items mit item@\<instance_name\> (Attribut ALLOW_MULTIINSTANCE=False|True mandatory)
 * Unit-Tests for CORE Libs
+
 ## Entfallene CORE Bestandteile
 
 ## Neue Plugins
