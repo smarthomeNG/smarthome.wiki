@@ -8,7 +8,7 @@ Die Codebasis von SmarthomeNG ist in der Programmiersprache Python geschrieben. 
 * objektorientiert
 * Open-Source-Software
 * plattformunabhängig 
-(allerdings werden derzeit bei SmarthomeNG Linux-Besonderheiten genutzt so daß Windows nicht genutzt werden kann)
+(allerdings werden derzeit bei SmarthomeNG Linux-Besonderheiten genutzt so das z.B. Windows derzeit nicht genutzt werden kann)
 * multi-threaded
 
 Wichtig für den Einsteiger ist es zu wissen, das Python peinlich genau auf Einrückungen achtet. Etwas wie
@@ -18,7 +18,17 @@ def foo(a):
  d = a
    x = a
 ```
-führt unweigerlich zu Fehlern. Auch ist ein Mischen von TAB und Leerzeichen oftmals eine Fehlerquelle. Um diese Quellen von Ärgernissen auszuschalten, macht es Sinn einen Editor zu nehmen, den man von vorne herein auf **UTF-8 ohne BOM** und umwandeln von TAB in 4 Leerzeichen einstellen kann. Unter Windows erfüllt z.B. [Notepad++](www.notepad-plus-plus.org) diese Anforderung, unter Linux z.B. emacs (nano oder vi ginge zur Not auch). Ein guter Editor unterstützt dann auch mit der richtigen Syntaxeinfärbung.
+führt unweigerlich zu Fehlern. Auch ist ein Mischen von TAB und Leerzeichen oftmals eine Fehlerquelle. Um diese Quellen von Ärgernissen auszuschalten, macht es Sinn einen Editor zu nehmen, den man von vorne herein auf **UTF-8 ohne BOM** und umwandeln von **TAB in 4 Leerzeichen** einstellen kann. 
+
+Passende Editoren sind z.B.
+
+| Plattform     | Editor |
+| ---     | :--- |
+| Linux | emacs (nano oder vi ginge zur Not auch)
+| Windows | [Notepad++](www.notepad-plus-plus.org) 
+| Mac | TextWrangler |
+
+Ein guter Editor unterstützt dann auch mit der richtigen Syntaxeinfärbung.
 
 ```
 def foo(a):
