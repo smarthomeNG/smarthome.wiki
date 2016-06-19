@@ -12,7 +12,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * comfoair
 * dlms
 * dmx
-* dwd - Anbindung des FTP Servers des Deutschen Wetterdienst
+* [[dwd - Anbindung des FTP Servers des Deutschen Wetterdienst |https://github.com/smarthomeNG/smarthome/tree/master/plugins/dwd]]
 * easymeter
 * ebus
 * ecmd
