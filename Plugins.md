@@ -5,7 +5,7 @@ If you want to connect a system to smarthome.py, please feel free to take a look
 Currently not all plugins are part of the smarthome.py repository.
 
 ## Plugins as part of the repository ##
-* artnet
+* artnet                           * mail
 * asterisk
 * boxcar
 * [[cli|CLI Plugin]]
