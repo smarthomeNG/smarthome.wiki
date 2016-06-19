@@ -29,7 +29,7 @@
 * [[tankerkoenig: Benzinpreise|tankerkoenig]]
 * [[simulation: Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
 * [[enigma2: Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]
-* [[Auftrennung des VISU Plugins in zwei Plugins|https://github.com/smarthomeNG/smarthome/wiki/Visu_Unterstützung_in_v1.2)]]
+* [[Auftrennung des VISU Plugins in zwei Plugins|https://github.com/smarthomeNG/smarthome/wiki/Visu_Unterstützung_in_v1.2]]
 
 ## Entfallene Plugins
 
