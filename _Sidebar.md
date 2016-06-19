@@ -8,4 +8,4 @@
 * [[FAQ|FAQ]]
 * [[Entwicklung|Development]]
 * [[Wunschliste|Feature development]]
-* [[Release-Steckbrief|SmarthomeNG 1.2]]
+* [[Release-Steckbrief DEV Version|SmarthomeNG 1.2]]
