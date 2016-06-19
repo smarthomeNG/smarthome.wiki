@@ -3,6 +3,8 @@
 ## Neue CORE Features
 * Erweitertes Logging (Konfiguration via etc/logging.yaml)
 * SmartPlugin
+ * Grundlegende Prüfungen / Konvertierungen von Pluginattributen  und Werten auf Datentypen via Utils.py nun direkt im Plugin verfügbar
+ * Versionsnummern für SmartPlugins
  * Mutliinstanzfähigkeit von Plugins (instance Attribut in etc/plugin.conf, Binding von Items mit item@\<instance_name\>
 
 ## Entfallene CORE Bestandteile
