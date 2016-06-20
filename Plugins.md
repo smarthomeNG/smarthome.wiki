@@ -42,8 +42,6 @@ Currently not all plugins are part of the smarthome.py repository.
 * [[sqlite_visu2_8 - Integration einer SQLite Datenbank - zu verwenden für SmartVisu 2.8| https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite_visu2_8]]
 * squeezebox
 * visu (bis smarthomeNG v1.1)
-* [[visu_websocket|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release smarthomeNG v1.2)
-* [[visu_smartvisu|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release smarthomeNG v1.2)
 * vr100
 * [[wettercom - Integration von Wetter.COM|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]
 * [[wol - Wake on LAN|plugin_wol]]
@@ -51,11 +49,14 @@ Currently not all plugins are part of the smarthome.py repository.
 
 
 ## smarthomeNG Plugins in develop ##
-* [[backend: Mini Webanwendungen zur Anzeige von Informationen zum System und SmartHomePY Backend-Daten|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]
 * [[avm: Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc.|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]
-* [[tankerkoenig: Benzinpreise|tankerkoenig]]
-* [[simulation: Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
+* [[backend: Mini Webanwendungen zur Anzeige von Informationen zum System und SmartHomePY Backend-Daten|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]
 * [[enigma2: Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]
+* [[mlgw - Bang & Olufsen Masterlink Gateway|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]
+* [[simulation: Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
+* [[tankerkoenig: Benzinpreise|tankerkoenig]]
+* [[visu_websocket|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release smarthomeNG v1.2)
+* [[visu_smartvisu|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release smarthomeNG v1.2)
 
 
 ## Plugins outside of the repository ##
@@ -66,7 +67,6 @@ Currently not all plugins are part of the smarthome.py repository.
 
 ## Plugins outside of the repository (still in BETA) ##
 * denon    [github repository](https://github.com/mworion/denon)   (for DENON AVR)
-* mlgw    [github repository](https://github.com/msinn/shmlgw)   (Bang & Olufsen Masterlink Gateway)
 * [NibeUplink](https://github.com/SgtSeppel/nibeuplink)
 * [influxdata](https://github.com/rthill/influxdata)
 
