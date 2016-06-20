@@ -1,4 +1,4 @@
-# Visu: smartVISU Autogeneration in Release v1.2
+# smartVISU Autogeneration in Release v1.2
 
 ## Überblick
 
