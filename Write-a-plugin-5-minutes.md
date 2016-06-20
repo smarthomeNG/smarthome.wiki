@@ -1,9 +1,9 @@
-Plugins are additions to the smarthome.py code that enable additional functions. Plugins are written in Python. To add a plugin you need the plugin code itself and an additional entry in the plugin.conf file. Let us look at the configuration file first.
+Plugins are additions to the SmartHomeNG code that enable additional functions. Plugins are written in Python. To add a plugin you need the plugin code itself and an additional entry in the plugin.conf file. Let us look at the configuration file first.
 
 #Plugin description
 
 ##The plugin configuration file
-The file plugin.conf is normally located in the directory /usr/smarthome/etc. It tells smarthome.py which plugins to load and where to find them. The following box is a typical entry for your new plugin in that file.
+The file plugin.conf is normally located in the directory /usr/smarthome/etc. It tells SmartHomeNG which plugins to load and where to find them. The following box is a typical entry for your new plugin in that file.
 
     [myplugin]
         class_name = Myplugin
@@ -22,14 +22,14 @@ The Parameter class_name is of course the class name you give to the new python 
 
 `class_path`
 
-The class_path parameter tells smarthome.py where to find the python code of the plugin. The example in the box means that your code is in the file /usr/smarthome/plugins/myplugin/__init__.py
+The class_path parameter tells SmartHomeNG where to find the python code of the plugin. The example in the box means that your code is in the file /usr/smarthome/plugins/myplugin/__init__.py
 
 `Parameter1`
 
 You can add several parameters to the init file that are passed to your plugin during initialization. You can use them to set it up in a proper way.
 
 ##The file plugins/myplugin/__init__.py:
-The next thing you need is the plugin itself. The main code is in the file …/plugins/myplugin/__init__.py. All plugins have the same structure. There are several functions that need to exist which are called by smarthome.py at certain events. For ease of use you can find a skeleton at …/plugnis/skeleton. 
+The next thing you need is the plugin itself. The main code is in the file …/plugins/myplugin/__init__.py. All plugins have the same structure. There are several functions that need to exist which are called by SmartHomeNG at certain events. For ease of use you can find a skeleton at …/plugnis/skeleton. 
 In addition you need to write your own functions for the plugin. Normally those functions are executed by the sharthome.py scheduler. You can program the scheduler to call your functions at specified times or cycles. See chapter “The Scheduler” for more information.
 
     #!/usr/bin/env python3
@@ -74,21 +74,21 @@ First you import certain things you need and get acess to the logger. The logger
 
 `def __init__(self, smarthome, Parameter1 = False):`
 
-The function __init__ is called once when smarthome.py initializes before the items are loaded. Here you place the code that is needed to initialize you plugin. For example you can open a serial port if you need to communicate to an external device, open files, initialize other variables you need and so on.
-The function receives the parameter “smarthome” which gives access to the smarthome.py functions. You should save the value in a variable for later use like in the example above.
+The function __init__ is called once when SmartHomeNG initializes before the items are loaded. Here you place the code that is needed to initialize you plugin. For example you can open a serial port if you need to communicate to an external device, open files, initialize other variables you need and so on.
+The function receives the parameter “smarthome” which gives access to the SmartHomeNG functions. You should save the value in a variable for later use like in the example above.
 Other parameter values are received from the file plugin.conf. You can default values for the case that the parameter is not defined in the plugin.conf file. It is a good practice to log your plugin name to the smarthome.log file.
 
 `def run(self):`
 
-The function run is called once when smarthome.py starts. Run is executed after all items are loaded. You need to set the variable self.alive=True here.
+The function run is called once when SmartHomeNG starts. Run is executed after all items are loaded. You need to set the variable self.alive=True here.
 
 `def stop(self):`
 
-This is called when smarthome.py shuts down. This is the right place to close files and data connections. You need to set the variable self.alive=False here.
+This is called when SmartHomeNG shuts down. This is the right place to close files and data connections. You need to set the variable self.alive=False here.
 
 `def parse_item(self, item):`
 
-The function parse_item is called for each item during startup when smarthome.py reads the item.conf file. You can access item parameters and start according action here. For example you have the following item defined in …/items/smarthome.conf
+The function parse_item is called for each item during startup when SmartHomeNG reads the item.conf file. You can access item parameters and start according action here. For example you have the following item defined in …/items/smarthome.conf
 
     [upstairs]
         [[lamp]]
@@ -132,9 +132,11 @@ This is a string that identifies the one who changed the item. It’s value is e
 
 Besides those pre-defined functions you can define additional functions that are needed for your plugin.
 
-#Smarthome.py functions
+#SmartHomeNG functions
+
 ##The Scheduler
-The scheduler is one of the most important functions of smarthome.py. It is the main time machine that starts functions at specified times. In order for your own functions to be executed you need to propagate them to the scheduler. You do this by calling certain scheduler functions. The scheduler is part of smarthome.py, so you need to access it using the variable you defined in the __init__ function. The most important function is add:
+
+The scheduler is one of the most important functions of SmartHomeNG It is the main time machine that starts functions at specified times. In order for your own functions to be executed you need to propagate them to the scheduler. You do this by calling certain scheduler functions. The scheduler is part of SmartHomeNG, so you need to access it using the variable you defined in the __init__ function. The most important function is add:
 
 ###Add
     self._sh.scheduler.add(name,
@@ -162,7 +164,7 @@ Obj is a function that has been defined in your plugin. This function will be ca
 
 `cycle=int`
 
-Cycle is an integer value of seconds. It tells the scheduler to call your function defined by obj regularly. If you set cycles to 60 your function will be called each 60 seconds as long as long as smarthome.py is up.
+Cycle is an integer value of seconds. It tells the scheduler to call your function defined by obj regularly. If you set cycles to 60 your function will be called each 60 seconds as long as long as SmartHomeNG is up.
 
 `value`
 
@@ -184,14 +186,14 @@ In that case you should call the scheduler with a value list:
 
 `offset=int`
 
-Offset is a value in seconds that works together with cycle. It defines the delay of the first trigger after the plugin is initialized. For example: You set offset to 20 and cycle to 10. The scheduler will trigger the first time 20 seconds after initialization and then each 10 seconds. If you do not define offset or set it to none, smartzhome.py will choose a random value between 10 and 15 seconds.
+Offset is a value in seconds that works together with cycle. It defines the delay of the first trigger after the plugin is initialized. For example: You set offset to 20 and cycle to 10. The scheduler will trigger the first time 20 seconds after initialization and then each 10 seconds. If you do not define offset or set it to none, SmartHomeNG will choose a random value between 10 and 15 seconds.
 
 `next=dateobject`
 
 Next is a time object that tells the scheduler to trigger once at a specified time. It is a date object that you create e.g. using datetime like here:
 
     nd=datetime.strptime('Jan 14 2015 8:09PM','%b %d %Y %I:%M%p').replace(tzinfo=self._sh.tzinfo())
-Important: It is important to include the time zone info in the object. Otherwise the scheduler will crash. Here we use the time zone info from smarthome.py.
+Important: It is important to include the time zone info in the object. Otherwise the scheduler will crash. Here we use the time zone info from SmartHomeNG.
 
 ###Remove
     self._sh.scheduler.remove(name)
@@ -224,6 +226,3 @@ The value that the item is set to. For a binary item is it True or False.
 `caller=string`
 
 A name you choose the names the one who made the change to the item. This is passed caller argument of the function update_item.
-
-#Summary
-![Summary](http://www.harz-ferienhaus-mohnblume.de/smarthome/plugin2.png)
