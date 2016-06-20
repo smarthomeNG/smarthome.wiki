@@ -59,15 +59,15 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 * xbmc
 
 
-## smarthomeNG Plugins in develop ##
+## SmartHomeNG Plugins in develop ##
 * [[avm: Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc.|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]
 * [[backend: Mini Webanwendungen zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]
 * [[enigma2: Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]
 * [[mlgw - Bang & Olufsen Masterlink Gateway|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]
 * [[simulation: Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
 * [[tankerkoenig: Benzinpreise|tankerkoenig]]
-* [[visu_websocket|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release smarthomeNG v1.2)
-* [[visu_smartvisu|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release smarthomeNG v1.2)
+* [[visu_websocket|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release SmartHomeNG v1.2)
+* [[visu_smartvisu|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release SmartHomeNG v1.2)
 
 
 ## Plugins outside of the repository ##
