@@ -1,6 +1,6 @@
 # Konfiguration
 
-Die Codebasis von SmarthomeNG ist in der Programmiersprache Python geschrieben. Python ist 
+Die Codebasis von SmartHomeNG ist in der Programmiersprache Python geschrieben. Python ist 
 
 * kostenlos
 * einfach zu erlernen
@@ -8,7 +8,7 @@ Die Codebasis von SmarthomeNG ist in der Programmiersprache Python geschrieben. 
 * objektorientiert
 * Open-Source-Software
 * plattformunabhängig 
-(allerdings werden derzeit bei SmarthomeNG Linux-Besonderheiten genutzt so das z.B. Windows derzeit nicht genutzt werden kann)
+(allerdings werden derzeit bei SmartHomeNG Linux-Besonderheiten genutzt so das z.B. Windows derzeit nicht genutzt werden kann)
 * multi-threaded
 
 Wichtig für den Einsteiger ist es zu wissen, das Python peinlich genau auf Einrückungen achtet. Etwas wie
@@ -39,7 +39,7 @@ def foo(a):
 
 Gute Einführungen zu Python sind [[hier|Python]] zu finden. 
 
-# Verzeichnisse in SmarthomeNG
+# Verzeichnisse in SmartHomeNG
 | Verzeichnis| Beschreibung / Inhalt |
 | ---     | :--- |
 |bin 	  | Hauptmodul von SmarthomeNG |
@@ -54,7 +54,7 @@ Gute Einführungen zu Python sind [[hier|Python]] zu finden.
 |scenes   | Gespeicherte Szenen
 |tests    | Hilfsprogramme zum Test von Modulen des Systems
 |tools    | Hilfsprogramme 
-|var 	  | Daten die vom SmarthomeNG gespeichert und gelesen werden zur Laufzeit also z.B. Logdateien, cache, sqlite Datenbank, etc.
+|var 	  | Daten die vom SmartHomeNG gespeichert und gelesen werden zur Laufzeit also z.B. Logdateien, cache, sqlite Datenbank, etc.
 
 ## Dateien in etc
 
@@ -120,8 +120,8 @@ In der **logic.conf** dann werden die Logiken eingetragen. Der Name jeder Logik 
 
 ```
 # logic.conf
-[InitSmarthome]
-    filename = InitSmarthome.py
+[InitSmarthomeNG]
+    filename = InitSmartHomeNG.py
     crontab = init
     
 [Beispiellogik]
@@ -180,10 +180,10 @@ root:
 
 ## Dateien in items
 
-Hier finden sich die Dateien mit den Items. Es ist egal, wie viele Dateien hier abgelegt wurden. Alle Dateien die die Endung .conf besitzen werden beim Start von SmarthomeNG gelesen und in die Struktur von SmarthomeNG eingebaut.
+Hier finden sich die Dateien mit den Items. Es ist egal, wie viele Dateien hier abgelegt wurden. Alle Dateien die die Endung .conf besitzen werden beim Start von SmartHomeNG gelesen und in die Struktur von SmartHomeNG eingebaut.
 Eine genaue Beschreibung des Aufbaus findet sich [[hier|Items-und-Eval]].
 
-**Wichtig: Wenn eine Item-Datei oder eine Logic-Datei neu erstellt oder geändert worden ist, muß SmarthomeNG neu gestartet werden.**
+**Wichtig: Wenn eine Item-Datei oder eine Logic-Datei neu erstellt oder geändert worden ist, muß SmartHomeNG neu gestartet werden.**
 
 ## Weiterführende Themen
 
