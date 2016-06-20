@@ -1,9 +1,9 @@
 # Einleitung
 
-Da ab und zu hier im Forum schon nach IDE, Code Validierung und Debuging gefragt wurde, nachfolgend ein kleines Tutorial wie Logiken in Eclipse PyDev geschrieben werden können und als Remote Debug Process auf dem SH.py ausgeführt werden können.
+Da ab und zu hier im Forum schon nach IDE, Code Validierung und Debuging gefragt wurde, nachfolgend ein kleines Tutorial wie Logiken in Eclipse PyDev geschrieben werden können und als Remote Debug Process auf dem SmartHomeNG ausgeführt werden können.
 
 ### Warum?
-* smarthome.py läuft auf Raspberry Pi und ist im Schaltschrank eingebaut. Zugriff nur über SSH
+* SmartHomeNG läuft auf Raspberry Pi und ist im Schaltschrank eingebaut. Zugriff nur über SSH
 * Code Entwicklung über Windows Laptop im Notepad++. Hat zwar Syntax Highlighting, zeigt aber keine Syntax Fehler an. Zeit verschwendet weil Punkt, Komma oder Strich fehlen.
 * Ein Einblick ins sh Framework würde sicherlich auch nicht schaden.
 
@@ -11,7 +11,7 @@ Da ab und zu hier im Forum schon nach IDE, Code Validierung und Debuging gefragt
 - Verwendung von Eclipse, einer genialen IDE und im Gegensatz zu Pycharm kostenlos
 - Verwendung des kostenlosen Remote Debuggers Pydev für Python
 
-Die folgende Anleitung beschreibt die Installation von Eclipse auf einem Windows System sowie der Installation des Remote Debuggers Pydev auf dem smarthome.py Raspberry Image in der Version 2.1.
+Die folgende Anleitung beschreibt die Installation von Eclipse auf einem Windows System sowie der Installation des Remote Debuggers Pydev auf dem Raspberry Image in der Version 2.1.
 
 ### Voraussetzungen:
 Damit der Remote Debugger pydevd später funktioniert müssen folgende Voraussetzungen erfüllt sein:
@@ -124,7 +124,7 @@ Zusätzliche Breakpoints einfach mit einem weiteren pydevd.settrace an einer and
 
 ***
 **Achtung:** 
-Hier ist die IP des Rechners auf dem Eclipse läuft gemeint. Der Debugger warted dann später auf Befehle von Smarthome mit einem TCP Listen 
+Hier ist die IP des Rechners auf dem Eclipse läuft gemeint. Der Debugger warted dann später auf Befehle mit einem TCP Listen 
 ***
 
 Am Besten erst einmal mit der Funktion der Debug Perspektive vertraut machen. Step into, Step over, resume, etc.
@@ -134,9 +134,9 @@ Rechts oben sieht man die Variablen und deren Inhalt. Dort wird später auch die
 
 **Achtung:** 
 Die Schritte im Teil 1 und Teil 2 beschränken sich auf den Client. Da kann man nichts kaputt machen.
-Jetzt muss aber mittels Shell auf smarthome gearbeitet werden. Hier also vorsichtig sein und lieber mal ein Backup fahren. 
+Jetzt muss aber mittels Shell auf SmartHomeNG gearbeitet werden. Hier also vorsichtig sein und lieber mal ein Backup fahren. 
 
-### Installation des Debuggers auf dem Smarthome Server
+### Installation des Debuggers auf dem Server
 
 Hierzu hab ich mich eigentlich weitestgehend an folgendes Tutorial gehalten:
 * [Tutorial](http://brianfisher.name/content/remote-debugging-python-eclipse-and-pydev)
@@ -161,7 +161,7 @@ vim ~/.bashrc
 ```
 ganz am Ende folgendes einfügen:
 ```
-# update PYTHONPATH for smarthome remote python development and debugging with pydev
+# update PYTHONPATH for remote python development and debugging with pydev
 export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python3.2/dist-packages/pysrc
 ```
 
@@ -195,12 +195,12 @@ Die Ausgabe sollte ungefähr so aussehen:
  '/usr/lib/python2.7/dist-packages']
 ```
 
-* Ich empfehle für die Entwicklung der Logiken auf dem Smarthome ein separates Verzeichnis anzulegen und nicht im "logic" Folder zu arbeiten. Dieses Folder heißt bei mir "pydev" und liegt im root Verzeichnis von smarthome. Verzeichnis anlegen mit:
+* Ich empfehle für die Entwicklung der Logiken ein separates Verzeichnis anzulegen und nicht im "logic" Folder zu arbeiten. Dieses Folder heißt bei mir "pydev" und liegt im root Verzeichnis von smarthome. Verzeichnis anlegen mit:
 ```
 mkdir /usr/smarthome/pydev
 ```
 
-* Jetzt müssen wir dem Debugger noch dem Zusammenhang zwischen Eclipse und Smarthome klar machen. Dazu gibt es eine Variable "PATHS_FROM_ECLIPSE_TO_PYTHON" in der Datei "pydevd_file_utils.py". Datei mit einem Editor öffnen:
+* Jetzt müssen wir dem Debugger noch dem Zusammenhang zwischen Eclipse und SmartHomeNG klar machen. Dazu gibt es eine Variable "PATHS_FROM_ECLIPSE_TO_PYTHON" in der Datei "pydevd_file_utils.py". Datei mit einem Editor öffnen:
 ```
 sudo vim /usr/local/lib/python3.2/dist-packages/pydevd_file_utils.py
 ```
@@ -210,7 +210,7 @@ sudo vim /usr/local/lib/python3.2/dist-packages/pydevd_file_utils.py
 PATHS_FROM_ECLIPSE_TO_PYTHON = [(r'C:\pfad\zum\eclipse\workspace\auf\windows', r'/usr/smarthome/pydev')]
 ```
 
-* Wie oben bereits erwähnt muss immer sichergestellt sein, dass sich die Skripte auf dem Eclipse Rechner und auf Smarthome exakt gleichen müssen, sonst läuft das Debugging nicht. Damit ich nicht immer synchronisiseren muss, hab ich mir auf dem Windowsrechner ein Netzlaufwerk eingerichtet, welches direkt auf das "pydev" Folder des Raspberrys zeigt. Dank der bereits eingerichteten Samba Freigabe ist das ja kein Problem mehr. Damit sieht meine Variable jetzt so aus:
+* Wie oben bereits erwähnt muss immer sichergestellt sein, dass sich die Skripte auf dem Eclipse Rechner und auf SmartHomeNG exakt gleichen müssen, sonst läuft das Debugging nicht. Damit ich nicht immer synchronisiseren muss, hab ich mir auf dem Windowsrechner ein Netzlaufwerk eingerichtet, welches direkt auf das "pydev" Folder des Raspberrys zeigt. Dank der bereits eingerichteten Samba Freigabe ist das ja kein Problem mehr. Damit sieht meine Variable jetzt so aus:
 ```
 PATHS_FROM_ECLIPSE_TO_PYTHON = [(r'X:', r'/usr/smarthome/pydev')]
 ```
@@ -241,12 +241,12 @@ for item in sh :
 ### Debuggen
 
 * Als erstes den Debug Server starten. Hierzu in Eclipse in die Debug Perspektive wechseln und dann unter "Pydev"-->"Start Debug Server" den Server Starten. Der Server startet und hört auf Port 5678.
-* Als nächstes müssen wir Smarthome noch das erstelle Logikscript zugänglich machen. Dazu erstellen wir einen symbolischen Link im "logics" Ordner:
+* Als nächstes müssen wir SmartHomeNG noch das erstelle Logikscript zugänglich machen. Dazu erstellen wir einen symbolischen Link im "logics" Ordner:
 ```
 cd /usr/smarthome/logics
 ln -s ../pydev/logic_develop.py logic_develop.py
 ```
-* Als nächstes Smarthome stoppen und im Debug Modus neu starten damit das Logikscript eingelesen wird. Wie man eine Logik unter smarthome.py definiert und triggert erspare ich mir jetzt. Hierzu bitte die smarthome.py Doku konsultieren.
+* Als nächstes SmartHomeNG stoppen und im Debug Modus neu starten damit das Logikscript eingelesen wird. Wie man eine Logik unter SmartHomeNG definiert und triggert erspare ich mir jetzt. Hierzu bitte die SmartHomeNG Doku konsultieren.
 * Jetzt die Logik triggern.
 
 Jetzt sollte Eclipse automatisch reagieren.
