@@ -1,6 +1,6 @@
-#Checkliste für Problemlösung
+# Checkliste für Problemlösung (bis SmartHomeNG 1.1)
 
-Wenn etwas nach erfolgter Installation nicht funktioniert, kann anhand folgender Punkte geprüft werden, was nicht klappt. Hilfe gibt es auch im KNX-User-Forum unter [Smarthome.py](https://knx-user-forum.de/forum/supportforen/smarthome-py). Aber bitte erstmal alles durchdenken und prüfen. Wenn andere Euch weiterhelfen sollen, dann müsst ihr Informationen beisteuern:
+Wenn etwas nach erfolgter Installation nicht funktioniert, kann anhand folgender Punkte geprüft werden, was nicht klappt. Hilfe gibt es auch im KNX-User-Forum unter [SmartHomeNG](https://knx-user-forum.de/forum/supportforen/smarthomeng). Aber bitte erstmal alles durchdenken und prüfen. Wenn andere Euch weiterhelfen sollen, dann müsst ihr Informationen beisteuern:
 
 * Debug Ausgabe anhängen, mindestens bis das Problem ersichtlich geloggt wird. (Dazu SmartHome.py mit '-d' starten) 
 * Error und Warnings soweit möglich bereits vorher beseitigen
@@ -9,7 +9,7 @@ Wenn etwas nach erfolgter Installation nicht funktioniert, kann anhand folgender
 
 Davor bitte einmal durch diese Liste durcharbeiten.
 
-## Läuft smarthomeNG?
+## Läuft SmartHomeNG?
 
 Dazu öffnet ihr (per SSH) eine shell auf den Rechner auf dem alles laufen soll. Gebt an der Shell ein:
 
@@ -30,13 +30,13 @@ smarthome@<yourcomputer>:~$
 
 Die beiden Zeile mit sshd zeigen nur, das der User **smarthome** angemeldet ist. Interessant ist die Zeile mit **smarthome.py**. Im Beispiel läuft smarthome.py bereits und zwar im Debug Modus. Sollte diese oder eine ähnliche Zeile nicht auftauchen, dann ist smarthome.py auch nicht gestartet. 
 
-Für smarthome gilt wie beim Highlander:  Es kann nur einen geben. Daher wird ein Versuch smarthome mehrfach zu starten immer mit Problemen bei der Bindung an die IP quittiert. Das läßt sich prima im Debuglog sehen:
+Für SmartHomeNG gilt wie beim Highlander:  Es kann nur einen geben. Daher wird ein Versuch SmartHomeNG mehrfach zu starten immer mit Problemen bei der Bindung an die IP quittiert. Das läßt sich prima im Debuglog sehen:
 
 ```
 <Datum + Uhrzeit> ERROR    Connections  WebSocket: problem binding 192.168.x.y:2424 (TCP): [Errno 98] Address already in use
 <Datum + Uhrzeit> ERROR    Connections  CLI: problem binding 0.0.0.0:2323 (TCP): [Errno 98] Address already in use
 ```
-Wenn Fehler dieser Art gezeigt werden dann ist dies ein klares Indiz dafür, das smarthome bereits läuft. Um smarthome also im Debugmodus zu starten, muß die laufende Instanz erst beendet werden. Das geht mit smarthome.py -s oder aber man startet auf der Shell 
+Wenn Fehler dieser Art gezeigt werden dann ist dies ein klares Indiz dafür, das SmartHomeNG bereits läuft. Um SmartHomeNG also im Debugmodus zu starten, muß die laufende Instanz erst beendet werden. Das geht mit smarthome.py -s oder aber man startet auf der Shell 
 
 ```
 kill <Prozess-ID>
@@ -44,7 +44,7 @@ kill <Prozess-ID>
 
 wobei die <Prozess-ID> aus dem Aufruf ps ax ersichtlich wird, siehe oben.
 
-##smarthome.py im Debugmodus starten
+##SmartHomeNG im Debugmodus starten
 ```
 cd /usr/local/smarthome/bin
 python3 smarthome.py -d
@@ -134,9 +134,9 @@ knxtool groupswrite ip:localhost 1/0/170 1
 Sollte sich jetzt nichts tun, dann gibt es irgendwo einen Fehler und alles muß noch einmal geprüft werden. Vielleicht ist der Neustart des knxd vergessen oder beim Erstellen des knxd packages ein Build-Fehler übersehen worden.
 
 
-## Kann smarthomeNG schalten?
+## Kann SmartHomeNG schalten?
 
-Nun kann geprüft werden, ob sich von smarthomeNG ein Schaltvorgang auslösen läßt. Dazu muß zwingend das Plugin CLI installiert und konfiguriert sein (ist es bei den existierenden Anleitungen eigentlich immer)
+Nun kann geprüft werden, ob sich von SmartHomeNG ein Schaltvorgang auslösen läßt. Dazu muß zwingend das Plugin CLI installiert und konfiguriert sein (ist es bei den existierenden Anleitungen eigentlich immer)
 
 Dazu wird eine zusätzliche Shell eröffnet (Nein, Windows Telnet funktioniert hier nicht) und darin eingegeben
 
@@ -177,13 +177,13 @@ Wenn es bis hierher geklappt hat, dann ist das Grundsystem funktional.
 
 ## Kontakt mit SmartVISU 
 
-Es ist wichtig für die Fehlersuche smarthome im Debugmodus zu starten. So kann bequem verfolgt werden, was passiert, wenn z.B. auf der Visu ein Button geklickt wird.
+Es ist wichtig für die Fehlersuche SmartHomeNG im Debugmodus zu starten. So kann bequem verfolgt werden, was passiert, wenn z.B. auf der Visu ein Button geklickt wird.
 
 Die häufigsten Fehler sind:
 
 | Ursache | Fehlerbild | Behebungsansatz
 | :--- | :--- | :--- |
-| Dateiformat der Item-Datei ist nicht im UTF-8 ohne BOM angelegt. | Beim Start von smarthome bricht der Einlesevorgang für die Items in der betreffenden Datei ab und die Items werden nicht angelegt.  |  Per Telnet verbinden und Items auflisten lassen |
+| Dateiformat der Item-Datei ist nicht im UTF-8 ohne BOM angelegt. | Beim Start von SmartHomeNG bricht der Einlesevorgang für die Items in der betreffenden Datei ab und die Items werden nicht angelegt.  |  Per Telnet verbinden und Items auflisten lassen |
 | In der Smartvisu werden bei den Widgets doppelte ID vergeben oder Itemname und ID vertauscht oder aber Leerzeichen innerhalb der ID oder des Itemnamen | Keine Funktion bei einigen Widgets bzw. merkwürdige Seiteneffekte  |  Debugausgabe zeigt zu ändernde Items an, diese auf Plausibilität prüfen|
 | Zugriff auf ein Item ist über die Visu nicht gegeben | Kein Schalten möglich, Werte werden nicht aktualisiert |  visu_acl = rw oder visu = yes fehlt bei einem Item |
   
@@ -205,3 +205,8 @@ Connection - Telnet:<br/>
 - Return key sends Telnet New Line instead of ^M -> Haken entfernen<br/>
 
 Mehr Informationen unter: [CLI-Plugin](CLI-Plugin)
+
+# Checkliste für Problemlösung (ab SmartHomeNG 1.2)
+
+Ab Version SmartHomeNG 1.2 gibt es das Plugin Backend. Hier werden viele Dinge direkt über einen Webbrowser vorgenommen. Auch ist es nicht mehr notwendig SmartHomeNG im Debugmodus laufen zu lassen da das Debuglog im laufenden Betrieb im Webbrowser angezeigt werden kann. Weiterhin werden die Funktionen des CLI Plugins direkt auch vom Backend Plugin bereitgestellt.
+Näheres beschreiben wir hier nach Release der Version SmartHomeNG 1.2
