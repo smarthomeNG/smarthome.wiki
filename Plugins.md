@@ -18,7 +18,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * ecmd
 * [[eta_pu - Anbindung der REST-Schnittstelle von ETA Heizungen|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]
 * fritzbox - Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin)
-* hue
+* [[hue - Anbindung einer oder mehrerer Philips HUE Bridges|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]
 * iaqstick
 * ical
 * [[knx - Anbindung von KNX Bussystemen via EIBD/KNXD|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]
