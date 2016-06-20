@@ -33,7 +33,7 @@ Currently not all plugins are part of the smarthome.py repository.
 * prowl
 * rrd
 * russound
-* skeleton
+* skeleton - Vorlage zur Erstellung neuer Plugins
 * sma
 * [[smarttv - Anbdindung (Remote Control) von SmartTV Geräten|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]
 * snom
