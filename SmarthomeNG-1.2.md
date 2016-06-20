@@ -44,6 +44,7 @@
 * Bug in is_ip (Utils)
 * systemd Abhängigkeiten im Backend Plugin
 * Prüfen ob ``object_refcount``rausfliegt (six.py Problem bei der _maintenance Routine)
+* REST
 
 # Todo für Doku
 * Pluginentwicklung mit SmartPlugin
