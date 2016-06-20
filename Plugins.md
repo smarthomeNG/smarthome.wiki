@@ -41,7 +41,9 @@ Currently not all plugins are part of the smarthome.py repository.
 * [[sqlite - Integration einer SQLite Datenbank - kompatibel mit SmartVisu 2.7|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite]]
 * [[sqlite_visu2_8 - Integration einer SQLite Datenbank - zu verwenden für SmartVisu 2.8| https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite_visu2_8]]
 * squeezebox
-* visu
+* visu (bis smarthomeNG v1.1)
+* visu_websocket (ab smarthomeNG v1.2)
+* visu_smartvisu (ab smarthomeNG v1.2)
 * vr100
 * [[wettercom - Integration von Wetter.COM|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]
 * [[wol - Wake on LAN|plugin_wol]]
