@@ -30,7 +30,7 @@
 * [[simulation: Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
 * [[enigma2: Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]
 * [[Auftrennung des VISU Plugins in zwei Plugins|https://github.com/smarthomeNG/smarthome/wiki/Visu_Unterstützung_in_v1.2]]
-* [Erweiterung der automatischen Seitengenerierung für smartVISU](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_in_v1.2)
+* visu_websocket und visu_smartvisu [Erweiterung der automatischen Seitengenerierung für smartVISU](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_in_v1.2)
 
 ## Entfallene Plugins
 
