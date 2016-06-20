@@ -1,6 +1,6 @@
 #Einleitung
 
-Dieses kleine Tutorial zum Einrichten von PyCharm richtet sich an alle, die Plugins für Smarthome.py entwickeln und testen wollen. PyCharm bietet die Möglichkeit nicht nur das eigene, sondern auch das komplette sh.py-Framework zu debuggen. An dieser Stelle ein paar Highlights von PyCharm:
+Dieses kleine Tutorial zum Einrichten von PyCharm richtet sich an alle, die Plugins für SmartHomeNG entwickeln und testen wollen. PyCharm bietet die Möglichkeit nicht nur das eigene, sondern auch das komplette SmartHomeNG-Framework zu debuggen. An dieser Stelle ein paar Highlights von PyCharm:
 * Remote-Debugging
 * Intellisense
 * Terminal-Support
@@ -26,11 +26,11 @@ Wir wechseln in das PyCharm-Verzeichnis und starten PyCharm:
 
 `./pycharm.sh`
 
-#Einrichten des Projekts Smarthome.py
+#Einrichten des Projekts SmartHomeNG 
 
-Auf das Erstellen eines Forks von Smarthome.py möchte ich an dieser Stelle nicht detaillierter Eingehen und verweise stattdessen auf folgende Seite:
+Auf das Erstellen eines Forks von SmartHomeNG möchte ich an dieser Stelle nicht detaillierter Eingehen und verweise stattdessen auf folgende Seite:
 
-[https://github.com/mknx/smarthome/tree/master/dev](https://github.com/mknx/smarthome/tree/master/dev)
+[https://github.com/smarthomeng/smarthome/tree/master/dev](https://github.com/smarthomeng/smarthome/tree/master/dev)
 
 ## Einrichtung Workspace
 
@@ -38,14 +38,14 @@ Befindet sich das komplette Projekt in dem entsprechenden Ordner, öffnen wir ü
 
 ## Einrichten des Remote-Debuggers
 
-Eine der Funktionalitäten die eigentlich jeder Entwickler braucht ist ein ordentlicher Debugger. Smarthome.py läuft jedoch bei den allermeisten nicht auf dem Entwicklungsrechner, sondern auf einer dedizierten Plattform, in meinem Fall dem RaspberryPi. Für solche Fälle stellt PyCharm eine sehr ordentliche Remote-Debugging-Fähigkeit zur Verfügung. Diesen stellen wir unter **File - Settings** ein.
+Eine der Funktionalitäten die eigentlich jeder Entwickler braucht ist ein ordentlicher Debugger. SmartHomeNG läuft jedoch bei den allermeisten nicht auf dem Entwicklungsrechner, sondern auf einer dedizierten Plattform, in meinem Fall dem RaspberryPi. Für solche Fälle stellt PyCharm eine sehr ordentliche Remote-Debugging-Fähigkeit zur Verfügung. Diesen stellen wir unter **File - Settings** ein.
 Es öffnet sich ein neues Fenster, indem wir die Projekt- und IDE-Einstellungen wählen können. Unter **Project Settings** befindet sich der Punkt **Project Interpreter**.
 
 ![Project Settings](http://imageshack.com/a/img560/4201/5anx.png)
 
 Dort wählen wir auf der rechten Seite **Configure Interpreter**.
 Über das grüne Plus-Symbol fügen wir dem Projekt einen neuen Debugger hinzu; aus der Liste wählen wir **Remote...**
-In dem sich öffnendem Fenster müsst ihr nun die Verbindungsdaten eures Gerätes eingeben, auf dem Smarthome.py läuft. **Bitte beachtet**, das in dem Feld **Python Interpreter Path** folgender Pfad eingetragen ist:
+In dem sich öffnendem Fenster müsst ihr nun die Verbindungsdaten eures Gerätes eingeben, auf dem SmartHomeNG läuft. **Bitte beachtet**, das in dem Feld **Python Interpreter Path** folgender Pfad eingetragen ist:
 
 `/usr/bin/python3`
 
@@ -59,11 +59,11 @@ Nachdem der Remote-Debugger für das Projekt gesetzt ist, müssen wir ihn konfig
 
 ![](http://imageshack.com/a/img703/8271/k438.png)
 
-Unter dem Punkt **Path mappings** müssen wir noch die lokalen Codepfade auf ihre Pendants auf dem Remote-Gerät setzen. Auch hier lässt sich über das Plus-Symbol ein entsprechender Eintrag hinzufügen. Unter **Local path** setzen wir den Pfad zu unserem lokalen Smarthome.py-Project (in meinem Fall `/home/pfischi/PycharmProjects/Smarthome`; der **Remote path** ist `/usr/smarthome`. Hier der entsprechende Screenshot:
+Unter dem Punkt **Path mappings** müssen wir noch die lokalen Codepfade auf ihre Pendants auf dem Remote-Gerät setzen. Auch hier lässt sich über das Plus-Symbol ein entsprechender Eintrag hinzufügen. Unter **Local path** setzen wir den Pfad zu unserem lokalen SmartHomeNG -Project (in meinem Fall `/home/pfischi/PycharmProjects/Smarthome`; der **Remote path** ist `/usr/smarthome`. Hier der entsprechende Screenshot:
 
 ![](http://imageshack.com/a/img691/2827/tka.png)
 
-Als nächstes muss das PyCharm-Debugger-Package auf das Smarthome.py-Gerät. Wie immer sind folgende Beispiele bezogen auf meinen Raspberry Pi. Wir wechseln in das PyCharm-Installationsverzeichnis und kopieren die Datei pycharm-debug-py3k.egg auf den Pi.
+Als nächstes muss das PyCharm-Debugger-Package auf das SmartHomeNG-Gerät. Wie immer sind folgende Beispiele bezogen auf meinen Raspberry Pi. Wir wechseln in das PyCharm-Installationsverzeichnis und kopieren die Datei pycharm-debug-py3k.egg auf den Pi.
 
 `cd ~/pycharm`
 `scp pycharm-debug-py3k.egg admin@192.168.178.31:/tmp`
@@ -78,7 +78,7 @@ auf den Raspberry Pi und kopieren pycharm-debug-py3k.egg in den Distribution-Orn
 
 `sudo cp /tmp/pycharm-debug-py3k.egg /usr/lib/python3/dist-packages/`
 
-Als nächstes müssen wir noch den Pfad der Umgebungsvariablen PYTHONPATH zuweisen. Auch hier gehe ich explizit auf den Raspberry Pi und das SmartHome.py-Image ein, für andere Systeme hilft Mr. Google weiter. Um die PYTHONPATH-Variable zu setzen sind folgende Schritte nötig:
+Als nächstes müssen wir noch den Pfad der Umgebungsvariablen PYTHONPATH zuweisen. Auch hier gehe ich explizit auf den Raspberry Pi und das SmartHomeNG-Image ein, für andere Systeme hilft Mr. Google weiter. Um die PYTHONPATH-Variable zu setzen sind folgende Schritte nötig:
 
 `sudo su -`
 `nano /etc/profile.d/smarthome.sh`
@@ -111,7 +111,7 @@ Nun kann man über **Run - Debug...** den Remote-Debugger starten. Im Konsolenfe
 
 ![](http://imageshack.com/a/img191/1241/c6l5.png)
 
-Nachdem man nun den aktuellen Quellcode auf den Pi geladen hat (Anleitung folgt) kann man nun Smarthome.py neu starten.
+Nachdem man nun den aktuellen Quellcode auf den Pi geladen hat (Anleitung folgt) kann man nun SmartHomeNG neu starten.
 
 `smarthome.py -s`
 
