@@ -11,7 +11,7 @@
 
 # Anleitungen
 
-[[PyCharm zum Debuggen von Logiken und Plugins|Einrichtung-von-PyCharm--und-Smarthome.py]]
+[[PyCharm zum Debuggen von Logiken und Plugins|Einrichtung-von-PyCharm--und-SmartHomeNG]]
 
 [[Eclipse zum Debuggen von Logiken und Plugins|Logik-Programmierung-mit-Eclipse-und-Remote-Debug-auf-SmartHomeNG]]
 
