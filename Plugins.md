@@ -1,10 +1,21 @@
 # Plugins
-The already rich feature set of smarthome.py can be expanded by plugins. There are already plugins for a wide variety of smart home appliances.
-If you want to connect a system to smarthome.py, please feel free to take a look at the plugin development documentation and consider making your plugin public.
+Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert werden. Ein Plugin ist ein Zusatzmodul in einem Unterverzeichnis unterhalb von **plugins**. Um SmartHomeNG zu erweitern muß ein Eintrag für das gewünschte in der Datei **etc/plugin.conf** erstellt werden. Für das oft benutzte KNX-Plugin sieht das z.B. so aus:
 
-Currently not all plugins are part of the smarthome.py repository.
+```
+[knx]
+   class_name = KNX
+   class_path = plugins.knx
+#  host = 127.0.0.1
+#  port = 6720
+   send_time = 600 # update date/time every 600 seconds, default none
+   time_ga = 8/0/0
+   date_ga = 8/0/1
+```
 
-## Plugins as part of the repository ##
+Dabei ist class_name immer der Klassenname und class_path immer der Pfad vom SmartHomeNG Basisverzeichnis zum Plugin.
+Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den Items zu sehen. Sie werden benutzt um dem Plugin Voreinstellungen beim Laden mitzugeben. Eine **#** wirkt wie auch bei den Konfigurationsdateien der Items als Kommentar.
+
+## Derzeit vorhandene Plugins
 * artnet
 * asterisk
 * boxcar
