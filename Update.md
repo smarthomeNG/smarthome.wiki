@@ -1,5 +1,15 @@
 # Update von einer älteren Version
 
+Es kann verschiedene Szenarien geben von denen aus man ein Update machen möchte. Es gibt unterschiedliche Ansätze wenn es sich um eine Virtuelle Maschine handelt oder wenn ein Raspi upgedated werden soll. Es gibt hier leider nicht "DIE" Methode. Leider gibt es derzeit auch keine Systemübergreifende Backup Methode. Es ist also ein wenig ein Stückwerk.
+
+## Gedanken zu Distributionsupgrade
+
+Bei Linux Betriebsystemversionen gibt es tiefgreifende Änderungen, was die Systemdienste betrifft. Gab es bei älteren Systemen wie Debian 7 (Wheezy) oder Ubuntu 14.x noch die init-Skripte, so ist bei neuen Systemen wie Debian 8 (Jessie) oder Ubuntu 15 ein neuer Ansatz gefunden worden: systemd
+Die Art und Weise wie Systemunterbauten für SmartHomeNG laufen haben sich also grundlegend angepaßt. Als "alter Linuxhase" ist das sicher mit einem Distributionsupgrade schnell erledigt aber dann kommen noch solche Dinge wie Umstellung von eibd auf knxd dazu.
+Es kann also sinnvoll sein ein frisch installiertes System auf Basis SmartHomeNG einem aktualisierten System vorzuzuiehen. In diesem Fall müssen nur die Konfigurationen vom SmartHomeNG angepaßt und die smartVISU Dateien rüberkopiert werden. Zusätzlich sind noch die Dateien der SQLite zu migrieren.
+
+## Anpassen der Repositories
+
 Wenn man Smarthome noch mit git aus dem alten Repository installiert hat (z.B. wie in einer der Komplettanleitungen beschrieben), verweisen die Pfade noch dorthin. Man kann aber recht einfach auf das neue Repository von SmartHomeNG umstellen. Dazu zunächst ins Unterverzeichnis vom smarthome wechseln (kann auf Raspi auch anders sein, z.B. /usr/smarthome) auf den Stand prüfen:
 
 ```
