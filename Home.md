@@ -7,9 +7,7 @@ SmartHomeNG basiert auf Smarthome.py, auf einem tollen System für Heimautomatio
 
 Viele haben in die Konfiguration Ihres smarthome.py Systems viel Arbeit gesteckt und wollen das jetzt nicht aufgeben und wieder etwas komplett neues machen. So wurde ein Fork **smarthomeNG** erstellt um die Fortentwicklungen im System wieder zusammenzuführen und eine Basis für Weiterentwicklungen zu stellen.
 
-Hilfe gibt es im [KNX-User-Forum](https://knx-user-forum.de/forum/supportforen/smarthome-py) 
-
-oder im [Gitter Chat](https://gitter.im/smarthomeNG/smarthome?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+Hilfe gibt es im [KNX-User-Forum](https://knx-user-forum.de/forum/supportforen/smarthome-py) oder im [Gitter Chat](https://gitter.im/smarthomeNG/smarthome?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 Natürlich lebt dieses Projekt wie alles an Open Source vom mitmachen und alle sind eingeladen, das im Rahmen ihrer Möglichkeiten zu tun. Das z.B. kann gerne die Erweiterung eines How-To, die Kommentierung bestehenden Codes oder auch Beispiele sein.
 
