@@ -5,6 +5,7 @@
    * [[Plugins|Plugins]]
    * [[Logiken|Logic]]
 * [[Fehlersuche|SolveProblems]]
+* [[Update/Upgrade|Update]]
 * [[FAQ|FAQ]]
 
 ***
