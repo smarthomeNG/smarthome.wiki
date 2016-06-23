@@ -2,7 +2,8 @@ Zuerst ein neues Verzeichnis erstellen
 `sudo mkdir /usr/local/smarthome_test_version`
 
 Anschliessend wird SmartHomeNG in Dieses geklont
-`sudo git clone --progress https://username:password@github.com/smarthomeNG/smarthome /usr/local/smarthome_test_version`
+```
+sudo git clone --progress https://username:password@github.com/smarthomeNG/smarthome /usr/local/smarthome_test_version`
 `Nach »/usr/local/smarthome_test_version« wird geklont`
 `remote: Counting objects: 11714, done.`
 `remote: Compressing objects: 100% (193/193), done.`
@@ -10,7 +11,7 @@ Anschliessend wird SmartHomeNG in Dieses geklont
 `Objekte werden empfangen: 100% (11714/11714), 8.39 MiB | 2.72 MiB/s, done.`
 `Unterschiede werden aufgelöst: 100% (6408/6408), done.`
 `Verbundenheit wird überprüft … Fertig.`
-
+```
 Den Benutzer smarthome noch zum Eigentümer des Ordners machen
 `sudo chown -R smarthome:smarthome /usr/local/smarthome_test_version`
 
