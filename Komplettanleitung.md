@@ -1,7 +1,7 @@
-#Komplettanleitung Installation knxd, smarthomeNG, smartVISU, 1-Wire (Debian 8.3)
+#Komplettanleitung Installation knxd, SmartHomeNG, smartVISU, 1-Wire (Debian 8.3)
 
 ##Ziel dieser Anleitung
-Diese Anleitung beschreibt ein komplettes Installieren von SmarthomeNG inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.3 64bit (Jessie).
+Diese Anleitung beschreibt ein komplettes Installieren von SmartHomeNG inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.3 64bit (Jessie).
 Debian 8.x (Jessie) nutzt als init System den Systemd. Das hat den Effekt, das die Scripte zum Start der Services wegfallen und stattdessen nur Konfig-Dateien genutzt werden. Für einige optionale Module wie den knxd, ofws sind bereits entsprechende config-Dateien in den Paketen enthalten.
 Es bietet sich an die allererste Installation einfach in einer virtuellen Maschine (VirtualBox, VMWare, etc.) durchzuführen um den Ablauf einmal gesehen und erlebt zu haben. Beim Installieren als VM solltet Ihr darauf achten, das die neue VM auch eine IP aus dem internen Netzwerk bekommt. Bei VirtualBox geht das z.B. über den Verbindungsmodus "bridged".
 
@@ -120,7 +120,7 @@ sudo poweroff
 #knxd installieren
 
 Es kann natürlich nach wie vor auch der eibd installiert werden. Da aber der knxd einige Weiterentwicklungen und Bugfixes erfahren hat, wird der knxd installiert.
-Grundsätzlich findet sich auf der [knxd-Seite](https://github.com/knxd/knxd) die Anleitung für die Installation. Für den Fall, das die knxd Installation ausgelassen wird, kann es sein, das für weitere Module wie smarthomeNG einige Pakete fehlen. Diese müßten dann per **sudo apt-get install paketname** nachinstalliert werden.
+Grundsätzlich findet sich auf der [knxd-Seite](https://github.com/knxd/knxd) die Anleitung für die Installation. Für den Fall, das die knxd Installation ausgelassen wird, kann es sein, das für weitere Module wie SmartHomeNG einige Pakete fehlen. Diese müßten dann per **sudo apt-get install paketname** nachinstalliert werden.
 
 Zunächst einige grundlegende Tools installieren:
 
@@ -267,7 +267,7 @@ knxtool groupswrite ip:localhost 1/0/170 1
 
 Sollte sich jetzt nichts tun, dann gibt es irgendwo einen Fehler und alles muß noch einmal geprüft werden. Vielleicht ist der Neustart des knxd vergessen oder ein Build-Fehler übersehen worden.
 
-#smarthomeNG installieren
+# SmartHomeNG installieren
 
 Zunächst einige Vorbedingungen erfüllen:
 <!---
@@ -285,7 +285,7 @@ sudo pip install pyyaml
 pip ist der Python Package Manager,
 ephem ist für Astronomie-Berechnung via Python
 
-SmarthomeNG  Dateien vom github holen
+SmartHomeNG Dateien vom github holen
 ```
 cd /usr/local
 sudo git clone git://github.com/smarthomeNG/smarthome.git
@@ -345,7 +345,7 @@ und folgenden Text hineinkopieren:
 
 ```
 [Unit]
-Description=smarthomeNG daemon
+Description=SmartHomeNG daemon
 After=network.target
 
 [Service]
@@ -360,7 +360,7 @@ WantedBy=default.target
 ```
 
 
-#smarthomeNG starten
+# SmartHomeNG starten
 Der Dienst kann über den systemctl Befehl gestartet werden.
 ```
 sudo systemctl start smarthome.service
