@@ -39,9 +39,8 @@
 
 # Noch offen
 * Feiertage Plugin
-* Datenbank-Abstraktions Plugin
+* Datenbank-Abstraktions Plugin ( -> V 1.3)
 * Python Mindestlevel (geht das Backend-Plugin auf Py3.2 jetzt?)
-* Bug in is_ip (Utils)
 * systemd Abhängigkeiten im Backend Plugin
 * Prüfen ob ``object_refcount``rausfliegt (six.py Problem bei der _maintenance Routine)
 * REST
