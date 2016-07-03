@@ -40,7 +40,7 @@
 # Noch offen
 * Feiertage Plugin
 * Datenbank-Abstraktions Plugin ( -> V 1.3)
-* Python Mindestlevel (geht das Backend-Plugin auf Py3.2 jetzt?)
+* Python Mindestlevel (Py3.2, ggf Downgrade nötig)
 * systemd Abhängigkeiten im Backend Plugin
 * Prüfen ob ``object_refcount``rausfliegt (six.py Problem bei der _maintenance Routine) (aktuell im DEV, aber nicht im Release Branch)
 * REST
