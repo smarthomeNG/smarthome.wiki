@@ -43,7 +43,7 @@
 * Python Mindestlevel (Py3.2, ggf Downgrade nötig, in README dokumentiert)
 * systemd Abhängigkeiten im Backend Plugin (Funktionalität wird auskommentiert)
 * Prüfen ob ``object_refcount``rausfliegt (six.py Problem bei der _maintenance Routine) (aktuell im DEV, aber nicht im Release Branch) (raus)
-* REST
+* REST ( -> V 1.3)
 
 # Todo für Doku
 * Pluginentwicklung mit SmartPlugin
