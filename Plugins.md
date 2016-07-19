@@ -15,48 +15,91 @@ Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert wer
 Dabei ist class_name immer der Klassenname und class_path immer der Pfad vom SmartHomeNG Basisverzeichnis zum Plugin.
 Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den Items zu sehen. Sie werden benutzt um dem Plugin Voreinstellungen beim Laden mitzugeben. Eine **#** wirkt wie auch bei den Konfigurationsdateien der Items als Kommentar.
 
-## Derzeit vorhandene Plugins
-* artnet
-* asterisk
-* boxcar
-* [[cli - Command Line Interface für SmarthomeNG |CLI Plugin]]
-* comfoair
-* dlms
-* dmx
-* [[dwd - Anbindung des FTP Servers des Deutschen Wetterdienst |https://github.com/smarthomeNG/smarthome/tree/master/plugins/dwd]]
-* easymeter
-* ebus
-* ecmd
-* [[eta_pu - Anbindung der REST-Schnittstelle von ETA Heizungen|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]
-* fritzbox - Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin)
-* [[hue - Anbindung einer oder mehrerer Philips HUE Bridges|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]
-* iaqstick
-* ical
-* [[knx - Anbindung von KNX Bussystemen via EIBD/KNXD|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]
-* kostal
-* luxtronic2
-* [[mail - Integration von E-Mail-Accounts|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]
-* mpd
-* netio230b
-* network
-* nma
-* onewire
-* prowl
-* rrd
-* russound
-* skeleton - Vorlage zur Erstellung neuer Plugins
-* sma
-* [[smarttv - Anbdindung (Remote Control) von SmartTV Geräten|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]
-* snom
-* solarlog
-* [[sqlite - Integration einer SQLite Datenbank - kompatibel mit SmartVisu 2.7|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite]]
-* [[sqlite_visu2_8 - Integration einer SQLite Datenbank - zu verwenden für SmartVisu 2.8| https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite_visu2_8]]
-* squeezebox
-* visu (bis smarthomeNG v1.1)
-* vr100
-* [[wettercom - Integration von Wetter.COM|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]
-* [[wol - Wake on LAN|plugin_wol]]
-* xbmc
+| Plugin Name    | Funktion                                          | Maintainer / Autor  |  
+|  ------- |-----------------------------	| :---------------: |  
+| apcups  |   -             | ?           |  
+| artnet  |                | ?           |  
+| asterisk  |                | ?           |  
+| avm  |                | psilo909           |  
+| backend  |                | psilo909, msinn        |  
+| boxcar  |                | ?           |  
+| [[cli|CLI Plugin]]  |  Command Line Interface für SmarthomeNG    | ?           |  
+| comfoair  |                | ?           |  
+| database  | Database plugin (release 1.3 und neuer)            | Foxi352           |  
+| datalog  |                | ?           |  
+| dlms  |                | ?           |  
+| dmx  |                | ?           |  
+| drexelundweiss  |                | ?           |  
+| [[dwd|https://github.com/smarthomeNG/smarthome/tree/master/plugins/dwd]]  | Anbindung des FTP Servers des Deutschen Wetterdienstes    | ?           |  
+| easymeter  |                | ?           |  
+| ebus  |                | ?           |  
+| ecmd  |                | ?           |  
+| elro  |                | ?           |  
+| enigma2  |                | psilo909           |  
+| enocean  |                | ?           |  
+| [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]  | Anbindung der REST-Schnittstelle von ETA Heizungen   | ?           |
+| (fritzbox)  | Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin)   | -           |  
+| [[hue|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | mworion           |  
+| iaqstick  |                | ?           |  
+| ical  |                | ?           |  
+| jointspace  |                | ?           |  
+| katrein  |                | ?           |  
+| [[knx|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |  
+| kostal  |                | ?           |  
+| logo  |                | ?           |  
+| luxtronic2  |                | ?           |  
+| [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ?           |  
+| memlog  |                | ?           |  
+| milight  |                | ?           |  
+| mlgw  |                | ?           |  
+| modbus  |                | ?           |  
+| mpd  |                | ?           |  
+| mqtt  |                | ?           |  
+| netio230b  |                | ?           |  
+| network  |                | ?           |  
+| nma  |                | ?           |  
+| onewire  |                | ?           |  
+| OpenEnergyMonitor  |                | ?           |  
+| operationlog  |                | ?           |  
+| pluggit  |                | ?           |  
+| prowl  |                | ?           |  
+| pushbullet  |                | ?           |  
+| raumfeld  |                | ?           |  
+| roomba  |                | ?           |  
+| rrd  |                | ?           |  
+| rtr  |                | ?           |  
+| russound  |                | ?           |  
+| simulation  |                | ?           |  
+| skeleton  | Vorlage zur Erstellung neuer Plugins   | ?           |  
+| sma  |                | ?           |  
+| [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]  | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
+| smawb  |                | ?           |  
+| sml  |                | ?           |  
+| snom  |                | ?           |  
+| solarlog  |                | ?           |  
+| sonos  |                | ?           |  
+| speech  |                | ?           |  
+| [[sqlite|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite]]| Integration einer SQLite Datenbank - kompatibel mit SmartVisu 2.7   | ?           |  
+| [[sqlite_visu2_8| Integration einer SQLite Datenbank - zu verwenden für SmartVisu 2.8  | ?           |  
+| squeezebox  |                | ?           |  
+| tellstick  |                | ?           |  
+| uzsu  |                | ?           |  
+| visu  | (bis smarthomeNG v1.1)   | ?           |  
+| [[visu_smartvisu|Visu_Unterstützung_in_v1.2]]  | smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling, ab dem kommenden Release SmartHomeNG v1.2  | ?           |  
+| [[visu_websocket|Visu_Unterstützung_in_v1.2]]  | Websocket Protokoll für Visus (smartVISU, etc., ab dem kommenden Release SmartHomeNG v1.2  | ?           |  
+| volkszähler  |                | ?           |  
+| vr100  |                | ?           |  
+| [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]  | Integration von Wetter.COM   | ?           |  
+| whatsapp  |                | ?           |  
+| wol  | Wake on LAN     | cstrassburg           |  
+| wunderground  |  ab Release 1.3              | msinn           |  
+| xbmc  |                | ?           |  
+| xmpp  |                | ?           |  
+
+Hinweise zu der Liste:
+
+- Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit nicht bekanntem Maintainer.
+- Wenn unbekannt ist, ob das jeweilige Plugin aktuell maintained wird ist in der Spalte ein '?' angegeben, evtl. gefolgt von der Angabe des ursprünglichen Autors.
 
 
 ## SmartHomeNG Plugins in Release 1.2 (coming soon) ##
