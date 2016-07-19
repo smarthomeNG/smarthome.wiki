@@ -51,7 +51,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ?           |  
 | memlog  |                | ?           |  
 | milight  |                | ?           |  
-| mlgw  |                | ?           |  
+| [[mlgw|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]  | Bang & Olufsen Masterlink Gateway, ab SmartHomeNG v1.2   | ?           |  
 | modbus  |                | ?           |  
 | mpd  |                | ?           |  
 | mqtt  |                | ?           |  
@@ -69,7 +69,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | rrd  |                | ?           |  
 | rtr  |                | ?           |  
 | russound  |                | ?           |  
-| simulation  |                | ?           |  
+| [[simulation|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]  | Aufnahme und Abspielen von Aktionsreihenfolgen, ab SmartHomeNG v1.2  | ?           |  
 | skeleton  | Vorlage zur Erstellung neuer Plugins   | ?           |  
 | sma  |                | ?           |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]  | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
@@ -82,6 +82,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[sqlite|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite]]| Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
 | [[sqlite_visu2_8| Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
 | squeezebox  |                | ?           |  
+| [[tankerkoenig|tankerkoenig]]  | Benzinpreise, ab SmartHomeNG v1.2   | ?           |  
 | tellstick  |                | ?           |  
 | uzsu  |                | ?           |  
 | visu  | (bis smarthomeNG v1.1)   | ?           |  
@@ -92,7 +93,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]  | Integration von Wetter.COM   | ?           |  
 | whatsapp  |                | ?           |  
 | wol  | Wake on LAN     | cstrassburg           |  
-| wunderground  |  ab Release 1.3              | msinn           |  
+| wunderground  |  ab SmartHomeNG v1.3              | msinn           |  
 | xbmc  |                | ?           |  
 | xmpp  |                | ?           |  
 
@@ -100,14 +101,6 @@ Hinweise zu der Liste:
 
 - Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit nicht bekanntem Maintainer.
 - Wenn unbekannt ist, ob das jeweilige Plugin aktuell maintained wird ist in der Spalte ein '?' angegeben, evtl. gefolgt von der Angabe des ursprünglichen Autors.
-
-
-## SmartHomeNG Plugins in Release 1.2 (coming soon) ##
-* [[mlgw - Bang & Olufsen Masterlink Gateway|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]
-* [[simulation: Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
-* [[tankerkoenig: Benzinpreise|tankerkoenig]]
-* [[visu_websocket|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release SmartHomeNG v1.2)
-* [[visu_smartvisu|Visu_Unterstützung_in_v1.2]] (ab dem kommenden Release SmartHomeNG v1.2)
 
 
 ## Plugins outside of the repository ##
@@ -124,4 +117,4 @@ Hinweise zu der Liste:
 
 ## Weather 
 * [[DWD|DWD]]
-* [[Weather-Underground|Weather-Underground-(wunderground)]]
+* [[Weather-Underground|Weather-Underground-(wunderground)]] Logik, wirt ab SmartHomeNG v1.3 als Plugin zur Verfügung stehen
