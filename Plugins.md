@@ -20,10 +20,10 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | apcups  |   -             | ?           |  
 | artnet  |                | ?           |  
 | asterisk  |                | ?           |  
-| avm  |                | psilo909           |  
-| backend  |                | psilo909, msinn        |  
+| [[avm|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]  | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., ab SmartHomeNG v1.2  | psilo909           |  
+| [[backend|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]  | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, ab SmartHomeNG v1.2  | psilo909, msinn        |  
 | boxcar  |                | ?           |  
-| [[cli|CLI Plugin]]  |  Command Line Interface für SmarthomeNG    | ?           |  
+| [[cli|CLI Plugin]]  |  Command Line Interface für SmartHomeNG    | ?           |  
 | comfoair  |                | ?           |  
 | database  | Database plugin (release 1.3 und neuer)            | Foxi352           |  
 | datalog  |                | ?           |  
@@ -35,7 +35,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | ebus  |                | ?           |  
 | ecmd  |                | ?           |  
 | elro  |                | ?           |  
-| enigma2  |                | psilo909           |  
+| [[enigma2|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]  | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ab SmartHome v1.2  | psilo909           |  
 | enocean  |                | ?           |  
 | [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]  | Anbindung der REST-Schnittstelle von ETA Heizungen   | ?           |
 | (fritzbox)  | Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin)   | -           |  
@@ -79,14 +79,14 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | solarlog  |                | ?           |  
 | sonos  |                | ?           |  
 | speech  |                | ?           |  
-| [[sqlite|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite]]| Integration einer SQLite Datenbank - kompatibel mit SmartVisu 2.7   | ?           |  
-| [[sqlite_visu2_8| Integration einer SQLite Datenbank - zu verwenden für SmartVisu 2.8  | ?           |  
+| [[sqlite|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite]]| Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
+| [[sqlite_visu2_8| Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
 | squeezebox  |                | ?           |  
 | tellstick  |                | ?           |  
 | uzsu  |                | ?           |  
 | visu  | (bis smarthomeNG v1.1)   | ?           |  
-| [[visu_smartvisu|Visu_Unterstützung_in_v1.2]]  | smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling, ab dem kommenden Release SmartHomeNG v1.2  | ?           |  
-| [[visu_websocket|Visu_Unterstützung_in_v1.2]]  | Websocket Protokoll für Visus (smartVISU, etc., ab dem kommenden Release SmartHomeNG v1.2  | ?           |  
+| [[visu_smartvisu|Visu_Unterstützung_in_v1.2]]  | smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling, ab SmartHomeNG v1.2  | ?           |  
+| [[visu_websocket|Visu_Unterstützung_in_v1.2]]  | Websocket Protokoll für Visus (smartVISU, etc., ab SmartHomeNG v1.2  | ?           |  
 | volkszähler  |                | ?           |  
 | vr100  |                | ?           |  
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]  | Integration von Wetter.COM   | ?           |  
@@ -103,9 +103,6 @@ Hinweise zu der Liste:
 
 
 ## SmartHomeNG Plugins in Release 1.2 (coming soon) ##
-* [[avm: Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc.|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]
-* [[backend: Mini Webanwendungen zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]
-* [[enigma2: Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]
 * [[mlgw - Bang & Olufsen Masterlink Gateway|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]
 * [[simulation: Aufnahme und Abspielen von Aktionsreihenfolgen|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]
 * [[tankerkoenig: Benzinpreise|tankerkoenig]]
