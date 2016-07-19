@@ -25,7 +25,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | boxcar  |                | ?           |  
 | [[cli|CLI Plugin]]  |  Command Line Interface für SmartHomeNG    | ?           |  
 | comfoair  |                | ?           |  
-| database  | Database plugin (release 1.3 und neuer)            | Foxi352           |  
+| database  | Database plugin, ab SmartHomeNG v1.3    | Foxi352           |  
 | datalog  |                | ?           |  
 | dlms  |                | ?           |  
 | dmx  |                | ?           |  
