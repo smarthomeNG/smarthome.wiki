@@ -82,7 +82,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[sqlite|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite]]| Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
 | [[sqlite_visu2_8| Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
 | squeezebox  |                | ?           |  
-| [[tankerkoenig|tankerkoenig]]  | Benzinpreise, ab SmartHomeNG v1.2   | ?           |  
+| [[tankerkoenig|tankerkoenig]]  | Benzinpreise, ab SmartHomeNG v1.2   | psilo909  |  
 | tellstick  |                | ?           |  
 | uzsu  |                | ?           |  
 | visu  | (bis smarthomeNG v1.1)   | ?           |  
