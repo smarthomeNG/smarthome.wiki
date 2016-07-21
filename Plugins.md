@@ -37,13 +37,13 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[dmx|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dmx/README.md]]  | Unterstützt die DMX Interfaces NanoDMX und DMXking (RS-232)     | ? (mknx)     |  
 | [[drexelundweiss|https://github.com/smarthomeNG/smarthome/blob/master/plugins/drexelundweiss/README.md]]  | Unterstützt Drexel & Weiss USB Devices        | ?           |  
 | [[dwd|https://github.com/smarthomeNG/smarthome/tree/master/plugins/dwd]]  | Anbindung des FTP Servers des Deutschen Wetterdienstes    | ?           |  
-| [[easymeter|https://github.com/smarthomeNG/smarthome/blob/master/plugins/easymeter/README.md]]  |                | ?           |  
+| [[easymeter|https://github.com/smarthomeNG/smarthome/blob/master/plugins/easymeter/README.md]]  | Easymeter Q3D Unterstützung   | ?           |  
 | [[ebus|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ebus/README.md]]  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           |  
-| ecmd  |                | ?           |  
-| elro  |                | ?           |  
+| [[ecmd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ecmd/README.md]]  | Anbindung eines AVRMicrocontrollers. Das Protokoll gibt Zugriff auf 1wire Sensoren DS1820   | ? (Dirk Wallmeier)  |  
+| [[elro|https://github.com/smarthomeNG/smarthome/blob/master/plugins/elro/README.md]]  | Unterstützt elro-basierter Remote-Control-Switches  | ?           |  
 | [[(enigma2)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]  | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***ab SmartHome v1.2***  | psilo909           |  
 | enocean  |                | ?           |  
-| [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]  | Anbindung der REST-Schnittstelle von ETA Heizungen   | ?           |
+| [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]  | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   |
 | fritzbox  | Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin), ***nur bis SmartHomeNG v1.1***   | -           |  
 | [[hue|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | mworion           |  
 | iaqstick  |                | ?           |  
