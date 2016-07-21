@@ -45,3 +45,7 @@ Connection - Telnet:<br/>
 ## CLI Befehle 
 * ls
 * la
+
+## README des Plugins
+
+[[README|https://github.com/smarthomeNG/smarthome/tree/master/plugins/cli]]
