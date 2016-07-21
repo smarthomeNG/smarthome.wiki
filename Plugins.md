@@ -20,12 +20,12 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[apcups|https://github.com/smarthomeNG/smarthome/blob/master/plugins/apcups/README.md]]  | Unterstützung für smartUPS Geräte der Firma APC   | ?           |  
 | [[artnet|https://github.com/smarthomeNG/smarthome/tree/master/plugins/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    |  
 | [[asterisk|https://github.com/smarthomeNG/smarthome/tree/master/plugins/asterisk]]  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |  
-| [[(avm)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]  | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., **ab SmartHomeNG v1.2**  | psilo909           |  
-| [[(backend)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]  | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, **ab SmartHomeNG v1.2**  | psilo909, msinn        |  
+| [[(avm)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]  | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., ***ab SmartHomeNG v1.2***  | psilo909           |  
+| [[(backend)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]  | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, ***ab SmartHomeNG v1.2***  | psilo909, msinn        |  
 | [[boxcar|https://github.com/smarthomeNG/smarthome/blob/master/plugins/boxcar/README.md]]  | Boxcar Notification Service  | mode2k   |  
 | [[cli|https://github.com/smarthomeNG/smarthome/tree/master/plugins/cli]]  | [[ Command Line Interface für SmartHomeNG|CLI Plugin]]   | ? (mknx)  |  
 | [[comfoair|https://github.com/smarthomeNG/smarthome/blob/master/plugins/comfoair/__init__.py]]  | Unterstützung für Zehnder ComfoAir KWL  | ? (SvStefan: Stefan Kals)   |  
-| (database)  | Database plugin, **ab SmartHomeNG v1.3**    | Foxi352           |  
+| (database)  | Database plugin, ***ab SmartHomeNG v1.3***    | Foxi352           |  
 | datalog  |                | ?           |  
 | dlms  |                | ?           |  
 | dmx  |                | ?           |  
@@ -35,7 +35,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | ebus  |                | ?           |  
 | ecmd  |                | ?           |  
 | elro  |                | ?           |  
-| [[enigma2|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]  | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ab SmartHome v1.2  | psilo909           |  
+| [[(enigma2)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]  | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***ab SmartHome v1.2***  | psilo909           |  
 | enocean  |                | ?           |  
 | [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]  | Anbindung der REST-Schnittstelle von ETA Heizungen   | ?           |
 | (fritzbox)  | Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin)   | -           |  
@@ -51,7 +51,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ?           |  
 | memlog  |                | ?           |  
 | milight  |                | ?           |  
-| [[mlgw|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]  | Bang & Olufsen Masterlink Gateway, ab SmartHomeNG v1.2   | ?           |  
+| [[(mlgw)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]  | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | ?           |  
 | modbus  |                | ?           |  
 | mpd  |                | ?           |  
 | mqtt  |                | ?           |  
@@ -69,7 +69,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | rrd  |                | ?           |  
 | rtr  |                | ?           |  
 | russound  |                | ?           |  
-| [[simulation|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]  | Aufnahme und Abspielen von Aktionsreihenfolgen, ab SmartHomeNG v1.2  | ?           |  
+| [[(simulation)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]  | Aufnahme und Abspielen von Aktionsreihenfolgen, ***ab SmartHomeNG v1.2***  | ?           |  
 | skeleton  | Vorlage zur Erstellung neuer Plugins   | ?           |  
 | sma  |                | ?           |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]  | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
@@ -82,11 +82,11 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[sqlite|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite]]| Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
 | [[sqlite_visu2_8| Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
 | squeezebox  |                | ?           |  
-| [[tankerkoenig|tankerkoenig]]  | Benzinpreise, ab SmartHomeNG v1.2   | psilo909  |  
+| [[(tankerkoenig)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/tankerkoenig/README.md]]  | [[Benzinpreise|tankerkoenig]], ***ab SmartHomeNG v1.2***   | psilo909  |  
 | tellstick  |                | ?           |  
 | uzsu  |                | ?           |  
 | visu  | (bis smarthomeNG v1.1)   | ?           |  
-| [[visu_smartvisu|Visu_Unterstützung_in_v1.2]]  | smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling, ab SmartHomeNG v1.2  | ?           |  
+| [[visu_smartvisu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]]  | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling, ***ab SmartHomeNG v1.2***|Visu_Unterstützung_in_v1.2]]  | ?           |  
 | [[visu_websocket|Visu_Unterstützung_in_v1.2]]  | Websocket Protokoll für Visus (smartVISU, etc., ab SmartHomeNG v1.2  | ?           |  
 | volkszähler  |                | ?           |  
 | vr100  |                | ?           |  
