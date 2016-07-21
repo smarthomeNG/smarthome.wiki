@@ -15,8 +15,12 @@ Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert wer
 Dabei ist class_name immer der Klassenname und class_path immer der Pfad vom SmartHomeNG Basisverzeichnis zum Plugin.
 Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den Items zu sehen. Sie werden benutzt um dem Plugin Voreinstellungen beim Laden mitzugeben. Eine **#** wirkt wie auch bei den Konfigurationsdateien der Items als Kommentar.
 
-| Plugin Name    | Funktion                                          | Maintainer ( orig. Autor )  |  
-|  ------- |-----------------------------	| :---------------: |  
+## Liste der Plugins
+
+In der folgenden Liste verlinkt der Plugin Name auf die entsprechende README Datei des Plugins (English). Soweit vorhanden, verlinkt die Beschreibung des Plugins auf eine entsprechende Wiki Seite (vorwiegend Deutsch).
+
+| Plugin Name    | Beschreibung / Funktion      | Maintainer ( orig. Autor )  |  
+|  ------------- |-----------------------------	| :-------------------------: |  
 | [[apcups|https://github.com/smarthomeNG/smarthome/blob/master/plugins/apcups/README.md]]  | Unterstützung für smartUPS Geräte der Firma APC   | ?           |  
 | [[artnet|https://github.com/smarthomeNG/smarthome/tree/master/plugins/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    |  
 | [[asterisk|https://github.com/smarthomeNG/smarthome/tree/master/plugins/asterisk]]  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |  
@@ -85,15 +89,15 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[(tankerkoenig)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/tankerkoenig/README.md]]  | [[Benzinpreise|tankerkoenig]], ***ab SmartHomeNG v1.2***   | psilo909  |  
 | tellstick  |                | ?           |  
 | uzsu  |                | ?           |  
-| visu  | (bis smarthomeNG v1.1)   | ?           |  
+| [[visu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu/README.md]]  | Visualisierungs-Unterstützung (smartVISU), ***bis smarthomeNG v1.1***   | -   |  
 | [[(visu_smartvisu)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]]  | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn   |  
-| [[(visu_websocket)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md]]  | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ab SmartHomeNG v1.2  | msinn    |  
+| [[(visu_websocket)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md]]  | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn    |  
 | volkszähler  |                | ?           |  
 | vr100  |                | ?           |  
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]  | Integration von Wetter.COM   | ?           |  
 | whatsapp  |                | ?           |  
-| wol  | Wake on LAN     | cstrassburg           |  
-| wunderground  |  ab SmartHomeNG v1.3              | msinn           |  
+| [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]]  | Wake on LAN     | cstrassburg           |  
+| wunderground  |  Abfrage der Daten von Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |  
 | xbmc  |                | ?           |  
 | xmpp  |                | ?           |  
 
