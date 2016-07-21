@@ -51,7 +51,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ?           |  
 | memlog  |                | ?           |  
 | milight  |                | ?           |  
-| [[(mlgw)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]  | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | ?           |  
+| [[(mlgw)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]  | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | msinn   |  
 | modbus  |                | ?           |  
 | mpd  |                | ?           |  
 | mqtt  |                | ?           |  
@@ -69,7 +69,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | rrd  |                | ?           |  
 | rtr  |                | ?           |  
 | russound  |                | ?           |  
-| [[(simulation)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/simulation]]  | Aufnahme und Abspielen von Aktionsreihenfolgen, ***ab SmartHomeNG v1.2***  | ?           |  
+| [[(simulation)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/simulation/README.md]]  | Aufnahme und Abspielen von Aktionsreihenfolgen, ***ab SmartHomeNG v1.2***  | ?           |  
 | skeleton  | Vorlage zur Erstellung neuer Plugins   | ?           |  
 | sma  |                | ?           |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]  | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
@@ -86,7 +86,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | tellstick  |                | ?           |  
 | uzsu  |                | ?           |  
 | visu  | (bis smarthomeNG v1.1)   | ?           |  
-| [[visu_smartvisu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]]  | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling, ***ab SmartHomeNG v1.2***|Visu_Unterstützung_in_v1.2]]  | ?           |  
+| [[visu_smartvisu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]]  | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling]], ***ab SmartHomeNG v1.2***|Visu_Unterstützung_in_v1.2  | msinn   |  
 | [[visu_websocket|Visu_Unterstützung_in_v1.2]]  | Websocket Protokoll für Visus (smartVISU, etc., ab SmartHomeNG v1.2  | ?           |  
 | volkszähler  |                | ?           |  
 | vr100  |                | ?           |  
