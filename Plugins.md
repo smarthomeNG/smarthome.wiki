@@ -19,7 +19,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 
 In der folgenden Liste verlinkt der Plugin Name auf die entsprechende README Datei des Plugins (English). Soweit vorhanden, verlinkt die Beschreibung des Plugins auf eine entsprechende Wiki Seite (vorwiegend Deutsch).
 
-Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch) noch nicht enthalten. Sie werden in kommenden Releases enthalten sein und stehen im Moment nur Beta-Testern zur Verfügung, die nicht das offizielle Release (MASTER-Branch) nutzen.
+Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch) noch nicht enthalten. Sie werden in kommenden Releases enthalten sein und stehen im Moment **nur Beta-Testern** zur Verfügung, die nicht das offizielle Release (MASTER-Branch) nutzen.
 
 | Plugin Name    | Beschreibung / Funktion      | Maintainer ( orig. Autor )  |  
 |  ------------- |-----------------------------	| :-------------------------: |  
