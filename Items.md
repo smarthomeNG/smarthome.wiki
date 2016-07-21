@@ -30,7 +30,7 @@ So wie die Items oben stehen, erfüllen Sie noch keine Funktion außer einer gew
 |    cache| Wenn 'On', dann wird der Wert des Items zwischengespeichert und beim erneuten Start von SmartHomeNG wird der alte Wert aus dem Zwischenspeicher geladen (So was wie der Remanentspeicher vom HS)
 |   enforce_updates| Wenn 'On' führt jede Wertzuweisung ans Item dazu, das abhängige Logiken und item Evaluationen getriggert werden
 |   threshold| legt einen Schwellwert oder einen Schwellwertbereich fest., z.B. 21.4|25.0 der eine Logik triggert, wenn der Wert höher als 25.0 or niedriger als 21.4 ist. Es kann auch ein einzelner Wert notiert werden
-|    eval | eval legt eine Formel fest, nach der der Wert des Items berechnet wird. Mit eval_trigger wird festgelegt, wann eine (Neu)berechnung erfolgt (siehe Beschreibung unten)
+|    eval | eval legt einen Ausdruck fest, nach dem der Wert des Items berechnet wird. Mit eval_trigger wird festgelegt, wann eine (Neu)berechnung erfolgt (siehe Beschreibung unten)
 |    eval_trigger| Liste von Items, bei deren Veränderung eine Neuberechnung der in eval definierten Formel erfolgen soll (siehe Beschreibung unten)
 |    crontab und cycle| todo
 |    autotimer | setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. 'autotimer = 5m = 0' setzt nach 5 Minuten den Wert des Items auf 0
@@ -76,6 +76,8 @@ Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald
 ```
 
 Hier gibt es nun ein Attribut **eval_trigger** mit dem Item Namen **TemperaturFahrenheit**. Sobald sich dieses Item ändert, wird auch der Wert von **TemperaturCelsius** neu berechnet.
+
+Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Die Items müssen jeweils durch ein '|' voneinander getrennt werden. Der Ausdruck unter **eval** wird neu berechnet, wenn sich eines dieser Items verändert.
 
 ### [[Standard env-Items (System-, Umgebungs- und Ortswerte)|env]]
 
