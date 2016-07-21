@@ -22,10 +22,10 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[asterisk|https://github.com/smarthomeNG/smarthome/tree/master/plugins/asterisk]]  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |  
 | [[(avm)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]  | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., **ab SmartHomeNG v1.2**  | psilo909           |  
 | [[(backend)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]  | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, **ab SmartHomeNG v1.2**  | psilo909, msinn        |  
-| boxcar  | Boxcar Notification Service  | mode2k   |  
+| [[boxcar|https://github.com/smarthomeNG/smarthome/blob/master/plugins/boxcar/README.md]]  | Boxcar Notification Service  | mode2k   |  
 | [[cli|https://github.com/smarthomeNG/smarthome/tree/master/plugins/cli]]  | [[ Command Line Interface für SmartHomeNG|CLI Plugin]]   | ? (mknx)  |  
-| comfoair  |                | ?           |  
-| database  | Database plugin, ab SmartHomeNG v1.3    | Foxi352           |  
+| [[comfoair|https://github.com/smarthomeNG/smarthome/blob/master/plugins/comfoair/__init__.py]]  | Unterstützung für Zehnder ComfoAir KWL  | ? (SvStefan: Stefan Kals)   |  
+| (database)  | Database plugin, **ab SmartHomeNG v1.3**    | Foxi352           |  
 | datalog  |                | ?           |  
 | dlms  |                | ?           |  
 | dmx  |                | ?           |  
