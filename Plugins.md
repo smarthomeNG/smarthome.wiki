@@ -33,12 +33,12 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[comfoair|https://github.com/smarthomeNG/smarthome/blob/master/plugins/comfoair/__init__.py]]  | Unterstützung für Zehnder ComfoAir KWL  | ? (SvStefan: Stefan Kals)   |  
 | [[(database)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/database/README.md]]  | Database plugin, ***ab SmartHomeNG v1.3***    | Foxi352           |  
 | [[datalog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/datalog/README.md]]  | Loggen von Daten in ein anderes Logfile als das Standard Log  | ?    (mknx)  |  
-| [[dlms|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dlms/README.md]]  | Unterstützung für smart meters, die das DLMS (Device Language Message Specification, IEC 62056-21) nutzen    | ?           |  
+| [[dlms|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dlms/README.md]]  | Unterstützung für Smartmeters, welche die DLMS (Device Language Message Specification, IEC 62056-21) nutzen    | ?           |  
 | [[dmx|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dmx/README.md]]  | Unterstützt die DMX Interfaces NanoDMX und DMXking (RS-232)     | ? (mknx)     |  
-| drexelundweiss  |                | ?           |  
+| [[drexelundweiss|https://github.com/smarthomeNG/smarthome/blob/master/plugins/drexelundweiss/README.md]]  | Unterstützt Drexel & Weiss USB Devices        | ?           |  
 | [[dwd|https://github.com/smarthomeNG/smarthome/tree/master/plugins/dwd]]  | Anbindung des FTP Servers des Deutschen Wetterdienstes    | ?           |  
-| easymeter  |                | ?           |  
-| ebus  |                | ?           |  
+| [[easymeter|https://github.com/smarthomeNG/smarthome/blob/master/plugins/easymeter/README.md]]  |                | ?           |  
+| [[ebus|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ebus/README.md]]  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           |  
 | ecmd  |                | ?           |  
 | elro  |                | ?           |  
 | [[(enigma2)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]  | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***ab SmartHome v1.2***  | psilo909           |  
