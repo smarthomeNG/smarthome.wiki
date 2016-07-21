@@ -86,8 +86,8 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | tellstick  |                | ?           |  
 | uzsu  |                | ?           |  
 | visu  | (bis smarthomeNG v1.1)   | ?           |  
-| [[visu_smartvisu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]]  | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling]], ***ab SmartHomeNG v1.2***|Visu_Unterstützung_in_v1.2  | msinn   |  
-| [[visu_websocket|Visu_Unterstützung_in_v1.2]]  | Websocket Protokoll für Visus (smartVISU, etc., ab SmartHomeNG v1.2  | ?           |  
+| [[(visu_smartvisu)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]]  | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn   |  
+| [[(visu_websocket)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md]]  | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ab SmartHomeNG v1.2  | msinn    |  
 | volkszähler  |                | ?           |  
 | vr100  |                | ?           |  
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]  | Integration von Wetter.COM   | ?           |  
