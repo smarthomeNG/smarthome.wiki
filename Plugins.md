@@ -42,7 +42,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[ecmd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ecmd/README.md]]  | Anbindung eines AVRMicrocontrollers. Das Protokoll gibt Zugriff auf 1wire Sensoren DS1820   | ? (Dirk Wallmeier)  |  
 | [[elro|https://github.com/smarthomeNG/smarthome/blob/master/plugins/elro/README.md]]  | Unterstützt elro-basierter Remote-Control-Switches  | ? (Brootux)   |  
 | [[(enigma2)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]  | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***ab SmartHome v1.2***  | psilo909           |  
-| enocean  |                | ?           |  
+| [[enocean|https://github.com/smarthomeNG/smarthome/blob/master/plugins/enocean/README.md]]  | Enocean Unterstützung     | ? (Robert Budde / aschwith)   |  
 | [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]  | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   |
 | fritzbox  | Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin), ***nur bis SmartHomeNG v1.1***   | -           |  
 | [[hue|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | mworion           |  
