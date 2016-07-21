@@ -40,7 +40,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[easymeter|https://github.com/smarthomeNG/smarthome/blob/master/plugins/easymeter/README.md]]  | Easymeter Q3D Unterstützung   | ?           |  
 | [[ebus|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ebus/README.md]]  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           |  
 | [[ecmd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ecmd/README.md]]  | Anbindung eines AVRMicrocontrollers. Das Protokoll gibt Zugriff auf 1wire Sensoren DS1820   | ? (Dirk Wallmeier)  |  
-| [[elro|https://github.com/smarthomeNG/smarthome/blob/master/plugins/elro/README.md]]  | Unterstützt elro-basierter Remote-Control-Switches  | ?           |  
+| [[elro|https://github.com/smarthomeNG/smarthome/blob/master/plugins/elro/README.md]]  | Unterstützt elro-basierter Remote-Control-Switches  | ? (Brootux)   |  
 | [[(enigma2)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]  | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***ab SmartHome v1.2***  | psilo909           |  
 | enocean  |                | ?           |  
 | [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]  | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   |
