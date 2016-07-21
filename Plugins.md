@@ -99,7 +99,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]  | Integration von Wetter.COM   | ?           |  
 | whatsapp  |                | ?           |  
 | [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]]  | Wake on LAN     | cstrassburg           |  
-| wunderground  |  Abfrage der Daten von Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |  
+| (wunderground)  |  Abfrage der Daten von Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |  
 | xbmc  |                | ?           |  
 | xmpp  |                | ?           |  
 
