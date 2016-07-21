@@ -44,7 +44,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[(enigma2)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]]  | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***ab SmartHome v1.2***  | psilo909           |  
 | enocean  |                | ?           |  
 | [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]]  | Anbindung der REST-Schnittstelle von ETA Heizungen   | ?           |
-| (fritzbox)  | Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin)   | -           |  
+| (fritzbox)  | Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin), ***nur bis SmartHomeNG v1.1***   | -           |  
 | [[hue|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | mworion           |  
 | iaqstick  |                | ?           |  
 | ical  |                | ?           |  
@@ -85,8 +85,8 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | solarlog  |                | ?           |  
 | sonos  |                | ?           |  
 | speech  |                | ?           |  
-| [[sqlite|https://github.com/smarthomeNG/smarthome/tree/master/plugins/sqlite]]| Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
-| [[sqlite_visu2_8| Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
+| [[sqlite|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite/README.md]]| Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
+| [[sqlite_visu2_8|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite_visu2_8/README.md]]| Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
 | squeezebox  |                | ?           |  
 | [[(tankerkoenig)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/tankerkoenig/README.md]]  | [[Benzinpreise|tankerkoenig]], ***ab SmartHomeNG v1.2***   | psilo909  |  
 | tellstick  |                | ?           |  
