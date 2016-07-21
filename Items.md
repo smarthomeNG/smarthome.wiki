@@ -7,7 +7,7 @@ Das einfachste Item ist eines nur mit dem Itemnamen:
 # myitem.conf
 [One]
 ```
-Für den Itemnamen sollten nur die Zeichen A-Z und a-z verwendet werden. Ein Unterstrich oder eine Ziffer kann innerhalb des Itemnamens vorkommen. Einen Itemname wie `[1w_Bus]`, `[42]` oder `[_Bus]` sollte man nicht machen.
+Für den Itemnamen sollten nur die Zeichen A-Z und a-z verwendet werden. Ein Unterstrich oder eine Ziffer kann innerhalb des Itemnamens vorkommen. Einen Itemname wie `[1w_Bus]`, `[42]` oder `[_Bus]` sollte man nicht machen. ACHTUNG: Itemnamen sind Groß-/Kleinschreib-sensitiv.
 
 Items können Hierarchisch aufgebaut sein, ein Item kann Kinder Items haben, die ihrerseits wiederum Kinderitems haben. Zur Kennzeichnung der Hierarchieebene werden eckige Klammern um den Itemnamen gesetzt. Dabei werden Kinderitems aber immer mit ihrem vollen Pfad angesprochen. Beispiel:
 
@@ -21,6 +21,10 @@ Items können Hierarchisch aufgebaut sein, ein Item kann Kinder Items haben, die
 Die richtige Referenzierung der Items wäre hier **Opa**, **Opa.Papa** und **Opa.Papa.Kind**
 
 So wie die Items oben stehen, erfüllen Sie noch keine Funktion außer einer gewissen Gliederung. Aus diesem Grund kann man den Items Attribute zuweisen. 
+
+## Standard Attribute
+
+In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sind in der folgenden Liste aufgeführt. Zusätzlich können Plugins Attribute definieren. Die Bedeutung und Verwendung dieser Attribute ist in der Dokumentation des jeweiligen Plugins nachzulesen.
 
 |Attribut|Beschreibung|
 | ---     | :--- |
