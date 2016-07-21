@@ -123,4 +123,4 @@ Hinweise zu der Liste:
 
 ## Weather 
 * [[DWD|DWD]]
-* [[Weather-Underground|Weather-Underground-(wunderground)]] Logik, wirt ab SmartHomeNG v1.3 als Plugin zur Verfügung stehen
+* [[Weather-Underground|Weather-Underground-(wunderground)]] Logik, wird ab SmartHomeNG v1.3 als Plugin zur Verfügung stehen
