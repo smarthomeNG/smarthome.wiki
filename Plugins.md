@@ -15,7 +15,7 @@ Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert wer
 Dabei ist class_name immer der Klassenname und class_path immer der Pfad vom SmartHomeNG Basisverzeichnis zum Plugin.
 Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den Items zu sehen. Sie werden benutzt um dem Plugin Voreinstellungen beim Laden mitzugeben. Eine **#** wirkt wie auch bei den Konfigurationsdateien der Items als Kommentar.
 
-| Plugin Name    | Funktion                                          | Maintainer ( Autor )  |  
+| Plugin Name    | Funktion                                          | Maintainer ( orig. Autor )  |  
 |  ------- |-----------------------------	| :---------------: |  
 | [[apcups|https://github.com/smarthomeNG/smarthome/blob/master/plugins/apcups/README.md]]  | Unterstützung für smartUPS Geräte der Firma APC   | ?           |  
 | [[artnet|https://github.com/smarthomeNG/smarthome/tree/master/plugins/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    |  
@@ -23,7 +23,7 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 | [[(avm)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]  | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., **ab SmartHomeNG v1.2**  | psilo909           |  
 | [[(backend)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]  | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, **ab SmartHomeNG v1.2**  | psilo909, msinn        |  
 | boxcar  | Boxcar Notification Service  | mode2k   |  
-| [[cli|CLI Plugin]]  |  Command Line Interface für SmartHomeNG    | ?           |  
+| [[cli|CLI Plugin]]  |  Command Line Interface für SmartHomeNG    | ? (mknx)  |  
 | comfoair  |                | ?           |  
 | database  | Database plugin, ab SmartHomeNG v1.3    | Foxi352           |  
 | datalog  |                | ?           |  
