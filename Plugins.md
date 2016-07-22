@@ -76,7 +76,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[rtr|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rtr/README.md]]  | Raum Temperatur Regler   | ? (TCr82)  |  
 | [[russound|https://github.com/smarthomeNG/smarthome/blob/master/plugins/russound/README.md]]  | Anbindung von Russound Audio Geräten | ?           |  
 | [[(simulation)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/simulation/README.md]]  | Aufnahme und Abspielen von Aktionsreihenfolgen, ***ab SmartHomeNG v1.2***  | ?           |  
-| skeleton  | Vorlage zur Erstellung neuer Plugins   | ?           |  
+| skeleton  | [[Vorlage zur Erstellung neuer Plugins|https://github.com/smarthomeNG/smarthome/wiki/Write-a-plugin-5-minutes]]   | -           |  
 | [[sma|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sma/README.md]]  | Unterstützung für SMA Inverter SunnyBoy 5000TL-21, Sunny Tripower 8000TL-10, Sunny Tripower 12000TL-10   | ? (Robert Budde)  |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]  | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
 | smawb  |                | ?           |  
