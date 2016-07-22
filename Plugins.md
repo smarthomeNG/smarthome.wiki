@@ -113,6 +113,7 @@ Hinweise zu der Liste:
 * vdr   [github repository](https://github.com/mworion/vdr)
 * Twitter   [github repository](https://github.com/pfischi/shTwitter)
 * Sonos   [github repository](https://github.com/pfischi/shSonos)
+* Autoblind [github repository](https://github.com/i-am-offline/smarthome.plugin.autoblind)
 
 
 ## Plugins outside of the repository (still in BETA) ##
