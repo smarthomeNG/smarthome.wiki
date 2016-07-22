@@ -1,5 +1,5 @@
 # Plugins
-Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert werden. Ein Plugin ist ein Zusatzmodul in einem Unterverzeichnis unterhalb von **plugins**. Um SmartHomeNG zu erweitern muß ein Eintrag für das gewünschte in der Datei **etc/plugin.conf** erstellt werden. Für das oft benutzte KNX-Plugin sieht das z.B. so aus:
+Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert werden. Ein Plugin ist ein Zusatzmodul in einem Unterverzeichnis unterhalb von **plugins**. Um ein Plugin in SmartHomeNG zu verwenden muß ein Eintrag für das gewünschte Plugin in der Datei **etc/plugin.conf** erstellt werden. Für das oft benutzte KNX-Plugin sieht das z.B. so aus:
 
 ```
 [knx]
@@ -32,7 +32,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[cli|https://github.com/smarthomeNG/smarthome/tree/master/plugins/cli]]  | [[ Command Line Interface für SmartHomeNG|CLI Plugin]]   | ? (mknx)  |  
 | [[comfoair|https://github.com/smarthomeNG/smarthome/blob/master/plugins/comfoair/__init__.py]]  | Unterstützung für Zehnder ComfoAir KWL  | ? (SvStefan: Stefan Kals)   |  
 | [[(database)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/database/README.md]]  | Database plugin, ***ab SmartHomeNG v1.3***    | Foxi352           |  
-| [[datalog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/datalog/README.md]]  | Loggen von Daten in ein anderes Logfile als das Standard Log  | ?    (mknx)  |  
+| [[datalog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/datalog/README.md]]  | Loggen von Daten in ein anderes Logfile als das Standard Log  | ohinckel  |  
 | [[dlms|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dlms/README.md]]  | Unterstützung für Smartmeters, welche die DLMS (Device Language Message Specification, IEC 62056-21) nutzen    | ?           |  
 | [[dmx|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dmx/README.md]]  | Unterstützt die DMX Interfaces NanoDMX und DMXking (RS-232)     | ? (mknx)     |  
 | [[drexelundweiss|https://github.com/smarthomeNG/smarthome/blob/master/plugins/drexelundweiss/README.md]]  | Unterstützt Drexel & Weiss USB Devices        | ?           |  
@@ -51,11 +51,11 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | jointspace  |                | ?           |  
 | katrein  |                | ?           |  
 | [[knx|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |  
-| kostal  |                | ?           |  
+| kostal  |                | ohinckel     |  
 | logo  |                | ?           |  
 | luxtronic2  |                | ?           |  
 | [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ?           |  
-| memlog  |                | ?           |  
+| memlog  |                | ohinckel    |  
 | milight  |                | ?           |  
 | [[(mlgw)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]  | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | msinn   |  
 | modbus  |                | ?           |  
@@ -66,11 +66,11 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | nma  |                | ?           |  
 | onewire  |                | ?           |  
 | OpenEnergyMonitor  |                | ?           |  
-| operationlog  |                | ?           |  
-| pluggit  |                | ?           |  
+| operationlog  |                | ? JanT112      |  
+| pluggit  |                | ? ratzi82       |  
 | prowl  |                | ?           |  
-| pushbullet  |                | ?           |  
-| raumfeld  |                | ?           |  
+| pushbullet  |                | ? lbernau        |  
+| raumfeld  |                | ? hholle     |  
 | roomba  |                | ?           |  
 | rrd  |                | ?           |  
 | rtr  |                | ?           |  
@@ -80,7 +80,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | sma  |                | ?           |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]  | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
 | smawb  |                | ?           |  
-| sml  |                | ?           |  
+| sml  |                | ohinckel   |  
 | snom  |                | ?           |  
 | solarlog  |                | ?           |  
 | sonos  |                | ?           |  
@@ -105,7 +105,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 
 Hinweise zu der Liste:
 
-- Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit nicht bekanntem Maintainer.
+- Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit unbekanntem Maintainer.
 - Wenn unbekannt ist, ob das jeweilige Plugin aktuell maintained wird ist in der Spalte ein '?' angegeben, evtl. gefolgt von der Angabe des ursprünglichen Autors.
 
 
