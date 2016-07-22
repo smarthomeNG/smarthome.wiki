@@ -49,17 +49,17 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[iaqstick|https://github.com/smarthomeNG/smarthome/blob/master/plugins/iaqstick/README.md]]  | Unterstützung für Applied Sensor iAQ Stick und Voltcraft CO-20    | ? (Robert Budde ) |  
 | [[ical|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ical/README.md]]  | Ermöglicht die Verwendung von Kalendern (ICS) | ? (mknx)     |  
 | [[jointspace|https://github.com/smarthomeNG/smarthome/blob/master/plugins/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | ? (Serge Wagener)  |  
-| katrein  |                | ?           |  
+| [[katrein|https://github.com/smarthomeNG/smarthome/blob/master/plugins/kathrein/README.md]]  | Kathrein Receiver  | ? (Johannes Mayr)  |  
 | [[knx|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |  
-| kostal  | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  
-| logo  |                | ?           |  
-| luxtronic2  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? 2ndsky |  
-| [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ?           |  
-| memlog  | Speicher Logeinträge im Speicher zur Anzeige in der VISU | ohinckel    |  
-| milight  |                | ?           |  
+| [[kostal|https://github.com/smarthomeNG/smarthome/blob/master/plugins/kostal/README.md]]  | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  
+| [[logo|https://github.com/smarthomeNG/smarthome/blob/master/plugins/logo/README.md]]  | Ansteuerung einer Siemens LOGO PLC  | ?           |  
+| [[luxtronic2|https://github.com/smarthomeNG/smarthome/blob/master/plugins/luxtronic2/README.md]]  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? (2ndsky) |  
+| [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ? (mknx)  |  
+| [[memlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/memlog/README.md]]  | Speicher Logeinträge im Speicher zur Anzeige in der VISU | ohinckel    |  
+| [[milight|https://github.com/smarthomeNG/smarthome/blob/master/plugins/milight/README.md]]  | Unterstützung von MiLight Leuchtmitteln  | ? (Stephan Schaade) |  
 | [[(mlgw)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]  | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | msinn   |  
-| modbus  |                | ?           |  
-| mpd  |                | ?           |  
+| modbus  | KEINE README VORHANDEN  | ? (Robert Budde) |  
+| [[mpd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/mpd/README.md]]  | Music Player Deamon (MPD) Unterstützung  | ? (mknx) |  
 | mqtt  |                | ?           |  
 | netio230b  |                | ?           |  
 | network  |                | ?           |  
