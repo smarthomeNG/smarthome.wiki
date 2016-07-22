@@ -79,12 +79,12 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | skeleton  | [[Vorlage zur Erstellung neuer Plugins|https://github.com/smarthomeNG/smarthome/wiki/Write-a-plugin-5-minutes]]   | -           |  
 | [[sma|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sma/README.md]]  | Unterstützung für SMA Inverter SunnyBoy 5000TL-21, Sunny Tripower 8000TL-10, Sunny Tripower 12000TL-10   | ? (Robert Budde)  |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]  | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
-| smawb  |                | ?           |  
-| sml  | Auslesen von Stromzählern via SML-Protokoll | ohinckel   |  
-| snom  |                | ?           |  
-| solarlog  |                | ?           |  
-| sonos  |                | ?           |  
-| speech  |                | ?           |  
+| [[smawb|https://github.com/smarthomeNG/smarthome/blob/master/plugins/smawb/README.md]]  | Anbindung einer oder mehrerer SMA-Sunny-WebBox(en) | ? (Brootux)  |  
+| [[sml|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sml/README.md]]  | Auslesen von Stromzählern via SML-Protokoll | ohinckel   |  
+| [[snom|https://github.com/smarthomeNG/smarthome/blob/master/plugins/snom/README.md]]  | Telefonbuch Anbindung für Snom Telefone  | ? (mknx)  |  
+| [[solarlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/solarlog/README.md]]  | Auslesen der Web-Seite eines SolarLog  | ?           |  
+| [[sonos|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sonos/README.md]]  | Anbindung von Sonos Geräten   | ?           |  
+| [[speech|https://github.com/smarthomeNG/smarthome/blob/master/plugins/speech/README.md]]  | Sprach Parser  | ?      |  
 | [[sqlite|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite/README.md]]| Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
 | [[sqlite_visu2_8|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite_visu2_8/README.md]]| Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
 | squeezebox  |                | ?           |  
