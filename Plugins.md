@@ -60,9 +60,9 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[(mlgw)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]  | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | msinn   |  
 | modbus  | KEINE README VORHANDEN  | ? (Robert Budde) |  
 | [[mpd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/mpd/README.md]]  | Music Player Deamon (MPD) Unterstützung  | ? (mknx) |  
-| mqtt  |                | ?           |  
-| netio230b  |                | ?           |  
-| network  |                | ?           |  
+| [[mqtt|https://github.com/smarthomeNG/smarthome/blob/master/plugins/mqtt/README.md]]  | Unterstützung für das MQTT protokoll | ?           |  
+| [[netio230b|https://github.com/smarthomeNG/smarthome/blob/master/plugins/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware | ?           |  
+| [[network|https://github.com/smarthomeNG/smarthome/blob/master/plugins/network/README.md]]  | UDP und TCP Protokoll Unterstützung | ? (mknx)     |  
 | nma  |                | ?           |  
 | onewire  |                | ?           |  
 | OpenEnergyMonitor  |                | ? ReneHezser |  
