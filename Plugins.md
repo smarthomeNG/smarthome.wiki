@@ -63,10 +63,10 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[mqtt|https://github.com/smarthomeNG/smarthome/blob/master/plugins/mqtt/README.md]]  | Unterstützung für das MQTT protokoll | ?           |  
 | [[netio230b|https://github.com/smarthomeNG/smarthome/blob/master/plugins/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware | ?           |  
 | [[network|https://github.com/smarthomeNG/smarthome/blob/master/plugins/network/README.md]]  | UDP und TCP Protokoll Unterstützung | ? (mknx)     |  
-| nma  |                | ?           |  
-| onewire  |                | ?           |  
-| OpenEnergyMonitor  |                | ? ReneHezser |  
-| operationlog  |                | ? JanT112      |  
+| [[nma|https://github.com/smarthomeNG/smarthome/blob/master/plugins/nma/README.md]]  | Notify My Android Anbindung  | ?           |  
+| [[onewire|https://github.com/smarthomeNG/smarthome/blob/master/plugins/onewire/README.md]]  | 1-Wire Unterstützung über owserver  | ? (mknx) |  
+| [[OpenEnergyMonitor|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/OpenEnergyMonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  
+| [[operationlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/operationlog/README.md]]  | Implementierung seperater Logs    | ? (JanT112)  |  
 | pluggit  |                | ? ratzi82       |  
 | prowl  |                | ?           |  
 | pushbullet  |                | ? lbernau        |  
