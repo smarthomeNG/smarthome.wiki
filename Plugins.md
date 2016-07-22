@@ -47,15 +47,15 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | fritzbox  | Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin), ***nur bis SmartHomeNG v1.1***   | -           |  
 | [[hue|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | mworion           |  
 | iaqstick  |                | ?           |  
-| ical  |                | ?           |  
+| ical  | Ermöglicht die Verwendung von Kalendern (ICS) | ? mknx          |  
 | jointspace  |                | ?           |  
 | katrein  |                | ?           |  
 | [[knx|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |  
-| kostal  |                | ohinckel     |  
+| kostal  | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  
 | logo  |                | ?           |  
-| luxtronic2  |                | ?           |  
+| luxtronic2  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? 2ndsky |  
 | [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ?           |  
-| memlog  |                | ohinckel    |  
+| memlog  | Speicher Logeinträge im Speicher zur Anzeige in der VISU | ohinckel    |  
 | milight  |                | ?           |  
 | [[(mlgw)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]]  | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | msinn   |  
 | modbus  |                | ?           |  
@@ -65,7 +65,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | network  |                | ?           |  
 | nma  |                | ?           |  
 | onewire  |                | ?           |  
-| OpenEnergyMonitor  |                | ?           |  
+| OpenEnergyMonitor  |                | ? ReneHezser |  
 | operationlog  |                | ? JanT112      |  
 | pluggit  |                | ? ratzi82       |  
 | prowl  |                | ?           |  
@@ -80,7 +80,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | sma  |                | ?           |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]  | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
 | smawb  |                | ?           |  
-| sml  |                | ohinckel   |  
+| sml  | Auslesen von Stromzählern via SML-Protokoll | ohinckel   |  
 | snom  |                | ?           |  
 | solarlog  |                | ?           |  
 | sonos  |                | ?           |  
@@ -94,7 +94,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[visu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu/README.md]]  | Visualisierungs-Unterstützung (smartVISU), ***bis smarthomeNG v1.1***   | -   |  
 | [[(visu_smartvisu)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]]  | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn   |  
 | [[(visu_websocket)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md]]  | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn    |  
-| volkszähler  |                | ?           |  
+| volkszähler  |                | ? st0ne   |  
 | vr100  |                | ?           |  
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]  | Integration von Wetter.COM   | ?           |  
 | whatsapp  |                | ?           |  
