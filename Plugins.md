@@ -87,21 +87,21 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[speech|https://github.com/smarthomeNG/smarthome/blob/master/plugins/speech/README.md]]  | Sprach Parser  | ?      |  
 | [[sqlite|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite/README.md]]| Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
 | [[sqlite_visu2_8|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite_visu2_8/README.md]]| Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
-| squeezebox  |                | ?           |  
+| [[squeezebox|https://github.com/smarthomeNG/smarthome/blob/master/plugins/squeezebox/README.md]]  | Anbindung von Squeezebox Devices. Eine laufender Logitech Media Server wird benötigt.   | ? (Robert Budde)  |  
 | [[(tankerkoenig)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/tankerkoenig/README.md]]  | [[Benzinpreise|tankerkoenig]], ***ab SmartHomeNG v1.2***   | psilo909  |  
-| tellstick  |                | ?           |  
-| uzsu  |                | ?           |  
+| [[tellstick|https://github.com/smarthomeNG/smarthome/blob/master/plugins/tellstick/readme.md]]  | Unterstützung für TellStick und TellStick Duo RF Transmitter  | ? (Matthieu Gaigniere)  |  
+| [[uzsu|https://github.com/smarthomeNG/smarthome/blob/master/plugins/uzsu/README.md]]  | Universelle Zeitschaltuhr   | ? (Niko Will)  |  
 | [[visu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu/README.md]]  | Visualisierungs-Unterstützung (smartVISU), ***bis smarthomeNG v1.1***   | -   |  
 | [[(visu_smartvisu)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]]  | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn   |  
 | [[(visu_websocket)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md]]  | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn    |  
-| volkszähler  |                | ? st0ne   |  
-| vr100  |                | ?           |  
-| [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom]]  | Integration von Wetter.COM   | ?           |  
-| whatsapp  |                | ?           |  
+| [[volkszähler|https://github.com/smarthomeNG/smarthome/blob/master/plugins/volkszaehler/README.md]]  | Auslesen von Energiemessern und Sensoren, die das S0 Protokoll unterstützen  | ? (st0ne)   |  
+| [[vr100|https://github.com/smarthomeNG/smarthome/blob/master/plugins/vr100/README.md]]  | Anbindung eines Vorwerk Kobold VR100 Staubsaugers. Der Kobold muss mit einem Bluetooth Modul ausgerüstet sein | ? (Robert Budde)  |  
+| [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) |  
+| [[whatsapp|https://github.com/smarthomeNG/smarthome/blob/master/plugins/whatsapp/README.md]]  | Anbindung von Whatsapp über Yowsup 2 | ? (mode2k) |  
 | [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]]  | Wake on LAN     | cstrassburg           |  
 | (wunderground)  |  Abfrage der Daten von Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |  
-| xbmc  |                | ?           |  
-| xmpp  |                | ?           |  
+| [[xbmc|https://github.com/smarthomeNG/smarthome/blob/master/plugins/xbmc/README.md]]  | Anbindung von XBMC v12 (Frodo) oder neuer  | ? (mknx) |  
+| [[xmpp|https://github.com/smarthomeNG/smarthome/blob/master/plugins/xmpp/README.md]]  | Unterstützung des  Extensible Messaging and Presence Protocol (XMPP). Unterstützt z.Zt. nur das Senden von Nachrichten  | ? (Skender Haxhimolla)  |  
 
 Hinweise zu der Liste:
 
