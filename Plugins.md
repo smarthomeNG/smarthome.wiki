@@ -67,17 +67,17 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[onewire|https://github.com/smarthomeNG/smarthome/blob/master/plugins/onewire/README.md]]  | 1-Wire Unterstützung über owserver  | ? (mknx) |  
 | [[OpenEnergyMonitor|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/OpenEnergyMonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  
 | [[operationlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/operationlog/README.md]]  | Implementierung seperater Logs    | ? (JanT112)  |  
-| [[pluggit|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/pluggit/README.md]]  | Anbindung einer KWL Pluggit AP310 über das Modbus Protokoll | ? (Henning Behrend / ratzi82)  |  
-| [[prowl|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/prowl/README.md]]  | Prowl Unterstützung  | ? (mknx)  |  
-| [[pushbullet|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/pushbullet/README.md]]  | Anbindung des Pushbullet Service   | ? (lbernau)   |  
-| [[raumfeld|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/raumfeld/README.md]]  | Prototyp einer einfachen Anbindung von Teufel Raumfeld   | ? (hholle)  |  
-| [[roomba|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/roomba/README.md]]  | Anbindung von iRobot Roomba Staubsaugern   | ? (Mirko Hirsch)  |  
-| rrd  |                | ?           |  
-| rtr  |                | ?           |  
-| russound  |                | ?           |  
+| [[pluggit|https://github.com/smarthomeNG/smarthome/blob/master/plugins/pluggit/README.md]]  | Anbindung einer KWL Pluggit AP310 über das Modbus Protokoll | ? (Henning Behrend / ratzi82)  |  
+| [[prowl|https://github.com/smarthomeNG/smarthome/blob/master/plugins/prowl/README.md]]  | Prowl Unterstützung  | ? (mknx)  |  
+| [[pushbullet|https://github.com/smarthomeNG/smarthome/blob/master/plugins/pushbullet/README.md]]  | Anbindung des Pushbullet Service   | ? (lbernau)   |  
+| [[raumfeld|https://github.com/smarthomeNG/smarthome/blob/master/plugins/raumfeld/README.md]]  | Prototyp einer einfachen Anbindung von Teufel Raumfeld   | ? (hholle)  |  
+| [[roomba|https://github.com/smarthomeNG/smarthome/blob/master/plugins/roomba/README.md]]  | Anbindung von iRobot Roomba Staubsaugern   | ? (Mirko Hirsch)  |  
+| [[rrd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rrd/README.md]]  | Unterstützung für RRD. Kann nicht zusammen mit dem sqlite Plugin genutzt werden.  | ? (mknx)  |  
+| [[rtr|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rtr/README.md]]  | Raum Temperatur Regler   | ? (TCr82)  |  
+| [[russound|https://github.com/smarthomeNG/smarthome/blob/master/plugins/russound/README.md]]  | Anbindung von Russound Audio Geräten | ?           |  
 | [[(simulation)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/simulation/README.md]]  | Aufnahme und Abspielen von Aktionsreihenfolgen, ***ab SmartHomeNG v1.2***  | ?           |  
 | skeleton  | Vorlage zur Erstellung neuer Plugins   | ?           |  
-| sma  |                | ?           |  
+| [[sma|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sma/README.md]]  | Unterstützung für SMA Inverter SunnyBoy 5000TL-21, Sunny Tripower 8000TL-10, Sunny Tripower 12000TL-10   | ? (Robert Budde)  |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]]  | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
 | smawb  |                | ?           |  
 | sml  | Auslesen von Stromzählern via SML-Protokoll | ohinckel   |  
