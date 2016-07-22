@@ -24,7 +24,6 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | Plugin Name    | Beschreibung / Funktion      | Maintainer (orig. Autor)  |  
 |  ------------- |-----------------------------	| :-------------------------: |  
 | [[apcups|https://github.com/smarthomeNG/smarthome/blob/master/plugins/apcups/README.md]]  | Unterstützung für smartUPS Geräte der Firma APC   | ?           |  
-| | Plugintype: Classic     | |
 | [[artnet|https://github.com/smarthomeNG/smarthome/tree/master/plugins/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    |  
 | [[asterisk|https://github.com/smarthomeNG/smarthome/tree/master/plugins/asterisk]]  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |  
 | [[(avm)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]  | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., ***ab SmartHomeNG v1.2***  | psilo909           |  
