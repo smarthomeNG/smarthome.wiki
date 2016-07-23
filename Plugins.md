@@ -26,8 +26,8 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[apcups|https://github.com/smarthomeNG/smarthome/blob/master/plugins/apcups/README.md]]  | Unterstützung für smartUPS Geräte der Firma APC   | ?           |  
 | [[artnet|https://github.com/smarthomeNG/smarthome/tree/master/plugins/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    |  
 | [[asterisk|https://github.com/smarthomeNG/smarthome/tree/master/plugins/asterisk]]  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |  
-| [[(avm)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]  | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., ***ab SmartHomeNG v1.2***  | psilo909           |  
-| [[(backend)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]] [SP] | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, ***ab SmartHomeNG v1.2***  | [[psilo909, msinn|https://knx-user-forum.de/forum/supportforen/smarthome-py/959964-support-thread-für-das-backend-plugin]]        |  
+| [[(avm)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]] ```SP``` ```MI``` | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., ***ab SmartHomeNG v1.2***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/959964-support-thread-für-das-backend-plugin]]           |  
+| [[(backend)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]] ```SP``` | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, ***ab SmartHomeNG v1.2***  | [[psilo909, msinn, bmxp|https://knx-user-forum.de/forum/supportforen/smarthome-py/959964-support-thread-für-das-backend-plugin]]        |  
 | [[boxcar|https://github.com/smarthomeNG/smarthome/blob/master/plugins/boxcar/README.md]]  | Boxcar Notification Service  | mode2k   |  
 | [[cli|https://github.com/smarthomeNG/smarthome/tree/master/plugins/cli]]  | [[ Command Line Interface für SmartHomeNG|CLI Plugin]]   | ? (mknx)  |  
 | [[comfoair|https://github.com/smarthomeNG/smarthome/blob/master/plugins/comfoair/__init__.py]]  | Unterstützung für Zehnder ComfoAir KWL  | ? (SvStefan: Stefan Kals)   |  
@@ -105,7 +105,8 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 
 Hinweise zu der Liste:
 
-- ein [SP] hinter dem Plugin Namen zeigt an, dass es bereits ein SmartPlugin ist.
+- ein ```SP``` hinter dem Plugin Namen zeigt an, dass es bereits ein SmartPlugin ist.
+- ein ```MI``` hinter dem Plugin Namen zeigt an, dass es Multi-Instance fähig ist.
 - Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit unbekanntem Maintainer.
 - Wenn unbekannt ist, ob das jeweilige Plugin aktuell maintained wird ist in der Spalte ein '?' angegeben, evtl. gefolgt von der Angabe des ursprünglichen Autors.
 
