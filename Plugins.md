@@ -112,12 +112,11 @@ Hinweise zu der Liste:
 
 
 ## Plugins außerhalb des SmartHomeNG Repository ##
-| Plugin Name    | Beschreibung / Funktion      | Maintainer (orig. Autor)  |  
+| Plugin Name    | Beschreibung / Funktion      | Autor  |  
 |  ------------- |-----------------------------	| :-------------------------: |  
 | [[Autoblind |https://github.com/i-am-offline/smarthome.plugin.autoblind/blob/master/README.md]]  | Automatische Beschattungssteuerung   | i-am-offline  |  
-
-* vdr   [github repository](https://github.com/mworion/vdr)
-* Twitter   [github repository](https://github.com/pfischi/shTwitter)
+| [[vdr |https://github.com/mworion/vdr/blob/master/README.md]]  | Ansteuerung der VDR Software auf Linux Systemen    | mworion  |  
+| [[twitter |https://github.com/pfischi/shTwitter/blob/master/README.md]]  | Twitter Anbindung   | pfischi  |  
 
 
 ## Plugins outside of the repository (still in BETA) ##
