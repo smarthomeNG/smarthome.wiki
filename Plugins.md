@@ -105,6 +105,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 
 Hinweise zu der Liste:
 
+- Wenn ein Plugin Name in Klammern steht, ist dieses Plugin (noch) nicht im aktuellen Release (MASTER-Branch) enthalten
 - ein ```SP``` hinter dem Plugin Namen zeigt an, dass es bereits ein SmartPlugin ist.
 - ein ```MI``` hinter dem Plugin Namen zeigt an, dass es Multi-Instance fähig ist.
 - Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit unbekanntem Maintainer.
