@@ -27,7 +27,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[artnet|https://github.com/smarthomeNG/smarthome/tree/master/plugins/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    |  
 | [[asterisk|https://github.com/smarthomeNG/smarthome/tree/master/plugins/asterisk]]  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |  
 | [[(avm)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/backend]]  | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., ***ab SmartHomeNG v1.2***  | psilo909           |  
-| [[(backend)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]  | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, ***ab SmartHomeNG v1.2***  | psilo909, msinn        |  
+| [[(backend)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]] [SP] | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, ***ab SmartHomeNG v1.2***  | [[psilo909, msinn|https://knx-user-forum.de/forum/supportforen/smarthome-py/959964-support-thread-für-das-backend-plugin]]        |  
 | [[boxcar|https://github.com/smarthomeNG/smarthome/blob/master/plugins/boxcar/README.md]]  | Boxcar Notification Service  | mode2k   |  
 | [[cli|https://github.com/smarthomeNG/smarthome/tree/master/plugins/cli]]  | [[ Command Line Interface für SmartHomeNG|CLI Plugin]]   | ? (mknx)  |  
 | [[comfoair|https://github.com/smarthomeNG/smarthome/blob/master/plugins/comfoair/__init__.py]]  | Unterstützung für Zehnder ComfoAir KWL  | ? (SvStefan: Stefan Kals)   |  
@@ -105,14 +105,20 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 
 Hinweise zu der Liste:
 
+- ein [SP] hinter dem Plugin Namen zeigt an, dass es bereits ein SmartPlugin ist.
 - Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit unbekanntem Maintainer.
 - Wenn unbekannt ist, ob das jeweilige Plugin aktuell maintained wird ist in der Spalte ein '?' angegeben, evtl. gefolgt von der Angabe des ursprünglichen Autors.
 
 
 ## Plugins outside of the repository ##
+| Plugin Name    | Beschreibung / Funktion      | Maintainer (orig. Autor)  |  
+|  ------------- |-----------------------------	| :-------------------------: |  
+| [[Autoblind |https://github.com/i-am-offline/smarthome.plugin.autoblind/blob/master/README.md]]  | Automatische Beschattungssteuerung   | i-am-offline  |  
+
 * vdr   [github repository](https://github.com/mworion/vdr)
 * Twitter   [github repository](https://github.com/pfischi/shTwitter)
 * Sonos   [github repository](https://github.com/pfischi/shSonos)
+
 * Autoblind [github repository](https://github.com/i-am-offline/smarthome.plugin.autoblind)
 
 
