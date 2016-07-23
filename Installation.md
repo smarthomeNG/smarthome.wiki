@@ -32,7 +32,9 @@ Nachteile:
 
 Wenn nun die Hardware beschafft ist bzw. die Entscheidung für eine VM getroffen wurde, kann es losgehen mit der Installation.
 
+
 #Aktuell für Debian 8.3
+
 [[Komplettanleitung Installation knxd, SmartHomeNG, smartVISU, 1-Wire (Debian 8.3)|https://github.com/smarthomeNG/smarthome/wiki/Komplettanleitung]]
 
 [[Installation von knxd|Installation_knxd]]
@@ -42,6 +44,11 @@ Wenn nun die Hardware beschafft ist bzw. die Entscheidung für eine VM getroffen
 [[InfluxDB Datenbank|Installation_InfluxDB]]
 
 [[Grafana Server|Installation_Grafana]]
+
+#Support für Komponenten, die nicht Teil von SmartHomeNG sind
+
+[[KNXD Support Thread|https://knx-user-forum.de/forum/öffentlicher-bereich/knx-eib-forum/39972-eibd-war-bcusdk-fork-knxd]]
+
 
 #Veraltete Anleitungen
 
