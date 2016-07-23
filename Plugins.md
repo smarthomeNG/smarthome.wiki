@@ -83,7 +83,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[sml|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sml/README.md]]  | Auslesen von Stromzählern via SML-Protokoll | ohinckel   |  
 | [[snom|https://github.com/smarthomeNG/smarthome/blob/master/plugins/snom/README.md]]  | Telefonbuch Anbindung für Snom Telefone  | ? (mknx)  |  
 | [[solarlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/solarlog/README.md]]  | Auslesen der Web-Seite eines SolarLog  | ?           |  
-| [[sonos|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sonos/README.md]]  | Anbindung von Sonos Geräten   | ?           |  
+| [[sonos|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sonos/README.md]]  | Anbindung von Sonos Geräten ([[Hinweise auf neue Versionen|https://knx-user-forum.de/forum/supportforen/smarthome-py/35587-immer-aktuell-sonos-broker-und-sonos-plugin-howto]])  | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/25151-sonos-anbindung]]   |  
 | [[speech|https://github.com/smarthomeNG/smarthome/blob/master/plugins/speech/README.md]]  | Sprach Parser  | ?      |  
 | [[sqlite|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite/README.md]]| Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
 | [[sqlite_visu2_8|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite_visu2_8/README.md]]| Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
@@ -111,16 +111,13 @@ Hinweise zu der Liste:
 - Wenn unbekannt ist, ob das jeweilige Plugin aktuell maintained wird ist in der Spalte ein '?' angegeben, evtl. gefolgt von der Angabe des ursprünglichen Autors.
 
 
-## Plugins outside of the repository ##
+## Plugins außerhalb des SmartHomeNG Repository ##
 | Plugin Name    | Beschreibung / Funktion      | Maintainer (orig. Autor)  |  
 |  ------------- |-----------------------------	| :-------------------------: |  
 | [[Autoblind |https://github.com/i-am-offline/smarthome.plugin.autoblind/blob/master/README.md]]  | Automatische Beschattungssteuerung   | i-am-offline  |  
 
 * vdr   [github repository](https://github.com/mworion/vdr)
 * Twitter   [github repository](https://github.com/pfischi/shTwitter)
-* Sonos   [github repository](https://github.com/pfischi/shSonos)
-
-* Autoblind [github repository](https://github.com/i-am-offline/smarthome.plugin.autoblind)
 
 
 ## Plugins outside of the repository (still in BETA) ##
