@@ -48,7 +48,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[hue|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | mworion           |  
 | [[iaqstick|https://github.com/smarthomeNG/smarthome/blob/master/plugins/iaqstick/README.md]]  | Unterstützung für Applied Sensor iAQ Stick und Voltcraft CO-20    | ? (Robert Budde ) |  
 | [[ical|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ical/README.md]]  | Ermöglicht die Verwendung von Kalendern (ICS) | ? (mknx)     |  
-| [[jointspace|https://github.com/smarthomeNG/smarthome/blob/master/plugins/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | ? (Serge Wagener)  |  
+| [[jointspace|https://github.com/smarthomeNG/smarthome/blob/master/plugins/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | Foxi352  |  
 | [[katrein|https://github.com/smarthomeNG/smarthome/blob/master/plugins/kathrein/README.md]]  | Kathrein Receiver  | ? (Johannes Mayr)  |  
 | [[knx|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |  
 | [[kostal|https://github.com/smarthomeNG/smarthome/blob/master/plugins/kostal/README.md]]  | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  
