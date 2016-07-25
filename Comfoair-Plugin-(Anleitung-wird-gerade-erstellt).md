@@ -43,39 +43,39 @@ Das Beispiel zeigt die indirekte Anbindung unter Verwendung einer RS232-IP-Schni
 ## Kommandos 
 
 ### comfoair_send
-Changes to this item result in sending the configured command to the KWL system. The command is complemented by the item value in a pre-configured way (see commands.py).
+Dieses Kommando sendet eine entsprechende Sende-Anweisung an die Comfoair. Diese wird mit dem entsprechenden Wert des Items ergänzt. In der [commands.py](https://github.com/smarthomeNG/smarthome/blob/master/plugins/comfoair/commands.py) sind die konfigurierten Anweisungen hinterlegt.  
 
-e.g. comfoair_send = WriteVentilationLevel
+Beispiel: comfoair_send = WriteVentilationLevel
 
 ### comfoair_read
-The item value should be read by using the configured command.
+Dieses Kommando sendet eine entsprechende Lese-Anweisung an die Comfoair. 
 
-e.g. comfoair_read = ReadVentilationLevel
+Beispiel: comfoair_read = ReadVentilationLevel
 
 ### comfoair_read_afterwrite
-A timespan (seconds) can be configured. If a value for this attribute is set, the plugin will wait the configured delay after the write command and then issue the configured read command to update the items value. This attribute has no default value. If the attribute is not set, no read will be issued after write.
+Mit diesem Kommando wird eine Zeitspanne in Sekunden festgelegt. Wenn ein Wert angegeben wird, kann damit nach einem "comfoair_send" das Einlesen (Rückmeldung) mithilfe "comfoair_read" verzögert werden. Das Kommando hat keinen Standardwert. Wenn kein Wert festgelegt wird, erfolgt keine Lese-Anweisung.
 
-e.g. comfoair_read_afterwrite = 1 # seconds
+Beispiel: comfoair_read_afterwrite = 1 # seconds
 
 ### comfoair_read_cycle
-With this attribute a read cycle for this item can be configured (timespan between cycles in seconds).
+Mit diesem Kommando kann ein Lesezyklus in Sekunden festgelegt werden.
 
-e.g. comfoair_read_cycle = 3600 # every hour
+Beispiel: comfoair_read_cycle = 3600 # 3600 Sekunden (1 Stunde)
 
 ### comfoair_init
-If this attribute is set to a value (e.g. 'true'), the plugin will use the read command at startup to get an initial value.
+Wird dieses Kommando mit dem Wert "true" angegeben, wird beim Start des Plugins das entsprechende Item durch die entsprechende Lese-Anweisung aktualisiert.
 
-e.g. comfoair_init = true
+Beispiel: comfoair_init = true
 
 ### comfoair_trigger
-This attribute can contain a list of commands, which will be issued if the item is updated. Useful for instance: If the ventilation level is changed, get updated ventilator RPM values.
+Dieses Kommando kann eine Liste an Lese-Anweisungen enthalten. Wenn sich nun das entsprechende Item ändert, können dadurch die tangierenden Werte ebenfalls aktualisiert werden. Zum Beispiel kann bei einer Änderung der Lüfterstufe die Ventilator-Drehzahl aktualisiert werden.
 
-e.g. comfoair_trigger = ReadSupplyAirRPM | ReadExtractAirRPM
+Beispiel: comfoair_trigger = ReadSupplyAirRPM | ReadExtractAirRPM
 
 ### comfoair_trigger_afterwrite
-A timespan (seconds) can be configured. After an update to this item, the commands configured in comfoair_trigger will be issued. Before triggering the here configured delay will be waited for. Default value: 5 seconds.
+Mit diesem Kommando wird eine Zeitspanne in Sekunden festgelegt. Bei einer Änderung des entsprechenden Items werden dadurch die Lese-Anweisungen unter "comfoair_trigger" entsprechend verzögert. Wenn kein Wert angegeben wird, ist beim Kommando als Standardwert 5 Sekunden hinterlegt.
 
-e.g. comfoair_trigger_afterwrite = 10 # seconds
+Beispiel: comfoair_trigger_afterwrite = 10 # Sekunden
 
 ## Protokollbeschreibung 
 Die Protokollbeschreibung ist unter [diesem Link](http://www.see-solutions.de/sonstiges/Protokollbeschreibung_ComfoAir.pdf) verfügbar.
