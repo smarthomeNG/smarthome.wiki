@@ -62,8 +62,8 @@ A timespan (seconds) can be configured. After an update to this item, the comman
 
 e.g. comfoair_trigger_afterwrite = 10 # seconds
 
-## Comfoair Items 
-* ...
+## Protokollbeschreibung 
+Die Protokollbeschreibung ist unter [diesem Link](http://www.see-solutions.de/sonstiges/Protokollbeschreibung_ComfoAir.pdf) verfügbar.
 
-## Beispiel
+## Beispiel für item.conf
 
