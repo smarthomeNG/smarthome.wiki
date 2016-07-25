@@ -245,4 +245,4 @@ sv_img = vent_ventilation_control.svg
             comfoair_init = true
 			sv_widget = {{ basic.value('Filter', 'kwl.operatinghours.filter', 'Stunden') }}
 ```
-
+Damit sollten erste Gehversuche möglich sein...
