@@ -244,6 +244,14 @@ sudo nano /etc/knxd.conf
 
 Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** auskommentieren und in der Zeile darunter **KNXD_OPTS="-u /tmp/eib -b ipt:_IP der knx Schnittstelle_"** eintragen. Wenn ein Router vorhanden ist oder eine USB-Schnittstelle, dann bitte an dieser Stelle in der Originalanleitung nach alternativen Anweisungen suchen.
 
+Damit knxd beim Start ausgeführt wird, ist noch eine Anpassung notwendig:
+
+    sudo nano /etc/default/knxd
+
+dann folgende Einträge anpassen:
+
+    START_KNXD=YES 
+
 Jetzt muß der knxd noch neu gestartet werden:
 
 ```
