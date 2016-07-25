@@ -36,7 +36,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[dlms|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dlms/README.md]]  | Unterstützung für Smartmeters, welche die DLMS (Device Language Message Specification, IEC 62056-21) nutzen    | ?           |  
 | [[dmx|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dmx/README.md]]  | Unterstützt die DMX Interfaces NanoDMX und DMXking (RS-232)     | ? (mknx)     |  
 | [[drexelundweiss|https://github.com/smarthomeNG/smarthome/blob/master/plugins/drexelundweiss/README.md]]  | Unterstützt Drexel & Weiss USB Devices        | ?           |  
-| [[dwd|https://github.com/smarthomeNG/smarthome/tree/master/plugins/dwd]] ```SP``` | Anbindung des FTP Servers des Deutschen Wetterdienstes    | psilo909           |  
+| [[dwd|https://github.com/smarthomeNG/smarthome/tree/master/plugins/dwd]] ```SP``` | [[Anbindung des FTP Servers des Deutschen Wetterdienstes|https://github.com/smarthomeNG/smarthome/wiki/DWD]]    | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/34390-dwd-plugin]] |  
 | [[easymeter|https://github.com/smarthomeNG/smarthome/blob/master/plugins/easymeter/README.md]]  | Easymeter Q3D Unterstützung   | ?           |  
 | [[ebus|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ebus/README.md]]  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           |  
 | [[ecmd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ecmd/README.md]]  | Anbindung eines AVRMicrocontrollers. Das Protokoll gibt Zugriff auf 1wire Sensoren DS1820   | ? (Dirk Wallmeier)  |  
@@ -99,7 +99,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) |  
 | [[whatsapp|https://github.com/smarthomeNG/smarthome/blob/master/plugins/whatsapp/README.md]]  | Anbindung von Whatsapp über Yowsup 2 | ? (mode2k) |  
 | [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]] ```SP``` | Wake on LAN     | cstrassburg           |  
-| (wunderground)  |  Abfrage der Daten von Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |  
+| (wunderground)  |  Abfrage der Daten des Wetterdienstes Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |  
 | [[xbmc|https://github.com/smarthomeNG/smarthome/blob/master/plugins/xbmc/README.md]]  | Anbindung von XBMC v12 (Frodo) oder neuer  | ? (mknx) |  
 | [[xmpp|https://github.com/smarthomeNG/smarthome/blob/master/plugins/xmpp/README.md]]  | Unterstützung des  Extensible Messaging and Presence Protocol (XMPP). Unterstützt z.Zt. nur das Senden von Nachrichten  | ? (Skender Haxhimolla)  |  
 
@@ -133,5 +133,4 @@ Hinweise zu der Liste:
 
 
 ## Weather 
-* [[DWD|DWD]]
 * [[Weather-Underground|Weather-Underground-(wunderground)]] Logik, wird ab SmartHomeNG v1.3 als Plugin zur Verfügung stehen
