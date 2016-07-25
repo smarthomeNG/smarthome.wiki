@@ -6,10 +6,9 @@ Das Comfoair Plugin bietet Zugriff af eine Zehnder Comfoair 350 oder 500 über e
 Für den Betrieb wird ein RS232-Crossover-Kabel benötigt.
 
 ## Plugin Konfigurationsparameter
-Das Plugin kann über die folgende Konfiguration in der Datei etc/plugins.conf akitviert werden:
 Je nachdem ob eine direkte (über RS232-Schnittstelle) oder indirekte (über RS232-IP-Schnittstelle) Verbindung aufgebaut werden soll müssen die entsprechenden Zeilen auskommentiert werden. 
-
-Unten ein Beispiel bei Verwendung einer RS232-IP-Schnittstelle. 
+Das Plugin kann über die folgende Konfiguration in der Datei /usr/local/smarthome/etc/plugins.conf akitviert werden.
+Das Beispiel zeigt die indirekte Anbindung unter Verwendung einer RS232-IP-Schnittstelle. 
 
 ```
  [comfoair]
