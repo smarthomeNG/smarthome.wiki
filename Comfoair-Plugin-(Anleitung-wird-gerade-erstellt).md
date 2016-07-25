@@ -1,4 +1,4 @@
-# Comfoair Plugin (in Erstellung) 
+# Comfoair Plugin (Anleitung wird gerade erstellt) 
 
 Das Comfoair Plugin bietet Zugriff af eine Zehnder Comfoair 350 oder 500 über einen RS232-IP-Adapter oder direkt über eine RS232-Schnittstelle.
 
@@ -9,6 +9,18 @@ Das Comfoair Plugin bietet Zugriff af eine Zehnder Comfoair 350 oder 500 über e
 * ein RS232-Crossover-Kabel
 * Bei direkter Anbindung eine RS232-Schnittstelle am PC
 * bei indirekter Anbindung ein RS232-IP-Adapter + LAN-Kabel
+
+## Für das Plugin benötigte Python-Methoden
+* Serial
+* logging
+* socket
+* time
+* serial
+* re
+* threading
+* commands (Eigene Methode für dieses Plugin)
+
+Bei Problemen unbedingt im Logfile von SmarthomeNG kontrollieren, ob eine Methode beim Start des Plugins nicht gefunden wurde und gegebenenfalls nachinstallieren.
 
 ## Plugin Konfigurationsparameter
 Je nachdem ob eine direkte (über RS232-Schnittstelle) oder indirekte (über RS232-IP-Adapter) Verbindung aufgebaut werden soll müssen die entsprechenden Zeilen auskommentiert werden. 
