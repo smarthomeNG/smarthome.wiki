@@ -1,6 +1,6 @@
-# Comfoair Plugin (Anleitung wird gerade erstellt) 
+# Comfoair Plugin
 
-Das Comfoair Plugin bietet Zugriff auf eine Zehnder Comfoair 350 oder 500 über einen RS232-IP-Adapter oder direkt über die RS232-Schnittstelle.
+Das Comfoair Plugin bietet direkten oder indirekten Zugriff auf eine Zehnder Comfoair 350 oder 500 über einen RS232-IP-Adapter oder über die RS232-Schnittstelle.
 
 ## Grundvoraussetzungen
 ### Für den Betrieb wird benötigt:
