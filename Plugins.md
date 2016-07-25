@@ -19,9 +19,9 @@ Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den It
 
 In der folgenden Liste verlinkt der Plugin Name auf die entsprechende README Datei des Plugins (English). Soweit vorhanden, verlinkt die Beschreibung des Plugins auf eine entsprechende Wiki Seite (vorwiegend Deutsch).
 
-Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch) noch nicht enthalten. Sie werden in kommenden Releases enthalten sein und stehen im Moment **nur Beta-Testern** zur Verfügung, die nicht das offizielle Release (MASTER-Branch) nutzen.
+Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch) noch nicht enthalten. Sie werden in kommenden Releases enthalten sein und stehen im Moment **nur Beta-Testern** zur Verfügung, die nicht das offizielle Release (MASTER-Branch) nutzen. Diese Plugins sind häufig nicht kompatibel mit älteren SmartHomeNG Versionen als bei dem Plugin angegeben.
 
-| Plugin Name    | Beschreibung / Funktion      | Maintainer (orig. Autor)  |  
+| Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  
 |  ------------- |-----------------------------	| :-------------------------: |  
 | [[apcups|https://github.com/smarthomeNG/smarthome/blob/master/plugins/apcups/README.md]]  | Unterstützung für smartUPS Geräte der Firma APC   | ?           |  
 | [[artnet|https://github.com/smarthomeNG/smarthome/tree/master/plugins/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    |  
@@ -105,11 +105,17 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 
 Hinweise zu der Liste:
 
-- Wenn ein Plugin Name in Klammern steht, ist dieses Plugin (noch) nicht im aktuellen Release (MASTER-Branch) enthalten
-- ein ```SP``` hinter dem Plugin Namen zeigt an, dass es bereits ein SmartPlugin ist.
-- ein ```MI``` hinter dem Plugin Namen zeigt an, dass es Multi-Instance fähig ist.
-- Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit unbekanntem Maintainer.
-- Wenn unbekannt ist, ob das jeweilige Plugin aktuell maintained wird ist in der Spalte ein '?' angegeben, evtl. gefolgt von der Angabe des ursprünglichen Autors.
+<sup>1</sup> Links des Plugin Namens verweisen auf die README.md Datei des Plugins
+
+<sup>2</sup> Ein ```SP``` hinter dem Plugin Namen zeigt an, dass es bereits ein SmartPlugin ist, ein ```MI``` hinter dem Plugin Namen zeigt an, dass es Multi-Instance fähig ist.
+
+<sup>3</sup> Wenn ein Plugin Name in Klammern steht, ist dieses Plugin (noch) nicht im aktuellen Release (MASTER-Branch) enthalten
+
+<sup>4</sup> Links der Plugin Beschreibung verweisen auf (vorwiegend deutschprachige) Anwenderdokumentation im Wiki
+
+<sup>5</sup> Links des Maintainers verweisen auf den Support Thread für das Plugin
+
+<sup>6</sup> Wenn unbekannt ist, ob das jeweilige Plugin aktuell maintained wird ist in der Spalte ein '?' angegeben, evtl. gefolgt von der Angabe des ursprünglichen Autors. Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit unbekanntem Maintainer.
 
 
 ## Plugins außerhalb des SmartHomeNG Repository ##
