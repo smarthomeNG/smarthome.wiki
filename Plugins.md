@@ -99,7 +99,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) |  
 | [[whatsapp|https://github.com/smarthomeNG/smarthome/blob/master/plugins/whatsapp/README.md]]  | Anbindung von Whatsapp über Yowsup 2 | ? (mode2k) |  
 | [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]] ```SP``` | Wake on LAN     | cstrassburg           |  
-| (wunderground)  |  Abfrage der Daten des Wetterdienstes Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |  
+| (wunderground) ```SP``` ```MI``` |  Abfrage der Daten des Wetterdienstes Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |  
 | [[xbmc|https://github.com/smarthomeNG/smarthome/blob/master/plugins/xbmc/README.md]]  | Anbindung von XBMC v12 (Frodo) oder neuer  | ? (mknx) |  
 | [[xmpp|https://github.com/smarthomeNG/smarthome/blob/master/plugins/xmpp/README.md]]  | Unterstützung des  Extensible Messaging and Presence Protocol (XMPP). Unterstützt z.Zt. nur das Senden von Nachrichten  | ? (Skender Haxhimolla)  |  
 
