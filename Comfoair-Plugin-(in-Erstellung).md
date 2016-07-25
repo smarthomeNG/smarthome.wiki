@@ -3,7 +3,12 @@
 Das Comfoair Plugin bietet Zugriff af eine Zehnder Comfoair 350 oder 500 über einen RS232-IP-Adapter oder direkt über eine RS232-Schnittstelle.
 
 ## Grundvoraussetzungen
-Für den Betrieb wird ein RS232-Crossover-Kabel benötigt.
+### Für den Betrieb wird benötigt:
+* PC auf dem SmarthomeNG installiert ist und läuft
+* Zehnder Comfoair 350 oder 500
+* ein RS232-Crossover-Kabel
+* Bei direkter Anbindung eine RS232-Schnittstelle
+* bei indirekter Anbindung ein RS232-IP-Adapter + LAN-Kabel
 
 ## Plugin Konfigurationsparameter
 Je nachdem ob eine direkte (über RS232-Schnittstelle) oder indirekte (über RS232-IP-Schnittstelle) Verbindung aufgebaut werden soll müssen die entsprechenden Zeilen auskommentiert werden. 
