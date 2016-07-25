@@ -1,6 +1,6 @@
 # Comfoair Plugin (Anleitung wird gerade erstellt) 
 
-Das Comfoair Plugin bietet Zugriff af eine Zehnder Comfoair 350 oder 500 über einen RS232-IP-Adapter oder direkt über eine RS232-Schnittstelle.
+Das Comfoair Plugin bietet Zugriff auf eine Zehnder Comfoair 350 oder 500 über einen RS232-IP-Adapter oder direkt über die RS232-Schnittstelle.
 
 ## Grundvoraussetzungen
 ### Für den Betrieb wird benötigt:
@@ -9,6 +9,9 @@ Das Comfoair Plugin bietet Zugriff af eine Zehnder Comfoair 350 oder 500 über e
 * ein RS232-Crossover-Kabel
 * Bei direkter Anbindung eine RS232-Schnittstelle am PC
 * bei indirekter Anbindung ein RS232-IP-Adapter + LAN-Kabel
+
+**Wichtig:** 
+Es darf immer nur entweder der Zugriff über die Zehnder-Steuerung (ComfoSense etc.) oder das Plugin erfolgen. Nie beides zusammen. Falls beide Steuerungsarten abwechselnd gewünscht werden, könnte mit einer zwischengeschalteten RS232-Switchbox manuell umgeschaltet werden.
 
 ## Für das Plugin benötigte Python-Methoden
 * Serial
