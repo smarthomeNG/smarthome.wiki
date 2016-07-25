@@ -4,14 +4,14 @@ Das Comfoair Plugin bietet Zugriff af eine Zehnder Comfoair 350 oder 500 über e
 
 ## Grundvoraussetzungen
 ### Für den Betrieb wird benötigt:
-* PC auf dem SmarthomeNG installiert ist und läuft
+* PC (Intel NUC, Raspberry Pi, etc.) auf dem SmarthomeNG installiert ist und läuft
 * Zehnder Comfoair 350 oder 500
 * ein RS232-Crossover-Kabel
 * Bei direkter Anbindung eine RS232-Schnittstelle
 * bei indirekter Anbindung ein RS232-IP-Adapter + LAN-Kabel
 
 ## Plugin Konfigurationsparameter
-Je nachdem ob eine direkte (über RS232-Schnittstelle) oder indirekte (über RS232-IP-Schnittstelle) Verbindung aufgebaut werden soll müssen die entsprechenden Zeilen auskommentiert werden. 
+Je nachdem ob eine direkte (über RS232-Schnittstelle) oder indirekte (über RS232-IP-Adapter) Verbindung aufgebaut werden soll müssen die entsprechenden Zeilen auskommentiert werden. 
 Das Plugin kann über die folgende Konfiguration in der Datei /usr/local/smarthome/etc/plugins.conf akitviert werden.
 Das Beispiel zeigt die indirekte Anbindung unter Verwendung einer RS232-IP-Schnittstelle. 
 
@@ -25,9 +25,42 @@ Das Beispiel zeigt die indirekte Anbindung unter Verwendung einer RS232-IP-Schni
     #serialport = /dev/ttyUSB0  # Bei direkter RS232-Verbindung hier die Schnittstellenparameter angeben
 ```
 
-## Parameter 
-  * ...
+## Kommandos 
 
+### comfoair_send
+Changes to this item result in sending the configured command to the KWL system. The command is complemented by the item value in a pre-configured way (see commands.py).
+
+e.g. comfoair_send = WriteVentilationLevel
+
+### comfoair_read
+The item value should be read by using the configured command.
+
+e.g. comfoair_read = ReadVentilationLevel
+
+### comfoair_read_afterwrite
+A timespan (seconds) can be configured. If a value for this attribute is set, the plugin will wait the configured delay after the write command and then issue the configured read command to update the items value. This attribute has no default value. If the attribute is not set, no read will be issued after write.
+
+e.g. comfoair_read_afterwrite = 1 # seconds
+
+### comfoair_read_cycle
+With this attribute a read cycle for this item can be configured (timespan between cycles in seconds).
+
+e.g. comfoair_read_cycle = 3600 # every hour
+
+### comfoair_init
+If this attribute is set to a value (e.g. 'true'), the plugin will use the read command at startup to get an initial value.
+
+e.g. comfoair_init = true
+
+### comfoair_trigger
+This attribute can contain a list of commands, which will be issued if the item is updated. Useful for instance: If the ventilation level is changed, get updated ventilator RPM values.
+
+e.g. comfoair_trigger = ReadSupplyAirRPM | ReadExtractAirRPM
+
+### comfoair_trigger_afterwrite
+A timespan (seconds) can be configured. After an update to this item, the commands configured in comfoair_trigger will be issued. Before triggering the here configured delay will be waited for. Default value: 5 seconds.
+
+e.g. comfoair_trigger_afterwrite = 10 # seconds
 
 ## Comfoair Items 
 * ...
