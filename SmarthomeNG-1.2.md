@@ -55,3 +55,10 @@
 * env.core.upgrade 
 * altes Fritzbox-Plugin (-> kommt raus (Christian))
 * Altes VISU Plugin (jetzt ja getrennt - der Wechsel sollte dann aber dokumentiert werden) (-> Als Deprecated markieren)
+
+# Für Release 1.3 geplante Features
+
+* Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbared machen. (bereits im Dev Zweig)
+* Relative Adressierung von Items in Config Dateien
+* Wunderground Unterstützung als Plugin
+
