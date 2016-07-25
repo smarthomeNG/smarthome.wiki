@@ -8,6 +8,7 @@ Für den Betrieb wird ein RS232-Crossover-Kabel benötigt.
 ## Plugin Konfigurationsparameter
 Das Plugin kann über die folgende Konfiguration in der Datei etc/plugins.conf akitviert werden:
 Je nachdem ob eine direkte (über RS232-Schnittstelle) oder indirekte (über RS232-IP-Schnittstelle) Verbindung aufgebaut werden soll müssen die entsprechenden Zeilen auskommentiert werden. 
+
 Unten ein Beispiel bei Verwendung einer RS232-IP-Schnittstelle. 
 
 ```
@@ -17,7 +18,7 @@ Unten ein Beispiel bei Verwendung einer RS232-IP-Schnittstelle.
     kwltype = comfoair350       # Je nach Typ "comfoair350" oder "comfoair500" eintragen
     host = 192.168.*.*          # Hier wird die IP-Adresse der RS232-IP-Schnittstelle angegeben
     port = 5555                 # Hier den Port der RS232-IP-Schnittstelle angeben
-    #serialport = /dev/ttyUSB0  # Bei direkter RS232-Verbindung hier die Schnittstelle angeben
+    #serialport = /dev/ttyUSB0  # Bei direkter RS232-Verbindung hier die Schnittstellenparameter angeben
 ```
 
 ## Parameter 
