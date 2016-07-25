@@ -7,7 +7,7 @@ Das Comfoair Plugin bietet Zugriff af eine Zehnder Comfoair 350 oder 500 über e
 * PC (Intel NUC, Raspberry Pi, etc.) auf dem SmarthomeNG installiert ist und läuft
 * Zehnder Comfoair 350 oder 500
 * ein RS232-Crossover-Kabel
-* Bei direkter Anbindung eine RS232-Schnittstelle
+* Bei direkter Anbindung eine RS232-Schnittstelle am PC
 * bei indirekter Anbindung ein RS232-IP-Adapter + LAN-Kabel
 
 ## Plugin Konfigurationsparameter
