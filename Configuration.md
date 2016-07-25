@@ -183,6 +183,18 @@ root:
 Hier finden sich die Dateien mit den Items. Es ist egal, wie viele Dateien hier abgelegt wurden. Alle Dateien die die Endung .conf besitzen werden beim Start von SmartHomeNG gelesen und in die Struktur von SmartHomeNG eingebaut.
 Eine genaue Beschreibung des Aufbaus findet sich [[hier|Items-und-Eval]].
 
+**Aus Gründen der Übersichtlichkeit macht es durchaus Sinn, die .conf-Dateien nach Räumen oder nach thematischen Gesichtspunkten aufzusplitten und die jeweiligen Items dort zu parametrieren.**
+
+**Beispielsweise:**
+* eg_kueche.conf
+* eg_wohnzimmer.conf
+* og_schlafzimmer_eltern.conf
+* og_schlafzimmer_ryan.conf
+* terrasse.conf
+* kwl.conf
+* zentralheizung.conf
+* ...
+
 **Wichtig: Wenn eine Item-Datei oder eine Logic-Datei neu erstellt oder geändert worden ist, muß SmartHomeNG neu gestartet werden.**
 
 Der Dienst kann über den entsprechenden Befehl "systemctl" neu gestartet werden.
