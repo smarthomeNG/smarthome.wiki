@@ -185,6 +185,11 @@ Eine genaue Beschreibung des Aufbaus findet sich [[hier|Items-und-Eval]].
 
 **Wichtig: Wenn eine Item-Datei oder eine Logic-Datei neu erstellt oder geändert worden ist, muß SmartHomeNG neu gestartet werden.**
 
+Der Dienst kann über den entsprechenden Befehl "systemctl" neu gestartet werden.
+```
+sudo systemctl restart smarthome.service
+```
+
 ## Weiterführende Themen
 
 [[UZSU (Universelle Zeitschaltuhr)|UZSU-(Universelle-Zeitschaltuhr)]]
