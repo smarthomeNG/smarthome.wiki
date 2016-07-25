@@ -65,5 +65,172 @@ e.g. comfoair_trigger_afterwrite = 10 # seconds
 ## Protokollbeschreibung 
 Die Protokollbeschreibung ist unter [diesem Link](http://www.see-solutions.de/sonstiges/Protokollbeschreibung_ComfoAir.pdf) verfügbar.
 
-## Beispiel für item.conf
+## Beispiel für KWL.conf (inkl. Autogenerator)
+```
+[kwl]
+name = KWL
+sv_page = room
+sv_img = vent_ventilation_control.svg
+    
+	[[level]]
+        type = num
+		visu_acl = rw
+        comfoair_send = WriteVentilationLevel
+        comfoair_read = ReadCurrentVentilationLevel
+        comfoair_read_afterwrite = 1 # Sekunden
+        comfoair_trigger = ReadSupplyAirRPM
+        comfoair_trigger_afterwrite = 6 # Sekunden
+        comfoair_init = true
+        sqlite = yes
+        sv_widget = {{ basic.button('Stufe0', 'kwl.level', '1', '', '1', 'midi') }} {{ basic.button('Stufe1', 'kwl.level', '2', '', '2', 'midi') }} {{ basic.button('Stufe2', 'kwl.level', '3', '', '3', 'midi') }} {{ basic.button('Stufe3', 'kwl.level', '4', '', '4', 'midi') }}
+			
+    [[extractair]]
+        [[[rpm]]]
+            type = num
+            comfoair_read = ReadExtractAirRPM
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+			sv_widget = {{ basic.value('Drehzahl1', 'kwl.extractair.rpm', 'Umdrehungen') }}	
+			
+        [[[level]]]
+            type = num
+            comfoair_read = ReadExtractAirPercentage
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+			sv_widget = {{ basic.value('StufeAktuell', 'kwl.level', '= Aktuelle Stufe') }}	
+		
+    [[supplyair]]
+        [[[rpm]]]
+            type = num
+            comfoair_read = ReadSupplyAirRPM
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+			sv_widget = {{ basic.value('Drehzahl2', 'kwl.supplyair.rpm', 'Umdrehungen') }}
+			
+        [[[level]]]
+            type = num
+            comfoair_read = ReadSupplyAirPercentage
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+			
+    [[filter]]
+        [[[reset]]]
+            type = bool
+            comfoair_send = WriteFilterReset
+			
+    [[temp]]
+        [[[comfort]]]
+            type = num
+            visu_acl = rw
+            comfoair_send = WriteComfortTemperature
+            comfoair_read = ReadComfortTemperature
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+			sv_widget = {{ device.rtr('comforttemp', 'Comfort-Temperatur', 'kwl.temp.comfort', 'kwl.temp.comfort', '', '', '', '', '', '1') }}
+
+        [[[freshair]]]
+            type = num
+            comfoair_read = ReadFreshAirTemperature
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+            sqlite = yes
+			sv_widget = {{ basic.value('Frischluft-Aussen', 'kwl.temp.freshair', '°C') }}
+			
+        [[[supplyair]]]
+            type = num
+            comfoair_read = ReadSupplyAirTemperature
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+            sqlite = yes
+			sv_widget = {{ basic.value('Zuluft-Innen', 'kwl.temp.supplyair', '°C') }}
+			
+        [[[extractair]]]
+            type = num
+            comfoair_read = ReadExtractAirTemperature
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+            sqlite = yes
+			sv_widget = {{ basic.value('Abluft-Innen', 'kwl.temp.extractair', '°C') }}
+			
+        [[[exhaustair]]]
+            type = num
+            comfoair_read = ReadExhaustAirTemperature
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+            sqlite = yes
+			sv_widget = {{ basic.value('Absaugluft-Aussen', 'kwl.temp.exhaustair', '°C') }}
+			
+        [[[preheater]]]
+            type = num
+            comfoair_read = ReadPreHeatingTemperature
+            comfoair_read_cycle = 60 # Sekunden
+            comfoair_init = true
+			
+    [[bypass]]
+        type = num
+        comfoair_read = ReadBypassPercentage
+        comfoair_read_cycle = 600 # Sekunden
+        comfoair_init = true
+		sv_widget = {{ basic.value('BypassProzent', 'kwl.bypass', '%') }}	
+		
+    [[preheater]]
+        type = num
+        comfoair_read = ReadPreHeatingStatus
+        comfoair_read_cycle = 600 # Sekunden
+        comfoair_init = true
+        sv_widget = {{ basic.value('VorheizungProzent', 'kwl.preheater', '%') }}  
+        
+    [[operatinghours]]
+        [[[away]]]
+            type = num
+            comfoair_read = ReadOperatingHoursAway
+            comfoair_read_cycle = 3600 # Sekunden
+            comfoair_init = true
+			
+        [[[low]]]
+            type = num
+            comfoair_read = ReadOperatingHoursLow
+            comfoair_read_cycle = 3600 # Sekunden
+            comfoair_init = true
+			
+        [[[medium]]]
+            type = num
+            comfoair_read = ReadOperatingHoursMedium
+            comfoair_read_cycle = 3600 # Sekunden
+            comfoair_init = true
+			
+        [[[high]]]
+            type = num
+            comfoair_read = ReadOperatingHoursHigh
+            comfoair_read_cycle = 3600 # Sekunden
+            comfoair_init = true
+			
+        [[[antifreeze]]]
+            type = num
+            comfoair_read = ReadOperatingHoursAntiFreeze
+            comfoair_read_cycle = 3600 # Sekunden
+            comfoair_init = true
+			sv_widget = {{ basic.value('Vereisungsschutz', 'kwl.operatinghours.antifreeze', 'Stunden') }}
+			
+        [[[preheater]]]
+            type = num
+            comfoair_read = ReadOperatingHoursPreHeating
+            comfoair_read_cycle = 3600 # Sekunden
+            comfoair_init = true
+			sv_widget = {{ basic.value('Vorheizregister', 'kwl.operatinghours.preheater', 'Stunden') }}
+			
+        [[[bypass]]]
+            type = num
+            comfoair_read = ReadOperatingHoursBypass
+            comfoair_read_cycle = 3600 # Sekunden
+            comfoair_init = true
+			sv_widget = {{ basic.value('Bypass', 'kwl.operatinghours.bypass', 'Stunden') }}
+			
+        [[[filter]]]
+            type = num
+            comfoair_read = ReadOperatingHoursFilter
+            comfoair_read_cycle = 3600 # Sekunden
+            comfoair_init = true
+			sv_widget = {{ basic.value('Filter', 'kwl.operatinghours.filter', 'Stunden') }}
+```
 
