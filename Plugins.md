@@ -1,5 +1,7 @@
 # Plugins
-Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert werden. Ein Plugin ist ein Zusatzmodul in einem Unterverzeichnis unterhalb von **plugins**. Um ein Plugin in SmartHomeNG zu verwenden muß ein Eintrag für das gewünschte Plugin in der Datei **etc/plugin.conf** erstellt werden. Für das oft benutzte KNX-Plugin sieht das z.B. so aus:
+Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert werden. Ein Plugin ist ein Zusatzmodul in einem Unterverzeichnis unterhalb von **plugins**. Um ein Plugin in SmartHomeNG zu verwenden muß eine Sektion für das gewünschte Plugin in der Datei **etc/plugin.conf** erstellt werden. 
+
+Für das oft benutzte KNX-Plugin sieht das z.B. so aus:
 
 ```
 [knx]
@@ -12,8 +14,11 @@ Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert wer
    date_ga = 8/0/1
 ```
 
-Dabei ist class_name immer der Klassenname und class_path immer der Pfad vom SmartHomeNG Basisverzeichnis zum Plugin.
-Die weiteren Einträge oben sind optional und ähnlich den Attributen bei den Items zu sehen. Sie werden benutzt um dem Plugin Voreinstellungen beim Laden mitzugeben. Eine **#** wirkt wie auch bei den Konfigurationsdateien der Items als Kommentar.
+Dabei kann der Name der Sektion (in eckigen Klammern) frei gewählt werden. Die Parameter/Attribute **class_name** und **class_path** müssen angegeben werden. Dabei ist **class_name** immer der Python Klassenname und **class_path** immer der Pfad vom SmartHomeNG Basisverzeichnis zum Plugin. Diese beiden Einträge müssen exakt so übernommen werden, wie sie in der README.md Datei des jeweiligen Plugins beschrieben sind.
+
+Die weiteren Einträge sind Plugin spezifisch. Welche Parameter/Attribute ein Plugin kennt ist auch der README.md des Plugins zu entnehmen. Je nach Plugin können sie verpflichtend oder optional sein. Im obigen Beispiel sind sie alle optional. Diese Parameter/Attribute werden beim Start von SmartHomeNG an das Plugin übergeben.
+
+Ein **#** wirkt wie auch bei den Konfigurationsdateien der Items als Beginn eines Kommentars.
 
 ## Liste der Plugins
 
