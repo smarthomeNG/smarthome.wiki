@@ -23,7 +23,7 @@ Es darf immer nur entweder der Zugriff über die Zehnder-Steuerung (ComfoSense e
 * threading
 * commands (Eigene Methode für dieses Plugin)
 
-Bei Problemen unbedingt im Logfile von SmarthomeNG kontrollieren, ob eine Methode beim Start des Plugins nicht gefunden wurde und gegebenenfalls nachinstallieren.
+Bei Problemen unbedingt erst mal im Logfile von SmarthomeNG kontrollieren, ob eine Methode beim Start des Plugins nicht gefunden wurde und diese dann gegebenenfalls nachinstallieren.
 
 ## Plugin Konfigurationsparameter
 Je nachdem ob eine direkte (über RS232-Schnittstelle) oder indirekte (über RS232-IP-Adapter) Verbindung aufgebaut werden soll müssen die entsprechenden Zeilen auskommentiert werden. 
