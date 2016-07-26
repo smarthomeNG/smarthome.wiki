@@ -23,6 +23,7 @@ Es darf immer nur entweder der Zugriff über die Zehnder-Steuerung (ComfoSense e
 * threading
 * commands (Eigene Methode für dieses Plugin)
 
+**Wichtig:**
 Bei Problemen unbedingt erst mal im Logfile von SmarthomeNG kontrollieren, ob eine Methode beim Start des Plugins nicht gefunden wurde und diese dann gegebenenfalls nachinstallieren.
 
 ## Plugin Konfigurationsparameter
