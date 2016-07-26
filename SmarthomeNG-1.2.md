@@ -37,24 +37,10 @@
 
 ***
 
-# Noch offen
-* Feiertage Plugin ( -> V 1.3)
-* Datenbank-Abstraktions Plugin ( -> V 1.3)
-* Python Mindestlevel (Py3.2, ggf Downgrade nötig, in README dokumentiert)
-* systemd Abhängigkeiten im Backend Plugin (Funktionalität wird auskommentiert)
-* Prüfen ob ``object_refcount``rausfliegt (six.py Problem bei der _maintenance Routine) (aktuell im DEV, aber nicht im Release Branch) (raus)
-* REST ( -> V 1.3)
-
 # Todo für Doku
 * Pluginentwicklung mit SmartPlugin
 * Nutzung der Multiinstanzfähigkeit (Plugin- / Itemanpassungen)
 * Wie konfiguriere ich Logging?
-
-# zu klären, ob Ausbau sinnvoll:
-* env.core.update
-* env.core.upgrade 
-* altes Fritzbox-Plugin (-> kommt raus (Christian))
-* Altes VISU Plugin (jetzt ja getrennt - der Wechsel sollte dann aber dokumentiert werden) (-> Als Deprecated markieren)
 
 # Für Release 1.3 geplante Features
 
