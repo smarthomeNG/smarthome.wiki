@@ -105,15 +105,15 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 
 Hinweise zu der Liste:
 
-<sup>1</sup> Links des Plugin Namens verweisen auf die README.md Datei des Plugins
+<sup>1</sup> Links am Plugin Namen verweisen auf die README.md Datei des Plugins
 
 <sup>2</sup> Ein ```SP``` hinter dem Plugin Namen zeigt an, dass es bereits ein SmartPlugin ist, ein ```MI``` hinter dem Plugin Namen zeigt an, dass es Multi-Instance fähig ist.
 
 <sup>3</sup> Wenn ein Plugin Name in Klammern steht, ist dieses Plugin (noch) nicht im aktuellen Release (MASTER-Branch) enthalten
 
-<sup>4</sup> Links der Plugin Beschreibung verweisen auf (vorwiegend deutschprachige) Anwenderdokumentation im Wiki
+<sup>4</sup> Links an der Plugin Beschreibung verweisen auf (vorwiegend deutschprachige) Anwenderdokumentation im Wiki
 
-<sup>5</sup> Links des Maintainers verweisen auf den Support Thread für das Plugin
+<sup>5</sup> Links am Namen des Maintainers verweisen auf den Support Thread für das Plugin
 
 <sup>6</sup> Wenn unbekannt ist, ob das jeweilige Plugin aktuell maintained wird ist in der Spalte ein '?' angegeben, evtl. gefolgt von der Angabe des ursprünglichen Autors. Es ist nicht bei allen Plugins bekannt, ob sie aktuell funktionsfähig sind. Das gilt für Plugins mit unbekanntem Maintainer.
 
