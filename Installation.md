@@ -4,30 +4,33 @@ Um SmartHomeNG nutzen zu können, braucht es nicht viel. Für jemanden, der erst
 
 Eine brauchbare Grundlage wäre eine VM mit 512MB RAM und zwischen 20GB und 60GB Plattenplatz.
 
-Wenn man schon weiter ist und sich dazu entschieden hat das System dauerhaft zu installieren und für das eigene Eigenheim zu nutzen kann man auf verschiedene Hardware setzen:
-## Raspberry Pi
-Vorteile: 
+Wenn man schon weiter ist und sich dazu entschieden hat das System dauerhaft zu installieren sowie für das  Eigenheim zu nutzen, kann man auf verschiedene Hardware setzen:
+## Raspberry Pi 1, 2 oder 3, jeweils Modell B oder B+
+### Vorteile: 
 * recht günstig im Einstieg, auch gebraucht zu bekommen
 * weit verbreitet
-Nachteile: 
-* Standardmäßig wird nur eine SD-Karte als Massenspeicher unterstützt
+
+### Nachteile: 
+* Standardmäßig wird nur eine SD-Karte als Massenspeicher unterstützt - Hochwertige SD-Karte wird empfohlen 
 * Empfindlich, braucht eine sehr stabile Spannungsversorgung
 * ARM Plattform, es gibt nicht für alles fertige Pakete zum Download
 
 ## NAS wie z.B. Synology
-Vorteile:
+### Vorteile:
 * zumeist bereits vorhanden
 * Leistung reicht für SmartHomeNG meist aus.
-Nachteile:
+
+### Nachteile:
 * Es sind nicht immer alle Pakete verfügbar, abhängig von der Plattform und vom Prozessortyp
 * Bei Systemsoftware Updates des NAS werden zusätzliche Einstellungen oft wieder überschrieben
 
 ## Intel NUC (z.B. DN2820FYKH0) oder vergleichbar
-Vorteile:
+### Vorteile:
 * verschiedene Hardwareausstattungen möglich
 * niedriger Verbrauch
 * SSD kann verwendet werden (60GB oder 120GB macht Sinn)
-Nachteile:
+
+### Nachteile:
 * teurer (z.B. bei 4GB RAM, 60GB SSD um 200 EUR)
 
 Wenn nun die Hardware beschafft ist bzw. die Entscheidung für eine VM getroffen wurde, kann es losgehen mit der Installation.
