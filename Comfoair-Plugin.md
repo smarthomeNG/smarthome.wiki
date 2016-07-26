@@ -1,6 +1,6 @@
 # Comfoair Plugin
 
-Das Comfoair Plugin bietet direkten oder indirekten Zugriff auf eine Zehnder Comfoair 350 oder 500 über einen RS232-IP-Adapter oder über die RS232-Schnittstelle.
+Das Comfoair Plugin bietet direkten oder indirekten Zugriff auf eine Zehnder Comfoair 350 oder 500 über einen RS232-IP-Adapter oder über die RS232-Schnittstelle am PC.
 
 ## Grundvoraussetzungen
 ### Für den Betrieb wird benötigt:
@@ -11,7 +11,7 @@ Das Comfoair Plugin bietet direkten oder indirekten Zugriff auf eine Zehnder Com
 * bei indirekter Anbindung ein RS232-IP-Adapter + LAN-Kabel
 
 **Wichtig:** 
-Es darf immer nur entweder der Zugriff über die Zehnder-Steuerung (ComfoSense etc.) oder das Plugin erfolgen. Nie beides zusammen. Falls beide Steuerungsarten abwechselnd gewünscht werden, könnte mit einer zwischengeschalteten RS232-Switchbox manuell umgeschaltet werden.
+Es darf immer nur entweder der Zugriff über die Zehnder-Steuerung (ComfoSense etc.) oder das Plugin erfolgen. Nie beides zusammen. Falls beide Steuerungsarten abwechselnd gewünscht sind, kann natürlich auch mit einer zwischengeschalteten RS232-Switchbox manuell umgeschaltet werden.
 
 ## Für das Plugin benötigte Python-Methoden
 * Serial
@@ -27,7 +27,7 @@ Bei Problemen unbedingt im Logfile von SmarthomeNG kontrollieren, ob eine Method
 
 ## Plugin Konfigurationsparameter
 Je nachdem ob eine direkte (über RS232-Schnittstelle) oder indirekte (über RS232-IP-Adapter) Verbindung aufgebaut werden soll müssen die entsprechenden Zeilen auskommentiert werden. 
-Das Plugin kann über die folgende Konfiguration in der Datei /usr/local/smarthome/etc/plugins.conf akitviert werden.
+Das Plugin kann über eine entsprechende Konfiguration in der Datei /usr/local/smarthome/etc/plugins.conf akitviert werden.
 Das Beispiel zeigt die indirekte Anbindung unter Verwendung einer RS232-IP-Schnittstelle. 
 
 ```
@@ -43,12 +43,12 @@ Das Beispiel zeigt die indirekte Anbindung unter Verwendung einer RS232-IP-Schni
 ## Kommandos 
 
 ### comfoair_send
-Dieses Kommando sendet eine entsprechende Sende-Anweisung an die Comfoair. Diese wird mit dem entsprechenden Wert des Items ergänzt. In der [commands.py](https://github.com/smarthomeNG/smarthome/blob/master/plugins/comfoair/commands.py) sind die konfigurierten Anweisungen hinterlegt.  
+Dieses Kommando führt eine entsprechende Sende-Anweisung an die Comfoair aus. Diese wird mit dem entsprechenden Wert des Items ergänzt. In der [commands.py](https://github.com/smarthomeNG/smarthome/blob/master/plugins/comfoair/commands.py) sind die konfigurierten und möglichen Anweisungen hinterlegt.  
 
 Beispiel: comfoair_send = WriteVentilationLevel
 
 ### comfoair_read
-Dieses Kommando sendet eine entsprechende Lese-Anweisung an die Comfoair. 
+Dieses Kommando fordert über eine entsprechende Lese-Anweisung an die Comfoair Daten an.
 
 Beispiel: comfoair_read = ReadVentilationLevel
 
@@ -63,12 +63,12 @@ Mit diesem Kommando kann ein Lesezyklus in Sekunden festgelegt werden.
 Beispiel: comfoair_read_cycle = 3600 # 3600 Sekunden (1 Stunde)
 
 ### comfoair_init
-Wird dieses Kommando mit dem Wert "true" angegeben, wird beim Start des Plugins das entsprechende Item durch die entsprechende Lese-Anweisung aktualisiert.
+Wird dieses Kommando mit dem Wert "true" angegeben, wird bei jedem Start des Plugins automatisch das entsprechende Item durch die entsprechende Lese-Anweisung aktualisiert.
 
 Beispiel: comfoair_init = true
 
 ### comfoair_trigger
-Dieses Kommando kann eine Liste an Lese-Anweisungen enthalten. Wenn sich nun das entsprechende Item ändert, können dadurch die tangierenden Werte ebenfalls aktualisiert werden. Zum Beispiel kann bei einer Änderung der Lüfterstufe die Ventilator-Drehzahl aktualisiert werden.
+Dieses Kommando kann eine Liste an Lese-Anweisungen enthalten. Wenn sich nun das entsprechende Item ändert, können dadurch die tangierenden Werte gelesen und ebenfalls aktualisiert werden. Zum Beispiel kann man sich bei einer Änderung der Lüfterstufe, die dadurch veränderte Ventilator-Drehzahl aktualisieren lassen.
 
 Beispiel: comfoair_trigger = ReadSupplyAirRPM | ReadExtractAirRPM
 
@@ -78,9 +78,9 @@ Mit diesem Kommando wird eine Zeitspanne in Sekunden festgelegt. Bei einer Ände
 Beispiel: comfoair_trigger_afterwrite = 10 # Sekunden
 
 ## Protokollbeschreibung 
-Die Protokollbeschreibung ist unter [diesem Link](http://www.see-solutions.de/sonstiges/Protokollbeschreibung_ComfoAir.pdf) verfügbar.
+Die Protokollbeschreibung für die ComfoAir 350 & 500 ist unter [diesem Link](http://www.see-solutions.de/sonstiges/Protokollbeschreibung_ComfoAir.pdf) verfügbar.
 
-## Beispiel für KWL.conf (inkl. Autogenerator)
+## Beispiel für eine kwl.conf (inkl. Autogenerator)
 ```
 [kwl]
 name = KWL
@@ -248,4 +248,6 @@ sv_img = vent_ventilation_control.svg
             comfoair_init = true
 			sv_widget = {{ basic.value('Filter', 'kwl.operatinghours.filter', 'Stunden') }}
 ```
+Abschliessend noch der [Link](https://knx-user-forum.de/forum/supportforen/smarthome-py/31291-neues-plugin-comfoair-kwl-wohnraumlüftung-zehnder-paul-wernig) zum entsprechenden Beitrag im knx-user-forum.de
+
 Damit sollten erste Gehversuche möglich sein...
