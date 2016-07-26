@@ -41,7 +41,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[ebus|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ebus/README.md]]  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           |  
 | [[ecmd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ecmd/README.md]]  | Anbindung eines AVRMicrocontrollers. Das Protokoll gibt Zugriff auf 1wire Sensoren DS1820   | ? (Dirk Wallmeier)  |  
 | [[elro|https://github.com/smarthomeNG/smarthome/blob/master/plugins/elro/README.md]]  | Unterstützt elro-basierter Remote-Control-Switches  | ? (Brootux)   |  
-| [[(enigma2)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]] ```SP``` ```MI``` | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***ab SmartHome v1.2***  | psilo909           |  
+| [[(enigma2)|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]] ```SP``` ```MI``` | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***ab SmartHome v1.2***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/943871-enigma2-plugin]]  |  
 | [[enocean|https://github.com/smarthomeNG/smarthome/blob/master/plugins/enocean/README.md]]  | Enocean Unterstützung     | ? (Robert Budde / aschwith)   |  
 | [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]] ```SP``` | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   |
 | [[fritzbox|https://github.com/smarthomeNG/smarthome/blob/master/plugins/fritzbox/README.md]]  | Anbindung der Fritzbox (legacy, ersetzt durch AVM Plugin), ***nur bis SmartHomeNG v1.1***   | -           |  
@@ -88,7 +88,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[sqlite|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite/README.md]] ```SP``` | Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
 | [[sqlite_visu2_8|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite_visu2_8/README.md]] ```SP``` | Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
 | [[squeezebox|https://github.com/smarthomeNG/smarthome/blob/master/plugins/squeezebox/README.md]]  | Anbindung von Squeezebox Devices. Eine laufender Logitech Media Server wird benötigt.   | ? (Robert Budde)  |  
-| [[(tankerkoenig)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/tankerkoenig/README.md]] ```SP``` | [[Benzinpreise|tankerkoenig]], ***ab SmartHomeNG v1.2***   | psilo909  |  
+| [[(tankerkoenig)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/tankerkoenig/README.md]] ```SP``` | [[Benzinpreise|tankerkoenig]], ***ab SmartHomeNG v1.2***   | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/938924-benzinpreis-plugin]]  |  
 | [[tellstick|https://github.com/smarthomeNG/smarthome/blob/master/plugins/tellstick/readme.md]]  | Unterstützung für TellStick und TellStick Duo RF Transmitter  | ? (Matthieu Gaigniere)  |  
 | [[uzsu|https://github.com/smarthomeNG/smarthome/blob/master/plugins/uzsu/README.md]]  | Universelle Zeitschaltuhr   | ? (Niko Will)  |  
 | [[visu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu/README.md]]  | Visualisierungs-Unterstützung (smartVISU), ***bis smarthomeNG v1.1***   | -   |  
