@@ -15,4 +15,4 @@
 
 ### Release Notes
 
-* [[Steckbrief Development Version 1.2|SmarthomeNG 1.2]]
+* [[Steckbrief Version 1.2|SmarthomeNG 1.2]]
