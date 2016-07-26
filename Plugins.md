@@ -53,6 +53,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[hue|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | [[mworion|https://knx-user-forum.de/forum/supportforen/smarthome-py/41379-philips-hue-plugin-neu-v1-0-released]]   |  
 | [[iaqstick|https://github.com/smarthomeNG/smarthome/blob/master/plugins/iaqstick/README.md]]  | Unterstützung für Applied Sensor iAQ Stick und Voltcraft CO-20    | ? (Robert Budde ) |  
 | [[ical|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ical/README.md]]  | Ermöglicht die Verwendung von Kalendern (ICS) | ? (mknx)     |  
+| [[(influxdata)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/influxdata/README.md]]  | Ermöglicht Speicherung von Daten in InfluxData TSDB z.B. zur Erzeugung von Graphen mit Grafana oder Chronograf | rthill     |  
 | [[jointspace|https://github.com/smarthomeNG/smarthome/blob/master/plugins/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | Foxi352  |  
 | [[katrein|https://github.com/smarthomeNG/smarthome/blob/master/plugins/kathrein/README.md]]  | Kathrein Receiver  | ? (Johannes Mayr)  |  
 | [[knx|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |  
@@ -134,7 +135,6 @@ Hinweise zu der Liste:
 ## Plugins outside of the repository (still in BETA) ##
 * denon    [github repository](https://github.com/mworion/denon)   (for DENON AVR)
 * [NibeUplink](https://github.com/SgtSeppel/nibeuplink)
-* [influxdata](https://github.com/rthill/influxdata)
 
 
 ## Weather 
