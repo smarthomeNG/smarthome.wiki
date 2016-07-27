@@ -13,7 +13,7 @@ Das Comfoair Plugin bietet direkten oder indirekten Zugriff auf eine Zehnder Com
 **Wichtig:** 
 Es darf immer nur entweder der Zugriff über die Zehnder-Steuerung (ComfoSense etc.) oder das Plugin erfolgen. Nie beides zusammen. Falls beide Steuerungsarten abwechselnd gewünscht sind, kann natürlich auch mit einer zwischengeschalteten RS232-Switchbox manuell umgeschaltet werden.
 
-## Für das Plugin benötigte Python-Methoden
+### Für das Plugin benötigte Python-Methoden:
 * Serial
 * logging
 * socket
