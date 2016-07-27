@@ -80,6 +80,7 @@ if value.lower() in ("no",  "n", "false", "f", "0", ""):
 * is_mac(mac): prüft, ob ein String eine MAC Adresse repräsentiert.
 
 **Beispiel am AVM Plugin:**
+
 Aus `plugin.conf`: 
 
 ```ssl = True```
