@@ -17,4 +17,4 @@
 
 [[Write a Plugin in 5 minutes|Write-a-plugin-5-minutes]]
 
-[[Developing a "SmartPlugin" (SmartHomeNG Release 1.2)]]
+[[Das "SmartPlugin" (SmartHomeNG Release 1.2)]]
