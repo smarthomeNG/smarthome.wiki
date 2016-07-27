@@ -28,7 +28,30 @@ Instanzabhängige Itemattribute werden dann mit einen @ an die jew. Instanz gebu
         avm_data_type@fritzbox_7490 = wan_connection_status
 [...]
 ```
-Um auf den Wert eines Instanzattributs eines Items aus dem Plugin zugreifen zu können, wird die Funktion `get_iattr_value` verwendet. Am Beispiel des AVM Plugins bspw. so:
+Um auf ein Instanzattribut zu prüfen bzw. auf den Wert des Instanzattributs eines Items aus dem Plugin zugreifen zu können, werden die Funktionen `has_iattr` und `get_iattr_value` verwendet. 
+```
+def has_iattr(self, conf, attr):
+        """
+            checks item conf for an attribute
+            :rtype: Boolean 
+        """
+        if self.__get_iattr(attr) in conf or "%s@*"%attr in conf:
+            return True
+        return False
+    
+    def get_iattr_value(self, conf, attr):
+        """
+            returns value for an attribute from item config
+        """
+        __value = None
+        __attr = self.__get_iattr(attr)
+        if __attr in conf:
+            __value = conf[__attr] 
+        elif "%s@*"%attr in conf:
+            __value = conf["%s@*"%attr]
+        return __value
+```
+Am Beispiel des AVM Plugins bspw. so:
 ```
 self.get_iattr_value(item.conf, 'avm_data_type')
 ```
