@@ -55,7 +55,7 @@ def get_iattr_value(self, conf, attr):
         __value = conf["%s@*"%attr]
     return __value
 ```
-Am Beispiel des AVM Plugins bspw. so:
+Am Beispiel des AVM Plugins ginge das also bspw. wie folgt:
 ```
 self.get_iattr_value(item.conf, 'avm_data_type')
 ```
