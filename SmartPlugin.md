@@ -70,17 +70,17 @@ Die SmartPlugin Klasse erbt die Methoden der Klasse Utils aus /lib/utils.py. Hie
 
 | Funkion | Beschreibung | 
 | ------------- |:-------------|
-| to_bool()     | Konvertiert einen Wert in einen boolean. Hilfreich bspw. bei der Verarbeitung von Werten aus der `plugin.conf` in der `__init__` Methode eines SmartPlugins. Mögliche Werte für True: "yes", "y", "true", "t", "1". Mögliche Werte für False: "no",  "n", "false", "f", "0" |
+| to_bool()     | Konvertiert einen Wert in einen boolean. Hilfreich bspw. bei der Verarbeitung von Werten aus der `plugin.conf` in der `__init__` Methode eines SmartPlugins. Mögliche Werte für True: "yes", "y", "true", "t", "1". Mögliche Werte für False: "no",  "n", "false", "f", "0". Anmerkung: Varianten in Großbuchstaben sind ebenfalls erlaubt. |
 | is_float(string), is_int(string) | Prüft, ob ein String einen float oder int repräsentiert. |
 | is_ip(string) | Prüft, ob ein String eine IP Adresse repräsentiert. |
 | is_mac(mac) | Prüft, ob ein String eine MAC Adresse repräsentiert. |
 
-**Beispiel am AVM Plugin:**
+**Beispiel der to_bool() am AVM Plugin:**
 
 Aus `plugin.conf`: 
 
 ```ssl = True```
 
-init Methode des Plugins:
+`__init__` Methode des Plugins:
 
 ```ssl = self.to_bool(ssl)```
