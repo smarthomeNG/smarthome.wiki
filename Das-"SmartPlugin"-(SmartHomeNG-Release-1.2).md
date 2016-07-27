@@ -84,6 +84,6 @@ Aus `plugin.conf`:
 
 ```ssl = True```
 
-__init__ Methode des Plugins:
+init Methode des Plugins:
 
 ```ssl = self.to_bool(ssl)```
