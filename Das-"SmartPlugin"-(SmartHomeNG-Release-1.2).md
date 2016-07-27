@@ -66,7 +66,7 @@ self._sh.scheduler.add(__name__, self._update_loop, prio=5, cycle=self._cycle, o
 ```
 
 # Zugriff auf Hilfsmethoden aus utils.py
-Die SmartPlugin Klasse erbt die Methoden der Klasse Utils aus /lib/utils.py. Hier sind auf Stand von SmartHomeNG Release 1.2 folgende Hilfsfunktionen definiert, die primär bei der Pluginentwicklung benötigt werden:
+Die SmartPlugin Klasse erbt die Methoden der Klasse Utils aus /lib/utils.py. Hier sind auf Stand von SmartHomeNG Release 1.2 folgende Hilfsfunktionen definiert, die primär bei der Pluginentwicklung benötigt werden. Die Funktionen können direkt im Plugin aufgerufen werden:
 
 * to_bool(): Konvertiert einen Wert in einen boolean. Hilfreich bspw. bei der Verarbeitung von Werten aus der `plugin.conf` in der `__init__` Methode eines SmartPlugins. Mögliche Werte:
 ```
@@ -78,3 +78,9 @@ if value.lower() in ("no",  "n", "false", "f", "0", ""):
 * is_float(string), is_int(string): prüft, ob ein String einen float oder int repräsentiert.
 * is_ip(string): prüft, ob ein String eine IP Adresse repräsentiert.
 * is_mac(mac): prüft, ob ein String eine MAC Adresse repräsentiert.
+
+Beispiel am AVM Plugin:
+Aus `plugin.conf`: 
+`ssl = True`
+`__init__` Methode des Plugins:
+`ssl = self.to_bool(ssl)`
