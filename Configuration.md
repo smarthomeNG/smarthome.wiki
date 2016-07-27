@@ -40,6 +40,8 @@ def foo(a):
 Gute Einführungen zu Python sind [[hier|Python]] zu finden. 
 
 # Verzeichnisse in SmartHomeNG
+Die Verzeichnisse sind unter **"/usr/local/smarthome/"** zu finden.
+
 | Verzeichnis| Beschreibung / Inhalt |
 | ---     | :--- |
 |bin 	  | Hauptmodul von SmarthomeNG |
