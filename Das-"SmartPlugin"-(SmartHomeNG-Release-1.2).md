@@ -28,6 +28,8 @@ Instanzabhängige Itemattribute werden dann mit einen @ an die jew. Instanz gebu
         avm_data_type@fritzbox_7490 = wan_connection_status
 [...]
 ```
+Um auf den Wert eines Instanzattributs eines Items aus dem Plugin zugreifen zu können, wird die Funktion `get_iattr_value` verwendet. Am Beispiel des AVM Plugins bspw. so:
+self.get_iattr_value(item.conf, 'avm_data_type')
 
 Wird im Plugin ein scheduler verwendet, nimmt er wie im folgenden Beispiel automatisch den Namen der jew. Plugin-Instanz an:
 ``` 
