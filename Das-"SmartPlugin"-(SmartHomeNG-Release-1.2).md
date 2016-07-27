@@ -16,4 +16,13 @@ Im Beispiel also SmartHomeNG Version 1.1, Plugin Version 2.
 `ALLOW_MULTIINSTANCE` sagt aus, ob das SmartPlugin multiinstanzfähig ist. Um ein Plugin multiinstanzfähig zu nutzen, muss jede Instanz des Plugins in der `plugin.conf` mit einem Wert `instance = <instance_name>` versehen werden.
 
 Instanzabhängige Itemattribute werden dann mit einen @ an die jew. Instanz gebunden. Bspw.:
-`<item_attribute>@<instance_name> = xyz`
+`<item_attribute>@<instance_name> = xyz`. Konkret bspw. beim AVM Plugin:
+```
+[...]
+[[wan]]   
+    [[[connection_status]]]
+        type = str
+        visu_acl = ro
+        avm_data_type@fritzbox_7490 = wan_connection_status
+[...]
+```
