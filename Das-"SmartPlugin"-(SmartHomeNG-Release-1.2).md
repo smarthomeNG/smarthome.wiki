@@ -26,3 +26,8 @@ Instanzabhängige Itemattribute werden dann mit einen @ an die jew. Instanz gebu
         avm_data_type@fritzbox_7490 = wan_connection_status
 [...]
 ```
+
+Wird im Plugin ein scheduler verwendet, nimmt er wie im folgenden Beispiel automatisch den Namen der jew. Plugin-Instanz an:
+``` 
+self._sh.scheduler.add(__name__, self._update_loop, prio=5, cycle=self._cycle, offset=2)
+```
