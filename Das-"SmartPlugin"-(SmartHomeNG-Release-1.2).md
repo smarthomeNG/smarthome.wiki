@@ -10,6 +10,7 @@ Mit SmartHomeNG Release 1.2 wird das sog. SmartPlugin eingeführt. Jedes SmartHo
 
 Jedes SmartPlugin muss zudem die Attribute PLUGIN_VERSION und ALLOW_MULTIINSTANCE setzen.
 
-`PLUGIN_VERSION` gibt die Versionsnummer des Plugins vor, wie unter "[/smarthomeNG/smarthome/wiki/Versionsnummern](/smarthomeNG/smarthome/wiki/Versionsnummern)" definiert. Die ersten beiden Stellen geben daher die Version von SmartHomeNG vor, die dritte Stelle die des Plugins. Im Beispiel also SmartHomeNG Version 1.1, Plugin Version 2.
+`PLUGIN_VERSION` gibt die Versionsnummer des Plugins vor, wie unter "[/smarthomeNG/smarthome/wiki/Versionsnummern](/smarthomeNG/smarthome/wiki/Versionsnummern)" definiert. Die ersten beiden Stellen geben daher die Version von SmartHomeNG vor, die dritte Stelle die des Plugins. 
+Im Beispiel also SmartHomeNG Version 1.1, Plugin Version 2.
 
 `ALLOW_MULTIINSTANCE` sagt aus, ob das SmartPlugin multiinstanzfähig ist.
