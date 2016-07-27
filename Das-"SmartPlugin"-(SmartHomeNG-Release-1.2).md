@@ -81,6 +81,9 @@ if value.lower() in ("no",  "n", "false", "f", "0", ""):
 
 **Beispiel am AVM Plugin:**
 Aus `plugin.conf`: 
+
 ```ssl = True```
+
 `__init__` Methode des Plugins:
+
 ```ssl = self.to_bool(ssl)```
