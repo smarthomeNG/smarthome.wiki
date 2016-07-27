@@ -15,6 +15,7 @@ Jedes SmartPlugin muss zudem die Attribute PLUGIN_VERSION und ALLOW_MULTIINSTANC
 Im Beispiel also SmartHomeNG Version 1.1, Plugin Version 2.
 
 `ALLOW_MULTIINSTANCE` sagt aus, ob das SmartPlugin multiinstanzfähig ist. Um ein Plugin multiinstanzfähig zu nutzen, muss jede Instanz des Plugins in der `plugin.conf` mit einem Wert `instance = <instance_name>` versehen werden.
+Über die Methode `get_info()` können Pluginname, Version und Instanzname abgerufen werden. Über `get_instance_name()` kann direkt der Instanzname des Plugins zugegriffen werden. Das Backend-Plugin zeigt die Werte grafisch unter dem Reiter "Plugins" an. 
 
 # Multiinstanzfähigkeit von Plugins
 Instanzabhängige Itemattribute werden dann mit einen @ an die jew. Instanz gebunden. Bspw.:
