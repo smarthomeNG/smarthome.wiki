@@ -13,7 +13,7 @@ Das Comfoair Plugin bietet direkten oder indirekten Zugriff auf eine Zehnder Com
 **Wichtig:** 
 Es darf immer nur entweder der Zugriff über die Zehnder-Steuerung (ComfoSense etc.) oder das Plugin erfolgen. Nie beides zusammen. Falls beide Steuerungsarten abwechselnd gewünscht sind, kann natürlich auch mit einer zwischengeschalteten RS232-Switchbox manuell umgeschaltet werden.
 
-## Für das Plugin benötigte Python-Methoden
+## Für das Plugin benötigte Python-Module
 * Serial
 * logging
 * socket
@@ -24,7 +24,7 @@ Es darf immer nur entweder der Zugriff über die Zehnder-Steuerung (ComfoSense e
 * commands (Eigene Methode für dieses Plugin)
 
 **Wichtig:**
-Bei Problemen unbedingt erst mal im Logfile von SmarthomeNG kontrollieren, ob eine Methode beim Start des Plugins nicht gefunden wurde und diese dann gegebenenfalls nachinstallieren.
+Bei Problemen unbedingt erst mal im Logfile von SmartHomeNG kontrollieren, ob eine Methode beim Start des Plugins nicht gefunden wurde und diese dann gegebenenfalls nachinstallieren.
 
 ## Plugin Konfigurationsparameter
 Je nachdem ob eine direkte (über RS232-Schnittstelle) oder indirekte (über RS232-IP-Adapter) Verbindung aufgebaut werden soll müssen die entsprechenden Zeilen auskommentiert werden. 
