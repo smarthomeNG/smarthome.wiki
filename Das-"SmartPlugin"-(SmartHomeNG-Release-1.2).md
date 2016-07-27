@@ -64,3 +64,14 @@ Wird im Plugin ein scheduler verwendet, nimmt er wie im folgenden Beispiel autom
 ``` 
 self._sh.scheduler.add(__name__, self._update_loop, prio=5, cycle=self._cycle, offset=2)
 ```
+
+# Zugriff auf Hilfsmethoden aus utils.py
+Die SmartPlugin Klasser erbt die Methoden der Klasse Utils aus /lib/utils.py. Hier sind folgende Hilfsfunktionen definiert:
+* to_bool()
+Konvertiert einen Wert in einen boolean. Hilfreich bspw. bei der Verarbeitung von Werten aus der `plugin.conf` in der `__init__` Methode eines SmartPlugins. Mögliche Werte:
+```
+if value.lower() in ("yes", "y", "true",  "t", "1"):
+    return True
+if value.lower() in ("no",  "n", "false", "f", "0", ""):
+    return False
+```
