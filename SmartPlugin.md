@@ -93,3 +93,5 @@ Aus `plugin.conf`:
 * [[backend|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]
 * [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]]
 * [[enigma2|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]] ```MI```
+
+Weitere Beispiele siehe Liste unter [Plugins](Plugins)
