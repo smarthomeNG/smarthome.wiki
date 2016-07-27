@@ -85,13 +85,13 @@ Aus `plugin.conf`:
 
 ```ssl = self.to_bool(ssl)```
 
-# Beispiele für SmartPlugins
+# Ausgewählte Beispiele für SmartPlugins
 
-```MI``` steht für MultiInstanz-Fähigkeit
+```MI``` steht für Multiinstanz-Fähigkeit
 
 * [[avm|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/avm]] ```MI```
 * [[backend|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]
-* [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]]
 * [[enigma2|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]] ```MI```
+* [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]]
 
 Weitere Beispiele siehe Liste unter [Plugins](Plugins)
