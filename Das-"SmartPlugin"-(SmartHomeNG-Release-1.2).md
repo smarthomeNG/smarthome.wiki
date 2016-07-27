@@ -1,3 +1,4 @@
+# Grundlagen
 Mit SmartHomeNG Release 1.2 wird das sog. SmartPlugin eingeführt. Jedes SmartHomeNG Plugin kann dafür von der Klasse SmartPlugin erben:
 ```
  from lib.model.smartplugin import SmartPlugin
@@ -15,6 +16,7 @@ Im Beispiel also SmartHomeNG Version 1.1, Plugin Version 2.
 
 `ALLOW_MULTIINSTANCE` sagt aus, ob das SmartPlugin multiinstanzfähig ist. Um ein Plugin multiinstanzfähig zu nutzen, muss jede Instanz des Plugins in der `plugin.conf` mit einem Wert `instance = <instance_name>` versehen werden.
 
+# Multiinstanzfähigkeit von Plugins
 Instanzabhängige Itemattribute werden dann mit einen @ an die jew. Instanz gebunden. Bspw.:
 `<item_attribute>@<instance_name> = xyz`. Konkret bspw. beim AVM Plugin:
 ```
