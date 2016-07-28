@@ -56,7 +56,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[(influxdata)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/influxdata/README.md]] ```SP``` | Ermöglicht Speicherung von Daten in InfluxData TSDB z.B. zur Erzeugung von Graphen mit Grafana oder Chronograf | rthill     |  
 | [[jointspace|https://github.com/smarthomeNG/smarthome/blob/master/plugins/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | Foxi352  |  
 | [[katrein|https://github.com/smarthomeNG/smarthome/blob/master/plugins/kathrein/README.md]]  | Kathrein Receiver  | ? (Johannes Mayr)  |  
-| [[knx|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |  
+| [[knx|https://github.com/smarthomeNG/smarthome/tree/master/plugins/knx/README.md]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |  
 | [[kostal|https://github.com/smarthomeNG/smarthome/blob/master/plugins/kostal/README.md]]  | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  
 | [[logo|https://github.com/smarthomeNG/smarthome/blob/master/plugins/logo/README.md]]  | Ansteuerung einer Siemens LOGO PLC  | ?           |  
 | [[luxtronic2|https://github.com/smarthomeNG/smarthome/blob/master/plugins/luxtronic2/README.md]]  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? (2ndsky) |  
