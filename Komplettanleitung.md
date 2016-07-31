@@ -244,15 +244,7 @@ sudo nano /etc/knxd.conf
 
 Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** auskommentieren und in der Zeile darunter **KNXD_OPTS="-u /tmp/eib -b ipt:_IP der knx Schnittstelle_"** eintragen. Wenn ein Router vorhanden ist oder eine USB-Schnittstelle, dann bitte an dieser Stelle in der Originalanleitung nach alternativen Anweisungen suchen.
 
-Damit knxd beim Start ausgeführt wird, ist noch eine Anpassung notwendig:
-
-    sudo nano /etc/default/knxd
-
-dann folgende Einträge anpassen:
-
-    START_KNXD=YES 
-
-Jetzt muß der knxd noch neu gestartet werden:
+Um die Änderungen wirksam werden zu lassen, muß der knxd noch neu gestartet werden:
 
 ```
 sudo systemctl stop knxd.service
@@ -274,6 +266,23 @@ knxtool groupswrite ip:localhost 1/0/170 1
 ```
 
 Sollte sich jetzt nichts tun, dann gibt es irgendwo einen Fehler und alles muß noch einmal geprüft werden. Vielleicht ist der Neustart des knxd vergessen oder ein Build-Fehler übersehen worden.
+
+Zu guter letzt müssen wir systemd noch mitteilen, das er den knxd beim Systemstart mitstarten soll:
+
+```
+sudo systemctl enable knxd.service
+```
+
+<!--- Für Systeme ohne systemd würde gelten:
+Damit knxd beim Start ausgeführt wird, ist noch eine Anpassung notwendig:
+
+    sudo nano /etc/default/knxd
+
+dann folgende Einträge anpassen:
+
+    START_KNXD=YES 
+-->
+
 
 # SmartHomeNG installieren
 
