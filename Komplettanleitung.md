@@ -242,14 +242,18 @@ Jetzt sollte noch der knxd auf die verwendete Schnittstelle angepasst werden. Da
 sudo nano /etc/knxd.conf
 ```
 
-Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** auskommentieren und in der Zeile darunter **KNXD_OPTS="-u /tmp/eib -b ipt:_IP der knx Schnittstelle_"** eintragen. Wenn ein Router vorhanden ist oder eine USB-Schnittstelle, dann bitte an dieser Stelle in der Originalanleitung nach alternativen Anweisungen suchen.
+Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** am besten auskommentieren und in der Zeile darunter dann die gewählten Parameter eintragen.
+
+Details zu Schnittstellen finden sich auf der [Github-Seite vom knxd](https://github.com/knxd/knxd). Für IP Schnittstelle und IP Router sind die Optionen im folgenden dargestellt:
+
+IP Schnittstelle: **KNXD_OPTS="-c -b ipt:_IP der knx Schnittstelle_"**
+IP Router: **KNXD_OPTS="-b ip:_IP des knx Routers_"**
+USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd#adding-a-tpuart-usb-interface) konsultieren, oder nach alternativen Anleitungen googlen wie z.B. [Michel's Techblog](http://michlstechblog.info/blog/raspberry-pi-eibd-with-a-knx-usb-interface/), bei [FHEM](https://forum.fhem.de/index.php?topic=54031.0).
 
 Um die Änderungen wirksam werden zu lassen, muß der knxd noch neu gestartet werden:
 
 ```
-sudo systemctl stop knxd.service
-sudo systemctl disable knxd.socket
-sudo systemctl start knxd.service
+sudo systemctl restart knxd.service
 ```
 
 Nun kann mittels 
