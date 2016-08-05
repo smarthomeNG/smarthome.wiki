@@ -143,74 +143,7 @@ Im gesamten Programmcode sind Anweisungen verteilt, die bestimmte Programmzustä
 
 Mit der **logging.yaml** kann man ziemlich fein steuern von welchen Modulen man welche Meldungen bekommen möchte. Sucht man beispielsweise einen hartnäckigen Fehler in einem neuen Plugin **Foo**, dann kann man das Logging für alle anderen Plugins gezielt reduzieren so das man sich aufs Wesentliche konzentrieren kann.
 
-Um die Logging-Funktion nutzen zu können, ist es zuerst nötig, das Pythonmodul yaml zu installieren. Dies funktioniert je nach Python-Version und Image durch einen der beiden Befehle:
-```
-sudo pip install pyyaml
-sudo pip-3.2 install pyyaml
-```
-
-Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:
-
-**formatters**: Definiert das Ausgabeformat der einzelnen Loggingeinträge. Mehrere unterschiedliche formatter können dazu verwendet werden, um unterschiedlich aussehende Logdateien zu erzeugen.
-
-**handlers**: Handler definieren die Log-Behandlungsroutinen/Ausgabekanäle die verwendet werden. In Python gibt es bereits mehrere vorimplementierte und mächtige Handler, die in der [Python Doku](https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handlers) beschrieben sind.
-
-**loggers**: Hier werden die einzelnen Logger definiert und was mit diesen Einträgen passiert, welche handler und formatter verwendet werden. Das Level konfiguriert dabei die Logtiefe für die einzelne Komponente. Bei den loggern ist nun möglich, einzelne Plugins oder Libs im Debug protokollieren zu lassen. Dazu sind in der Konfiguration bereits einige Beispiele.
-
-**Root**: Hier ist die Konfiguration des Root-Loggers der für die ganze Anwendung gilt. Dieser Root-Logger wird für alle Komponente verwendet die nicht unter "loggers:" konfiguriert sind.
-
-Weitere Infos zur Konfiguration sind in der Python Doku zu finden: [Logging Facility for Python](https://docs.python.org/3.4/library/logging.html#module-logging), [Logging Configuration](https://docs.python.org/3.4/library/logging.config.html#module-logging.config)
-
-In Plugins sollte der Logger in der __init__ Methode folgendermaßen angegeben werden, damit die Logging-Konfiguration auch einwandfrei funktioniert. __name__ wird dabei automatisch zum Namen des Plugins.
-```
-self.logger = logging.getLogger(__name__)
-```
-Wenn in einem Plugin der Logger nicht mit voriger Zeile initialisiert wird, muss das Plugins im "loggers"-Segment anders (ohne plugins.) angegeben werden:
-```
-  loggers:
-   DWD:
-     level: DEBUG
-```
-
-Die **logging.yaml** Datei sieht standardmäßig so aus und befindet sich im etc-Verzeichnis.
-```
-version: 1
-disable_existing_loggers: False
-formatters:
-  simple:
-    format: '%(asctime)s %(levelname)-8s %(threadName)-12s %(message)s'
-    datefmt: '%Y-%m-%d  %H:%M:%S'
-  detail:
-    format: '%(asctime)s %(levelname)-8s M:%(module)-14s T:%(threadName)-16s %(message)s -- %(filename)s:%(funcName)s:%(lineno)d'
-    datefmt: '%Y-%m-%d %H:%M:%S'
-
-handlers:
-  console:
-    class: logging.StreamHandler
-    formatter: detail
-    stream: ext://sys.stdout
-  file:
-    class: logging.handlers.TimedRotatingFileHandler
-    level: DEBUG
-    formatter: detail
-    when: midnight
-    backupCount: 7
-    filename: ./var/log/smarthome.log
-loggers:
-  plugins.knx:
-    handlers: [file, console]
-    level: INFO
-#  lib.scheduler:
-#    handlers: [file, console]
-#    level: DEBUG
-#  plugins.cli:
-#    handlers: [console]
-#    level: DEBUG
-root:
-    level: INFO
-    handlers: [file, console]
-```
-
+Weitere Informationen gibt es unter [[Konfiguration - Logging|Logging]]
 ## Dateien in items
 
 Hier finden sich die Dateien mit den Items. Es ist egal, wie viele Dateien hier abgelegt wurden. Alle Dateien die die Endung .conf besitzen, werden beim Start von SmartHomeNG gelesen und in die Struktur von SmartHomeNG eingebaut.
