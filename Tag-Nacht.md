@@ -9,7 +9,7 @@ Ist "true" (also 1) von Sonnenaufgang bis Sonnenuntergang, danach ist es "false"
 Ist "true" (also 1) von Sonnenuntergang bis Sonnenaufgang, danach ist es "false" (also 0)
 
 Welches der beiden Items man nutzen will, bleibt jedem selbst überlassen. Schließlich ist der Status des jeweiligen Items bereits eindeutig. Wichtig dafür ist natürlich, dass die richtigen Geo-Koordinaten und die Zeitzone in der smarthome.conf ([Beschreibung siehe Link](https://github.com/smarthomeNG/smarthome/wiki/Configuration)) hinterlegt sind sowie die aktuelle Uhrzeit auf dem Rechner eingestellt ist. 
-Um Tag/Nacht-Items zu erstellen, bringt SmarthomeNG bereits alles mit. Man kann einfach auf die SmarthomeNG internen Items `env.location.day` und `env.location.night` zugreifen:
+Um Tag/Nacht-Items zu erstellen, bringt SmarthomeNG bereits alles mit. Man kann einfach auf die SmarthomeNG internen Items `env.location.day` und `env.location.night` zugreifen.
 
 ## Beispiele: 
 ### Nutzung mit neuen items:
