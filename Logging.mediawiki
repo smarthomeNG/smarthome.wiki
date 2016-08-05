@@ -8,7 +8,7 @@ Dieses muss zuerst auf dem Rechner installiert werden:<br />
 bzw. auf älteren Installationen wie z.B. Raspberry PI mit älterem Python dann alternativ<br />
 <code>sudo pip-3.2 install pyyaml</code><br />
 
-Die Datei logging.yaml befindet sich bereits vorkonfiguriert in dem Verzeichnis.<br />
+Die Datei etc/logging.yaml befindet sich bereits vorkonfiguriert in dem Verzeichnis.<br />
 
 Die Datei sieht so aus:<br />
 
