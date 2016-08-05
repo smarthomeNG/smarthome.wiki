@@ -2,6 +2,7 @@
 
 ===Konfiguration des Loggings===
 
+`_test_`
 Zur Konfiguration des Loggings mit SmartHomeNG > v1.2 wird YAML verwendet.<br /><br />
 Dieses muss zuerst auf dem Rechner installiert werden:<br />
 <code>sudo pip install pyyaml</code><br />
