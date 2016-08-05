@@ -50,3 +50,6 @@ Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:<br/><br/>
 '''formatters''': Definiert das Ausgabeformat der einzelnen Loggingeinträge. Mehrere unterschiedliche formatter können dazu verwendet werden um unterschiedlich aussehende Logdateien zu erzeugen.<br/>
 '''handlers''': Handler definieren die Log-Behandlungsroutinen/Ausgabekanäle die verwendet werden. In Python gibt es bereits mehrere vorimplementiert und mächtige Handler die hier beschrieben sind:<br/>
 https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handlers
+
+'''loggers''': Hier werden die einzelnen Logger definiert und was mit diesen Einträgen passiert, welche handler und formatter verwendet werden. Das Level konfiguriert dabei die Logtiefe für die einzelne Komponente. Bei den loggern ist nun möglich einzelne Plugins oder Libs im Debug protokollieren zu lassen. Dazu sind in der Konfiguration bereits einige Beispiele.<br/>
+'''Root:''' Hier ist die Konfiguration des Root-Loggers der für die ganze Anwendung gilt. Dieser Root-Logger wird für alle Komponente verwendet die nicht unter loggers: konfiguriert sind.
