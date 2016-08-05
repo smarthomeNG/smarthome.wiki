@@ -58,7 +58,7 @@ https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handler
 ===Pluginentwicklung===
 
 Für die Entwickler von Plugins:
-Der Logger sollte nun nicht global mit logging.getLogger('') instanziert werden sondern innerhalb der __init__ Methode mit:
+Der Logger sollte nun nicht global mit logging.getLogger('') instanziert werden sondern innerhalb der *__init__* Methode mit:
 
 <code>
 self.logger = logging.getLogger(__name__)
