@@ -1,7 +1,7 @@
 ==Logging (ab SmartHomeNG v1.2)==
 
-Zur Konfiguration des Loggings mit SmartHomeNG > v1.2 wird YAML verwendet.
-Dieses muss zuerst auf dem Rechner installiert werden:
-<code>sudo pip install pyyaml</code>
-bzw. auf älteren Installationen wie z.B. Raspberry PI mit älterem Python dann alternativ
-<code>sudo pip-3.2 install pyyaml</code>
+Zur Konfiguration des Loggings mit SmartHomeNG > v1.2 wird YAML verwendet.\\
+Dieses muss zuerst auf dem Rechner installiert werden:\\
+<code>sudo pip install pyyaml</code>\\
+bzw. auf älteren Installationen wie z.B. Raspberry PI mit älterem Python dann alternativ\\
+<code>sudo pip-3.2 install pyyaml</code>\\
