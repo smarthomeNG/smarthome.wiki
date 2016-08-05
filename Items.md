@@ -97,7 +97,7 @@ Hier gibt es nun ein Attribut **eval_trigger** mit dem Item Namen **TemperaturFa
 Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Die Items müssen jeweils durch ein '|' voneinander getrennt werden. Der Ausdruck unter **eval** wird neu berechnet, wenn sich eines dieser Items verändert. Die Items können auch mit einem Stern generalisiert werden. Temperatur.* bedeutet, dass alle Kinderitems des Temperatur-Items zum Evaluieren des Items führen. Oder *.Trigger sorgt dafür, dass das Item durch alle Kind-Items mit dem Namen "Trigger" aktualisiert werden kann, also z.B. durch Temperatur.Trigger, Licht.OG.Trigger, etc.
 
 ## Attribut crontab
-Das Item wird zum Start von SmarthomeNG aktualisiert triggert dadurch unter Umständen eine zugewiesene Logik:
+Das Item wird zum Start von SmarthomeNG aktualisiert und triggert dadurch unter Umständen eine zugewiesene Logik:
 ```
 crontab = init
 ```
@@ -117,7 +117,11 @@ crontab = sunrise-10m
 crontab = sunset+6
 crontab = sunset
 ```
-sunset = Sonnenuntergang. Wird eine Addition oder Subtraktion hinzugefügt, ändert dies den Zeitpunkt der Evaluierung auf zwei Arten: Zahl mit m (10m) definiert einen Offset in Minuten. Ohne m bedeutet die Zahl, dass der Offset auf die angegebenen Grad am Horizont (Altitude der Sonne) gesetzt wird.
+sunset = Sonnenuntergang
+
+sunrise = Sonnenaufgang
+
+Wird eine Addition oder Subtraktion hinzugefügt, ändert dies den Zeitpunkt der Evaluierung auf zwei Arten: Zahl mit m (10m) definiert einen Offset in Minuten. Ohne m bedeutet die Zahl, dass der Offset auf die angegebenen Grad am Horizont (Altitude der Sonne) gesetzt wird.
 
 Sämtliche Optionen können durch '|' kombiniert werden. Durch Anhängen eines weiteren '=' wird der aufzurufenden Logik der entsprechende Wert mitgesendet. Das Beispiel setzt den Wert des Items täglich um Mitternacht auf 20:
 ```
