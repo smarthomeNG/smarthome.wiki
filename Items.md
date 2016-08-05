@@ -85,7 +85,7 @@ Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Di
 
 ## SmarthomeNG-interne Items "env"
 ### [[Standard env-Items (System-, Umgebungs- und Ortswerte)|env]]
-### [Beispiel für Tag/Nacht-Nutzung mit env-Items "env.location.day" und "env.location.night"](https://github.com/smarthomeNG/smarthome/wiki/Tag-Nacht)
+### [Beispiel für Nutzung der Items "env.location.day" und "env.location.night"](https://github.com/smarthomeNG/smarthome/wiki/Tag--Nacht-Items)
 
 ## Weiterführende Links
 ### [[Häufige Fehler|Items_FAQ]]
