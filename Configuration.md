@@ -148,6 +148,7 @@ sudo pip install pyyaml
 ```
 
 Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:
+
 **formatters**: Definiert das Ausgabeformat der einzelnen Loggingeinträge. Mehrere unterschiedliche formatter können dazu verwendet werden, um unterschiedlich aussehende Logdateien zu erzeugen.
 
 **handlers**: Handler definieren die Log-Behandlungsroutinen/Ausgabekanäle die verwendet werden. In Python gibt es bereits mehrere vorimplementierte und mächtige Handler, die in der [Python Doku](https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handlers) beschrieben sind.
