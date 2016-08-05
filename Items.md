@@ -86,7 +86,7 @@ Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Di
 ## env-Items
 "env" steht für "Environment" (=Umgebung).
 Die env-Items sind intern von SmarthomeNG zur Verfügung gestellte Standard-Items. Mit deren Hilfe können sehr einfach interne Zustände abgefragt und diese dann für die eigenen Items oder Logiken verwendet werden.
-Beispielsweise kann man damit beispielsweise ob es Tag oder Nacht ist, oder den aktuellen Sonnenstand sehr einfach abfragen.  
+Beispielsweise kann man damit die Zustände Tag/Nacht, oder den aktuellen Sonnenstand sehr einfach abfragen.  
 ### [[Standard env-Items (System-, Umgebungs- und Ortswerte)|env]]
 ### [Beispiel für Nutzung der Items "env.location.day" und "env.location.night](https://github.com/smarthomeNG/smarthome/wiki/Tag--Nacht-Items)
 
