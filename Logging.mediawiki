@@ -69,3 +69,8 @@ Wobei <code>__name__</code> ein sogenanntes magic ist. Dies bedeutet, dass pytho
 So wird aus plugins/cli/ der Name „plugins.cli“, aus lib/scheduler.py wird „lib.scheduler“
 Daher muss dann in der Konfiguration des Loggings der Name „plugin.cli“ angegeben werden.
 Verwendet man zur Instanziierung einen eigenen Namen wie z.B. self.logger = logging.getLogger(„DWD“) muss in der config auch dieser Name verwendet werden. Ohne plugin.
+<code>
+loggers:
+   DWD:
+     level: DEBUG
+</code>
