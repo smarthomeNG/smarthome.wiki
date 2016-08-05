@@ -28,15 +28,16 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 
 |Attribut|Beschreibung|
 | ---     | :--- |
-|    type| Um Werte zu speichern, muß ein Typ vorgegeben werden. Unterstützte Typen sind bool, num, str, list, dict, foo, scene (siehe Tabelle unten)
+|    type| Um Werte zu speichern, muss ein Typ vorgegeben werden. Unterstützte Typen sind bool, num, str, list, dict, foo, scene (siehe Tabelle unten)
 |    value| Ein Startwert für dieses Item
 |   name| ein optionaler Name für das Item
-|    cache| Wenn 'On', dann wird der Wert des Items zwischengespeichert und beim erneuten Start von SmartHomeNG wird der alte Wert aus dem Zwischenspeicher geladen (So was wie der Remanentspeicher vom HS)
+|    cache| Wenn 'On', dann wird der Wert des Items zwischengespeichert und beim erneuten Start von SmartHomeNG wird der alte Wert aus dem Zwischenspeicher geladen (vergleichbar mit dem Permanentspeicher vom HS)
 |   enforce_updates| Wenn 'On' führt jede Wertzuweisung ans Item dazu, das abhängige Logiken und item Evaluationen getriggert werden
 |   threshold| legt einen Schwellwert oder einen Schwellwertbereich fest., z.B. 21.4|25.0 der eine Logik triggert, wenn der Wert höher als 25.0 or niedriger als 21.4 ist. Es kann auch ein einzelner Wert notiert werden
 |    eval | eval legt einen Ausdruck fest, nach dem der Wert des Items berechnet wird. Mit eval_trigger wird festgelegt, wann eine (Neu)berechnung erfolgt (siehe Beschreibung unten)
 |    eval_trigger| Liste von Items, bei deren Veränderung eine Neuberechnung der in eval definierten Formel erfolgen soll (siehe Beschreibung unten)
-|    crontab und cycle| todo
+|    crontab| Die Evaluierung des Items findet zu angegebenen Zeitpunkten statt (siehe Beschreibung unten)
+|    cycle| Definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). cycle = 10 ruft das Itemm alle 10 Sekunden auf. cycle = 10 = 0 setzt zudem den Wert immer auf 0. Hierbei sollte das enforce_updates Attribut auf On stehen.
 |    autotimer | setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. 'autotimer = 5m = 0' setzt nach 5 Minuten den Wert des Items auf 0
 
 ## Attribut type
@@ -47,11 +48,11 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 | str| Eine Zeichenkette
 | list| Eine Liste/Array von Werten, findet bei bestimmten KNX Datenpunkten Anwendung
 | dict| Ein Python Dictionary
-| foo| allgemeiner Typ der nirgendwo hineinpasst
+| foo| allgemeiner Typ, der nirgendwo hineinpasst
 | scene| Spezialtyp für Szenen
 
 ## Attribut eval
-Wenn ein Item einen neue Wert zugewiesen bekommen soll (z.B. vom KNX oder Logik) wird der neue Wert zunächst in **value** zwischengespeichert. Wenn ein Attribut **eval** existiert, so wird der Ausdruck hinter **eval = ...** ausgeführt und das Ergebnis dieses Ausdrucks als neuer Wert ins Item übernommen.
+Wenn ein Item einen neuen Wert zugewiesen bekommen soll (z.B. via KNX oder Logik), wird der neue Wert zunächst in **value** zwischengespeichert. Wenn ein Attribut **eval** existiert, so wird der Ausdruck hinter **eval = ...** ausgeführt und das Ergebnis dieses Ausdrucks als neuer Wert ins Item übernommen.
 Sollten alter und neuer Wert des Items unterschiedlich sein oder ist das Attribut **enforce_updates** vorhanden und auf **True** gesetzt, dann werden abhängige Logiken getriggert. 
 
 Im folgenden Beispiel liefert ein Sensor die Temperatur in Fahrenheit. Das Item soll aber die Temperatur in °Celsius speichern. 
@@ -64,9 +65,21 @@ Im folgenden Beispiel liefert ein Sensor die Temperatur in Fahrenheit. Das Item 
     eval = (value - 32 ) * 5 / 9  # Aus 68°F werden somit 20°C
 ```
 
+Das Eval Attribut kann auch bis zu einem gewissen Grad Logiken beinhalten. Wichtig ist, dass bei der Angabe eines if auch ein else implementiert sein muss. Außerdem ist dem Item ein ***sh.*** voran zu setzen. Die () Klammern hinter dem Item sind nötig, um den Item-Wert abzufragen.
+
+```
+# items/sensor.conf
+[Temperatur]
+    [[Trigger]]
+        # Wird wahr, wenn die Temperatur über 20 Grad wird und falsch, wenn nicht.
+        type = bool
+        eval = 1 if sh.Temperatur() > 20 else 0
+        eval_trigger = Temperatur
+```
+
 ## Attribut eval_trigger
 
-Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald sich diese im Wert ändern, wird eine Neuberechnung gestartet. Das obige Beispiel erweitert könnte sein:
+Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald sich diese im Wert ändern, wird eine Neuberechnung gestartet. Das obige Beispiel könnte so erweitert werden:
 
 ```
 # items/sensor.conf
@@ -81,7 +94,42 @@ Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald
 
 Hier gibt es nun ein Attribut **eval_trigger** mit dem Item Namen **TemperaturFahrenheit**. Sobald sich dieses Item ändert, wird auch der Wert von **TemperaturCelsius** neu berechnet.
 
-Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Die Items müssen jeweils durch ein '|' voneinander getrennt werden. Der Ausdruck unter **eval** wird neu berechnet, wenn sich eines dieser Items verändert.
+Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Die Items müssen jeweils durch ein '|' voneinander getrennt werden. Der Ausdruck unter **eval** wird neu berechnet, wenn sich eines dieser Items verändert. Die Items können auch mit einem Stern generalisiert werden. Temperatur.* bedeutet, dass alle Kinderitems des Temperatur-Items zum Evaluieren des Items führen. Oder *.Trigger sorgt dafür, dass das Item durch alle Kind-Items mit dem Namen "Trigger" aktualisiert werden kann, also z.B. durch Temperatur.Trigger, Licht.OG.Trigger, etc.
+
+## Attribut crontab
+Das Item wird zum Start von SmarthomeNG aktualisiert triggert dadurch unter Umständen eine zugewiesene Logik:
+```
+crontab = init
+```
+
+Das Item soll zu bestimmten Zeitpunkten aktualisiert werden:
+```
+crontab = Minute Stunde Tag Wochentag
+```
+Minute: eine einzelne Zahl zwischen 0 und 59; eine Liste mit Kommas oder * (jede Minute)
+Stunde: eine einzelne Zahl zwischen 0 und 12; eine Liste mit Kommas oder * (jede Stunde)
+Tag: eine einzelne Zahl zwischen 0 und 28; eine Liste mit Kommas oder * (jeden Tag)
+Wochentag: eine einzelne Zahl zwischen 0 und 6 (0=Montag, 6=Sonntag); eine Liste mit Kommas oder * (jeden Tag)
+
+Das Item soll zu einem bestimmten Sonnenstand aktualisiert werden:
+```
+crontab = sunrise-10m
+crontab = sunset+6
+crontab = sunset
+```
+sunset = Sonnenuntergang. Wird eine Addition oder Subtraktion hinzugefügt, ändert dies den Zeitpunkt der Evaluierung auf zwei Arten: Zahl mit m (10m) definiert einen Offset in Minuten. Ohne m bedeutet die Zahl, dass der Offset auf die angegebenen Grad am Horizont (Altitude der Sonne) gesetzt wird.
+
+Sämtliche Optionen können durch '|' kombiniert werden. Durch Anhängen eines weiteren '=' wird der aufzurufenden Logik der entsprechende Wert mitgesendet. Das Beispiel setzt den Wert des Items täglich um Mitternacht auf 20:
+```
+crontab = 0 0 * * = 20
+```
+
+Zudem können durch Einsatz von Größer/Kleiner-Zeichen Grenzen für die Ausführung gesetzt werden:
+```
+crontab = 17:00<sunset  # zum Sonnenuntergang, aber nicht vor 17:00 Uhr
+crontab = sunset<20:00  # zum Sonnenuntergang, aber nicht nach 20:00 Uhr
+crontab = 17:00<sunset<20:00  # zum Sonnenuntergang, zwischen 17:00 und 20:00 Uhr
+```
 
 ## env-Items
 "env" steht für "Environment" (=Umgebung).
