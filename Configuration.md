@@ -158,6 +158,7 @@ Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:
 
 **Root**: Hier ist die Konfiguration des Root-Loggers der für die ganze Anwendung gilt. Dieser Root-Logger wird für alle Komponente verwendet die nicht unter "loggers:" konfiguriert sind.
 
+Weitere Infos zur Konfiguration sind in der Python Doku zu finden: [Logging Facility for Python](https://docs.python.org/3.4/library/logging.html#module-logging), [Logging Configuration](https://docs.python.org/3.4/library/logging.config.html#module-logging.config)
 In Plugins sollte der Logger in der __init__ Methode folgendermaßen angegeben werden, damit die Logging-Konfiguration auch einwandfrei funktioniert. __name__ wird dabei automatisch zum Namen des Plugins.
 ```
 self.logger = logging.getLogger(__name__)
