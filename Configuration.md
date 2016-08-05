@@ -142,9 +142,10 @@ Im gesamten Programmcode sind Anweisungen verteilt, die bestimmte Programmzustä
 
 Mit der **logging.yaml** kann man ziemlich fein steuern von welchen Modulen man welche Meldungen bekommen möchte. Sucht man beispielsweise einen hartnäckigen Fehler in einem neuen Plugin **Foo**, dann kann man das Logging für alle anderen Plugins gezielt reduzieren so das man sich aufs Wesentliche konzentrieren kann.
 
-Um die Logging-Funktion nutzen zu können, ist es zuerst nötig, das Pythonmodul yaml zu installieren:
+Um die Logging-Funktion nutzen zu können, ist es zuerst nötig, das Pythonmodul yaml zu installieren. Dies funktioniert je nach Python-Version und Image durch einen der beiden Befehle:
 ```
 sudo pip install pyyaml
+sudo pip-3.2 install pyyaml
 ```
 
 Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:
