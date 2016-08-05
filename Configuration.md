@@ -149,9 +149,11 @@ sudo pip install pyyaml
 
 Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:
 **formatters**: Definiert das Ausgabeformat der einzelnen Loggingeinträge. Mehrere unterschiedliche formatter können dazu verwendet werden, um unterschiedlich aussehende Logdateien zu erzeugen.
-**handlers**: Handler definieren die Log-Behandlungsroutinen/Ausgabekanäle die verwendet werden. In Python gibt es bereits mehrere vorimplementierte und mächtige Handler, die hier beschrieben sind:
-https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handlers
+
+**handlers**: Handler definieren die Log-Behandlungsroutinen/Ausgabekanäle die verwendet werden. In Python gibt es bereits mehrere vorimplementierte und mächtige Handler, die in der [Python Doku](https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handlers) beschrieben sind.
+
 **loggers**: Hier werden die einzelnen Logger definiert und was mit diesen Einträgen passiert, welche handler und formatter verwendet werden. Das Level konfiguriert dabei die Logtiefe für die einzelne Komponente. Bei den loggern ist nun möglich, einzelne Plugins oder Libs im Debug protokollieren zu lassen. Dazu sind in der Konfiguration bereits einige Beispiele.
+
 **Root**: Hier ist die Konfiguration des Root-Loggers der für die ganze Anwendung gilt. Dieser Root-Logger wird für alle Komponente verwendet die nicht unter "loggers:" konfiguriert sind.
 
 In Plugins sollte der Logger in der __init__ Methode folgendermaßen angegeben werden, damit die Logging-Konfiguration auch einwandfrei funktioniert. __name__ wird dabei automatisch zum Namen des Plugins.
