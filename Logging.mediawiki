@@ -49,3 +49,4 @@ https://docs.python.org/3.4/library/logging.html#module-logging<br/>
 Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:<br/><br/>
 '''formatters''': Definiert das Ausgabeformat der einzelnen Loggingeinträge. Mehrere unterschiedliche formatter können dazu verwendet werden um unterschiedlich aussehende Logdateien zu erzeugen.<br/>
 '''handlers''': Handler definieren die Log-Behandlungsroutinen/Ausgabekanäle die verwendet werden. In Python gibt es bereits mehrere vorimplementiert und mächtige Handler die hier beschrieben sind:<br/>
+https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handlers
