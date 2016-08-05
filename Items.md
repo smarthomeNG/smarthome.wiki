@@ -83,6 +83,9 @@ Hier gibt es nun ein Attribut **eval_trigger** mit dem Item Namen **TemperaturFa
 
 Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Die Items müssen jeweils durch ein '|' voneinander getrennt werden. Der Ausdruck unter **eval** wird neu berechnet, wenn sich eines dieser Items verändert.
 
+## SmarthomeNG-interne Items "env"
 ### [[Standard env-Items (System-, Umgebungs- und Ortswerte)|env]]
+### [Beispiel für Tag/Nacht-Nutzung mit env-Items "env.location.day" und "env.location.night"](https://github.com/smarthomeNG/smarthome/wiki/Tag-Nacht)
 
+## Weiterführende Links
 ### [[Häufige Fehler|Items_FAQ]]
