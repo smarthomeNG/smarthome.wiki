@@ -133,6 +133,8 @@ In der **logic.conf** werden die Logiken eingetragen. Der Name jeder Logik kommt
     crontab = init | 0,5,10,15,20,25,30,35,40,45,50,55 * * * # run every 5 minutes
 ```
 
+Detaillierte Infos zur crontab Konfiguration finden sich [[hier|https://github.com/smarthomeNG/smarthome/wiki/Items#attribut-crontab]].
+
 Für die weitere Konfiguration von Logiken geht es [[hier|Logiken]] weiter.
 
 ### Weitere Dateien
