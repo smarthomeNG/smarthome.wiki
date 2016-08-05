@@ -2,7 +2,6 @@
 
 ===Konfiguration des Loggings===
 
-**__test__**
 Zur Konfiguration des Loggings mit SmartHomeNG > v1.2 wird YAML verwendet.<br /><br />
 Dieses muss zuerst auf dem Rechner installiert werden:<br />
 <code>sudo pip install pyyaml</code><br />
@@ -59,13 +58,13 @@ https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handler
 ===Pluginentwicklung===
 
 Für die Entwickler von Plugins:
-Der Logger sollte nun nicht global mit logging.getLogger('') instanziert werden sondern innerhalb der `__init__` Methode mit:
+Der Logger sollte nun nicht global mit logging.getLogger('') instanziert werden sondern innerhalb der `_init_` Methode mit:
 
 <code>
 self.logger = logging.getLogger(__name__)
 </code>
 
-Wobei `__name__` ein sogenanntes magic ist. Dies bedeutet, dass python aus `__name__` den Namen des Plugins macht. <br/>
+Wobei `_name_` ein sogenanntes magic ist. Dies bedeutet, dass python aus `_name_` den Namen des Plugins macht. <br/>
 So wird aus plugins/cli/ der Name „plugins.cli“, aus lib/scheduler.py wird „lib.scheduler“
 Daher muss dann in der Konfiguration des Loggings der Name „plugin.cli“ angegeben werden.
 Verwendet man zur Instanziierung einen eigenen Namen wie z.B. <code>self.logger = logging.getLogger(„DWD“)</code> muss in der config auch dieser Name verwendet werden. Ohne plugin.
