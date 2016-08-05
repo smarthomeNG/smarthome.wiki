@@ -95,3 +95,7 @@ Aus `plugin.conf`:
 * [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]] (sehr minimalistisches Beispiel, gut um in die Materie hineinzukommen!)
 
 Weitere Beispiele siehe Liste unter [Plugins](Plugins)
+
+# Eigenes Plugin schreiben
+
+Als gute Basis um ein eigenes Plugin zu schreiben kann ein bereits vorhandenes (aktuelles) Plugin dienen wie z.B. das wol Plugin oder aber auch eine Kopie ```plugins/skeleton.py```.
