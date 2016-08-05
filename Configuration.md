@@ -11,14 +11,14 @@ Die Codebasis von SmartHomeNG ist in der Programmiersprache Python geschrieben. 
 (allerdings werden derzeit bei SmartHomeNG Linux-Besonderheiten genutzt so das z.B. Windows derzeit nicht genutzt werden kann)
 * multi-threaded
 
-Wichtig für den Einsteiger ist es zu wissen, das Python peinlich genau auf Einrückungen achtet. Etwas wie
+Wichtig für den Einsteiger ist es zu wissen, dass Python peinlich genau auf Einrückungen achtet. Etwas wie
 ```
 def foo(a):
    bar = a
  d = a
    x = a
 ```
-führt unweigerlich zu Fehlern. Auch ist ein Mischen von TAB und Leerzeichen oftmals eine Fehlerquelle. Um diese Quellen von Ärgernissen auszuschalten, macht es Sinn einen Editor zu nehmen, den man von vorne herein auf **UTF-8 ohne BOM** und umwandeln von **TAB in 4 Leerzeichen** einstellen kann. 
+führt unweigerlich zu Fehlern. Auch ist ein Mischen von TAB und Leerzeichen oftmals eine Fehlerquelle. Um diese Quellen von Ärgernissen auszuschalten, macht es Sinn einen Editor zu verwenden, den man von vorne herein auf **UTF-8 ohne BOM** und umwandeln von **TAB in 4 Leerzeichen** einstellen kann. 
 
 Passende Editoren sind z.B.
 
@@ -40,12 +40,12 @@ def foo(a):
 Gute Einführungen zu Python sind [[hier|Python]] zu finden. 
 
 # Verzeichnisse in SmartHomeNG
-Die Verzeichnisse sind unter **"/usr/local/smarthome/"** zu finden.
+Die Verzeichnisse sind im Hauptverzeichnis von smarthome zu finden, für gewöhnlich im Ordner **"/usr/local/smarthome/"**.
 
 | Verzeichnis| Beschreibung / Inhalt |
 | ---     | :--- |
 |bin 	  | Hauptmodul von SmarthomeNG |
-|dev 	  | Grundgerüst für ein Plugin zu finden |
+|dev 	  | Grundgerüst und Infos zur Pluginentwicklung |
 |doc 	  | Wird einmal die Dokumentation enthalten |
 |etc 	  | enthält mindestens **smarthome.conf**, **plugin.conf** und **logic.conf**. In diesen Dateien befindet sich die Konfiguration des Grundsystems |
 |examples | Beispiele für Items|
@@ -54,9 +54,9 @@ Die Verzeichnisse sind unter **"/usr/local/smarthome/"** zu finden.
 |logics   | Jede Logik bekommt hier eine kleine Datei mit Python Code
 |plugins  | Modulbibliothek für die Plugins. Jedes Plugin hat sein eigenes Unterverzeichnis
 |scenes   | Gespeicherte Szenen
-|tests    | Hilfsprogramme zum Test von Modulen des Systems
+|tests    | Hilfsprogramme zum Testen von Modulen des Systems
 |tools    | Hilfsprogramme 
-|var 	  | Daten die vom SmartHomeNG gespeichert und gelesen werden zur Laufzeit also z.B. Logdateien, cache, sqlite Datenbank, etc.
+|var 	  | Daten die vom SmartHomeNG zur Laufzeit gespeichert und gelesen werden  also z.B. Logdateien, cache, sqlite Datenbank, etc.
 
 ## Dateien in etc
 
@@ -73,7 +73,7 @@ tz = 'Europe/Berlin'
 ```
 ### plugin.conf
 
-Die **plugin.conf** enthält die Konfigurationsanweisungen für alle Plugins die benutzt werden sollen.
+Die **plugin.conf** enthält die Konfigurationsanweisungen für alle Plugins, die benutzt werden sollen.
 
 ```
 # plugin.conf
@@ -118,7 +118,7 @@ Für die weitere Einrichtung und Konfiguration von Plugins geht es [[hier|Plugin
 
 ### logic.conf
 
-In der **logic.conf** dann werden die Logiken eingetragen. Der Name jeder Logik kommt zwischen zwei eckige Klammern, der Eintrag **filename** verweist auf die Python-Datei die dann aufgerufen wird, wenn die Logik abgearbeitet werden soll. **crontab** schreibt fest, das die Logik zu bestimmten Zeiten ausgeführt werden soll:
+In der **logic.conf** werden die Logiken eingetragen. Der Name jeder Logik kommt zwischen zwei eckige Klammern, der Eintrag **filename** verweist auf die Python-Datei die dann aufgerufen wird, wenn die Logik abgearbeitet werden soll. **crontab** schreibt fest, dass die Logik zu bestimmten Zeiten ausgeführt werden soll. watch_item bestimmt, welche Items die Logik aufrufen können:
 
 ```
 # logic.conf
@@ -129,6 +129,7 @@ In der **logic.conf** dann werden die Logiken eingetragen. Der Name jeder Logik 
 [Beispiellogik]
     # Umgebungsvariablen des Systems werden aktualisiert, z.B. Diskusage
     filename = Beispiel.py
+    watch_item = *:Logikaufruf | item1.* | parent.item2
     crontab = init | 0,5,10,15,20,25,30,35,40,45,50,55 * * * # run every 5 minutes
 ```
 
@@ -138,7 +139,7 @@ Für die weitere Konfiguration von Logiken geht es [[hier|Logiken]] weiter.
 
 Zusätzlich sind ab der Version 1.2 auch noch **logging.yaml**, **plugin.conf.default** und **smarthome.conf.default** zu finden.
 Während sich der Inhalt der **.default** Dateien als Beispieldatei selbst erklärt, ist die **logging.yaml** noch erklärungsbedürftig: 
-Im gesamten Programmcode sind Anweisungen verteilt, die bestimmte Programmzustände loggen, also mitnotieren. Im einfachsten Fall sind das einfache Meldungen die z.B. den Start eines Plugins melden oder aber das setzen eines Items durch die Visu oder aber das Ausführen einer Datenbankkomprimierung. Es sind aber auch Meldungen dabei, die über Fehler berichten, z.B. wenn ein Item das über die Visu akualisiert werden soll gar nicht existiert oder wenn zum Beispiel ein Plugin einen Fehler bei der Abfrage von Daten eines Stromzählers meldet.
+Im gesamten Programmcode sind Anweisungen verteilt, die bestimmte Programmzustände loggen, also mitnotieren. Im einfachsten Fall sind das einfache Meldungen die z.B. den Start eines Plugins melden oder aber das setzen eines Items durch die Visu oder aber das Ausführen einer Datenbankkomprimierung. Es sind aber auch Meldungen dabei, die über Fehler berichten, z.B. wenn ein Item das über die Visu akualisiert werden soll, gar nicht existiert oder wenn zum Beispiel ein Plugin einen Fehler bei der Abfrage von Daten eines Stromzählers meldet.
 
 Mit der **logging.yaml** kann man ziemlich fein steuern von welchen Modulen man welche Meldungen bekommen möchte. Sucht man beispielsweise einen hartnäckigen Fehler in einem neuen Plugin **Foo**, dann kann man das Logging für alle anderen Plugins gezielt reduzieren so das man sich aufs Wesentliche konzentrieren kann.
 
@@ -159,6 +160,7 @@ Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:
 **Root**: Hier ist die Konfiguration des Root-Loggers der für die ganze Anwendung gilt. Dieser Root-Logger wird für alle Komponente verwendet die nicht unter "loggers:" konfiguriert sind.
 
 Weitere Infos zur Konfiguration sind in der Python Doku zu finden: [Logging Facility for Python](https://docs.python.org/3.4/library/logging.html#module-logging), [Logging Configuration](https://docs.python.org/3.4/library/logging.config.html#module-logging.config)
+
 In Plugins sollte der Logger in der __init__ Methode folgendermaßen angegeben werden, damit die Logging-Konfiguration auch einwandfrei funktioniert. __name__ wird dabei automatisch zum Namen des Plugins.
 ```
 self.logger = logging.getLogger(__name__)
@@ -211,7 +213,7 @@ root:
 
 ## Dateien in items
 
-Hier finden sich die Dateien mit den Items. Es ist egal, wie viele Dateien hier abgelegt wurden. Alle Dateien die die Endung .conf besitzen werden beim Start von SmartHomeNG gelesen und in die Struktur von SmartHomeNG eingebaut.
+Hier finden sich die Dateien mit den Items. Es ist egal, wie viele Dateien hier abgelegt wurden. Alle Dateien die die Endung .conf besitzen, werden beim Start von SmartHomeNG gelesen und in die Struktur von SmartHomeNG eingebaut.
 Eine genaue Beschreibung des Aufbaus findet sich [[hier|Items-und-Eval]].
 
 **Aus Gründen der Übersichtlichkeit macht es durchaus Sinn, die .conf-Dateien nach Räumen oder nach thematischen Gesichtspunkten aufzusplitten und die jeweiligen Items dort zu parametrieren.**
@@ -226,7 +228,7 @@ Eine genaue Beschreibung des Aufbaus findet sich [[hier|Items-und-Eval]].
 * zentralheizung.conf
 * ...
 
-**Wichtig: Wenn eine Item-Datei oder eine Logic-Datei neu erstellt oder geändert worden ist, muß SmartHomeNG neu gestartet werden.**
+**Wichtig: Wenn eine Item-Datei oder eine Logic-Datei neu erstellt oder geändert worden ist oder ein neues Plugin implementiert werden soll, muss SmartHomeNG neu gestartet werden.**
 
 Der Dienst kann über den entsprechenden Befehl "systemctl" neu gestartet werden.
 ```
