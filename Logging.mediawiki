@@ -1,5 +1,7 @@
 ==Logging (ab SmartHomeNG v1.2)==
 
+===Konfiguration des Loggings===
+
 Zur Konfiguration des Loggings mit SmartHomeNG > v1.2 wird YAML verwendet.<br /><br />
 Dieses muss zuerst auf dem Rechner installiert werden:<br />
 <code>sudo pip install pyyaml</code><br />
@@ -53,3 +55,8 @@ https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handler
 
 '''loggers''': Hier werden die einzelnen Logger definiert und was mit diesen Einträgen passiert, welche handler und formatter verwendet werden. Das Level konfiguriert dabei die Logtiefe für die einzelne Komponente. Bei den loggern ist nun möglich einzelne Plugins oder Libs im Debug protokollieren zu lassen. Dazu sind in der Konfiguration bereits einige Beispiele.<br/>
 '''Root:''' Hier ist die Konfiguration des Root-Loggers der für die ganze Anwendung gilt. Dieser Root-Logger wird für alle Komponente verwendet die nicht unter loggers: konfiguriert sind.
+
+===Pluginentwicklung===
+
+Für die Entwickler von Plugins:
+Der Logger sollte nun nicht global mit logging.getLogger('') instanziert werden sondern innerhalb der __init__ Methode mit:
