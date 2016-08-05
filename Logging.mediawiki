@@ -61,7 +61,7 @@ Für die Entwickler von Plugins:
 Der Logger sollte nun nicht global mit logging.getLogger('') instanziert werden sondern innerhalb der `_init_` Methode mit:
 
 <code>
-self.logger = logging.getLogger(__name__)
+self.logger = logging.getLogger(__name__) # 2 * underscore, name, 2* underscore 
 </code>
 
 Wobei `_name_` ein sogenanntes magic ist. Dies bedeutet, dass python aus `_name_` den Namen des Plugins macht. <br/>
