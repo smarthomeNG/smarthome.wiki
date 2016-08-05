@@ -4,6 +4,7 @@
    * [[Items|Items]]
    * [[Plugins|Plugins]]
    * [[Logiken|Logic]]
+   * [[Logging (ab 1.2)|Logging]]
 * [[Fehlersuche|SolveProblems]]
 * [[Update/Upgrade|Update]]
 * [[FAQ|FAQ]]
