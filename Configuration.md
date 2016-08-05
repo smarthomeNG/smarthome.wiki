@@ -139,9 +139,33 @@ Für die weitere Konfiguration von Logiken geht es [[hier|Logiken]] weiter.
 Zusätzlich sind ab der Version 1.2 auch noch **logging.yaml**, **plugin.conf.default** und **smarthome.conf.default** zu finden.
 Während sich der Inhalt der **.default** Dateien als Beispieldatei selbst erklärt, ist die **logging.yaml** noch erklärungsbedürftig: 
 Im gesamten Programmcode sind Anweisungen verteilt, die bestimmte Programmzustände loggen, also mitnotieren. Im einfachsten Fall sind das einfache Meldungen die z.B. den Start eines Plugins melden oder aber das setzen eines Items durch die Visu oder aber das Ausführen einer Datenbankkomprimierung. Es sind aber auch Meldungen dabei, die über Fehler berichten, z.B. wenn ein Item das über die Visu akualisiert werden soll gar nicht existiert oder wenn zum Beispiel ein Plugin einen Fehler bei der Abfrage von Daten eines Stromzählers meldet.
-Mit der **logging.yaml** kann man ziemlich fein steuern von welchen Modulen man welche Meldungen bekommen möchte.
-Sucht man beispielsweise einen hartnäckigen Fehler in einem neuen Plugin **Foo**, dann kann man das Logging für alle anderen Plugins gezielt reduzieren so das man sich aufs wesentliche konzentrieren kann.
 
+Mit der **logging.yaml** kann man ziemlich fein steuern von welchen Modulen man welche Meldungen bekommen möchte. Sucht man beispielsweise einen hartnäckigen Fehler in einem neuen Plugin **Foo**, dann kann man das Logging für alle anderen Plugins gezielt reduzieren so das man sich aufs Wesentliche konzentrieren kann.
+
+Um die Logging-Funktion nutzen zu können, ist es zuerst nötig, das Pythonmodul yaml zu installieren:
+```
+sudo pip install pyyaml
+```
+
+Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:
+**formatters**: Definiert das Ausgabeformat der einzelnen Loggingeinträge. Mehrere unterschiedliche formatter können dazu verwendet werden, um unterschiedlich aussehende Logdateien zu erzeugen.
+**handlers**: Handler definieren die Log-Behandlungsroutinen/Ausgabekanäle die verwendet werden. In Python gibt es bereits mehrere vorimplementierte und mächtige Handler, die hier beschrieben sind:
+https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handlers
+**loggers**: Hier werden die einzelnen Logger definiert und was mit diesen Einträgen passiert, welche handler und formatter verwendet werden. Das Level konfiguriert dabei die Logtiefe für die einzelne Komponente. Bei den loggern ist nun möglich, einzelne Plugins oder Libs im Debug protokollieren zu lassen. Dazu sind in der Konfiguration bereits einige Beispiele.
+**Root**: Hier ist die Konfiguration des Root-Loggers der für die ganze Anwendung gilt. Dieser Root-Logger wird für alle Komponente verwendet die nicht unter "loggers:" konfiguriert sind.
+
+In Plugins sollte der Logger in der __init__ Methode folgendermaßen angegeben werden, damit die Logging-Konfiguration auch einwandfrei funktioniert. __name__ wird dabei automatisch zum Namen des Plugins.
+```
+self.logger = logging.getLogger(__name__)
+```
+Wenn in einem Plugin der Logger nicht mit voriger Zeile initialisiert wird, muss das Plugins im "loggers"-Segment anders (ohne plugins.) angegeben werden:
+```
+  loggers:
+   DWD:
+     level: DEBUG
+```
+
+Die **logging.yaml** Datei sieht standardmäßig so aus und befindet sich im etc-Verzeichnis.
 ```
 version: 1
 disable_existing_loggers: False
