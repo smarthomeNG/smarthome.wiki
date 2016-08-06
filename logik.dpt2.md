@@ -38,6 +38,7 @@ visu_acl = rw
 
 ###item.conf
 <code>
+<pre>
 ['licht']
         [['zwangvalue']]
             knx_dpt = 5
@@ -53,5 +54,5 @@ visu_acl = rw
                 knx_cache = 3/0/9
                 cache = False
                 enforce_updates  = yes        
-
+</pre>
 </code>
