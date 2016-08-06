@@ -1,8 +1,7 @@
 Items mit DPT 2 können aus der Visu oder CLI nicht korrekt ausgegeben werden. Diese Logik löst das Problem mit Hilfe eines Hilfsitems und dieser Logik:
 ###logics/prio.py
 <code>
-#!/usr/bin/env python
-#
+
 logger.info(trigger)
 
 source_item = sh.return_item(trigger['source'])
