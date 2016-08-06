@@ -80,9 +80,13 @@ Das Eval Attribut kann auch bis zu einem gewissen Grad Logiken beinhalten. Wicht
 Weiters ist es möglich, direkt die Werte der eval_trigger im eval entsprechend auszuwerten:
 
 sum: Errechnet die Summe aller eval_trigger Items.
+
 avg: Errechnet den Mittelwert aller eval_trigger Items.
+
 and: Setzt den Wert des Items auf True, wenn alle eval_triggers Items True sind.
+
 or: Setzt den Wert des Items auf True, wenn eines der eval_triggers Items True sind.
+
 Beispiel:
 ```
 # items/sensor.conf
