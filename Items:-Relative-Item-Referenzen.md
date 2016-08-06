@@ -63,3 +63,60 @@ Angenommen **`my_item`** soll neu berechnet werden soll, falls **`my_item.child`
 ```
 
 **Beachten: ** **`eval`** enthält 2 Punkte. Um das Item Objekt zu referenzieren `sh.` und `.child`für die relative Referenz. Nach dem Start von SmartHomeNG enthält das Attribut **`eval`** dann `3 * sh.item_tree.grandparent.parent.my_item.child()`.
+
+## Nutzung relativer Item Referenzen in Plugins
+
+Relative Referenzen in Item-Attributen die durch Plugins definiert werden, können mit der folgenden Methode zu absoluten Referenzen aufgelöst werden:
+
+```
+    item.expand_relativepathes(attribute_name, begin_tag, end_tag)
+```
+
+Die Methode `expand_relativepathes()` hat die folgenden drei Parameter:
+
+| Parameter      | Bedeutung                   |
+| -------------- | --------------------------- |
+| attribute_name | Name des Attibutes, in dem die Referenzen aufgelöst werden sollen |
+| begin_tag      | Zeichen(kette), die den Beginn einer Item-Referenz kennzeichnet   |
+| end_tag        |Zeichen(kette), die das Ende einer Item-Referenz kennzeichnet      |
+
+Wenn das Attribut nur genau eine Referenz enthält, sind `begin_tag` und `end_tag` leer (`''`).
+
+Wenn Das Attribut einen String enthält, in dem eine oder mehrere Item-Referenzen enthalten sind, so muss über `begin_tag` und `end_tag` angegeben werden, woran die Item-Referenz erkannt werden kann.
+
+Die Auflösung zu absoluten Referenzen soll/muss in der `parse_item` Methode des Plugins erfolgen.
+
+### Beispiel
+
+Im Attribut **`sv_widget`** des Plugins **visu_smartvisu** sind eine oder mehrere Item-Referenzen enthalten.
+
+```
+[[[schreibtischleuchte]]]
+    sv_widget = {{ basic.switch('id_schreibtischleuchte', 'wohnung.buero.schreibtischleuchte.onoff') }}
+```
+
+Die Item Referenz wird dadurch erkannt, dass sie in `'`Zeichen eingeschlossen ist. Für das Attribut **`sv_widget`** muss der Aufruf also folgendermaßen lauten:
+
+```
+    item.expand_relativepathes('sv_widget', "'", "'")
+```
+
+Da im Beispiel oben ein absoluter Item-Pfad angegeben ist, passiert nichts. Wenn der Item-Pfad jedoch relativ wäre
+
+```
+[[[schreibtischleuchte]]]
+    sv_widget = {{ basic.switch('id_schreibtischleuchte', '.onoff') }}
+```
+
+würde bei dem Aufruf von `item.expand_relativepathes('sv_widget', "'", "'")` eine Auflösung zum absoluten Pfad erfolgen.
+
+Das **visu_smart_visu** Plugin unterstützt relative Item-Pfade in 4 Attributen. Die Methode **`parse_item`** des **visu_smart_visu** Plugins sieht folgendermaßen aus:
+
+```
+    def parse_item(self, item):
+        item.expand_relativepathes('sv_widget', "'", "'")	# ab Release 1.3
+        item.expand_relativepathes('sv_widget2', "'", "'")	# ab Release 1.3
+        item.expand_relativepathes('sv_nav_aside', "'", "'")	# ab Release 1.3
+        item.expand_relativepathes('sv_nav_aside2', "'", "'")	# ab Release 1.3
+```
+
