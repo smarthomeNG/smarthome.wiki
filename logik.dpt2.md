@@ -1,7 +1,8 @@
 Items mit DPT 2 können aus der Visu oder CLI nicht korrekt ausgegeben werden. Diese Logik löst das Problem mit Hilfe eines Hilfsitems und dieser Logik:
 ###logics/prio.py
-<code>
-
+<pre>
+#!/usr/bin/env python
+#
 logger.info(trigger)
 
 source_item = sh.return_item(trigger['source'])
@@ -26,18 +27,17 @@ if has_zwang:
         source_item.zwangsstellung([1,1])
 else:
     logger.debug("Kein Zwangsstellungsitem.")
-</code>
+</pre>
 
 ###logic.conf
-<code>
+<pre>
 [Prio]
 filename = prio.py
 watch_item = *.zwangvalue
 visu_acl = rw
-</code>
+</pre>
 
 ###item.conf
-<code>
 <pre>
 ['licht']
         [['zwangvalue']]
@@ -55,4 +55,3 @@ visu_acl = rw
                 cache = False
                 enforce_updates  = yes        
 </pre>
-</code>
