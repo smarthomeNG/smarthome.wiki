@@ -77,6 +77,27 @@ Das Eval Attribut kann auch bis zu einem gewissen Grad Logiken beinhalten. Wicht
         eval_trigger = Temperatur
 ```
 
+Weiters ist es möglich, direkt die Werte der eval_trigger im eval entsprechend auszuwerten:
+
+sum: Errechnet die Summe aller eval_trigger Items.
+avg: Errechnet den Mittelwert aller eval_trigger Items.
+and: Setzt den Wert des Items auf True, wenn alle eval_triggers Items True sind.
+or: Setzt den Wert des Items auf True, wenn eines der eval_triggers Items True sind.
+Beispiel:
+```
+# items/sensor.conf
+[Raum]
+    [[Temperatur]]
+        type = num
+        name = average temperature
+        eval = avg
+        eval_trigger = room_a.temp | room_b.temp
+    [[Praesenz]]
+        type = bool
+        name = movement in on the rooms
+        eval = or
+        eval_trigger = room_a.presence | room_b.presence
+```
 ## Attribut eval_trigger
 
 Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald sich diese im Wert ändern, wird eine Neuberechnung gestartet. Das obige Beispiel könnte so erweitert werden:
