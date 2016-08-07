@@ -40,7 +40,13 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 |    cycle| Definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). cycle = 10 ruft das Itemm alle 10 Sekunden auf. cycle = 10 = 0 setzt zudem den Wert immer auf 0. Hierbei sollte das enforce_updates Attribut auf On stehen.
 |    autotimer | setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. 'autotimer = 5m = 0' setzt nach 5 Minuten den Wert des Items auf 0
 
-## Attribut type
+Attribute werden in der Konfigurationsdatei in der Form 
+
+    <Attribut-Name> = <Attribut-Wert>
+ 
+angegeben. Als Attribut Wert wird alles bis zum Zeilenende oder bis zum Beginn eines Kommentars (`#`) angenommen. Aktuell können Attributs also nur einzeilig in der Konfigurationsdatei sein. (Ab dem Release 1.3 werden mehrzeilige Attribute unterstützt werden.)
+
+## Attribut `type`
 |type|Beschreibung|
 | ---     | :--- |
 | bool| Ein Wahrheitswert (on, 1, True or off, 0, False). Intern wird **True** und **False** benutzt, z.B. **if sh.item()**
@@ -51,7 +57,7 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 | foo| allgemeiner Typ, der nirgendwo hineinpasst
 | scene| Spezialtyp für Szenen
 
-## Attribut eval
+## Attribut `eval`
 Wenn ein Item einen neuen Wert zugewiesen bekommen soll (z.B. via KNX oder Logik), wird der neue Wert zunächst in **value** zwischengespeichert. Wenn ein Attribut **eval** existiert, so wird der Ausdruck hinter **eval = ...** ausgeführt und das Ergebnis dieses Ausdrucks als neuer Wert ins Item übernommen.
 Sollten alter und neuer Wert des Items unterschiedlich sein oder ist das Attribut **enforce_updates** vorhanden und auf **True** gesetzt, dann werden abhängige Logiken getriggert. 
 
@@ -102,7 +108,7 @@ Beispiel:
         eval = or
         eval_trigger = room_a.presence | room_b.presence
 ```
-## Attribut eval_trigger
+## Attribut `eval_trigger`
 
 Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald sich diese im Wert ändern, wird eine Neuberechnung gestartet. Das obige Beispiel könnte so erweitert werden:
 
@@ -121,7 +127,7 @@ Hier gibt es nun ein Attribut **eval_trigger** mit dem Item Namen **TemperaturFa
 
 Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Die Items müssen jeweils durch ein '|' voneinander getrennt werden. Der Ausdruck unter **eval** wird neu berechnet, wenn sich eines dieser Items verändert. Die Items können auch mit einem Stern generalisiert werden. Temperatur.* bedeutet, dass alle Kinderitems des Temperatur-Items zum Evaluieren des Items führen. Oder *.Trigger sorgt dafür, dass das Item durch alle Kind-Items mit dem Namen "Trigger" aktualisiert werden kann, also z.B. durch Temperatur.Trigger, Licht.OG.Trigger, etc.
 
-## Attribut crontab
+## Attribut `crontab`
 Das Item wird zum Start von SmarthomeNG aktualisiert und triggert dadurch unter Umständen eine zugewiesene Logik:
 ```
 crontab = init
