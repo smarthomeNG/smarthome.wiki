@@ -103,6 +103,11 @@ Nach einem Neustart passt sich nun bspw. bei Verwendung einer GUI die Auflösung
 
 Wenn kein Passwort für root vergeben wurde, dann wird der bei der Installation erstellte User (hier: smarthome) automatisch in die Gruppe für sudo aufgenommen.
 
+Falls man einen anderen Benutzernamen bei der Installation gewählt hat, muss man den User smarthome zunächst erstellen:
+```
+sudo  adduser smarthome --disabled-password --gecos "First Last,RoomNumber,WorkPhone,HomePhone" 
+```
+
 Den Benutzer **smarthome** in die **www-data**  Gruppe hinzufügen:
 
 ```
