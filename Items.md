@@ -163,9 +163,12 @@ crontab = 17:00<sunset<20:00  # zum Sonnenuntergang, zwischen 17:00 und 20:00 Uh
 ## env-Items
 "env" steht für "Environment" (=Umgebung).
 Die env-Items sind intern von SmarthomeNG zur Verfügung gestellte Standard-Items. Mit deren Hilfe können sehr einfach interne Zustände abgefragt und diese dann für die eigenen Items oder Logiken verwendet werden.
-Beispielsweise kann man damit die Zustände Tag/Nacht, oder den aktuellen Sonnenstand sehr einfach abfragen.  
-### [[Standard env-Items (System-, Umgebungs- und Ortswerte)|env]]
-### [Beispiel für Nutzung der Items "env.location.day" und "env.location.night](https://github.com/smarthomeNG/smarthome/wiki/Tag--Nacht-Items)
+Beispielsweise kann man damit die Zustände Tag/Nacht, oder den aktuellen Sonnenstand sehr einfach abfragen. 
+ 
+[[Standard env-Items (System-, Umgebungs- und Ortswerte)|env]]
+
+[Beispiel für Nutzung der Items "env.location.day" und "env.location.night](https://github.com/smarthomeNG/smarthome/wiki/Tag--Nacht-Items)
 
 ## Weiterführende Links
-### [[Häufige Fehler|Items_FAQ]]
+
+[[Häufige Fehler|Items_FAQ]]
