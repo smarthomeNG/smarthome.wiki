@@ -57,7 +57,7 @@ Die Datei **etc/logging.yaml** hat kein SmartHomeNG spezifisches Format. Sie wir
 
 Informationen zu dieser Python Funktion und den damit verbundenen Möglichkeiten gibt es hier: https://docs.python.org/3.4/library/logging.config.html#module-logging.config
 
-### Kurzdoku der Konfigurationseinträge
+### Kurzdoku der Einträge in der Konfigurationsdati
 
 Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:
 
@@ -67,6 +67,10 @@ Die einzelnen Konfigurationseinträge haben die folgende Bedeutung:
 | **handlers:**   | Handler definieren die Log-Behandlungsroutinen/Ausgabekanäle die verwendet werden. In Python gibt es bereits mehrere vorimplementierte und mächtige Handler-Typen die [[hier|https://docs.python.org/3.4/library/logging.handlers.html#module-logging.handlers]] beschrieben sind. Als eigentliche Handler sind in der Konfigurationsdatei **etc/logging.yaml** die Handler **`console`** und **`file`** vordefiniert. Wenn Log-Einträge z.B. in eine andere Datei geschrieben werden sollen, muss ein weiterer Handler definiert werden. |
 | **loggers:**    | Hier werden die einzelnen Logger definiert und was mit diesen Einträgen passiert, welche Handler und formatter verwendet werden. Das Level konfiguriert dabei die Logtiefe für die einzelne Komponente. Bei den loggern ist es nun möglich einzelne Plugins oder Libs im Debug protokollieren zu lassen. Dazu sind in der Konfiguration bereits einige Beispiele. |
 | **root:**       | Hier ist die Konfiguration des Root-Loggers der für die ganze Anwendung gilt. Dieser Root-Logger wird für alle Komponente verwendet die nicht unter loggers: konfiguriert sind.|
+
+Wenn man **Logger** definiert, welche die Log-Einträge über zusätzliche **Handler** ausgeben ist zu beachten, dass die Ausgabe zusätzlich IMMER durch den Standardhandler (**file:**) erfolgt. Dieses führt dazu, dass die Einträge sowohl in der Standard Log-Datei von SmartHomeNG, als auch in der zusätzlich definierten Log Datei erscheinen, falls der Level des Log Eintrages INFO oder höher ist.
+
+Wenn man möchte, dass im Standard Log nur WARNINGS und ERRORS erscheinen, muss ein zusätzlicher Eintrag im Handler **file:** erfolgen. Der Eintrag `level: WARNING` führt dazu, dass über den Handler **file:** nur Ausgaben für Fehler und Warnungen erfolgen. INFO und DEBUG Ausgaben erfolgen dann nur noch über den zusätzlichen Handler.
 
 ## Pluginentwicklung
 
