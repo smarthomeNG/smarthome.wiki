@@ -297,7 +297,7 @@ openssh-server apache2  git-core wget bereits installiert
 --->
 
 ```
-sudo apt-get -y install dialog php5 php5-json openntpd python3 python3-dev python3-setuptools unzip libawl-php php5-curl build-essential
+sudo apt-get -y install dialog openntpd python3 python3-dev python3-setuptools unzip build-essential
 sudo easy_install3 pip
 sudo pip install ephem
 sudo pip install pyyaml
@@ -399,6 +399,9 @@ sudo systemctl enable smarthome.service
 
 SmartVISU web Dateien installieren. Beim Erstellen dieser Anleitung war SmartVISU 2.7b die letzte verfügbare Master-Version. Es existiert noch ein Beta-Branch in dem einige Bugfixes sind. Wir nehmen hier nur den Master.
 Vor dem Installieren [auf der Projektseite](http://code.google.com/p/smartvisu/downloads/list) nachschauen und den Pfad gegebenfalls anpassen.
+```
+apt-get install libawl-php php5-curl php5 php5-json
+```
 
 ```
 cd /var/www/html
