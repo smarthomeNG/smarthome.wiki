@@ -22,6 +22,14 @@ Die richtige Referenzierung der Items wäre hier **Opa**, **Opa.Papa** und **Opa
 
 So wie die Items oben stehen, erfüllen Sie noch keine Funktion außer einer gewissen Gliederung. Aus diesem Grund kann man den Items Attribute zuweisen. 
 
+## Attribute 
+
+Attribute eines Items werden in der Konfigurationsdatei in der Form 
+
+    <Attribut-Name> = <Attribut-Wert>
+ 
+angegeben. Als Attribut Wert wird alles bis zum Zeilenende oder bis zum Beginn eines Kommentars (`#`) angenommen. Aktuell können Attributs also nur einzeilig in der Konfigurationsdatei sein. (Ab dem Release 1.3 werden mehrzeilige Attribute unterstützt werden.)
+
 ## Standard Attribute
 
 In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sind in der folgenden Liste aufgeführt. Zusätzlich können Plugins Attribute definieren. Die Bedeutung und Verwendung dieser Attribute ist in der Dokumentation des jeweiligen Plugins nachzulesen.
@@ -39,12 +47,6 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 |    crontab| Die Evaluierung des Items findet zu angegebenen Zeitpunkten statt (siehe Beschreibung unten)
 |    cycle| Definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). cycle = 10 ruft das Itemm alle 10 Sekunden auf. cycle = 10 = 0 setzt zudem den Wert immer auf 0. Hierbei sollte das enforce_updates Attribut auf On stehen.
 |    autotimer | setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. 'autotimer = 5m = 0' setzt nach 5 Minuten den Wert des Items auf 0
-
-Attribute werden in der Konfigurationsdatei in der Form 
-
-    <Attribut-Name> = <Attribut-Wert>
- 
-angegeben. Als Attribut Wert wird alles bis zum Zeilenende oder bis zum Beginn eines Kommentars (`#`) angenommen. Aktuell können Attributs also nur einzeilig in der Konfigurationsdatei sein. (Ab dem Release 1.3 werden mehrzeilige Attribute unterstützt werden.)
 
 ## Attribut `type`
 |type|Beschreibung|
