@@ -175,7 +175,7 @@ Beispielsweise kann man damit die Zustände Tag/Nacht, oder den aktuellen Sonnen
  
 [[Standard env-Items (System-, Umgebungs- und Ortswerte)|env]]
 
-[Beispiel für Nutzung der Items "env.location.day" und "env.location.night](https://github.com/smarthomeNG/smarthome/wiki/Tag--Nacht-Items)
+[[Beispiel für Nutzung der Items "env.location.day" und "env.location.night|Tag-Nacht-Items]]
 
 ## Weiterführende Links
 
