@@ -3,7 +3,6 @@
 * [[Konfiguration|Configuration]]
    * [[Items|Items]]
       * [[Systemitems|env]]
-      * [[Beispiel Systemitems Tag/Nacht|Tag-Nacht-Items]]
    * [[Plugins|Plugins]]
    * [[Logiken|Logic]]
       * [[Beispiele|Logik-Beispiele]]
