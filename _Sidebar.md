@@ -1,5 +1,6 @@
 ### [[Übersicht|Home]]
 * [[Installation|Installation]]
+   * [[Update/Upgrade|Update]]
 * [[Konfiguration|Configuration]]
    * [[Items|Items]]
       * [[Systemitems|env]]
@@ -8,7 +9,6 @@
       * [[Beispiele|Logik-Beispiele]]
    * [[Logging (ab 1.2)|Logging]]
 * [[Fehlersuche|SolveProblems]]
-* [[Update/Upgrade|Update]]
 * [[FAQ|FAQ]]
 
 ***
