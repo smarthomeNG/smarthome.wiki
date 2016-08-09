@@ -1,8 +1,18 @@
 ## Simple Beispiele
-[Beaufort Berechnung aus Windgeschwindigkeit](beaufort)<br>
-[Auswertung des DWD Plugins](DWD)<br>
-[Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM)<br>
-[Berechnung der Daten für das SmartVisu icon.zenith](icon.zenith)<br>
-[Triggern von KNX DPT 2 Werten, Zwangswert/Priorität](logik.dpt2)<br>
-[Anzahl-eingeschaltete-Lampen-ermitteln](Anzahl-eingeschaltete-Lampen-ermitteln)
+* [Beaufort Berechnung aus Windgeschwindigkeit](beaufort)<br>
+* [Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM)<br>
+* [Berechnung der Daten für das SmartVisu icon.zenith](icon.zenith)<br>
+* [Triggern von KNX DPT 2 Werten, Zwangswert/Priorität](logik.dpt2)<br>
+* [Anzahl-eingeschaltete-Lampen-ermitteln](Anzahl-eingeschaltete-Lampen-ermitteln)
+* [Gleichzeitiges Ein- oder Ausschalten](Gleichzeitiges-Ein--oder-Ausschalten)
+* [Warmwasserbereitung bei Ab-/Anwesenheit auf Aus/Automatik stellen](Logik-Warmwasser-An--Abwesenheit)
+* [Nachdimmen von Licht ab einer bestimmten Uhrzeit](Nachdimmen)
+* [Add Phonebook Entry (Asterisk/Snom)](Phonebook)
+* [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU)
+* [Weather-Underground (wunderground)](Weather-Underground-(wunderground))
+
 ## Komplexere Beispiele
+* [Auswertung des DWD Plugins](DWD)<br>
+* [Flexible Automatik für Raffstores](Logik-RaffstoreAutomatik)
+* [Zirkulationspumpe](Logik-Zirkulation-Anwesend-Warmwasser-Pulsweite)
+* [433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern](433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern)
