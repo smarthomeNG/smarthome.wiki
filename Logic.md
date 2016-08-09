@@ -127,6 +127,13 @@ Gibt alle Kinditems zurück, die ein Attribut besitzen wie in configattribute ü
 
 Mit dieser Methode kann die Laufzeiteigenschaft einer Logik verändert werden: `sh.scheduler.change('Wecker', active=False)` setzt die Logik ‘Wecker’ auf inaktiv. Zusätzlich kann noch **cron** und **cycle** angepasst werden.
 
+#### sh.scheduler.trigger()
+Damit kann aus einer Logik heraus eine andere Logik aufgerufen werden:
+
+`sh.scheduler.trigger('logic_name', by=logic.name, source='text', dt=sh.now())`
+- logic_name: Name der anderen, aufzurufenden Logik.
+- source (optional): Eine weitere Quellenangabe zum Auslöser des Aufrufes.
+
 ###sh.tools
 
 Die folgenden Funktionen stellen nützliche Werkzeuge bereit:
