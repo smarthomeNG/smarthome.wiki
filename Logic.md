@@ -171,6 +171,6 @@ In der Laufzeitumgebung der Logik sind folgende Python Module geladen:
 ## Systemitems
 [[env-Variablen|env]]
 
-## Beispiellogiken
-
- [[Beispiele|Logik-Beispiele]]
+## Weiterführende Informationen
+* [[Beispiellogiken|Logik-Beispiele]]
+* [[Logik-Programmierung mit Eclipse und Remote Debug auf SmartHomeNG|Logik-Programmierung-mit-Eclipse-und-Remote-Debug-auf-SmartHomeNG]]
