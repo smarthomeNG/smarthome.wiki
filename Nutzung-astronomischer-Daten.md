@@ -31,3 +31,6 @@ _env.location.sunrise_ ist dabei das Systemitem, dass von SmarthomeNG fertig ber
 				knx_send = 0/2/10
 				enforce_updates = true
 ```
+Erläuterung:
+
+In diesem Beispiel verwenden wir zwei Items. Das eigentliche Item für den Sonnenaufgang ist das _Zentral.Astronomie.Sonne.Aufgang_ - Item.
