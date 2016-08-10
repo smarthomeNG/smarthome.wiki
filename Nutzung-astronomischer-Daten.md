@@ -44,4 +44,4 @@ Fehlerquellen:
 
 Die Formatierung des Items entspricht nicht dem KNX-Datentyp - dann bekommt man unklare Fehlermeldungen, die meist daran liegen, dass z.B. ein Objekt erwartet wurde, aber eine Zeichenkette übergeben wurde, usw.
 
-Die Triggerung wird nicht ausgelöst, wenn beim Item Berechnung geschrieben _crontab = init | 30 2 * *_ wird (im Internet in einigen Beispielen so geschrieben).
+Die Triggerung wird nicht ausgelöst, wenn beim Item _Berechnung_ geschrieben _crontab = init | 30 2 * *_ wird (im Internet in einigen Beispielen so geschrieben).
