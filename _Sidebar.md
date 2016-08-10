@@ -4,6 +4,7 @@
 * [[Konfiguration|Configuration]]
    * [[Items|Items]]
       * [[Systemitems|env]]
+      * [[Beispiele|Item-Beispiele]]
    * [[Plugins|Plugins]]
    * [[Logiken|Logic]]
       * [[Beispiele|Logik-Beispiele]]
