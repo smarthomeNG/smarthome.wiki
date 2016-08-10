@@ -12,7 +12,7 @@ _env.location.sunrise_ ist dabei das Systemitem, dass von SmarthomeNG fertig ber
 
 ### Item (SmarthomeNG)
 
-`
+
 [Zentral]
 	[[Astronomie]]
 		[[[Sonne]]]
@@ -21,6 +21,7 @@ _env.location.sunrise_ ist dabei das Systemitem, dass von SmarthomeNG fertig ber
 				visu = yes
 				crontab = init = 1 | 30 2 * * = 1
 				enforce_updates = true
+
 			[[[[Aufgang]]]]
 				type = foo
 				visu = yes
@@ -29,4 +30,3 @@ _env.location.sunrise_ ist dabei das Systemitem, dass von SmarthomeNG fertig ber
 				knx_dpt = 10
 				knx_send = 0/2/10
 				enforce_updates = true
-`
