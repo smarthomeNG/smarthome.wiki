@@ -33,4 +33,6 @@ _env.location.sunrise_ ist dabei das Systemitem, dass von SmarthomeNG fertig ber
 ```
 Erläuterung:
 
-In diesem Beispiel verwenden wir zwei Items. Das eigentliche Item für den Sonnenaufgang ist das _Zentral.Astronomie.Sonne.Aufgang_ - Item.
+In diesem Beispiel verwenden wir zwei Items. Das eigentliche Item für den Sonnenaufgang ist das _Zentral.Astronomie.Sonne.Aufgang_ - Item. Damit der Sonnenaufgang bei diesem Item überhaupt berechnet wird, muss die Berechnung erst mal ausgelöst (getriggert) werden. Diese Triggerung wird über _eval_trigger = Zentral.Astronomie.Sonne.Berechnung_ ausgelöst. Dabei wird das Item _Zentral.Astronomie.Sonne.Berechnung_ aufgerufen, welches im oberen Codeausschnitt zu sehen ist.
+
+Beim Item für den Aufgang könnten wir nun natürlich auch das Systemitem _env.location.sunrise_ verwenden, dieses Item stellt den Sonnenaufgang im KNX aber nicht immer in der gewünschten Formatierung dar. Daher wird bei diesem Item stattdessen die eigentliche Funktion _sh.sun.rise()_ aufgerufen und in diesem Fall noch um die Zeitzone korrigiert _astimezone(sh.tzinfo())_.
