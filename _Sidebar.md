@@ -5,7 +5,7 @@
    * [[Items|Items]]
       * [[Systemitems|env]]
       * [[Beispiele|Beispiele-Items]]
-         * [[Astronomie|Beispiele-Items-Astronomie]]
+         * [[Astronomie|Nutzung-astronomischer-Daten]]
    * [[Plugins|Plugins]]
    * [[Logiken|Logic]]
       * [[Beispiele|Logik-Beispiele]]
