@@ -47,3 +47,11 @@ Die Formatierung des Items entspricht nicht dem KNX-Datentyp - dann bekommt man 
 _eval = sh.sun.rise().astimezone(sh.tzinfo()).strftime("%H:%M")_ ist zum Beispiel nicht geeignet, um den Wert in KNX als Datenpunttyp _Time_ zu übertragen.
 
 Die Triggerung wird nicht ausgelöst, wenn beim Item _Berechnung_ _crontab = init | 30 2 * *_ geschrieben wird (im Internet in einigen Beispielen so geschrieben).
+
+
+***
+Offene Punkte:
+
+Alle auf diesem Weg berechneten Werte sind nach meiner bisherigen Erfahrung noch nicht stabil und manchmal falsch, ev. verschluckt sich SmarthomeNG manchmal bei der Berechnung.
+
+Die Berechnung der Items _Tag_ und _Nacht_ erfolgt SmarthomeNG-intern über _sh.sun.rise(-6).day_, für KNX wäre es sinnvoll, die Systemitems _Tag_ und _Nacht_ parametergesteuert zu erzeugen (also die -6 über das Item festlegen zu können), weil z.B. für Flurlichtsteuerung o.ä. vielleicht schon 1h vor Sonnenuntergang die "Nacht" beginnen soll. 
