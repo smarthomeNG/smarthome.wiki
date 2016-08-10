@@ -349,8 +349,21 @@ cat >plugin.conf <<EOL
     class_path = plugins.onewire
 [visu]
     class_name = WebSocket
-    class_path = plugins.visu
-    smartvisu_dir = /var/www/html/smartVISU
+    class_path = plugins.visu_websocket
+#    ip = 0.0.0.0
+#    port = 2424
+#    tls = no
+#    wsproto = 4
+    acl = rw
+
+[smartvisu]
+    class_name = SmartVisu
+    class_path = plugins.visu_smartvisu
+    smartvisu_dir = /var/www/smartvisu
+#    generate_pages = True
+#    handle_widgets = True
+#    overwrite_templates = Yes
+#    visu_style = blk
 [cli]
     class_name = CLI
     class_path = plugins.cli
