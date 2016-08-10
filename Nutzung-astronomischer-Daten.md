@@ -31,5 +31,4 @@ _env.location.sunrise_ ist dabei das Systemitem, dass von SmarthomeNG fertig ber
 				knx_dpt = 10
 				knx_send = 0/2/10
 				enforce_updates = true
-
 `
