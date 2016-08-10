@@ -51,6 +51,6 @@ Updating 57c1163..8534021
 
 ### Fehlerquellen
 
-Es ist besser, das bisherige Verzeichnis /usr/local/smarthome zunächst umzubenennen und ein neues Verzeichnis für SmarthomeNG anzulegen. Es sind nur wenige Ordner, die dann einfach in die neue Version kopiert werden müssen (etc, items, logics...), sonst hat git später Probleme mit Updates.
+Es ist besser, das bisherige Verzeichnis _/usr/local/smarthome_ zunächst z.B. in _ /usr/local/smarthome.old_ umzubenennen und ein neues Verzeichnis _/usr/local/smarthome_ für SmarthomeNG anzulegen. Es sind nur wenige Ordner, die dann einfach in die neue Version kopiert werden müssen (etc, items, logics...), sonst hat git später Probleme mit Updates.
 
 Es kann sein, dass in der alten Version der automatische Start von smarthome.py anders erfolgt ist, wie jetzt beschrieben. Dann muss man die alte Startsystematik noch entfernen.
