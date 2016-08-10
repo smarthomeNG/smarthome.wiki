@@ -39,5 +39,9 @@ Beim Item für den Aufgang könnten wir nun natürlich auch das Systemitem _env.
 
 Die Triggerung dieser Berechnung wird im _Zentral.Astronomie.Sonne.Berechnung_ - Item durch das Attribut _crontab_ gesteuert. In diesem Beispiel erfolgt die Berechnung ein Mal täglich um 02.30, sowie beim Systemstart.
 
+
 Fehlerquellen:
 
+Die Formatierung des Items entspricht nicht dem KNX-Datentyp - dann bekommt man unklare Fehlermeldungen, die meist daran liegen, dass z.B. ein Objekt erwartet wurde, aber eine Zeichenkette übergeben wurde, usw.
+
+Die Triggerung wird nicht ausgelöst, wenn beim Item Berechnung geschrieben _crontab = init | 30 2 * *_ wird (im Internet in einigen Beispielen so geschrieben).
