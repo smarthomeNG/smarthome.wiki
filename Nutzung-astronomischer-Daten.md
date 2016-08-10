@@ -40,6 +40,7 @@ Beim Item für den Aufgang könnten wir nun natürlich auch das Systemitem _env.
 Die Triggerung dieser Berechnung wird im _Zentral.Astronomie.Sonne.Berechnung_ - Item durch das Attribut _crontab_ gesteuert. In diesem Beispiel erfolgt die Berechnung ein Mal täglich um 02.30, sowie beim Systemstart.
 
 
+***
 Fehlerquellen:
 
 Die Formatierung des Items entspricht nicht dem KNX-Datentyp - dann bekommt man unklare Fehlermeldungen im Logfile, die meist daran liegen, dass z.B. ein Objekt erwartet wurde, aber eine Zeichenkette übergeben wurde, usw. und im KNX meist gar nichts. _eval = sh.sun.rise().astimezone(sh.tzinfo()).strftime("%H:%M")_ ist zum Beispiel nicht geeignet, um den Wert in KNX als Datenpunttyp _Time_ zu übertragen.
