@@ -30,6 +30,7 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - Raspberry GPIO Plugin (in development)
 - Z-Wave
 - ZigBee
+- FS20
 
 ##Changes
 ###Core
