@@ -4,7 +4,7 @@
 * [[Konfiguration|Configuration]]
    * [[Items|Items]]
       * [[Systemitems|env]]
-      * [[Beispiele|Beispiele-Items]]
+      * Beispiele
          * [[Astronomie|Nutzung-astronomischer-Daten]]
    * [[Plugins|Plugins]]
    * [[Logiken|Logic]]
