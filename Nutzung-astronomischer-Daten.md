@@ -43,6 +43,7 @@ Die Triggerung dieser Berechnung wird im _Zentral.Astronomie.Sonne.Berechnung_ -
 ***
 Fehlerquellen:
 
-Die Formatierung des Items entspricht nicht dem KNX-Datentyp - dann bekommt man unklare Fehlermeldungen im Logfile, die meist daran liegen, dass z.B. ein Objekt erwartet wurde, aber eine Zeichenkette übergeben wurde, usw. und im KNX meist gar nichts. _eval = sh.sun.rise().astimezone(sh.tzinfo()).strftime("%H:%M")_ ist zum Beispiel nicht geeignet, um den Wert in KNX als Datenpunttyp _Time_ zu übertragen.
+Die Formatierung des Items entspricht nicht dem KNX-Datentyp - dann bekommt man unklare Fehlermeldungen im Logfile, die meist daran liegen, dass z.B. ein Objekt erwartet wurde, aber eine Zeichenkette übergeben wurde, usw. und im KNX meist gar nichts.
+_eval = sh.sun.rise().astimezone(sh.tzinfo()).strftime("%H:%M")_ ist zum Beispiel nicht geeignet, um den Wert in KNX als Datenpunttyp _Time_ zu übertragen.
 
 Die Triggerung wird nicht ausgelöst, wenn beim Item _Berechnung_ _crontab = init | 30 2 * *_ geschrieben wird (im Internet in einigen Beispielen so geschrieben).
