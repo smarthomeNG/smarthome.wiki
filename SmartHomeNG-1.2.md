@@ -40,11 +40,14 @@
 # Todo für Doku
 * Pluginentwicklung mit SmartPlugin
 * Nutzung der Multiinstanzfähigkeit (Plugin- / Itemanpassungen)
-* Wie konfiguriere ich Logging?
 
 # Für Release 1.3 geplante Features
 
 * Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbared machen. (bereits im Dev Zweig)
-* Relative Adressierung von Items in Config Dateien
+* Relative Adressierung von Items in Config Dateien (bereits im Dev Zweig)
 * Wunderground Unterstützung als Plugin
+
+geplant sind weiter:
+* database Plugin zur Unterstützung anderer Datenbank Engines als sqlite
+* Erweiterungen am Backend Plugin
 
