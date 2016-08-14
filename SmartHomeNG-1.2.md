@@ -1,4 +1,4 @@
-# Anpassungen des aktuell in DEV befindlich (Pre-)Release Stands
+# Anpassungen des aktuell in **Release-1.2** befindlichen Release Candidate Stands
 
 ## Neue CORE Features
 * Erweitertes Logging (Konfiguration via etc/logging.yaml)
@@ -34,6 +34,7 @@
 
 ## Entfallene Plugins
 
+* fritzbox - wird inhaltlich durch das erheblich leistungsfähigere avm Plugin ersetzt
 
 ***
 
@@ -42,6 +43,10 @@
 * Nutzung der Multiinstanzfähigkeit (Plugin- / Itemanpassungen)
 
 # Für Release 1.3 geplante Features
+
+## Anpassungen des aktuell in DEV befindlich (Pre-)Release Stands
+
+### Ein Blick in die weitere Zukunft.
 
 * Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbared machen. (bereits im Dev Zweig)
 * Relative Adressierung von Items in Config Dateien (bereits im Dev Zweig)
