@@ -178,6 +178,34 @@ Beispielsweise kann man damit die Zustände Tag/Nacht, oder den aktuellen Sonnen
 
 [[Beispiel für Nutzung der Items "env.location.day" und "env.location.night|Tag-Nacht-Items]]
 
+## Kommentare
+In den Konfigurationsdateien können Kommentare angegeben werden. Kommentare beginnen mit einem `#`. Beim Einlesen der Konfigurationsdateien in SmartHomeNG werden die Zeilen nur bis zum `#`-Zeichen eingelesen. Der Rest der Zeile wird als Kommentar verworfen.
+
+Kommentare sollten unter der Item Definition stehen, um sicher dem Item zugeordnet werden zu können.
+
+Beispiel:
+```
+# myitem.conf
+[Opa]
+   [[Mamma]]
+
+   # Zu welchem Item gehört dieser Kommentar?
+   [[Papa]]
+      [[[Kind]]]
+```
+
+Aufgrund der Leerzeile hinter `[[Mamma]]` kann man annehmen, dass der Kommentar zu `[[Papa]]`gehört. Sicher ist das jedoch nicht. Deutlicher (und interpretierbar durch Programme) ist es, wenn man den Kommentar (wenn er zu `[[Papa]]` gehört) so schreibt:
+```
+# myitem.conf
+[Opa]
+   [[Mamma]]
+
+   [[Papa]]
+      # Dieser Kommentar gehört zum Item Papa
+      [[[Kind]]]
+```
+
+
 ## Weiterführende Links
 
 [[Häufige Fehler|Items_FAQ]]
