@@ -77,27 +77,32 @@ Wenn man möchte, dass im Standard Log nur WARNINGS und ERRORS erscheinen, muss 
 Für die Entwickler von Plugins:
 Der Logger sollte nun nicht global mit logging.getLogger('') instanziert werden sondern innerhalb der &#95;&#95;init&#95;&#95; Methode mit:
 
-
-self.logger = logging.getLogger(&#95;&#95;name&#95;&#95;)
-
+```
+self.logger = logging.getLogger(__name__)
+```
 
 Wobei &#95;&#95;name&#95;&#95; ein sogenanntes magic ist. Dies bedeutet, dass python aus &#95;&#95;name&#95;&#95; den Namen des Plugins macht. <br/>
 So wird aus plugins/cli/ der Name „plugins.cli“, aus lib/scheduler.py wird „lib.scheduler“
 Daher muss dann in der Konfiguration des Loggings der Name „plugin.cli“ angegeben werden.
-Verwendet man zur Instanziierung einen eigenen Namen wie z.B. <code>self.logger = logging.getLogger(„DWD“)</code> muss in der config auch dieser Name verwendet werden. Ohne plugin.
-
+Verwendet man zur Instanziierung einen eigenen Namen wie z.B. 
+```
+self.logger = logging.getLogger(„DWD“)
+```
+muss in der config auch dieser Name verwendet werden. Ohne `plugin.`
+```
  loggers:
     DWD:
       level: DEBUG
-
+```
 Auf den Logger kann dann so zugegriffen werden:
-
+```
  self.logger.debug("")
  self.logger.info("")
-
+```
 Beispiel:
-
+```
  def __init__(self, smarthome, update='False', ip='127.0.0.1', port=2323):
      self.logger = logging.getLogger(__name__)
      # Logger verwenden:
      self.logger.debug("Debug Message")
+```
