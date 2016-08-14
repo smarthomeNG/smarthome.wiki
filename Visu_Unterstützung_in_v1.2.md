@@ -60,6 +60,6 @@ Falls die Funktionalitäten zur automatischen Generierung von smartVISU Seiten u
 
 ## Weitere Informationen
 
-Die Möglichkeiten der automatischen Generierung von smartVISU Seiten verden auf der Seite [Visu: smartVISU Autogeneration](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_in_v1.2) aufgezeigt.
+Die Möglichkeiten der automatischen Generierung von smartVISU Seiten werden auf der Seite [Visu: smartVISU Autogeneration](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_in_v1.2) aufgezeigt.
 
 Das smartVISU Widget Handling wird auf der Seite [smartVISU Widget-Handling in Release 1.2](https://github.com/smarthomeNG/smarthome/wiki/visu_smartvisu_widget_handling_in_v1.2) erläutert.
