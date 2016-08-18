@@ -255,19 +255,55 @@ IP Schnittstelle: **KNXD_OPTS="-c -b ipt:_IP der knx Schnittstelle_"**
 IP Router: **KNXD_OPTS="-b ip:_IP des knx Routers_"**
 USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd#adding-a-tpuart-usb-interface) konsultieren, oder nach alternativen Anleitungen googlen wie z.B. [Michel's Techblog](http://michlstechblog.info/blog/raspberry-pi-eibd-with-a-knx-usb-interface/), bei [FHEM](https://forum.fhem.de/index.php?topic=54031.0).
 
-Um die Änderungen wirksam werden zu lassen, muß der knxd noch neu gestartet werden:
+Um die Änderungen wirksam werden zu lassen, muß der knxd die neue Konfiguration noch berücksichtigen dazu muß er ggf. beendet und neu gestartet werden. Der knxd hat dazu zwei Einträge, zum einen ```knxd.socket``` der die normalerweise die Kommunikation über der Port 6720 übernimmt und der ```knxd.service``` der die restlichen Aufgaben übernimmt.
+
+Zunächst beenden des knxd:
 
 ```
-sudo systemctl restart knxd.service
+sudo systemctl stop knxd.service
+sudo systemctl stop knxd.socket
 ```
 
-Nun kann mittels 
+Um sicher zu gehen, das der knxd mit dem Systemstart auch gestartet wird muß dem systemd mitgeteilt werden das diese beiden Einträge auch eingeschaltet also ```enabled``` sind.
 
 ```
+sudo systemctl enable knxd.service
+sudo systemctl enable knxd.socket
+```
+
+Jetzt können wir den knxd starten mit 
+
+```
+sudo systemctl start knxd.socket
+sudo systemctl start knxd.service
+```
+
+Mit den folgenden Kommandos kann geprüft werden, ob die beiden Einträge ordnungsgemäßt funktionieren:
+
+```
+sudo systemctl status knxd.socket
 sudo systemctl status knxd.service
 ```
 
-geprüft werden, ob der knxd mit den korrekten Parametern läuft (active).
+Wenn alles ok ist, dann sieht das etwa so aus:
+
+```
+$ sudo systemctl status knxd.service
+● knxd.service - KNX Daemon
+   Loaded: loaded (/lib/systemd/system/knxd.service; enabled)
+   Active: active (running) since Sa 2016-08-13 10:03:27 CEST; 5 days ago
+ Main PID: 30769 (knxd)
+   CGroup: /system.slice/knxd.service
+           └─30769 /usr/bin/knxd -c -b ipt:192.168.10.38
+
+$ sudo systemctl status knxd.socket
+● knxd.socket - KNX Daemon (socket)
+   Loaded: loaded (/lib/systemd/system/knxd.socket; enabled)
+   Active: active (running) since Sa 2016-08-13 10:03:23 CEST; 5 days ago
+   Listen: /var/run/knx (Stream)
+           [::]:6720 (Stream)
+```
+
 Die Funktion des knxd läßt sich z.B.  testen mit einer Gruppenadresse (hier: 1/0/170) für einen Schaltaktor mit 1 oder 0.
 
 ```
@@ -275,12 +311,6 @@ knxtool groupswrite ip:localhost 1/0/170 1
 ```
 
 Sollte sich jetzt nichts tun, dann gibt es irgendwo einen Fehler und alles muß noch einmal geprüft werden. Vielleicht ist der Neustart des knxd vergessen oder ein Build-Fehler übersehen worden.
-
-Zu guter letzt müssen wir systemd noch mitteilen, das er den knxd beim Systemstart mitstarten soll:
-
-```
-sudo systemctl enable knxd.service
-```
 
 <!--- Für Systeme ohne systemd würde gelten:
 Damit knxd beim Start ausgeführt wird, ist noch eine Anpassung notwendig:
