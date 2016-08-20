@@ -353,7 +353,7 @@ Folgende Kommandos immer von der "cat" Zeile an bis zur Zeile unter "EOL" auswä
 Alternativ die Dateien mit "nano" oder sonst einem Editor erstellen.
 Die smarthome.conf ist natürlich anzupassen. Diese lat / lon Werte werden gebraucht, um unter anderem Sonnenaufgang / -untergang zu berechnen [Koordinaten ermitteln](http://www.mapcoordinates.net/de)
 Der [knx] Teil kann weggelassen werden, falls kein KNX benutzt wird.
-Der [ow] Teil kann weggelassen werden, falls kein 1-Wire benutzt wird.
+Der [ow] Teil **muß** weggelassen werden, falls kein 1-Wire benutzt wird.
 ```
 cat >smarthome.conf <<EOL
 # smarthome.conf
@@ -377,6 +377,18 @@ cat >plugin.conf <<EOL
 [ow]
     class_name = OneWire
     class_path = plugins.onewire
+
+# Bis SmartHomeNG 1.1 sind Autogenerierung von Webseiten und Websocket Schnittstelle
+# in einem Plugin vereint
+# diese Plugin wird ab SmartHomeNG 1.3 entfernt
+[visu]
+    class_name = WebSocket
+    class_path = plugins.visu
+    smartvisu_dir = /var/www/html/smartVISU
+
+# ab SmartHomeNG 1.2
+# sind Autogenerierung von webseiten für SmartVISU und Bereitstellung 
+# des Websockets zur Kommunikation zwischen SmartVISU und SmartHomeNG getrennt
 [visu]
     class_name = WebSocket
     class_path = plugins.visu_websocket
@@ -386,19 +398,27 @@ cat >plugin.conf <<EOL
 #    wsproto = 4
     acl = rw
 
+# erst ab SmartHomeNG 1.2
 [smartvisu]
     class_name = SmartVisu
     class_path = plugins.visu_smartvisu
-    smartvisu_dir = /var/www/smartvisu
+    # "neue" Linux Versionen (z.B. Debian Jessie 8.x, Ubuntu > 14.x)
+    smartvisu_dir = /var/www/html/smartVISU
+    # nur "alte" Linux-Variationen
+    #smartvisu_dir = /var/www/smartVISU
 #    generate_pages = True
 #    handle_widgets = True
 #    overwrite_templates = Yes
 #    visu_style = blk
+
+# Command Line Interface
+# wichtig für Funktionsprüfungen solange keine Visu zur Verfügung steht
 [cli]
     class_name = CLI
     class_path = plugins.cli
     ip = 0.0.0.0
     update = True
+    
 [sql]
     class_name = SQL
     class_path = plugins.sqlite
@@ -448,7 +468,7 @@ sudo systemctl enable smarthome.service
 SmartVISU web Dateien installieren. Beim Erstellen dieser Anleitung war SmartVISU 2.7b die letzte verfügbare Master-Version. Es existiert noch ein Beta-Branch in dem einige Bugfixes sind. Wir nehmen hier nur den Master.
 Vor dem Installieren [auf der Projektseite](http://code.google.com/p/smartvisu/downloads/list) nachschauen und den Pfad gegebenfalls anpassen.
 ```
-apt-get install libawl-php php5-curl php5 php5-json
+sudo apt-get install libawl-php php5-curl php5 php5-json
 ```
 
 ```
