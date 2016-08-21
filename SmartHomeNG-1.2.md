@@ -38,10 +38,6 @@
 
 ***
 
-# Todo für Doku
-* Pluginentwicklung mit SmartPlugin
-* Nutzung der Multiinstanzfähigkeit (Plugin- / Itemanpassungen)
-
 # Für Release 1.3 geplante Features
 
 ## Anpassungen des aktuell in DEV befindlich (Pre-)Release Stands
@@ -54,5 +50,5 @@
 
 geplant sind weiter:
 * database Plugin zur Unterstützung anderer Datenbank Engines als sqlite
-* Erweiterungen am Backend Plugin
+* Erweiterungen am Backend Plugin (bspw. grafische Logikeditierung mit blockly)
 
