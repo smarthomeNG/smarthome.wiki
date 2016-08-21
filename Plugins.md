@@ -65,7 +65,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ? (mknx)  |  
 | [[memlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/memlog/README.md]]  | Speicher Logeinträge im Speicher zur Anzeige in der VISU | ohinckel    |  
 | [[milight|https://github.com/smarthomeNG/smarthome/blob/master/plugins/milight/README.md]]  | Unterstützung von MiLight Leuchtmitteln  | ? (Stephan Schaade) |  
-| [[(mlgw)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]] ```SP``` | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | msinn   |  
+| [[mlgw|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]] ```SP``` | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | msinn   |  
 | modbus  | KEINE README VORHANDEN  | ? (Robert Budde) |  
 | [[mpd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/mpd/README.md]]  | Music Player Deamon (MPD) Unterstützung  | ? (mknx) |  
 | [[mqtt|https://github.com/smarthomeNG/smarthome/blob/master/plugins/mqtt/README.md]]  | Unterstützung für das MQTT protokoll | ?           |  
@@ -83,7 +83,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[rrd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rrd/README.md]]  | Unterstützung für RRD. Kann nicht zusammen mit dem sqlite Plugin genutzt werden.  | ? (mknx)  |  
 | [[rtr|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rtr/README.md]]  | Raum Temperatur Regler   | ? (TCr82)  |  
 | [[russound|https://github.com/smarthomeNG/smarthome/blob/master/plugins/russound/README.md]]  | Anbindung von Russound Audio Geräten | ?           |  
-| [[(simulation)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/simulation/README.md]] ```SP``` | Aufnahme und Abspielen von Aktionsreihenfolgen, ***ab SmartHomeNG v1.2***  | ?           |  
+| [[simulation|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/simulation/README.md]] ```SP``` | Aufnahme und Abspielen von Aktionsreihenfolgen, ***ab SmartHomeNG v1.2***  | ?           |  
 | skeleton  | [[Vorlage zur Erstellung neuer Plugins|https://github.com/smarthomeNG/smarthome/wiki/Write-a-plugin-5-minutes]]   | -           |  
 | [[sma|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sma/README.md]]  | Unterstützung für SMA Inverter SunnyBoy 5000TL-21, Sunny Tripower 8000TL-10, Sunny Tripower 12000TL-10   | ? (Robert Budde)  |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]] ```SP``` | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
