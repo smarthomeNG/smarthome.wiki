@@ -31,8 +31,8 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[apcups|https://github.com/smarthomeNG/smarthome/blob/master/plugins/apcups/README.md]]  | Unterstützung für smartUPS Geräte der Firma APC   | ?           |  
 | [[artnet|https://github.com/smarthomeNG/smarthome/tree/master/plugins/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    |  
 | [[asterisk|https://github.com/smarthomeNG/smarthome/tree/master/plugins/asterisk]]  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |  
-| [[avm|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/avm]] ```SP``` ```MI``` | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., ***ab SmartHomeNG v1.2***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/934835-avm-plugin]]           |  
-| [[backend|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]] ```SP``` | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, ***ab SmartHomeNG v1.2***  | [[psilo909, msinn, bmxp|https://knx-user-forum.de/forum/supportforen/smarthome-py/959964-support-thread-für-das-backend-plugin]]        |  
+| [[avm|https://github.com/smarthomeNG/smarthome/tree/master/plugins/avm]] ```SP``` ```MI``` | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., ***seit SmartHomeNG v1.2***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/934835-avm-plugin]]           |  
+| [[backend|https://github.com/smarthomeNG/smarthome/blob/master/plugins/backend/README.md]] ```SP``` | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten, ***seit SmartHomeNG v1.2***  | [[psilo909, msinn, bmxp|https://knx-user-forum.de/forum/supportforen/smarthome-py/959964-support-thread-für-das-backend-plugin]]        |  
 | [[boxcar|https://github.com/smarthomeNG/smarthome/blob/master/plugins/boxcar/README.md]]  | Boxcar Notification Service  | mode2k   |  
 | [[(buderus)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/buderus/README.md]]  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung), ***ab SmartHomeNG v1.3***    | rthill   |  
 | [[cli|https://github.com/smarthomeNG/smarthome/tree/master/plugins/cli]]  | [[ Command Line Interface für SmartHomeNG|CLI Plugin]]   | ? (mknx)  |  
@@ -47,12 +47,12 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[ebus|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ebus/README.md]]  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           |  
 | [[ecmd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ecmd/README.md]]  | Anbindung eines AVRMicrocontrollers. Das Protokoll gibt Zugriff auf 1wire Sensoren DS1820   | ? (Dirk Wallmeier)  |  
 | [[elro|https://github.com/smarthomeNG/smarthome/blob/master/plugins/elro/README.md]]  | Unterstützt elro-basierter Remote-Control-Switches  | ? (Brootux)   |  
-| [[enigma2|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]] ```SP``` ```MI``` | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***ab SmartHome v1.2***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/943871-enigma2-plugin]]  |  
+| [[enigma2|https://github.com/smarthomeNG/smarthome/tree/master/plugins/enigma2]] ```SP``` ```MI``` | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***seit SmartHome v1.2***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/943871-enigma2-plugin]]  |  
 | [[enocean|https://github.com/smarthomeNG/smarthome/blob/master/plugins/enocean/README.md]]  | Enocean Unterstützung     | ? (Robert Budde / aschwith)   |  
 | [[eta_pu|https://github.com/smarthomeNG/smarthome/tree/master/plugins/eta_pu]] ```SP``` | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   |
 | [[(gpio) |https://github.com/smarthomeNG/smarthome/blob/develop/plugins/gpio/README.md]] ```SP```  | GPIO Unterstützung für Rasberry Pi, ***ab SmartHomeNG v1.3***    | onkelandy   |  
-| [[(homematic)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/buderus/README.md]]  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung), ***ab SmartHomeNG v1.3***    | rthill    |  
-| [[hue|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | [[mworion|https://knx-user-forum.de/forum/supportforen/smarthome-py/41379-philips-hue-plugin-neu-v1-0-released]]   |  
+| [[homematic|https://github.com/smarthomeNG/smarthome/blob/master/plugins/buderus/README.md]]  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung), ***seit SmartHomeNG v1.2***    | rthill    |  
+| [[hue|https://github.com/smarthomeNG/smarthome/blob/master/plugins/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | [[mworion|https://knx-user-forum.de/forum/supportforen/smarthome-py/41379-philips-hue-plugin-neu-v1-0-released]]   |  
 | [[iaqstick|https://github.com/smarthomeNG/smarthome/blob/master/plugins/iaqstick/README.md]]  | Unterstützung für Applied Sensor iAQ Stick und Voltcraft CO-20    | ? (Robert Budde ) |  
 | [[ical|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ical/README.md]]  | Ermöglicht die Verwendung von Kalendern (ICS) | ? (mknx)     |  
 | [[(influxdata)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/influxdata/README.md]] ```SP``` | [[Ermöglicht Speicherung von Daten in InfluxData TSDB z.B. zur Erzeugung von Graphen mit Grafana oder Chronograf|Installation-InfluxDB,-Grafana-und-Plugin]] | rthill     |  
@@ -65,7 +65,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[mail|https://github.com/smarthomeNG/smarthome/tree/master/plugins/mail]]  | Integration von E-Mail-Accounts   | ? (mknx)  |  
 | [[memlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/memlog/README.md]]  | Speicher Logeinträge im Speicher zur Anzeige in der VISU | ohinckel    |  
 | [[milight|https://github.com/smarthomeNG/smarthome/blob/master/plugins/milight/README.md]]  | Unterstützung von MiLight Leuchtmitteln  | ? (Stephan Schaade) |  
-| [[mlgw|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/mlgw/README.md]] ```SP``` | Bang & Olufsen Masterlink Gateway, ***ab SmartHomeNG v1.2***   | msinn   |  
+| [[mlgw|https://github.com/smarthomeNG/smarthome/blob/master/plugins/mlgw/README.md]] ```SP``` | Bang & Olufsen Masterlink Gateway, ***seit SmartHomeNG v1.2***   | msinn   |  
 | modbus  | KEINE README VORHANDEN  | ? (Robert Budde) |  
 | [[mpd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/mpd/README.md]]  | Music Player Deamon (MPD) Unterstützung  | ? (mknx) |  
 | [[mqtt|https://github.com/smarthomeNG/smarthome/blob/master/plugins/mqtt/README.md]]  | Unterstützung für das MQTT protokoll | ?           |  
@@ -73,7 +73,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[network|https://github.com/smarthomeNG/smarthome/blob/master/plugins/network/README.md]]  | UDP und TCP Protokoll Unterstützung | ? (mknx)     |  
 | [[nma|https://github.com/smarthomeNG/smarthome/blob/master/plugins/nma/README.md]]  | Notify My Android Anbindung  | ?           |  
 | [[onewire|https://github.com/smarthomeNG/smarthome/blob/master/plugins/onewire/README.md]]  | 1-Wire Unterstützung über owserver  | ? (mknx) |  
-| [[OpenEnergyMonitor|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/OpenEnergyMonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  
+| [[OpenEnergyMonitor|https://github.com/smarthomeNG/smarthome/blob/master/plugins/OpenEnergyMonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  
 | [[operationlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/operationlog/README.md]]  | Implementierung seperater Logs    | ? (JanT112)  |  
 | [[pluggit|https://github.com/smarthomeNG/smarthome/blob/master/plugins/pluggit/README.md]]  | Anbindung einer KWL Pluggit AP310 über das Modbus Protokoll | ? (Henning Behrend / ratzi82)  |  
 | [[prowl|https://github.com/smarthomeNG/smarthome/blob/master/plugins/prowl/README.md]]  | Prowl Unterstützung  | ? (mknx)  |  
@@ -83,7 +83,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[rrd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rrd/README.md]]  | Unterstützung für RRD. Kann nicht zusammen mit dem sqlite Plugin genutzt werden.  | ? (mknx)  |  
 | [[rtr|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rtr/README.md]]  | Raum Temperatur Regler   | ? (TCr82)  |  
 | [[russound|https://github.com/smarthomeNG/smarthome/blob/master/plugins/russound/README.md]]  | Anbindung von Russound Audio Geräten | ?           |  
-| [[simulation|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/simulation/README.md]] ```SP``` | Aufnahme und Abspielen von Aktionsreihenfolgen, ***ab SmartHomeNG v1.2***  | ?           |  
+| [[simulation|https://github.com/smarthomeNG/smarthome/blob/master/plugins/simulation/README.md]] ```SP``` | Aufnahme und Abspielen von Aktionsreihenfolgen, ***seit SmartHomeNG v1.2***  | ?           |  
 | skeleton  | [[Vorlage zur Erstellung neuer Plugins|https://github.com/smarthomeNG/smarthome/wiki/Write-a-plugin-5-minutes]]   | -           |  
 | [[sma|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sma/README.md]]  | Unterstützung für SMA Inverter SunnyBoy 5000TL-21, Sunny Tripower 8000TL-10, Sunny Tripower 12000TL-10   | ? (Robert Budde)  |  
 | [[smarttv|https://github.com/smarthomeNG/smarthome/tree/master/plugins/smarttv]] ```SP``` | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
@@ -96,12 +96,12 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[sqlite|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite/README.md]] ```SP``` | Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |  
 | [[sqlite_visu2_8|https://github.com/smarthomeNG/smarthome/blob/master/plugins/sqlite_visu2_8/README.md]] ```SP``` | Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |  
 | [[squeezebox|https://github.com/smarthomeNG/smarthome/blob/master/plugins/squeezebox/README.md]]  | Anbindung von Squeezebox Devices. Eine laufender Logitech Media Server wird benötigt.   | [[Robert|https://knx-user-forum.de/forum/supportforen/smarthome-py/28692-√-neues-plugin-logitech-squeezebox-anregungen]]  |  
-| [[(systemair)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/systemair/README.md]]  | Unterstützung für Systemair residential air units über Modbus, ***ab SmartHomeNG v1.2***    | pfischi           |  
-| [[(tankerkoenig)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/tankerkoenig/README.md]] ```SP``` | [[Benzinpreise|tankerkoenig]], ***ab SmartHomeNG v1.2***   | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/938924-benzinpreis-plugin]]  |  
+| [[systemair|https://github.com/smarthomeNG/smarthome/blob/master/plugins/systemair/README.md]]  | Unterstützung für Systemair residential air units über Modbus, ***seit SmartHomeNG v1.2***    | pfischi           |  
+| [[tankerkoenig|https://github.com/smarthomeNG/smarthome/blob/master/plugins/tankerkoenig/README.md]] ```SP``` | [[Benzinpreise|tankerkoenig]], ***seit SmartHomeNG v1.2***   | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/938924-benzinpreis-plugin]]  |  
 | [[tellstick|https://github.com/smarthomeNG/smarthome/blob/master/plugins/tellstick/readme.md]]  | Unterstützung für TellStick und TellStick Duo RF Transmitter  | ? (Matthieu Gaigniere)  |  
 | [[uzsu|https://github.com/smarthomeNG/smarthome/blob/master/plugins/uzsu/README.md]]  | Universelle Zeitschaltuhr   | ? (Niko Will)  |  
-| [[visu_smartvisu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]] ```SP``` | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn   |  
-| [[visu_websocket|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md]] ```SP``` | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn    |  
+| [[visu_smartvisu|https://github.com/smarthomeNG/smarthome/blob/master/plugins/visu_smartvisu/README.md]] ```SP``` | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***seit SmartHomeNG v1.2***  | msinn   |  
+| [[visu_websocket|https://github.com/smarthomeNG/smarthome/blob/master/plugins/visu_websocket/README.md]] ```SP``` | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***seit SmartHomeNG v1.2***  | msinn    |  
 | [[volkszähler|https://github.com/smarthomeNG/smarthome/blob/master/plugins/volkszaehler/README.md]]  | Auslesen von Energiemessern und Sensoren, die das S0 Protokoll unterstützen  | ? (st0ne)   |  
 | [[vr100|https://github.com/smarthomeNG/smarthome/blob/master/plugins/vr100/README.md]]  | Anbindung eines Vorwerk Kobold VR100 Staubsaugers. Der Kobold muss mit einem Bluetooth Modul ausgerüstet sein | ? (Robert Budde)  |  
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) |  
