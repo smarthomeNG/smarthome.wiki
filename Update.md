@@ -8,6 +8,18 @@ Bei Linux Betriebsystemversionen gibt es tiefgreifende Änderungen, was die Syst
 Die Art und Weise wie Systemunterbauten für SmartHomeNG laufen haben sich also grundlegend angepaßt. Als "alter Linuxhase" ist das sicher mit einem Distributionsupgrade schnell erledigt aber dann kommen noch solche Dinge wie Umstellung von eibd auf knxd dazu.
 Es kann also sinnvoll sein ein frisch installiertes System auf Basis SmartHomeNG einem aktualisierten System vorzuzuiehen. In diesem Fall müssen nur die Konfigurationen vom SmartHomeNG angepaßt und die smartVISU Dateien rüberkopiert werden. Zusätzlich sind noch die Dateien der SQLite zu migrieren.
 
+## Update von SmarthomeNG ab V1.1 und höher
+
+Wenn man SmarthomeNG laut der [Komplettanleitung](https://github.com/smarthomeNG/smarthome/wiki/Komplettanleitung) (mithilfe "git clone [...]") installiert hat, in das Verzeichnis "smarthome" wechseln und anschliessend
+```
+git pull
+```
+eingeben. Daraufhin sollte der Update-Vorgang starten. Zum Abschluss SmarthomeNG noch mit
+```
+sudo service smarthome restart
+```
+neu starten. Das war`s. 
+
 ## Anpassen der Repositories
 
 Wenn man Smarthome noch mit git aus dem alten Repository installiert hat (z.B. wie in einer der Komplettanleitungen beschrieben), verweisen die Pfade noch dorthin. Man kann aber recht einfach auf das neue Repository von SmartHomeNG umstellen. Dazu zunächst ins Unterverzeichnis vom smarthome wechseln (kann auf Raspi auch anders sein, z.B. /usr/smarthome) auf den Stand prüfen:
