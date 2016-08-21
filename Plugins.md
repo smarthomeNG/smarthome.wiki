@@ -102,8 +102,8 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[tellstick|https://github.com/smarthomeNG/smarthome/blob/master/plugins/tellstick/readme.md]]  | Unterstützung für TellStick und TellStick Duo RF Transmitter  | ? (Matthieu Gaigniere)  |  
 | [[uzsu|https://github.com/smarthomeNG/smarthome/blob/master/plugins/uzsu/README.md]]  | Universelle Zeitschaltuhr   | ? (Niko Will)  |  
 | [[visu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu/README.md]]  | Visualisierungs-Unterstützung (smartVISU), ***bis smarthomeNG v1.1***   | -   |  
-| [[(visu_smartvisu)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]] ```SP``` | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn   |  
-| [[(visu_websocket)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md]] ```SP``` | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn    |  
+| [[visu_smartvisu|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md]] ```SP``` | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn   |  
+| [[visu_websocket|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md]] ```SP``` | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***ab SmartHomeNG v1.2***  | msinn    |  
 | [[volkszähler|https://github.com/smarthomeNG/smarthome/blob/master/plugins/volkszaehler/README.md]]  | Auslesen von Energiemessern und Sensoren, die das S0 Protokoll unterstützen  | ? (st0ne)   |  
 | [[vr100|https://github.com/smarthomeNG/smarthome/blob/master/plugins/vr100/README.md]]  | Anbindung eines Vorwerk Kobold VR100 Staubsaugers. Der Kobold muss mit einem Bluetooth Modul ausgerüstet sein | ? (Robert Budde)  |  
 | [[wettercom|https://github.com/smarthomeNG/smarthome/tree/master/plugins/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) |  
