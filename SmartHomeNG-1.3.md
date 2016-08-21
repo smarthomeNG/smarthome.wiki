@@ -8,6 +8,7 @@
 * Relative Adressierung von Items in Config Dateien (bereits im Dev Zweig)
 * Matching von Items basierend auf ihrem Wert
 * Wunderground Unterstützung als Plugin
+* Unterstützung von YAML als einheitliches Konfigurationsformat
 
 geplant sind weiter:
 * database Plugin zur Unterstützung anderer Datenbank Engines als sqlite
