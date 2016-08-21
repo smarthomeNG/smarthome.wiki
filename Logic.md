@@ -100,7 +100,7 @@ for item in sh.return_items():
 ```   
 ####  sh.match_items(regex)
 
-Gibt alle Items zurück, bei denen ein Test des regex Ausdruckes auf den Itempfade wahr ergibt.
+Gibt alle Items zurück, bei denen ein Test des "regex" Ausdruckes (Wildcard-Suche) auf den Itempfade wahr ergibt. Zu weiteren Einschränkung kann auf das Vorhandensein eines Attributes geprüft sowie auf deren Wert.
 
 ```
 for item in sh.match_items('*.licht'):      # Wählt alle Items aus, deren Pfadname mit licht endet
@@ -108,6 +108,10 @@ for item in sh.match_items('*.licht'):      # Wählt alle Items aus, deren Pfadn
 
 for item in sh.match_items('*.licht:blau'): # Wählt alle Items aus, deren Pfadname mit licht endet und die ein Attribut 'blau' besitzen
     logger.info(item.id())
+
+for item in sh.match_items('*.licht:blau[100]'): # Wählt alle Items aus, deren Pfadname mit licht endet und die ein Attribut 'blau' besitzen mit dem Wert 100
+    logger.info(item.id())
+
 ```
 
 #### sh.find_items(configattribute)
