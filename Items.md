@@ -170,7 +170,7 @@ crontab = sunset
 
 Sämtliche Optionen können durch '|' kombiniert werden. Durch Anhängen eines weiteren '=' wird der aufzurufenden Logik der entsprechende Wert mitgesendet. Das Beispiel setzt den Wert des Items täglich um Mitternacht auf 20:
 ```
-crontab = 0 0 * * = 20
+crontab = 0 0 * * = 20 | sunrise
 ```
 
 ## env-Items
