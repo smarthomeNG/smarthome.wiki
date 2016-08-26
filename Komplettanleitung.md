@@ -331,17 +331,20 @@ apt-get update nicht notwendig
 openssh-server apache2  git-core wget bereits installiert
 --->
 
+<!---
 ```
 sudo apt-get -y install dialog openntpd python3 python3-dev python3-setuptools unzip build-essential
 sudo easy_install3 pip
-sudo pip install ephem
-sudo pip install pyyaml
+```
+--->
+
+```
+sudo apt-get -y install dialog python3 python3-dev python3-setuptools unzip build-essential
+sudo apt-get install python3-pip
 ```
 
-pip ist der Python Package Manager,
-ephem ist für Astronomie-Berechnung via Python
-
 SmartHomeNG Dateien vom github holen
+
 ```
 cd /usr/local
 sudo git clone git://github.com/smarthomeNG/smarthome.git
@@ -425,6 +428,20 @@ cat >plugin.conf <<EOL
 EOL
 ```
 
+Für den ersten Start müssen noch einige Module nachgeladen werden, unter anderem epham und pyyaml.
+Man kann die Module einzeln und von Hand nachladen wie hier z.B. 
+```
+sudo pip install ephem
+sudo pip install pyyaml
+```
+oder aber man nutzt die mitgelieferte requirements_all.txt Datei und läßt das automatisch erledigen:
+
+```
+sudo pip install -r requirements_all.txt
+```
+
+Es kann sein, das die Installation standardmäßig versucht Python2 zu starten. In dem Fall muß man statt pip dann ggf. explizit z.B. pip-3.2 ausführen in den o.a. Kommandos. Bitte Erfahrungen hier mitteilen und einpflegen!
+
 Nun muß noch eine Startup-Datei für systemd erstellt werden. Dazu den Texteditor anwerfen mit
 ```
 sudo nano /lib/systemd/system/smarthome.service
@@ -465,8 +482,8 @@ sudo systemctl enable smarthome.service
 ```
 #SmartVISU installieren
 
-SmartVISU web Dateien installieren. Beim Erstellen dieser Anleitung war SmartVISU 2.7b die letzte verfügbare Master-Version. Es existiert noch ein Beta-Branch in dem einige Bugfixes sind. Wir nehmen hier nur den Master.
-Vor dem Installieren [auf der Projektseite](http://code.google.com/p/smartvisu/downloads/list) nachschauen und den Pfad gegebenfalls anpassen.
+SmartVISU web Dateien installieren. Beim Erstellen dieser Anleitung war SmartVISU 2.7b die letzte verfügbare Master-Version. Es existiert noch ein 2.8 Beta-Branch in dem einige Bugfixes sind. Wir nehmen hier derzeit nur den Master.
+Da das Projekt jetzt wohl fortgeführt wird, kann mit einem Master 2.8 gerechnet werden, daher vor dem Installieren [auf der Projektseite](http://code.google.com/p/smartvisu/downloads/list) nachschauen und den Pfad gegebenfalls anpassen.
 ```
 sudo apt-get install libawl-php php5-curl php5 php5-json
 ```
