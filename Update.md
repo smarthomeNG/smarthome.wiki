@@ -8,6 +8,8 @@ Bei Linux Betriebsystemversionen gibt es tiefgreifende Änderungen, was die Syst
 Die Art und Weise wie Systemunterbauten für SmartHomeNG laufen haben sich also grundlegend angepaßt. Als "alter Linuxhase" ist das sicher mit einem Distributionsupgrade schnell erledigt aber dann kommen noch solche Dinge wie Umstellung von eibd auf knxd dazu.
 Es kann also sinnvoll sein ein frisch installiertes System auf Basis SmartHomeNG einem aktualisierten System vorzuzuiehen. In diesem Fall müssen nur die Konfigurationen vom SmartHomeNG angepaßt und die smartVISU Dateien rüberkopiert werden. Zusätzlich sind noch die Dateien der SQLite zu migrieren.
 
+Grundsätzlich empfiehlt sich, vor dem Update von SmarthomeNG auf eine aktuelle Linux-Distribution upzudaten. Einige Funktionen (z.B. das Backend) könnten sonst evtl. nicht funktionieren. Für ein Update von Raspian Wheezy auf Jessie findet sich [hier](https://www.elektronik-kompendium.de/sites/raspberry-pi/2005051.htm) eine gute Anleitung.
+
 ## Update von SmarthomeNG ab V1.1 und höher
 
 Wenn man SmarthomeNG laut der [Komplettanleitung](https://github.com/smarthomeNG/smarthome/wiki/Komplettanleitung) (mithilfe "git clone [...]") installiert hat, in das Verzeichnis "smarthome" wechseln und anschliessend
