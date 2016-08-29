@@ -35,7 +35,7 @@ origin  https://github.com/mknx/smarthome (fetch)
 origin  https://github.com/mknx/smarthome (push)
 ```
 
-Jetzt werden die URL neu gesetzt:
+Jetzt werden die URLs neu gesetzt (die zweite Zeile gegebenenfalls entsprechend der vorhergehenden Ausgabe von git remote -v anpassen):
 
 ```
 git remote set-url origin --add https://github.com/smarthomeNG/smarthome
