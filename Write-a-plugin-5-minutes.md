@@ -126,7 +126,7 @@ This function called for each logic during startup when SmartHomeNG reads the lo
 A plugin can now check the `some_plugin_setting` to find logics where the execution is interesting for it. The following implementation could be used to register a hook for such logics:
 
     if 'some_plugin_setting' in logic.conf:
-        return self.logic_run
+        return self.run_logic
     else:
         return None
 
