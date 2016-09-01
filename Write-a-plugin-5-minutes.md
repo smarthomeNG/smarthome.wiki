@@ -62,10 +62,12 @@ In addition you need to write your own functions for the plugin. Normally those 
 
     def parse_logic(self, logic):
         if 'xxx' in logic.conf:
-            # self.function(logic['name'])
-            pass
+            return self.logic_run
 
     def update_item(self, item, caller=None, source=None, dest=None):
+	…
+
+    def logic_run(self, logic, caller=None, source=None, dest=None):
 	…
 
     def bla(self):
@@ -89,7 +91,7 @@ This is called when SmartHomeNG shuts down. This is the right place to close fil
 
 `def parse_item(self, item):`
 
-The function parse_item is called for each item during startup when SmartHomeNG reads the item.conf file. You can access item parameters and start according action here. For example you have the following item defined in …/items/smarthome.conf
+This function is called for each item during startup when SmartHomeNG reads the item.conf file. You can access item parameters and start according action here. For example you have the following item defined in …/items/smarthome.conf
 
     [upstairs]
         [[lamp]]
@@ -114,7 +116,20 @@ If the parameter ivalue is not in the item definition, nothing is done and a cha
 
 `def parse_logic(self, logic):`
 
-No description here so far. Someone else may write this :-)
+This function called for each logic during startup when SmartHomeNG reads the logic.conf file. You can access logic parameters and start according action here. For example you have the following logic defined in …/etc/logic.conf
+
+    [jalousie_up]
+       filename = jalousie-up.py
+       crontab = sunrise+20m
+       some_plugin_setting = send-notify
+
+A plugin can now check the `some_plugin_setting` to find logics where the execution is interesting for it. The following implementation could be used to register a hook for such logics:
+
+    if 'some_plugin_setting' in logic.conf:
+        return self.logic_run
+    else:
+        return None
+
 
 `def update_item(self, item, caller=None, source=None, dest=None):`
 
@@ -129,7 +144,12 @@ This is a string that identifies the one who changed the item. It’s value is e
 …
 
 `dest`
+
 …
+
+`def run_logic(self, logic, caller=None, source=None, dest=None):`
+
+This is like the `update_item()` method except that it is called on logic execution.
 
 Besides those pre-defined functions you can define additional functions that are needed for your plugin.
 
