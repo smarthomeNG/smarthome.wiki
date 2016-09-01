@@ -67,7 +67,7 @@ In addition you need to write your own functions for the plugin. Normally those 
     def update_item(self, item, caller=None, source=None, dest=None):
 	…
 
-    def logic_run(self, logic, caller=None, source=None, dest=None):
+    def run_logic(self, logic, caller=None, source=None, dest=None):
 	…
 
     def bla(self):
@@ -114,7 +114,7 @@ The paramter values are always string values. Even if you set ivalue=1 in the pl
 will receive the string '1'. If you need a number you must convert it on your own.
 If the parameter ivalue is not in the item definition, nothing is done and a change of the item does not affect you plugin at all.
 
-`def parse_logic(self, logic):`
+`def parse_logic(self, logic):` (version>=1.3)
 
 This function called for each logic during startup when SmartHomeNG reads the logic.conf file. You can access logic parameters and start according action here. For example you have the following logic defined in …/etc/logic.conf
 
@@ -147,7 +147,7 @@ This is a string that identifies the one who changed the item. It’s value is e
 
 …
 
-`def run_logic(self, logic, caller=None, source=None, dest=None):`
+`def run_logic(self, logic, caller=None, source=None, dest=None):` (version>=1.3)
 
 This is like the `update_item()` method except that it is called on logic execution.
 
