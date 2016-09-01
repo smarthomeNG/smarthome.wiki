@@ -36,6 +36,14 @@ Attribute von logic:
 * logic.last_time(): gibt den Zeitpunkt der vorherigen Ausführung der Logik zurück
 * logic.prio: gibt die aktuelle Priorität der Logik zurück oder setzt diese neu
 
+#### logic.disable() (version>=1.3)
+
+Konfigurierte Logiken sind standardmäßig aktiv und werden entsprechend der Konfiguration ausgeführt. Diese Methode deaktiviert die Logik, sodass deren Ausführung unterbunden wird.
+
+#### logic.enable() (version>=1.3)
+
+Eine bereits deaktivierte Logik kann mit dieser Methode wieder aktiviert werden.
+
 #### logic.trigger()
 
 Löst die Logik zu einem späteren Zeitpunkt erneut aus
