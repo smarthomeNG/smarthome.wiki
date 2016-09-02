@@ -1,7 +1,29 @@
 
 # Übersicht
 
-Logiken werden in SmartHomeNG bereitgestellt durch einfache Python Skripte. Damit SmartHomeNG die Skripte findet, müssen sie unter **/usr/local/smarthome/logics/** abgelegt sein.
+Logiken werden in SmartHomeNG durch einfache Python Skripte bereitgestellt. Damit SmartHomeNG die Skripte findet, müssen sie unter **/usr/local/smarthome/logics/** abgelegt sein. Zusätzlich müssen diese Logiken in die logic.conf eigetragen werden.
+
+```
+   [logik1]
+     filename = logik1-skript.py
+     #crontab = sunrise
+     #watch_item = some.item
+```
+
+### Attribut `filename`
+
+Das Skript welches die Implementierung der Logik enthält wird in diesem Attribut referenziert. Dabei ist zu beachten, daß nicht der komplette Pfad angegeben werden muss, sondern lediglich der Namen der Skript-Datei. Der komplette Pfad wird automatisch gebildet indem der Pfad zum Logiken-Verzeichnis vorangestellt wird.
+
+### Attribut `crontab`
+
+Legt fest wann die Logik zeitgesteuert ausgeführt werden soll. Details über mögliche Werte finden sich [[hier|Items#attribut-crontab]].
+
+
+Attribut `watch_item`
+
+Konfiguriert die Logik-Ausführung abhängig von Item-Änderungen. Es können mehrere Items hinterlegt werden. Ändert sich der Wert eines dieser Items so wird die Logik ausgeführt. Da die Angabe auch Muster unterstützt können diese entsprechend der `sh.match_items()` angegeben werden (siehe unten).
+
+## Logik-Skript
 
 Das zentrale Objekt innerhalb einer Logik ist das SmartHomeNG Objekt, hier **sh** benannt. 
 Mittels dieses Objektes kann auf die Items, Plugins, Scheduler und weitere Funktionen zugegriffen werden.
