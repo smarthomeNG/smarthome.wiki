@@ -16,7 +16,7 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - Multihost Modus
 - health check with notification
 - fail over
-- Update of SmarthomeNG (and maybe others like visu, python ...) over website from backend-plugin
+- Information about and start of updates for SmarthomeNG (and maybe others like visu, python ...) over website from backend-plugin (One-Click-Update)
 
 ###Plugins
 - user management for external access (i.e. visus)
