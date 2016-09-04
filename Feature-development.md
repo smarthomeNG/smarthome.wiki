@@ -16,6 +16,7 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - Multihost Modus
 - health check with notification
 - fail over
+- Update of SmarthomeNG (and maybe others like visu, python ...) over website from backend-plugin
 
 ###Plugins
 - user management for external access (i.e. visus)
@@ -31,6 +32,7 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - Z-Wave
 - ZigBee
 - FS20
+- wetter.at
 
 ##Changes
 ###Core
