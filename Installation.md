@@ -9,6 +9,7 @@ Wenn man schon weiter ist und sich dazu entschieden hat das System dauerhaft zu 
 ### Vorteile: 
 * recht günstig im Einstieg, auch gebraucht zu bekommen
 * weit verbreitet
+* fertiges Image verfügbar [siehe->](https://knx-user-forum.de/forum/supportforen/smarthome-py/979095-smarthomeng-image-file) (danke Onkelandy)
 
 ### Nachteile: 
 * Standardmäßig wird nur eine SD-Karte als Massenspeicher unterstützt - Hochwertige SD-Karte wird empfohlen 
