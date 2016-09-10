@@ -12,7 +12,9 @@ Wenn man schon weiter ist und sich dazu entschieden hat das System dauerhaft zu 
 * fertiges Image verfügbar [siehe->](https://knx-user-forum.de/forum/supportforen/smarthome-py/979095-smarthomeng-image-file) (danke Onkelandy)
 
 ### Nachteile: 
-* Standardmäßig wird nur eine SD-Karte als Massenspeicher unterstützt - Hochwertige SD-Karte wird empfohlen 
+* Standardmäßig wird nur eine SD-Karte als Massenspeicher unterstützt - Hochwertige SD-Karte wird dringend empfohlen
+  aufgrund der häufigen Schreibzyklen (Problem kann jedoch durch Auslagerung der Dateien auf beispielsweise 
+  separaten USB-Stick ausgelagert werden [siehe->](https://knx-user-forum.de/forum/supportforen/smarthome-py/862047-wie-sqlite-auf-schnelleres-medium-verlagern)
 * Empfindlich, braucht eine sehr stabile Spannungsversorgung
 * ARM Plattform, es gibt nicht für alles fertige Pakete zum Download
 
