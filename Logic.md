@@ -1,13 +1,18 @@
 
 # Übersicht
 
-Logiken werden in SmartHomeNG durch einfache Python Skripte bereitgestellt. Damit SmartHomeNG die Skripte findet, müssen sie unter **/usr/local/smarthome/logics/** abgelegt sein. Zusätzlich müssen diese Logiken in die logic.conf eigetragen werden.
+Logiken werden in SmartHomeNG durch einfache Python Skripte bereitgestellt. Damit SmartHomeNG die Skripte findet, müssen sie unter **/usr/local/smarthome/logics/** abgelegt sein. Zusätzlich müssen diese Logiken in der Datei "logic.conf" eigetragen werden.
 
+## Datei "logic.conf"
 ```
    [logik1]
      filename = logik1-skript.py
      #crontab = sunrise
      #watch_item = some.item
+
+   [logik2]
+     filename = logik2-skript.py
+     ...
 ```
 
 ### Attribut `filename`
