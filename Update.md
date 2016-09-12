@@ -22,6 +22,9 @@ sudo service smarthome restart
 ```
 neu starten. Das war`s. 
 
+**PS:**
+Wer sich ein wenig mit Github beschäftigen möchte, dem sei [diese Seite](https://rogerdudler.github.io/git-guide/index.de.html) empfohlen.
+
 ## Anpassen der Repositories
 
 Wenn man Smarthome noch mit git aus dem alten Repository installiert hat (z.B. wie in einer der Komplettanleitungen beschrieben), verweisen die Pfade noch dorthin. Man kann aber recht einfach auf das neue Repository von SmartHomeNG umstellen. Dazu zunächst ins Unterverzeichnis vom smarthome wechseln (kann auf Raspi auch anders sein, z.B. /usr/smarthome) auf den Stand prüfen:
