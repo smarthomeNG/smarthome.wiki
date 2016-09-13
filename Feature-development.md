@@ -16,7 +16,7 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 - Multihost Modus
 - health check with notification
 - fail over
-- Information about and start of updates for SmarthomeNG (and maybe others like visu, python ...) over website from backend-plugin (One-Click-Update)
+- Information about updates and starting it for SmarthomeNG (and maybe others like visu, python, linux, ...) over website from backend-plugin (One-Click-Update)
 
 ###Plugins
 - user management for external access (i.e. visus)
@@ -57,3 +57,4 @@ Please feel free to take over one of this items to the issue-tracker, **but only
 
 ##Documentation
 - Code documentation for core and libs with SPHINX: http://www.sphinx-doc.org/en/stable/index.html
+- Own Homepage for SmarthomeNG
