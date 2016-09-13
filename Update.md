@@ -23,7 +23,7 @@ sudo service smarthome restart
 neu starten. Das war`s. 
 
 **PS:**
-Wer sich ein wenig mit Github beschäftigen möchte, dem sei [diese Seite](https://rogerdudler.github.io/git-guide/index.de.html) empfohlen.
+Wer sich ein wenig mit GitHub beschäftigen möchte, dem sei [diese Seite](https://rogerdudler.github.io/git-guide/index.de.html) empfohlen.
 
 ## Anpassen der Repositories
 
