@@ -75,6 +75,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[onewire|https://github.com/smarthomeNG/smarthome/blob/master/plugins/onewire/README.md]]  | 1-Wire Unterstützung über owserver  | ? (mknx) |  
 | [[OpenEnergyMonitor|https://github.com/smarthomeNG/smarthome/blob/master/plugins/OpenEnergyMonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  
 | [[operationlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/operationlog/README.md]]  | Implementierung seperater Logs    | ? (JanT112)  |  
+| [[(plex)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/plex/README.md]] ```SP``` | Erlaubt das Senden von Notifications an Plex Clients (wie RasPlex), ***ab SmartHomeNG v1.3***     | rthill  |  
 | [[pluggit|https://github.com/smarthomeNG/smarthome/blob/master/plugins/pluggit/README.md]]  | Anbindung einer KWL Pluggit AP310 über das Modbus Protokoll | ? (Henning Behrend / ratzi82)  |  
 | [[prowl|https://github.com/smarthomeNG/smarthome/blob/master/plugins/prowl/README.md]]  | Prowl Unterstützung  | ? (mknx)  |  
 | [[pushbullet|https://github.com/smarthomeNG/smarthome/blob/master/plugins/pushbullet/README.md]]  | Anbindung des Pushbullet Service   | ? (lbernau)   |  
