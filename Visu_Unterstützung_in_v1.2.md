@@ -29,10 +29,10 @@ In den bisherigen Releases von smarthome bzw. smarthomeNG wurde die Visualisieru
 #    acl = rw
 ```
 
-Im Release 1.2 sind für die vollständige smartVISU Unterstützung zwei Plugins zu konfigurieren.
+Im Release 1.2 sind für die vollständige smartVISU Unterstützung zwei Plugins an Stelle des bisherigen visu Plugins zu konfigurieren.
 
 ```
-[visu]
+[websocket]
     class_name = WebSocket
     class_path = plugins.visu_websocket
 #    ip = 0.0.0.0
