@@ -486,18 +486,25 @@ sudo systemctl enable smarthome.service
 ```
 #SmartVISU installieren
 
-SmartVISU web Dateien installieren. Beim Erstellen dieser Anleitung war SmartVISU 2.7b die letzte verfügbare Master-Version. Es existiert noch ein 2.8 Beta-Branch in dem einige Bugfixes sind. Wir nehmen hier derzeit nur den Master.
-Da das Projekt jetzt wohl fortgeführt wird, kann mit einem Master 2.8 gerechnet werden, daher vor dem Installieren [auf der Projektseite](http://code.google.com/p/smartvisu/downloads/list) nachschauen und den Pfad gegebenfalls anpassen.
+
 ```
 sudo apt-get install libawl-php php5-curl php5 php5-json
 ```
-
+SmartVISU web Dateien installieren. Beim Erstellen dieser Anleitung war SmartVISU 2.7b die letzte verfügbare Master-Version. Es existiert noch ein 2.8 Beta-Branch in dem einige Bugfixes sind. Wir nehmen hier derzeit nur den Master.
+Da das Projekt jetzt wohl fortgeführt wird, kann mit einem Master 2.8 gerechnet werden, daher vor dem Installieren [auf der Projektseite](http://code.google.com/p/smartvisu/downloads/list) nachschauen und den Pfad gegebenfalls anpassen.
 ```
 cd /var/www/html
 sudo rm index.html
 sudo wget http://smartvisu.de/download/smartVISU_2.7.zip
 sudo unzip smartVISU_2.7.zip
 sudo rm smartVISU_2.7.zip
+```
+Edit: Der aktuellere Masterbranch 2.8 kann so verwendet werden:
+```
+cd /var/www/html
+sudo rm index.html
+sudo git clone git://github.com/Martin-Gleiss/smartvisu.git
+sudo mv smartvisu smartVISU
 ```
 
 Rechte und Benutzer richtig setzen
