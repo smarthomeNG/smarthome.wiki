@@ -441,6 +441,10 @@ sudo pip install -r requirements_all.txt
 ```
 
 Es kann sein, das die Installation standardmäßig versucht Python2 zu starten. In dem Fall muß man statt pip dann ggf. explizit z.B. pip-3.2 ausführen in den o.a. Kommandos. Bei Raspbian Jessie muss pip mit dem Befehl "pip3" aufgerufen werden. Bitte Erfahrungen hier mitteilen und einpflegen!
+Mit Debian 8.6 funktionierte nur ein
+```
+sudo pip3 install -r requirements_all.txt
+```
 
 Nun muß noch eine Startup-Datei für systemd erstellt werden. Dazu den Texteditor anwerfen mit
 ```
