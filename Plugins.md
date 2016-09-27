@@ -72,6 +72,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[netio230b|https://github.com/smarthomeNG/smarthome/blob/master/plugins/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware | ?           |  
 | [[network|https://github.com/smarthomeNG/smarthome/blob/master/plugins/network/README.md]]  | UDP und TCP Protokoll Unterstützung | ? (mknx)     |  
 | [[nma|https://github.com/smarthomeNG/smarthome/blob/master/plugins/nma/README.md]]  | Notify My Android Anbindung  | ?           |  
+| [[odlinfo|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/odlinfo]] ```SP``` ```1.3``` | Anbindung der Datenschnittstelle des Bundesamts für Strahlenschutz | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-f%C3%BCr-strahlungsdaten]] |  
 | [[onewire|https://github.com/smarthomeNG/smarthome/blob/master/plugins/onewire/README.md]]  | 1-Wire Unterstützung über owserver  | ? (mknx) |  
 | [[OpenEnergyMonitor|https://github.com/smarthomeNG/smarthome/blob/master/plugins/OpenEnergyMonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  
 | [[operationlog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/operationlog/README.md]]  | Implementierung seperater Logs    | ? (JanT112)  |  
@@ -117,7 +118,7 @@ Hinweise zu der Liste:
 
 <sup>1</sup> Links am Plugin Namen verweisen auf die README.md Datei des Plugins
 
-<sup>2</sup> Ein ```SP``` hinter dem Plugin Namen zeigt an, dass es bereits ein SmartPlugin ist, ein ```MI``` hinter dem Plugin Namen zeigt an, dass es Multi-Instance fähig ist.
+<sup>2</sup> Ein ```SP``` hinter dem Plugin Namen zeigt an, dass es bereits ein SmartPlugin ist, ein ```MI``` hinter dem Plugin Namen zeigt an, dass es Multi-Instance fähig ist. Ein ```1.3``` hinter dem Plugin Namen zeigt an, dass es aktuell nur im Develop Branch und für Version 1.3 vorgesehen ist.
 
 <sup>3</sup> Wenn ein Plugin Name in Klammern steht, ist dieses Plugin (noch) nicht im aktuellen Release (MASTER-Branch) enthalten
 
