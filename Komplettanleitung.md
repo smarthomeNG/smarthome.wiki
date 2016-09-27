@@ -222,6 +222,10 @@ wie sie vom Initialisierungssystem systemd implementiert werden
 ```
 sudo apt-get install libsystemd-daemon-dev
 ```
+Hinweis: Bei der Installation auf Ubuntu 16.04 funktionierte der o.g. Befehl nicht, es wurden folgende Pakete vorgeschlagen.
+```
+sudo apt-get install libsystemd-dev:i386 libsystemd-dev
+```
 
 debhelper-Erweiterung zur Behandlung von systemd-Dateien 
 
