@@ -493,6 +493,7 @@ sudo apt-get install libawl-php php5-curl php5 php5-json
 ```
 SmartVISU web Dateien installieren. Stand 3. Oktober 2016 ist SmartVISU 2.8 die letzte verfügbare Master-Version.
 Da das Projekt fortgeführt wird, sollte vor dem Installieren [auf der Projektseite](http://code.google.com/p/smartvisu/downloads/list) nachschaut und der Pfad gegebenfalls angepasst werden.
+
 ```
 cd /var/www/html
 sudo rm index.html
@@ -500,15 +501,15 @@ sudo wget http://smartvisu.de/download/smartVISU_2.8.zip
 sudo unzip smartVISU_2.8.zip
 sudo rm smartVISU_2.8.zip
 ```
-<!---
-Edit: Der aktuellere Masterbranch 2.8 kann so verwendet werden:
+
+Alternativ kann die SmartVISU auch von Github aus installiert werden:
+
 ```
 cd /var/www/html
 sudo rm index.html
 sudo git clone git://github.com/Martin-Gleiss/smartvisu.git
 sudo mv smartvisu smartVISU
 ```
---->
 
 Rechte und Benutzer richtig setzen
 ```
