@@ -253,11 +253,13 @@ sudo nano /etc/knxd.conf
 
 Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** am besten auskommentieren und in der Zeile darunter dann die gewählten Parameter eintragen.
 
-Details zu Schnittstellen finden sich auf der [Github-Seite vom knxd](https://github.com/knxd/knxd). Für IP Schnittstelle und IP Router sind die Optionen im folgenden dargestellt:
+Details zu Schnittstellen finden sich auf der [Github-Seite vom knxd](https://github.com/knxd/knxd). Das **-c** ist für den knxd eigenen Cache. Danach folgen die Optionen für die Verwendung der Schnittstelle:
 
-IP Schnittstelle: **KNXD_OPTS="-c -b ipt:_IP der knx Schnittstelle_"**
-IP Router: **KNXD_OPTS="-b ip:_IP des knx Routers_"**
-USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd#adding-a-tpuart-usb-interface) konsultieren, oder nach alternativen Anleitungen googlen wie z.B. [Michel's Techblog](http://michlstechblog.info/blog/raspberry-pi-eibd-with-a-knx-usb-interface/), bei [FHEM](https://forum.fhem.de/index.php?topic=54031.0).
+* IP Schnittstelle: **KNXD_OPTS="-c -b ipt:_IP der knx Schnittstelle_"**
+* IP Router: **KNXD_OPTS="-c -b ip:_IP des knx Routers_"**
+* USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd#adding-a-tpuart-usb-interface) konsultieren, oder nach alternativen Anleitungen googlen wie z.B. [Michel's Techblog](http://michlstechblog.info/blog/raspberry-pi-eibd-with-a-knx-usb-interface/), bei [FHEM](https://forum.fhem.de/index.php?topic=54031.0).
+
+Es kann sein, das bei KNXD_OPTS hinter dem **-c** bei einigen Interfaces noch ein **--no-tunnel-client-queuing** eingefügt werden muß um Telegrammverlust bei hohen Lasten zu minimieren. Es wird damit zwischen den Paketen eine kleine Pause eingelegt um ein überfahren der Schnittstelle zu vermeiden. (Es wird am knxd gearbeitet, um diese Pause konfigurierbar zu machen, insofern kann der Parameter sich irgenwann als unnötig erweisen)
 
 Um die Änderungen wirksam werden zu lassen, muß der knxd die neue Konfiguration noch berücksichtigen dazu muß er ggf. beendet und neu gestartet werden. Der knxd hat dazu zwei Einträge, zum einen ```knxd.socket``` der die normalerweise die Kommunikation über der Port 6720 übernimmt und der ```knxd.service``` der die restlichen Aufgaben übernimmt.
 
@@ -381,20 +383,8 @@ cat >plugin.conf <<EOL
 #   send_time = 600 # update date/time every 600 seconds, default none
 #   time_ga = 1/1/1 # default none
 #   date_ga = 1/1/2 # default none
-[ow]
-    class_name = OneWire
-    class_path = plugins.onewire
 
-# Bis SmartHomeNG 1.1 sind Autogenerierung von Webseiten und Websocket Schnittstelle
-# in einem Plugin vereint
-# diese Plugin wird ab SmartHomeNG 1.3 entfernt
-[visu]
-    class_name = WebSocket
-    class_path = plugins.visu
-    smartvisu_dir = /var/www/html/smartVISU
-
-# ab SmartHomeNG 1.2
-# sind Autogenerierung von webseiten für SmartVISU und Bereitstellung 
+# ab SmartHomeNG 1.2  sind Autogenerierung von webseiten für SmartVISU und Bereitstellung 
 # des Websockets zur Kommunikation zwischen SmartVISU und SmartHomeNG getrennt
 [visu]
     class_name = WebSocket
@@ -429,8 +419,15 @@ cat >plugin.conf <<EOL
 [sql]
     class_name = SQL
     class_path = plugins.sqlite
+
+[ow]
+    class_name = OneWire
+    class_path = plugins.onewire
+
 EOL
 ```
+
+wieder zurück nach **/usr/local/smarthome** mit ```cd ..``` oder ```cd /usr/local/smarthome```
 
 Für den ersten Start müssen noch einige Module nachgeladen werden, unter anderem epham und pyyaml.
 Man kann die Module einzeln und von Hand nachladen wie hier z.B. 
