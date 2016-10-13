@@ -3,9 +3,9 @@
 SmartHomeNG ist ein System das als Metagateway zwischen verschiedenen "Dingen" fungiert und dient der Verbindung unterschiedlicher Geräte-Schnittstellen. Die Standard-Schnittstelle eines Gerätes wird durch das Metagateway so um viele zusätzliche Schnittstellen erweitert. So ist es möglich dass die Klingel mit der Musikanlage und TV spricht, und dessen Wiedergabe unterbricht oder bei Abwesenheit eine Nachricht per Email verschickt. 
 
 
-SmartHomeNG basiert auf Smarthome.py, auf einem tollen System für Heimautomation von Marcus Popp. Leider hat sich Marcus entschieden, seine weiteren Entwicklungsanstrengungen in ein neues Projekt _[callidomus](https://www.callidomus.com)_ zu stecken. Das ist ein Professionelles System was auf der Basis von Smarthome.py entwickelt wurde. Es sieht toll aus, ist aber kein Open Source mehr und bietet nur eine beschränkte Hardwareauswahl.
+SmartHomeNG basiert auf Smarthome.py, auf einem tollen System für Heimautomation von Marcus Popp. Leider hat sich Marcus entschieden, seine weiteren Entwicklungsanstrengungen in ein neues Projekt _[callidomus](https://www.callidomus.com)_ zu stecken. Das ist ein Professionelles System was auf der Basis von Smarthome.py entwickelt wurde.
 
-Viele haben in die Konfiguration Ihres smarthome.py Systems viel Arbeit gesteckt und wollen das jetzt nicht aufgeben und wieder etwas komplett neues machen. So wurde ein Fork **smarthomeNG** erstellt um die Fortentwicklungen im System wieder zusammenzuführen und eine Basis für Weiterentwicklungen zu stellen.
+Viele haben in die Konfiguration Ihres Smarthome.py Systems viel Arbeit gesteckt und wollen das jetzt nicht aufgeben und wieder etwas komplett neues machen. So wurde ein Fork **smarthomeNG** erstellt um die Fortentwicklungen im System wieder zusammenzuführen und eine Basis für Weiterentwicklungen zu stellen.
 
 Hilfe gibt es im [KNX-User-Forum](https://knx-user-forum.de/forum/supportforen/smarthome-py) oder im [Gitter Chat](https://gitter.im/smarthomeNG/smarthome?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
