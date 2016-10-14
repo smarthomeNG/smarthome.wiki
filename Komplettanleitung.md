@@ -349,6 +349,12 @@ sudo apt-get -y install dialog python3 python3-dev python3-setuptools unzip buil
 sudo apt-get install python3-pip
 ```
 
+Dann noch PIP auf den neuesten Stand bringen:
+
+```
+sudo easy_install3 -U pip
+```
+
 SmartHomeNG Dateien vom github holen
 
 ```
