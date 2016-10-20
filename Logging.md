@@ -1,6 +1,6 @@
-# Logging (ab SmartHomeNG v1.2)
+# Logging
 
-Zur Konfiguration des Loggings mit SmartHomeNG > v1.2 wird eine Konfigurationsdatei im YAML Format verwendet.
+Zur Konfiguration des Loggings mit SmartHomeNG wird seit der Version 1.2 eine Konfigurationsdatei im YAML Format verwendet.
 
 ## Installation der benötigten Module 
 
