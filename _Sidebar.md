@@ -9,7 +9,7 @@
    * [[Plugins|Plugins]]
    * [[Logiken|Logic]]
       * [[Beispiele|Logik-Beispiele]]
-   * [[Logging (ab 1.2)|Logging]]
+   * [[Logging|Logging]]
 * [[Fehlersuche|SolveProblems]]
 * [[FAQ|FAQ]]
 
