@@ -83,7 +83,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[raumfeld|https://github.com/smarthomeNG/smarthome/blob/master/plugins/raumfeld/README.md]]  | Prototyp einer einfachen Anbindung von Teufel Raumfeld   | ? (hholle)  |  
 | [[roomba|https://github.com/smarthomeNG/smarthome/blob/master/plugins/roomba/README.md]]  | Anbindung von iRobot Roomba Staubsaugern   | ? (Mirko Hirsch)  |  
 | [[rrd|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rrd/README.md]]  | Unterstützung für RRD. Kann nicht zusammen mit dem sqlite Plugin genutzt werden.  | ? (mknx)  |  
-| [[rtr|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rtr/README.md]]  | Raum Temperatur Regler   | ? (TCr82)  |  
+| [[rtr|https://github.com/smarthomeNG/smarthome/blob/master/plugins/rtr/README.md]] ```SP``` | Raum Temperatur Regler   | (TCr82) bmxp  |  
 | [[russound|https://github.com/smarthomeNG/smarthome/blob/master/plugins/russound/README.md]]  | Anbindung von Russound Audio Geräten | ?           |  
 | [[simulation|https://github.com/smarthomeNG/smarthome/blob/master/plugins/simulation/README.md]] ```SP``` | Aufnahme und Abspielen von Aktionsreihenfolgen, ***seit SmartHomeNG v1.2***  | ?           |  
 | skeleton  | [[Vorlage zur Erstellung neuer Plugins|https://github.com/smarthomeNG/smarthome/wiki/Write-a-plugin-5-minutes]]   | -           |  
