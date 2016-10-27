@@ -135,6 +135,10 @@ Das Item wird zum Start von SmarthomeNG aktualisiert und triggert dadurch unter 
 ```
 crontab = init
 ```
+Hier kann auch zusätzlich ein Offset angegeben werden um den tatsächlichen Zeitpunkt zu verschieben:
+```
+crontab = init+10    # 10 Sekunden nach Start
+```
 
 Das Item soll zu bestimmten Zeitpunkten aktualisiert werden:
 ```
