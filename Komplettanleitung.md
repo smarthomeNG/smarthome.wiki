@@ -675,3 +675,28 @@ In die Datei folgendes einfügen:
 Nun muß der User smarthome noch bekannt gemacht werden mit ```sudo smbpasswd -a smarthome```.
 
 Jetzt müsste alles installiert sein und alles funktionieren. Wenn nicht, dann bitte prüfen, ob wirklich alles so durchgeführt wurde wie beschrieben. Ansonsten siehe Fehlersuche[Fehlersuche](https://github.com/smarthomeNG/smarthome/wiki/SolveProblems).
+
+# Weitere Nettigkeiten
+
+Manche Kommandos auf der Shell gehen einfacher von der Hand, wenn man Abkürzungen nutzen kann. 
+Folgende Kommandos bieten sich an:
+
+```
+alias la='ls -A'
+alias ll='ls -l'
+alias ls='ls --color=auto'
+alias ..='cd ..'
+alias cli='rlwrap telnet $IP 2323'
+alias e='grep "FATAL\|ERROR\|WARNING\|CRITICAL"'
+alias sh.error='tail -f -n 500 /var/log/smarthome/smarthome.log | e | colorize yellow .*WARNING.* purple .*ERROR.* red .*CRITICAL.* red .*FATAL.* '
+alias sh.log='tail -f -n 50 /var/log/smarthome/smarthome.log | colorize green .*INFO.* yellow .*WARNING.* purple .*ERROR.* gray .*DEBUG.* red .*CRITICAL.* red .*FATAL.* '
+```
+
+Ein guter Ort die einzufügen ist die ```.bashrc``` des Users smarthome.
+
+```
+cd ~
+nano .bashrc
+```
+
+
