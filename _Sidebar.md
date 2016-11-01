@@ -7,6 +7,7 @@
       * Beispiele
          * [[Astronomie|Nutzung-astronomischer-Daten]]
    * [[Plugins|Plugins]]
+         * [[UZSU|UZSU-(Universelle-Zeitschaltuhr)]]
    * [[Logiken|Logic]]
       * [[Beispiele|Logik-Beispiele]]
    * [[Logging|Logging]]
