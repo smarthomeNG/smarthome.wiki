@@ -12,5 +12,9 @@
 
 geplant sind weiter:
 * database Plugin zur Unterstützung anderer Datenbank Engines als sqlite
-* Erweiterungen am Backend Plugin (bspw. grafische Logikeditierung mit blockly)
+* Erweiterungen am Backend Plugin
+** grafische Logikeditierung mit blockly (mind. als Alpha Version)
+** Browser-based Logik-Code-Editor
+** Erweiterte Informationen zu Logiken
+** Logiken reloaden und speichern
 
