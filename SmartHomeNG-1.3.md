@@ -2,16 +2,18 @@
 
 ## Anpassungen des aktuell in DEV befindlich (Pre-)Release Stands
 
-### Ein Blick in die weitere Zukunft.
+### Ein Blick in die weitere Zukunft (noch offen?).
 
-* Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbared machen. (bereits im Dev Zweig)
+* (Wunderground Unterstützung als Plugin)
+
+### Steckbrief (was steckt bereit im DEV der 1.3)
+Core:
+* Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbared machen. 
 * Relative Adressierung von Items in Config Dateien (bereits im Dev Zweig)
 * Matching von Items basierend auf ihrem Wert
-* (Wunderground Unterstützung als Plugin)
 * Logiken zur Laufzeit neu laden und deaktivieren (inkl. Anbindung im CLI und Backend Plugin)
 * Unterstützung von YAML als einheitliches Konfigurationsformat
 
-### Steckbrief (was steckt bereit im DEV der 1.3)
 neue Plugins / Pluginerweiterungen: 
 * database Plugin zur Unterstützung anderer Datenbank Engines als sqlite
 * dashbutton Plugin
