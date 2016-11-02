@@ -37,9 +37,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[(buderus)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/buderus/README.md]]  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung), ***ab SmartHomeNG v1.3***    | rthill   |  
 | [[cli|https://github.com/smarthomeNG/smarthome/tree/master/plugins/cli]]  | [[ Command Line Interface für SmartHomeNG|CLI Plugin]]   | ? (mknx)  |  
 | [[comfoair|https://github.com/smarthomeNG/smarthome/tree/master/plugins/comfoair]]  | [Unterstützung für Zehnder ComfoAir 350 & 500 KWL](https://github.com/smarthomeNG/smarthome/wiki/Comfoair-Plugin)  | [[? (SvStefan)|https://knx-user-forum.de/forum/supportforen/smarthome-py/31291-neues-plugin-comfoair-kwl-wohnraumlüftung-zehnder-paul-wernig]] |
-|
 | [[(dashbutton)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/dashbutton/README.md]] ```SP``` | Amazon Dashbutton plugin, ***ab SmartHomeNG v1.3***    | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1005266-plugin-amazon-dashbutton]]
-|
 | [[(database)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/database/README.md]] ```SP``` | Database plugin, ***ab SmartHomeNG v1.3***    | Foxi352           |  
 | [[datalog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/datalog/README.md]]  | Loggen von Daten in ein anderes Logfile als das Standard Log  | ohinckel  |  
 | [[dlms|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dlms/README.md]]  | Unterstützung für Smartmeters, welche die DLMS (Device Language Message Specification, IEC 62056-21) nutzen    | (JuMi2006)           |  
