@@ -19,5 +19,7 @@ neue Plugins / Pluginerweiterungen:
 * dashbutton Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
 * gpio Plugin
+* influxdata Plugin
+* yamaha Plugin
 * Erweiterungen am Backend Plugin: grafische Logikeditierung mit blockly (mind. als Alpha Version), Browser-based Logik-Code-Editor, Erweiterte Informationen zu Logiken, Logiken reloaden und speichern, pypi Paketcheck inkl. requirements Informationen zu Plugins
 
