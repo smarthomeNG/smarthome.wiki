@@ -11,6 +11,7 @@
 * Logiken zur Laufzeit neu laden und deaktivieren (inkl. Anbindung im CLI und Backend Plugin)
 * Unterstützung von YAML als einheitliches Konfigurationsformat
 
+### Steckbrief (was steckt bereit im DEV der 1.3)
 neue Plugins / Pluginerweiterungen: 
 * database Plugin zur Unterstützung anderer Datenbank Engines als sqlite
 * dashbutton Plugin
