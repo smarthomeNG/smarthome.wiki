@@ -8,7 +8,7 @@
 * Relative Adressierung von Items in Config Dateien (bereits im Dev Zweig)
 * Matching von Items basierend auf ihrem Wert
 * Wunderground Unterstützung als Plugin
-* Logiken zur Laufzeit neu laden und deaktivieren (inkl. Anbindung im CLI und Backend Plugin)
+* Logiken zur Laufzeit neu laden und deaktivieren (inkl. Anbindung im CLI und Backend Plugin) (/)
 * Unterstützung von YAML als einheitliches Konfigurationsformat
 
 geplant sind weiter:
