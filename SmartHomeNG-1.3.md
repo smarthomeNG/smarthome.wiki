@@ -12,9 +12,11 @@
 
 geplant sind weiter:
 * database Plugin zur Unterstützung anderer Datenbank Engines als sqlite
+* dashbutton Plugin
+* odlinfo Plugin (Daten zu radioakiver Strahlung)
 * Erweiterungen am Backend Plugin
-** grafische Logikeditierung mit blockly (mind. als Alpha Version)
-** Browser-based Logik-Code-Editor
-** Erweiterte Informationen zu Logiken
-** Logiken reloaden und speichern
+- grafische Logikeditierung mit blockly (mind. als Alpha Version)
+- Browser-based Logik-Code-Editor
+- Erweiterte Informationen zu Logiken
+- Logiken reloaden und speichern
 
