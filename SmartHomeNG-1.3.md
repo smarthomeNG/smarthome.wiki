@@ -30,4 +30,6 @@ neue Plugins / Pluginerweiterungen:
     * Logiken reloaden und speichern, 
     * pypi Paketcheck inkl. requirements 
     * Informationen zu Plugins
+* Erweiterungen am AVM Plugin
+    * Neue Funktionen get_phone_name und get_call_origin + dokumentierte CURLs dazu.
 * Bugfixes (RTR-Plugin)
