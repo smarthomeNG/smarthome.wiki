@@ -1,4 +1,4 @@
-# Für Release 1.3 geplante Features
+# Für Release 1.3 geplante und bereits umgesetzte Features
 
 ## Anpassungen des aktuell in DEV befindlich (Pre-)Release Stands
 
