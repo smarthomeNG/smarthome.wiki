@@ -22,4 +22,4 @@
 ### Release Notes
 
 * [[Steckbrief Version 1.2|SmarthomeNG 1.2]]
-* [[Planung Version 1.3|SmartHomeNG 1.3]]
+* [[Planung/Steckbrief Version 1.3|SmartHomeNG 1.3]]
