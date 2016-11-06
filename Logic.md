@@ -1,7 +1,7 @@
 
 # Übersicht
 
-Logiken werden in SmartHomeNG durch einfache Python Skripte bereitgestellt. Damit SmartHomeNG die Skripte findet, müssen sie unter **/usr/local/smarthome/logics/** abgelegt sein. Zusätzlich müssen diese Logiken in der Datei "logic.conf" eigetragen werden. Bei den Bezeichnungen in den eckigen Klammern sind nur Groß- und Kleinbuchstaben sowie Zahlen erlaubt. Keine Sonderzeichen!!!
+Logiken werden in SmartHomeNG durch einfache Python Skripte bereitgestellt. Damit SmartHomeNG die Skripte findet, müssen sie unter **/usr/local/smarthome/logics/** abgelegt sein. Zusätzlich müssen diese Logiken in der Datei "logic.conf" eigetragen werden. Bei den Bezeichnungen in den eckigen Klammern sind nur Groß- und Kleinbuchstaben sowie Zahlen und "_" erlaubt. Ansonsten keine Sonderzeichen!!!
 
 ## Datei "logic.conf"
 ```
