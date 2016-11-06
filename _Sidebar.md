@@ -1,5 +1,6 @@
 ### [[Übersicht|Home]]
 * [[Installation|Installation]]
+   * [[Komplettanleitung|Komplettanleitung]]
    * [[Update/Upgrade|Update]]
 * [[Konfiguration|Configuration]]
    * [[Items|Items]]
