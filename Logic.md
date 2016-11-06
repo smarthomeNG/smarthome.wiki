@@ -1,7 +1,7 @@
 
 # Übersicht
 
-Logiken werden in SmartHomeNG durch einfache Python Skripte bereitgestellt. Damit SmartHomeNG die Skripte findet, müssen sie unter **/usr/local/smarthome/logics/** abgelegt sein. Zusätzlich müssen diese Logiken in der Datei "logic.conf" eigetragen werden.
+Logiken werden in SmartHomeNG durch einfache Python Skripte bereitgestellt. Damit SmartHomeNG die Skripte findet, müssen sie unter **/usr/local/smarthome/logics/** abgelegt sein. Zusätzlich müssen diese Logiken in der Datei "logic.conf" eigetragen werden. Bei den Bezeichnungen in den eckigen Klammern sind nur Groß- und Kleinbuchstaben sowie Zahlen erlaubt. Keine Sonderzeichen!!!
 
 ## Datei "logic.conf"
 ```
@@ -24,7 +24,7 @@ Das Skript welches die Implementierung der Logik enthält wird in diesem Attribu
 Legt fest wann die Logik zeitgesteuert ausgeführt werden soll. Details über mögliche Werte finden sich [[hier|Items#attribut-crontab]].
 
 
-Attribut `watch_item`
+### Attribut `watch_item`
 
 Konfiguriert die Logik-Ausführung abhängig von Item-Änderungen. Es können mehrere Items hinterlegt werden. Ändert sich der Wert eines dieser Items so wird die Logik ausgeführt. Da die Angabe auch Muster unterstützt können diese entsprechend der `sh.match_items()` angegeben werden (siehe unten).
 
