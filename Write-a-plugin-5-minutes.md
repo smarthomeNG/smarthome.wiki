@@ -1,10 +1,10 @@
 Plugins are additions to the SmartHomeNG code that enable additional functions. Plugins are written in Python. To add a plugin you need the plugin code itself and an additional entry in the plugin.conf file. 
-A good basis for your own plugin is found in ``plugins/skeleton.py``
+A good basis for your own plugin is found in ``dev/sample_plugin/__init__.py``
 
 #Plugin description
 
 ##The plugin configuration file
-The file plugin.conf is normally located in the directory /usr/smarthome/etc. It tells SmartHomeNG which plugins to load and where to find them. The following box is a typical entry for your new plugin in that file.
+The file plugin.conf is normally located in the subdirectory ``etc`` of SmartHomeNG base directory. It tells SmartHomeNG which plugins to load and where to find them. The following box is a typical entry for your new plugin in that file.
 
     [myplugin]
         class_name = Myplugin
@@ -23,55 +23,63 @@ The Parameter class_name is of course the class name you give to the new python 
 
 `class_path`
 
-The class_path parameter tells SmartHomeNG where to find the python code of the plugin. The example in the box means that your code is in the file /usr/smarthome/plugins/myplugin/__init__.py
+The class_path parameter tells SmartHomeNG where to find the python code of the plugin. The example in the box means that your code is in the file ``plugins/myplugin/__init__.py`` where ``plugins`` is a subdirectory of SmartHomeNG base directory.
 
 `Parameter1`
 
 You can add several parameters to the init file that are passed to your plugin during initialization. You can use them to set it up in a proper way.
 
-##The file plugins/myplugin/__init__.py:
-The next thing you need is the plugin itself. The main code is in the file …/plugins/myplugin/__init__.py. All plugins have the same structure. There are several functions that need to exist which are called by SmartHomeNG at certain events. For ease of use you can find a skeleton at …/plugnis/skeleton. 
+## The file plugins/myplugin/__init__.py:
+
+The next thing you need is the plugin itself. The main code is in the file …/plugins/myplugin/__init__.py. All plugins have the same structure. There are several functions that need to exist which are called by SmartHomeNG at certain events. For ease of use you can find an empty plugin at ``dev/sample_plugin/__init__.py``.
+
 In addition you need to write your own functions for the plugin. Normally those functions are executed by the sharthome.py scheduler. You can program the scheduler to call your functions at specified times or cycles. See chapter “The Scheduler” for more information.
 
-    #!/usr/bin/env python3
+```
+#!/usr/bin/env python3
 
-    import logging
-    from datetime import datetime, timedelta
+import logging
+from lib.model.smartplugin import SmartPlugin
+from datetime import datetime, timedelta
 
-    logger = logging.getLogger(__name__)
+logger = logging.getLogger(__name__)
 
-    class Myplugin():
+class Myplugin(SmartPlugin):
 
-    def __init__(self, smarthome, Parameter1= False):
-        logger.info('Init MyPlugin')
-	self._sh=smarthome
-	…
+ALLOW_MULTIINSTANCE = False
+PLUGIN_VERSION = "a.b.c"
 
-    def run(self):
-        self.alive = True
+def __init__(self, smarthome, Parameter1= False):
+    logger.info('Init MyPlugin')
+self._sh=smarthome
+…
 
-    def stop(self):
-        self.alive = False
+def run(self):
+    self.alive = True
 
-    def parse_item(self, item):
-        if 'my_parameter' in item.conf:
-            value = item.conf['my_parameter']
-            return self.update_item
-        else:
-            return None
+def stop(self):
+    self.alive = False
 
-    def parse_logic(self, logic):
-        if 'xxx' in logic.conf:
-            return self.logic_run
+def parse_item(self, item):
+    if 'my_parameter' in item.conf:
+        value = item.conf['my_parameter']
+        return self.update_item
+    else:
+        return None
 
-    def update_item(self, item, caller=None, source=None, dest=None):
-	…
+def parse_logic(self, logic):
+    if 'xxx' in logic.conf:
+        return self.logic_run
 
-    def run_logic(self, logic, caller=None, source=None, dest=None):
-	…
+def update_item(self, item, caller=None, source=None, dest=None):
+…
 
-    def bla(self):
-        logger.info("bla")
+def run_logic(self, logic, caller=None, source=None, dest=None):
+…
+
+def bla(self):
+    logger.info("bla")
+```
 
 First you import certain things you need and get acess to the logger. The logger allows you to log output of your plugin into the smarthome.log file. Then you start you class. The classname has to match the classname parameter in the plugin.conf file. Afterwards you define the required functions.
 
