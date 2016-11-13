@@ -46,4 +46,34 @@ Für Items können Sektionen (Itemdefinitionen) weitere Unter-Sektionen (weitere
 
 Dieser Abschnitt beschäftigt sich nur mit den Teilen der Markup-Language, die für SmartHomeNG relevant sind. Bei einem weitergehenden Interesse an YAML, bitte auf Wikipedia oder [yaml.org](http://yaml.org) (auf Englisch) nachlesen. Der aktuell in SmartHomeNG eingesetzte Parser unterstützt die YAML Version 1.1.
 
+Im YAML Format sehen die Beschreibungen für **Plugins** und **Logiken** dann folgdendermaßen aus:
+
+```
+section1:
+    key1: value1
+    key2: value2
+
+section2:
+    key3: value3
+    key4: value4
+```
+
+Und die Beschreibungen für **Items** sehen so aus:
+
+```
+section:
+    key1: value1
+    key2: value2
+
+    subsection:
+        key3: value3
+
+        sub_subsection:
+            key4: value4
+```
+
+Wichtig ist dabei folgendes:
+- In YAML Dateien sind keine TABs erlaubt. Es müssen Leerzeichen verwendet werden.
+- Der Doppelpunkt, der einem Sektions-/Key-Namen folgt, kann direkt nach diesem Namen folgen. Er **muss** jedoch von einem Leerzeichen gefolgt werden
+
 ...
