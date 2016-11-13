@@ -1,10 +1,10 @@
 # Aufbau der Konfigurationsdateien
 
-Die Konfiguration von SmartHomeNG erfolgt über Dateien. Die Funktionalität wird für **items**, **logiken** und **plugins** in jeweils eigenen Konfigurationsdateien vorgenommen.
+Die Konfiguration von SmartHomeNG erfolgt über Dateien. Die Funktionalität wird für **Items**, **Logiken** und **Plugins** in jeweils eigenen Konfigurationsdateien vorgenommen.
 
 Diese Seite beschäftigt sich mit dem grundlegenden Format der Konfigurationsdateien. Für die vollständigen Konfigurationsmöglichkeiten, bitte auf den jeweiligen Wiki Seiten nachsehen.
 
-Bisher erfolgt die Konfiguration in **.conf** Dateien in einem smarthome-spezifischen Format. Ab der Version 1.3 von SmartHomeNG können zur Konfiguration von **items**, **logiken** und **plugins** auch Dateien im YAML Format eingesetzt werden. Sowohl das Format der **.conf** Dateien, als auch das Format der YAML Dateien (Endung **.yaml**) werden im folgenden beschrieben.
+Bisher erfolgt die Konfiguration in **.conf** Dateien in einem smarthome-spezifischen Format. Ab der Version 1.3 von SmartHomeNG können zur Konfiguration von **Items**, **Logiken** und **Plugins** auch Dateien im YAML Format eingesetzt werden. Sowohl das Format der **.conf** Dateien, als auch das Format der YAML Dateien (Endung **.yaml**) werden im folgenden beschrieben.
 
 Ganz neu ist die Nutzung des YAML Formats für SmartHomeNG nicht. Seit dem Übergang von smarthome.py zu SmartHomeNG wird bereits dass Logging in einer YAML Datei konfiguriert.
 
@@ -13,12 +13,12 @@ SmartHomeNG wird erstmal beide Dateiformate parallel unterstützen. Aufgrund der
 **.conf** und **.yaml** Dateien können gemischt eingesetzt werden. Es ist dabei unbedingt darauf zu achten, dass keine Konfiguration doppelt (1 mal in .conf und 1 mal in .yaml) vorgenommen wird bzw. von SmartHomeNG eingelesen werden kann. Es darf für Plugins und Logiken also nur entweder eine .conf oder .yaml Datei geben. Im Items-Verzeichnis können beide Dateitypen gleichzeitig vorkommen.
 
 
-## .conf Dateiformat
+## Altes Dateiformat - .conf Dateien
 
 ...
 
 
-## .yaml Dateiformat
+## Neues Dateiformat - .yaml Dateien
 
 Dieser Abschnitt beschäftigt sich nur mit den Teilen der Markup-Language, die für SmartHomeNG relevant sind. Bei einem weitergehenden Interesse an YAML, bitte auf Wikipedia oder [yaml.org](http://yaml.org) (auf Englisch) nachlesen. Der aktuell in SmartHomeNG eingesetzte Parser unterstützt die YAML Version 1.1.
 
