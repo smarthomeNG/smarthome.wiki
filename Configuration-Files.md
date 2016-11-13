@@ -29,6 +29,17 @@ Die .conf Dateien bestehen aus einer Reihe von Sektionen (Plugin- bzw. Logikdefi
 
 Für Items können Sektionen (Itemdefinitionen) weitere Unter-Sektionen (Itemdefinitionen) enthalten.
 
+```
+[section]
+    key1 = value1
+    key2 = value2
+
+    [[subsection]]
+        key3 = value3
+
+        [[[sub_subsection]]]
+            key4 = value4
+```
 
 ## Neues Dateiformat - .yaml Dateien
 
