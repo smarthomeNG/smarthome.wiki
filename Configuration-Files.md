@@ -15,5 +15,5 @@ Ganz neu ist das YAML Format für SmartHomeNG nicht. Seit dem Übergang von smar
 
 ## .yaml Dateiformat
 
-...
+Dieser Abschnitt beschäftigt sich nur mit den Teilen der Markup-Language, die für SmartHomeNG relevant sind. Bei einem weitergehenden Interesse an YAML, bitte auf [yaml.org](http://yaml.org) (auf Englisch) nachlesen.
 
