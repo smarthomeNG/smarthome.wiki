@@ -77,7 +77,7 @@ Wichtig ist dabei folgendes:
 - Im Gegensatz zu Item**.conf** Dateien, bei denen die Struktur durch die Anzahl eckiger Klammern um den Sektions(Item)-Namen bestimmt wird, wird die Struktur einer YAML Datei durch Einrückungen bestimmt.
 - Der Doppelpunkt, der einem Sektions-/Key-Namen folgt, kann direkt nach diesem Namen folgen. Er **muss** jedoch von einem Leerzeichen gefolgt werden
 
-### Formate von Values
+### Formate von Values in YAML Dateien
 
 Values können in YAML Dateien alles, von einfachen Werten über binäre Daten bis hin zu Python Objekten sein. Für die Konfigurationsdateien werden folgende Value-Typen unterstützt:
 
