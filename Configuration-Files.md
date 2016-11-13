@@ -1,0 +1,19 @@
+# Aufbau der Konfigurationsdateien
+
+Die Konfiguration von SmartHomeNG erfolgt über Dateien. Die Funktionalität wird für **items**, **logiken** und **plugins** in jeweils eigenen Konfigurationsdateien vorgenommen.
+
+Diese Seite beschäftigt sich mit dem grundlegenden Format der Konfigurationsdateien. Für die vollständigen Konfigurationsmöglichkeiten, bitte auf den jeweiligen Wiki Seiten nachsehen.
+
+Bisher erfolgt die Konfiguration in **.conf** Dateien. Ab der Version 1.3 von SmartHomeNG können zur Konfiguration von **items**, **logiken** und **plugins** auch Dateien im YAML Format eingesetzt werden. Sowohl das Format der **.conf** Dateien, als auch das Format der YAML Dateien (Endung **.yaml**) werden im folgenden beschrieben.
+
+Ganz neu ist das YAML Format für SmartHomeNG nicht. Seit dem Übergang von smarthome.py zu SmartHomeNG wird bereits dass Logging in einer YAML Datei konfiguriert.
+
+## .conf Dateiformat
+
+...
+
+
+## .yaml Dateiformat
+
+...
+
