@@ -27,7 +27,8 @@ Die .conf Dateien bestehen aus einer Reihe von Sektionen (Plugin- bzw. Logikdefi
     key4 = value4
 ```
 
-Für Items können Sektionen (Itemdefinitionen) weitere Unter-Sektionen (Itemdefinitionen) enthalten.
+
+Für Items können Sektionen (Itemdefinitionen) weitere Unter-Sektionen (weitere Itemdefinitionen) enthalten.
 
 ```
 [section]
