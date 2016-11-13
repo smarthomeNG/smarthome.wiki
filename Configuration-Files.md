@@ -10,6 +10,8 @@ Ganz neu ist die Nutzung des YAML Formats für SmartHomeNG nicht. Seit dem Über
 
 SmartHomeNG wird erstmal beide Dateiformate parallel unterstützen. Aufgrund der besseren Les- und Editierbarkeit wird jedoch die Verwendung des YAML Formats empfohlen. Zur Konvertierung von **.conf** in **.yaml** Dateien, ist der Version 1.3 von SmartHomeNG ein Tool beigefügt, welches diese Konvertierung für die Item Dateien durchführt.
 
+**.conf** und **.yaml** Dateien können gemischt eingesetzt werden. Es ist dabei unbedingt darauf zu achten, dass keine Konfiguration doppelt (1 mal in .conf und 1 mal in .yaml) vorgenommen wird bzw. von SmartHomeNG eingelesen werden kann. Es darf für Plugins und Logiken also nur entweder eine .conf oder .yaml Datei geben. Im Items-Verzeichnis können beide Dateitypen gleichzeitig vorkommen.
+
 
 ## .conf Dateiformat
 
