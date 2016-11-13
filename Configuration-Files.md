@@ -74,6 +74,7 @@ section:
 
 Wichtig ist dabei folgendes:
 - In YAML Dateien sind keine TABs erlaubt. Es müssen Leerzeichen verwendet werden.
+- Im Gegensatz zu Item**.conf** Dateien, bei denen die Struktur durch die Anzahl eckiger Klammern um den Sektions(Item)-Namen bestimmt wird, wird die Struktur einer YAML Datei durch Einrückungen bestimmt.
 - Der Doppelpunkt, der einem Sektions-/Key-Namen folgt, kann direkt nach diesem Namen folgen. Er **muss** jedoch von einem Leerzeichen gefolgt werden
 
 ...
