@@ -15,7 +15,9 @@ SmartHomeNG wird erstmal beide Dateiformate parallel unterstützen. Aufgrund der
 
 ## Altes Dateiformat - .conf Dateien
 
-...
+Die .conf Dateien bestehen aus einer Reihe von Sektionen (Plugin- bzw. Logikdefinitionen), die Key/Value-Listen enthalten. Für Plugins und Logiken sind Sektionen nur auf der obersten Ebene zulässig. 
+
+Für Items können Sektionen (Itemdefinitionen) weitere Unter-Sektionen (Itemdefinitionen) enthalten.
 
 
 ## Neues Dateiformat - .yaml Dateien
