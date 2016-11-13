@@ -8,6 +8,9 @@ Bisher erfolgt die Konfiguration in **.conf** Dateien in einem smarthome-spezifi
 
 Ganz neu ist die Nutzung des YAML Formats für SmartHomeNG nicht. Seit dem Übergang von smarthome.py zu SmartHomeNG wird bereits dass Logging in einer YAML Datei konfiguriert.
 
+SmartHomeNG wird erstmal beide Dateiformate parallel unterstützen. Aufgrund der besseren Les- und Editierbarkeit wird jedoch die Verwendung des YAML Formats empfohlen. Zur Konvertierung von **.conf** in **.yaml** Dateien, ist der Version 1.3 von SmartHomeNG ein Tool beigefügt, welches diese Konvertierung für die Item Dateien durchführt.
+
+
 ## .conf Dateiformat
 
 ...
@@ -18,4 +21,3 @@ Ganz neu ist die Nutzung des YAML Formats für SmartHomeNG nicht. Seit dem Über
 Dieser Abschnitt beschäftigt sich nur mit den Teilen der Markup-Language, die für SmartHomeNG relevant sind. Bei einem weitergehenden Interesse an YAML, bitte auf Wikipedia oder [yaml.org](http://yaml.org) (auf Englisch) nachlesen. Der aktuell in SmartHomeNG eingesetzte Parser unterstützt die YAML Version 1.1.
 
 ...
-
