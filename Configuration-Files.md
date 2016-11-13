@@ -17,6 +17,16 @@ SmartHomeNG wird erstmal beide Dateiformate parallel unterstützen. Aufgrund der
 
 Die .conf Dateien bestehen aus einer Reihe von Sektionen (Plugin- bzw. Logikdefinitionen), die Key/Value-Listen enthalten. Für Plugins und Logiken sind Sektionen nur auf der obersten Ebene zulässig. 
 
+```
+[section1]
+    key1 = value1
+    key2 = value2
+
+[section2]
+    key3 = value3
+    key4 = value4
+```
+
 Für Items können Sektionen (Itemdefinitionen) weitere Unter-Sektionen (Itemdefinitionen) enthalten.
 
 
