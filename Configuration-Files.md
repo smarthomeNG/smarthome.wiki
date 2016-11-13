@@ -15,7 +15,7 @@ Ganz neu ist die Nutzung des YAML Formats für SmartHomeNG nicht. Seit dem Über
 
 ## .yaml Dateiformat
 
-Dieser Abschnitt beschäftigt sich nur mit den Teilen der Markup-Language, die für SmartHomeNG relevant sind. Bei einem weitergehenden Interesse an YAML, bitte auf [yaml.org](http://yaml.org) (auf Englisch) nachlesen. Der aktuell in SmartHomeNG eingesetzte Parser unterstützt die YAML Version 1.1.
+Dieser Abschnitt beschäftigt sich nur mit den Teilen der Markup-Language, die für SmartHomeNG relevant sind. Bei einem weitergehenden Interesse an YAML, bitte auf Wikipedia oder [yaml.org](http://yaml.org) (auf Englisch) nachlesen. Der aktuell in SmartHomeNG eingesetzte Parser unterstützt die YAML Version 1.1.
 
 ...
 
