@@ -1,4 +1,4 @@
-# Checkliste für Problemlösung (bis SmartHomeNG 1.1)
+# Checkliste für die Fehlersuche
 
 Wenn etwas nach erfolgter Installation nicht funktioniert, kann anhand folgender Punkte geprüft werden, was nicht klappt. Hilfe gibt es auch im KNX-User-Forum unter [SmartHomeNG](https://knx-user-forum.de/forum/supportforen/smarthomeng). Aber bitte erstmal alles durchdenken und prüfen. Wenn andere Euch weiterhelfen sollen, dann müsst ihr Informationen beisteuern:
 
@@ -44,7 +44,7 @@ kill <Prozess-ID>
 
 wobei die <Prozess-ID> aus dem Aufruf ps ax ersichtlich wird, siehe oben.
 
-##SmartHomeNG im Debugmodus starten
+## SmartHomeNG im Debugmodus starten
 ```
 cd /usr/local/smarthome/bin
 python3 smarthome.py -d
@@ -52,7 +52,7 @@ python3 smarthome.py -d
 
 Jetzt sollte eine Menge an Loggingdaten aufgelistet werden. Der Debugmodus ist die Grundlage für weitere Fehlersuche
 
-##Zugriff auf den KNX via eibd
+## Zugriff auf den KNX via eibd
 
 ```
 ps ax | grep eibd
@@ -78,7 +78,7 @@ groupswrite ip:localhost 1/0/170 1
 wobei hier 1/0/170 die Gruppenadresse eines Schaltaktors ist, der mit 1 eingeschaltet werden soll
 
 
-##Zugriff auf den KNX via knxd
+## Zugriff auf den KNX via knxd
 
 Hier hängt die weitere Vorgehensweise davon ab auf welchem System der knxd installiert ist. Bei Ubuntu > 15.x oder Debian 8.x ist die Wahrscheinlichkeit recht hoch, das der Start vom systemd übernommen wurde. Sollte es ein älteres System sein, dann kann es auch sein, das ein herkömmliches Startskript verwendet wurde. In diesem Fall ist die Vorgehensweise wie oben unter eibd, nur das nun synonym dazu knxd benutzt wird.
 
@@ -206,7 +206,7 @@ Connection - Telnet:<br/>
 
 Mehr Informationen unter: [CLI-Plugin](CLI-Plugin)
 
-# Checkliste für Problemlösung (ab SmartHomeNG 1.2)
+# Fehlersuche mit Backend (ab SmartHomeNG 1.2)
 
-Ab Version SmartHomeNG 1.2 gibt es das Plugin Backend. Hier werden viele Dinge direkt über einen Webbrowser vorgenommen. Auch ist es nicht mehr notwendig SmartHomeNG im Debugmodus laufen zu lassen da das Debuglog im laufenden Betrieb im Webbrowser angezeigt werden kann. Weiterhin werden die Funktionen des CLI Plugins direkt auch vom Backend Plugin bereitgestellt.
-Näheres beschreiben wir hier nach Release der Version SmartHomeNG 1.2
+Ab Version SmartHomeNG 1.2 gibt es das Plugin Backend. Das Backend Plugin muß in der plugin.conf konfiguriert werden und wird über <ip des SmartHomeNG>:8383 im Browser aufgerufen. Es ist eigentlich selbsterklärend und bildet über den Browser ein wenig mehr Informationen ab als das CLI Plugin.
+CLI Plugins direkt auch vom Backend Plugin bereitgestellt.
