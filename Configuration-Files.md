@@ -42,13 +42,22 @@ Für Items können Sektionen (Itemdefinitionen) weitere Unter-Sektionen (weitere
             key4 = value4
 ```
 
+## Vorteile von YAML
+
+- Standard Dateiformat
+- bessere Lesbarkeit
+- leichtere Editierbarkeit
+- Sytax Highlighting mit diversen Editoren möglich
+- Code-Faltung zur besser Übersicht in großen Dateien mit diversen Editoren möglich
+
+
 ## Neues Dateiformat - .yaml Dateien
 
 Dieser Abschnitt beschäftigt sich nur mit den Teilen der Markup-Language, die für SmartHomeNG relevant sind. Bei einem weitergehenden Interesse an YAML, bitte auf Wikipedia oder [yaml.org](http://yaml.org) (auf Englisch) nachlesen. Der aktuell in SmartHomeNG eingesetzte Parser unterstützt die YAML Version 1.1.
 
 Im YAML Format sehen die Beschreibungen für **Plugins** und **Logiken** dann folgdendermaßen aus:
 
-```
+```yaml
 section1:
     key1: value1
     key2: value2
@@ -60,7 +69,7 @@ section2:
 
 Und die Beschreibungen für **Items** sehen so aus:
 
-```
+```yaml
 section:
     key1: value1
     key2: value2
