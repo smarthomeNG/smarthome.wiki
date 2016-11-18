@@ -23,7 +23,7 @@ neue Plugins / Pluginerweiterungen:
 * gpio Plugin
 * influxdata Plugin
 * yamaha Plugin
-* systemair plugin (Updates, SmartPlugin migration)
+* systemair Plugin (Updates, SmartPlugin migration)
 * Erweiterungen am Backend Plugin: 
     * grafische Logikeditierung mit blockly (mind. als Alpha Version), 
     * Browser-based Logik-Code-Editor, 
