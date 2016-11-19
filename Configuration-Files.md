@@ -94,4 +94,45 @@ Values können in YAML Dateien alles, von einfachen Werten über binäre Daten b
 - Strings
 - Listen
 
+#### Besonderheiten boolscher Werte
+
+SmartHomeNG verarbeitet, wie schon smarthome.py, die Values als Strings. Dies gilt insbesondere bei der Übergabe von Werten an Plugins. Das ist besonders bei der Angabe boolscher Werte zu beachten. Da der YAML Parser bei einer Angabe wie ```boolwert: true```einen boolschen Wert in die Item Hierarchie von SmartHomeNG schreiben würde, muss durch Quotes sichergestellt werden, dass ein String übergeben wird, also folgendermaßen: ```boolwert: 'true'```.
+
+YAML interpretiert bis inclusive Version 1.1 auch **yes** und **no** als boolsche Werte. Deshalb müssen auch diese Werte in Quotes eingeschlossen werden.
+
+...
+
+#### Beispiel von Item Definitionen in YAML
+
+```yaml
+# items.yaml
+wohnung:
+    kochen:
+        strahler:
+            name: Strahler Küchenwand
+            type: bool
+            knx_dpt: 1
+            knx_send: 1/1/6
+            knx_init: 1/2/6
+
+            level:
+                type: num
+                knx_dpt: 5
+                knx_init: 1/5/6
+                knx_send: 1/4/6
+
+# ...
+
+        kochfeldgesamt:
+            name: Kochfeld Gesamt
+            watt:
+                type: num
+                sqlite: 'yes'
+                eval: sh.wohnung.kochen.kochfeld1.watt() + sh.wohnung.kochen.kochfeld2.watt()
+                eval_trigger:
+                - wohnung.kochen.kochfeld1.watt
+                - wohnung.kochen.kochfeld2.watt
+
+```
+
 ...
