@@ -100,7 +100,25 @@ SmartHomeNG verarbeitet, wie schon smarthome.py, die Values als Strings. Dies gi
 
 YAML interpretiert bis inclusive Version 1.1 auch **yes** und **no** als boolsche Werte. Deshalb müssen auch diese Werte in Quotes eingeschlossen werden.
 
-...
+
+#### Besonderheiten bei der Angabe von Wertelisten
+
+Im Gegensatz zu den bisherigen .conf Dateien, in denen Wertelisten auf einer Zeile spezifiziert wurden und die Werte durch ein '|'-Zeichen getrennt wurden, ist die Spezifikation in einer YAML Datei vorzugsweise mehrzeilig.
+
+Statt
+```
+    [section]
+        key1 = valie1 | value2
+```
+
+gibt man jetzt folgendes an:
+```yaml
+    section:
+        key1:
+        - value1
+        - value2
+```
+
 
 #### Beispiel von Item Definitionen in YAML
 
@@ -118,8 +136,8 @@ wohnung:
             level:
                 type: num
                 knx_dpt: 5
-                knx_init: 1/5/6
                 knx_send: 1/4/6
+                knx_init: 1/5/6
 
 # ...
 
@@ -135,4 +153,4 @@ wohnung:
 
 ```
 
-...
+...to be continued
