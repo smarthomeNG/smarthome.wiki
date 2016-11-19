@@ -3,6 +3,7 @@
    * [[Komplettanleitung|Komplettanleitung]]
    * [[Update/Upgrade|Update]]
 * [[Konfiguration|Configuration]]
+   * [[Konfigurationsdateien|Configuration Files]]
    * [[Items|Items]]
       * [[Systemitems|env]]
       * Beispiele
