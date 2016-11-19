@@ -4,11 +4,11 @@ Die Konfiguration von SmartHomeNG erfolgt über Dateien. Die Funktionalität wir
 
 Diese Seite beschäftigt sich mit dem grundlegenden Format der Konfigurationsdateien. Für die vollständigen Konfigurationsmöglichkeiten, bitte auf den jeweiligen Wiki Seiten nachsehen.
 
-Bisher erfolgt die Konfiguration in **.conf** Dateien in einem smarthome-spezifischen Format. Ab der Version 1.3 von SmartHomeNG können zur Konfiguration von **Items**, **Logiken** und **Plugins** auch Dateien im YAML Format eingesetzt werden. Sowohl das Format der **.conf** Dateien, als auch das Format der YAML Dateien (Endung **.yaml**) werden im folgenden beschrieben.
+Bisher erfolgt die Konfiguration in **.conf** Dateien in einem smarthome-spezifischen Format. Ab der Release 1.3 von SmartHomeNG können zur Konfiguration von **Items**, **Logiken** und **Plugins** auch Dateien im YAML Format eingesetzt werden. Sowohl das Format der **.conf** Dateien, als auch das Format der YAML Dateien (Endung **.yaml**) werden im folgenden beschrieben.
 
 Ganz neu ist die Nutzung des YAML Formats für SmartHomeNG nicht. Seit dem Übergang von smarthome.py zu SmartHomeNG wird bereits dass Logging in einer YAML Datei konfiguriert.
 
-SmartHomeNG wird erstmal beide Dateiformate parallel unterstützen. Aufgrund der besseren Les- und Editierbarkeit wird jedoch die Verwendung des YAML Formats empfohlen. Zur Konvertierung von **.conf** in **.yaml** Dateien, ist der Version 1.3 von SmartHomeNG ein Tool beigefügt, welches diese Konvertierung für die Item Dateien durchführt.
+SmartHomeNG wird erstmal beide Dateiformate parallel unterstützen. Aufgrund der besseren Les- und Editierbarkeit wird jedoch die Verwendung des YAML Formats empfohlen. Zur Konvertierung von **.conf** in **.yaml** Dateien, ist ab Release 1.3 von SmartHomeNG ein Tool beigefügt, welches diese Konvertierung für die Item Dateien durchführt.
 
 **.conf** und **.yaml** Dateien können gemischt eingesetzt werden. Es ist dabei unbedingt darauf zu achten, dass keine Konfiguration doppelt (1 mal in .conf und 1 mal in .yaml) vorgenommen wird bzw. von SmartHomeNG eingelesen werden kann. Es darf für Plugins und Logiken also nur entweder eine .conf oder .yaml Datei geben. Sollte doch eine .conf und eine .yaml Datei für Plugins oder Logiken im /etc Verzeichnis liegen, so wird die .conf Datei ignoriert und die Konfiguration aus der .yaml Datei gelesen. Im Items-Verzeichnis können beide Dateitypen gleichzeitig vorkommen. Hier ist bei der Umstellung nur darauf zu achten, dass nicht aus Versehen ein Item sowohl in einer .conf **und** einer .yaml Datei definiert ist.
 
@@ -47,12 +47,14 @@ Für Items können Sektionen (Itemdefinitionen) weitere Unter-Sektionen (weitere
 - Standard Dateiformat
 - bessere Lesbarkeit
 - leichtere Editierbarkeit
+- Tools zur formalen Prüfung der YAML-Konformität von Dateien verfügbar
 - Sytax Highlighting mit diversen Editoren möglich
 - Code-Faltung zur besser Übersicht in großen Dateien mit diversen Editoren möglich
 
 
 ## Neues Dateiformat - .yaml Dateien
 
+Das YAML Format wird erst ab SmartHomeNG **Release 1.3** unterstützt (werden).
 Dieser Abschnitt beschäftigt sich nur mit den Teilen der Markup-Language, die für SmartHomeNG relevant sind. Bei einem weitergehenden Interesse an YAML, bitte auf Wikipedia oder [yaml.org](http://yaml.org) (auf Englisch) nachlesen. Der aktuell in SmartHomeNG eingesetzte Parser unterstützt die YAML Version 1.1.
 
 Im YAML Format sehen die Beschreibungen für **Plugins** und **Logiken** dann folgdendermaßen aus:
@@ -152,5 +154,24 @@ wohnung:
                 - wohnung.kochen.kochfeld2.watt
 
 ```
+
+
+In YAML Dateien können String-Values mehrzeilig sein. Dazu Muss der String in Quotes (') eingeschlossen werden. Wenn innerhalb dieses Strings Quotes verwendet werden sollem, so müssen diese 'escaped' werden, indem ihnen ein weiteres Quote vorangestellt wird ('').
+
+Im folgenden Beispiel wird das anhand einer Widget Definition für smartVISU gezeigt:
+
+```yaml
+wohnung:
+    kochen:
+        sv_page: room
+        name: Kochen
+        visu_downlights:
+            name: Downlights Tresen
+            sv_widget: '{{ device.dimmer(''wohnung.kochen.dl_aussen'', ''Äußere Downlights'', ''wohnung.kochen.dl_aussen'', ''wohnung.kochen.dl_aussen.level'') }}
+                {{ device.dimmer(''wohnung.kochen.dl_innen'', ''Innere Downlights'', ''wohnung.kochen.dl_innen'', ''wohnung.kochen.dl_innen.level'') }}
+                {{ device.dimmer(''wohnung.kochen.dl_mitte'', ''Mittleres Downlight'', ''wohnung.kochen.dl_mitte'', ''wohnung.kochen.dl_mitte.level'') }}'
+```
+
+### Konvertierung von .conf Dateien in das YAML Format
 
 ...to be continued
