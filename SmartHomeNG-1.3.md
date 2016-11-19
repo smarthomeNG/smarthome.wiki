@@ -12,7 +12,7 @@ Core:
 * Relative Adressierung von Items in Config Dateien (bereits im Dev Zweig)
 * Matching von Items basierend auf ihrem Wert
 * Logiken zur Laufzeit neu laden und deaktivieren (inkl. Anbindung im CLI und Backend Plugin)
-* Unterstützung von YAML als einheitliches Konfigurationsformat
+* [[Unterstützung von YAML als einheitliches Konfigurationsformat | Configuration Files]]
 * Erweiterte Überprüfung von erlaubten Itemnamen
 
 neue Plugins / Pluginerweiterungen: 
