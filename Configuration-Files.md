@@ -157,7 +157,8 @@ wohnung:
 ```
 
 
-In YAML Dateien können String-Values mehrzeilig sein. Dazu muss der String in Quotes (') eingeschlossen werden. Wenn innerhalb dieses Strings Quotes verwendet werden sollem, so müssen diese _escaped_ werden, indem ihnen ein weiteres Quote vorangestellt wird ('').
+In YAML Dateien können String-Values mehrzeilig sein. Der lesbarste Weg ist es, den String-Vaule mit einem '|'-Zeichen anfangen zu lassen und den eigentlichen Wert auf der Folgezeile zu beginnen. Der gesamte String muss/darf dann nicht in Single-Quotes (') oder Double-Quotes (") eingeschlossen werden.
+Wenn innerhalb dieses Strings Double-Quotes verwendet werden sollen, so müssen diese _escaped_ werden (\").
 
 Im folgenden Beispiel wird das anhand einer Widget Definition für smartVISU gezeigt:
 
@@ -168,12 +169,13 @@ wohnung:
         name: Kochen
         visu_downlights:
             name: Downlights Tresen
-            sv_widget: '{{ device.dimmer(''wohnung.kochen.dl_aussen'', ''Äußere Downlights'', ''wohnung.kochen.dl_aussen'', ''wohnung.kochen.dl_aussen.level'') }}
-                {{ device.dimmer(''wohnung.kochen.dl_innen'', ''Innere Downlights'', ''wohnung.kochen.dl_innen'', ''wohnung.kochen.dl_innen.level'') }}
-                {{ device.dimmer(''wohnung.kochen.dl_mitte'', ''Mittleres Downlight'', ''wohnung.kochen.dl_mitte'', ''wohnung.kochen.dl_mitte.level'') }}'
+            sv_widget: |
+                {{ device.dimmer('wohnung.kochen.dl_aussen', 'Äußere Downlights', 'wohnung.kochen.dl_aussen', ''wohnung.kochen.dl_aussen.level'') }}
+                {{ device.dimmer('wohnung.kochen.dl_innen', 'Innere Downlights', 'wohnung.kochen.dl_innen', ''wohnung.kochen.dl_innen.level'') }}
+                {{ device.dimmer('wohnung.kochen.dl_mitte', 'Mittleres Downlight', 'wohnung.kochen.dl_mitte', 'wohnung.kochen.dl_mitte.level') }}
 ```
 
-Wenn der String Quotes (') enthält, kann der gesamte String auch mit Doppel-Quotes (") an Stelle der Single-Quotes (') eingeschlossen werden. Dann braucht man Single-Quotes nicht zu _escapen_. Allerdings müssen dann evtl. vorkommende Doppel-Quotes escaped werden.
+Bei einzeiligen String-Values muss der String in Single-Quotes oder Double-Quotes eingeschlossen werden. Wenn der String selbet Quotes (') enthält, kann der gesamte String mit Doppel-Quotes (") an Stelle der Single-Quotes (') eingeschlossen werden. Dann braucht man Single-Quotes nicht zu _escapen_. Allerdings müssen dann evtl. vorkommende Doppel-Quotes escaped werden.
 
 Beispiel:
 
@@ -184,9 +186,7 @@ wohnung:
         name: Kochen
         visu_downlights:
             name: Downlights Tresen
-            sv_widget: "{{ device.dimmer('wohnung.kochen.dl_aussen', 'Äußere Downlights', 'wohnung.kochen.dl_aussen', 'wohnung.kochen.dl_aussen.level') }}
-                {{ device.dimmer('wohnung.kochen.dl_innen', 'Innere Downlights', 'wohnung.kochen.dl_innen', 'wohnung.kochen.dl_innen.level') }}
-                {{ device.dimmer('wohnung.kochen.dl_mitte', 'Mittleres Downlight', 'wohnung.kochen.dl_mitte', 'wohnung.kochen.dl_mitte.level') }}"
+            sv_widget: "{{ device.dimmer('wohnung.kochen.dl_aussen', 'Äußere Downlights', 'wohnung.kochen.dl_aussen', 'wohnung.kochen.dl_aussen.level') }}"
 ```
 
 
