@@ -192,11 +192,13 @@ wohnung:
 
 ### Konvertierung von .conf Dateien in das YAML Format
 
-Im Verzeichnis /lib von SmartHomeNG liegt ein Tool zur Konvertierung der .conf Dateien in YAML Dateien.
+Im Verzeichnis **`/lib`** von SmartHomeNG liegt ein Tool zur Konvertierung der .conf Dateien in YAML Dateien.
 
-> ### ACHTUNG:
-> Die Version der Konverters, die aktuell im /lib Verzeichins liegt erhält noch keine Kommentare, sondern wandelt diese in **comment: ... Wertepaare** um. Die endgültige Version des Konverters wird die Kommentare der .conf Dateien erhalten und diese in die YAML Dateien überführen. Aktuell konvertiert das Tool Dateien im /items Verzeichnis. Die .conf Dateien bleiben erhalten und müssen anschließend händisch aus dem /items Verzeichnis entfernt werden.
+> #### ACHTUNG:
+> Die Version der Konverters, die aktuell im **`/lib`** Verzeichins liegt erhält noch keine Kommentare, sondern wandelt diese in **comment: \<Kommentar\>** Wertepaare um. Die .conf Dateien bleiben erhalten und müssen anschließend händisch aus dem **`/items`** Verzeichnis entfernt werden.
 
-Der Konverter wird in der endgültigen Version sowohl die .conf Dateien im /items Verzeichnis, als auch die .conf Dateien im /etc Verzeichnis konvertieren.
+> Die endgültige Version des Konverters wird die Kommentare der .conf Dateien erhalten und diese in die YAML Dateien überführen. Aktuell konvertiert das Tool Dateien im /items Verzeichnis. 
+
+Der Konverter wird in der endgültigen Version sowohl die .conf Dateien im **`/items`** Verzeichnis, als auch die .conf Dateien im **`/etc`** Verzeichnis konvertieren.
 
 ...to be continued
