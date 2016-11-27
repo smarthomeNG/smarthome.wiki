@@ -71,6 +71,9 @@ lon = 14.67
 elev = 36
 tz = 'Europe/Berlin'
 ```
+
+Ab Version 1.3 (aktueller Develop Branch), werden hier auch noch die verwendeten Datenbanken wie pymysql oder sqlite konfiguriert. Details siehe: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/database
+
 ### plugin.conf
 
 Die **plugin.conf** enthält die Konfigurationsanweisungen für alle Plugins, die benutzt werden sollen.
@@ -99,7 +102,7 @@ Die **plugin.conf** enthält die Konfigurationsanweisungen für alle Plugins, di
     class_path = plugins.sqlite
 ```
 
-Ab Version 1.2 gibt es ein neues Plugin für das Backend. Dabei kann man dann über einen Browser das gleiche erreichen wie über das CLI-Plugin, nur etwas komfortabler. Das Backend bindet man dann ein über:
+Seit Version 1.2 (Master Branch) gibt es ein neues Plugin für das Backend. Dabei kann man ber einen Browser das gleiche erreichen, wie früher über das CLI-Plugin. Das Backend bindet man dann ein über:
 
 ```
 [BackendServer]
