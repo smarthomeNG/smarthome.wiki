@@ -42,7 +42,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[datalog|https://github.com/smarthomeNG/smarthome/blob/master/plugins/datalog/README.md]]  | Loggen von Daten in ein anderes Logfile als das Standard Log  | ohinckel  |  
 | [[dlms|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dlms/README.md]]  | Unterstützung für Smartmeters, welche die DLMS (Device Language Message Specification, IEC 62056-21) nutzen    | (JuMi2006)           |  
 | [[dmx|https://github.com/smarthomeNG/smarthome/blob/master/plugins/dmx/README.md]]  | Unterstützt die DMX Interfaces NanoDMX und DMXking (RS-232)     | ? (mknx)     |  
-| [[drexelundweiss|https://github.com/smarthomeNG/smarthome/blob/master/plugins/drexelundweiss/README.md]]  | Unterstützt Drexel & Weiss USB Devices        | ?           |  
+| [[drexelundweiss|https://github.com/smarthomeNG/smarthome/blob/master/plugins/drexelundweiss/README.md]] ```SP```  | Unterstützt Drexel & Weiss USB Devices        | ?           |  
 | [[dwd|https://github.com/smarthomeNG/smarthome/tree/master/plugins/dwd]] ```SP``` | [[Anbindung des FTP Servers des Deutschen Wetterdienstes|https://github.com/smarthomeNG/smarthome/wiki/DWD]]    | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/34390-dwd-plugin]] |  
 | [[easymeter|https://github.com/smarthomeNG/smarthome/blob/master/plugins/easymeter/README.md]]  | Easymeter Q3D Unterstützung   | ?           |  
 | [[ebus|https://github.com/smarthomeNG/smarthome/blob/master/plugins/ebus/README.md]]  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           |  
