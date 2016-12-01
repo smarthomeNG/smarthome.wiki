@@ -522,7 +522,7 @@ sudo systemctl enable smarthome.service
 sudo apt-get install libawl-php php5-curl php5 php5-json
 ```
 SmartVISU web Dateien installieren. Stand 3. Oktober 2016 ist SmartVISU 2.8 die letzte verfügbare Master-Version.
-Da das Projekt fortgeführt wird, sollte vor dem Installieren [auf der Projektseite](http://code.google.com/p/smartvisu/downloads/list) nachschaut und der Pfad gegebenfalls angepasst werden.
+Da das Projekt fortgeführt wird, sollte vor dem Installieren [auf der Projektseite](http://www.smartvisu.de/) nachschaut und der Pfad gegebenfalls angepasst werden.
 
 ```
 cd /var/www/html
