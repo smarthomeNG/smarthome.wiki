@@ -19,13 +19,13 @@ Core:
 neue Plugins / Pluginerweiterungen: 
 * einige Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
 * allgemeines database Plugin, welches den o.g. DB-API2 layer nutzt
-* squeezebox Plugin (Updates, SmartPlugin migration)
+* squeezebox Plugin (Updates, SmartPlugin Migration)
 * dashbutton Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
 * gpio Plugin
 * influxdata Plugin
 * yamaha Plugin
-* systemair Plugin (Updates, SmartPlugin migration)
+* systemair Plugin (Updates, SmartPlugin Migration)
 * Erweiterungen am Backend Plugin: 
     * grafische Logikeditierung mit blockly (mind. als Alpha Version), 
     * Browser-based Logik-Code-Editor, 
