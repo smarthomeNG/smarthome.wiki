@@ -18,7 +18,7 @@ Core:
 neue Plugins / Pluginerweiterungen: 
 * einige Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
 * squeezebox Plugin ist jetzt ein SmartPlugin, Bugfixes
-* database Plugin zur Unterstützung anderer Datenbank Engines als sqlite
+* allgemeine Datenbankunterstützung in SH.py, database Plugin mit Unterstützung anderer Datenbank Engines als sqlite
 * dashbutton Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
 * gpio Plugin
