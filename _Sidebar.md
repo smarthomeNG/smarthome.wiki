@@ -6,8 +6,7 @@
    * [[Konfigurationsdateien|Configuration Files]]
    * [[Items|Items]]
       * [[Systemitems|env]]
-      * Beispiele
-         * [[Astronomie|Nutzung-astronomischer-Daten]]
+      * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
    * [[Plugins|Plugins]]
          * [[UZSU|UZSU-(Universelle-Zeitschaltuhr)]]
    * [[Logiken|Logic]]
