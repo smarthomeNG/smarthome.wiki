@@ -19,7 +19,7 @@ Core:
 neue Plugins / Pluginerweiterungen: 
 * einige Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
 * allgemeines database Plugin, welches den o.g. DB-API2 layer nutzt
-* squeezebox Plugin ist jetzt ein SmartPlugin, Bugfixes
+* squeezebox Plugin (Updates, SmartPlugin migration)
 * dashbutton Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
 * gpio Plugin
