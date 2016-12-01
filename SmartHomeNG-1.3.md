@@ -17,6 +17,7 @@ Core:
 
 neue Plugins / Pluginerweiterungen: 
 * einige Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
+* squeezebox Plugin ist jetzt ein SmartPlugin, Bugfixes
 * database Plugin zur Unterstützung anderer Datenbank Engines als sqlite
 * dashbutton Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
@@ -31,6 +32,7 @@ neue Plugins / Pluginerweiterungen:
     * Logiken reloaden und speichern, 
     * pypi Paketcheck inkl. requirements 
     * Informationen zu Plugins
+    * Übersetzung auf Polnisch
 * Erweiterungen am AVM Plugin
     * Neue Funktionen get_phone_name und get_call_origin + dokumentierte CURLs dazu.
 * Bugfixes (RTR-Plugin)
