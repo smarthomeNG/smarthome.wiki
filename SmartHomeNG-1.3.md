@@ -14,10 +14,11 @@ Core:
 * Logiken zur Laufzeit neu laden und deaktivieren (inkl. Anbindung im CLI und Backend Plugin)
 * [[Unterstützung von YAML als einheitliches Konfigurationsformat | Configuration Files]]
 * Erweiterte Überprüfung von erlaubten Itemnamen
-* allgemeine Datenbankunterstützung in SH.py, database Plugin mit Unterstützung anderer Datenbank Engines als sqlite
+* allgemeine Datenbankunterstützung (DB-API2 database abstraction layer) in SH.py
 
 neue Plugins / Pluginerweiterungen: 
 * einige Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
+* allgemeines database Plugin, welches den o.g. DB-API2 layer nutzt
 * squeezebox Plugin ist jetzt ein SmartPlugin, Bugfixes
 * dashbutton Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
