@@ -18,9 +18,10 @@ Core:
 
 neue Plugins / Pluginerweiterungen: 
 * einige Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
-* allgemeines database Plugin, welches den o.g. DB-API2 layer nutzt
-* squeezebox Plugin (Updates, SmartPlugin Migration)
-* dashbutton Plugin
+* Amazon Alexa Plugin
+* Database Plugin, welches den o.g. DB-API2 Layer nutzt
+* Squeezebox Plugin (Updates, SmartPlugin Migration)
+* Amazon Dashbutton Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
 * gpio Plugin
 * influxdata Plugin
