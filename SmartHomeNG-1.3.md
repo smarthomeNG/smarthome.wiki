@@ -17,7 +17,7 @@ Core:
 * allgemeine Datenbankunterstützung (DB-API2 database abstraction layer) in SH.py
 
 neue Plugins / Pluginerweiterungen: 
-* einige Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
+* einige Bestands-Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
 * Amazon Alexa Plugin
 * Database Plugin, welches den o.g. DB-API2 Layer nutzt
 * Squeezebox Plugin (Updates, SmartPlugin Migration)
