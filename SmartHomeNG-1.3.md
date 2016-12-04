@@ -15,6 +15,7 @@ Core:
 * [[Unterstützung von YAML als einheitliches Konfigurationsformat | Configuration Files]]
 * Erweiterte Überprüfung von erlaubten Itemnamen
 * allgemeine Datenbankunterstützung (DB-API2 database abstraction layer) in SH.py
+* Unterstützung für das Python Modul "math" im Rahmen von eval Ausdrücken
 
 neue Plugins / Pluginerweiterungen: 
 * einige Bestands-Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
