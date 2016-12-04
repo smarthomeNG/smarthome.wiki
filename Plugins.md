@@ -29,7 +29,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  
 |  ------------- |-----------------------------	| :-------------------------: |  
 | [[apcups|https://github.com/smarthomeNG/smarthome/blob/master/plugins/apcups/README.md]]  | Unterstützung für smartUPS Geräte der Firma APC   | ?           |  
-| [[alexa|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/alexa/README.md]] ```SP``` | Plugin zur Ansteuerung von SmartHomeNG via Amazon Echo / Alexa, ***Ab SmartHomeNG v1.3***  | [[hotzen|https://knx-user-forum.de/forum/supportforen/smarthome-py/1007415-umfrage-amazon-echo]]        |  
+| [[(alexa)|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/alexa/README.md]] ```SP``` | Plugin zur Ansteuerung von SmartHomeNG via Amazon Echo / Alexa, ***Ab SmartHomeNG v1.3***  | [[hotzen|https://knx-user-forum.de/forum/supportforen/smarthome-py/1007415-umfrage-amazon-echo]]        |  
 | [[artnet|https://github.com/smarthomeNG/smarthome/tree/master/plugins/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    |  
 | [[asterisk|https://github.com/smarthomeNG/smarthome/tree/master/plugins/asterisk]]  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |  
 | [[avm|https://github.com/smarthomeNG/smarthome/tree/master/plugins/avm]] ```SP``` ```MI``` | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc., ***seit SmartHomeNG v1.2***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/934835-avm-plugin]]           |  
