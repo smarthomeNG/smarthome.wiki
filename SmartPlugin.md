@@ -20,6 +20,8 @@ Um ein Plugin multiinstanzfähig zu nutzen, muss jede Instanz des Plugins in der
 
 Über die Methode `get_info()` können Pluginname, Version und Instanzname abgerufen werden. Über `get_instance_name()` kann der Instanzname, über `get_version()` die Version des Plugins gezielt abgefragt werden. Das [Backend Plugin](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md) zeigt die Werte grafisch unter dem Reiter "Plugins" an. 
 
+Für das Logging bitte am neuen [Loggingkonzept](https://github.com/smarthomeNG/smarthome/wiki/Logging#pluginentwicklung)  orientieren.
+
 # Multiinstanzfähigkeit von Plugins
 Instanzabhängige Itemattribute werden mit einen @ an die jew. Instanz des Plugins gebunden:
 `<item_attribute>@<instance_name> = xyz`. Konkret bspw. beim AVM Plugin:
