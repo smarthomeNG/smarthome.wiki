@@ -68,7 +68,7 @@ self._sh.scheduler.add(__name__, self._update_loop, prio=5, cycle=self._cycle, o
 ```
 
 # Zugriff auf Methoden aus utils.py
-Die SmartPlugin Klasse erbt die Methoden der Klasse Utils aus [https://github.com/smarthomeNG/smarthome/blob/master/lib/utils.py](/lib/utils.py). Hier sind auf Stand von SmartHomeNG Release 1.2 folgende Hilfsfunktionen definiert, die primär bei der Pluginentwicklung benötigt werden. Die Funktionen können direkt im Plugin aufgerufen werden:
+Die SmartPlugin Klasse erbt die Methoden der Klasse Utils aus [/lib/utils.py](https://github.com/smarthomeNG/smarthome/blob/master/lib/utils.py). Hier sind auf Stand von SmartHomeNG Release 1.2 folgende Hilfsfunktionen definiert, die primär bei der Pluginentwicklung benötigt werden. Die Funktionen können direkt im Plugin aufgerufen werden:
 
 | Funktion | Beschreibung | 
 | ------------- |:-------------|
