@@ -359,7 +359,7 @@ SmartHomeNG Dateien vom github holen
 
 ```
 cd /usr/local
-sudo git clone git://github.com/smarthomeNG/smarthome.git
+sudo git clone --recursive git://github.com/smarthomeNG/smarthome.git
 sudo chown -R smarthome:smarthome /usr/local/smarthome
 cd /usr/local/smarthome/etc
 touch logic.conf
