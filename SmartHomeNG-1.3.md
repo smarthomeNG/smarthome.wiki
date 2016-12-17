@@ -25,6 +25,7 @@ neue Plugins / Pluginerweiterungen:
 * Amazon Dashbutton Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
 * gpio Plugin
+* Xiaomi Mi Flora Plant Sensor Plugin
 * influxdata Plugin
 * yamaha Plugin
 * systemair Plugin (Updates, SmartPlugin Migration)
