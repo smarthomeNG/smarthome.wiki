@@ -62,7 +62,7 @@ Angenommen **`my_item`** soll neu berechnet werden soll, falls **`my_item.child`
     eval_trigger = .child
 ```
 
-**Beachten: ** **`eval`** enthält 2 Punkte. Um das Item Objekt zu referenzieren `sh.` und `.child`für die relative Referenz. Nach dem Start von SmartHomeNG enthält das Attribut **`eval`** dann `3 * sh.item_tree.grandparent.parent.my_item.child()`.
+**Beachten:** **`eval`** enthält 2 Punkte. Um das Item Objekt zu referenzieren `sh.` und `.child`für die relative Referenz. Nach dem Start von SmartHomeNG enthält das Attribut **`eval`** dann `3 * sh.item_tree.grandparent.parent.my_item.child()`.
 
 ## Nutzung relativer Item Referenzen in Plugins
 
