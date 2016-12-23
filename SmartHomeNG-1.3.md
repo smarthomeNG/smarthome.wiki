@@ -9,7 +9,7 @@
 ### Steckbrief (was steckt bereit im DEV der 1.3)
 Core:
 * Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbared machen. 
-* Relative Adressierung von Items in Config Dateien (bereits im Dev Zweig)
+* [[Relative Adressierung von Items in Config Dateien | Items:-Relative-Item-Referenzen]]
 * Matching von Items basierend auf ihrem Wert
 * Logiken zur Laufzeit neu laden und deaktivieren (inkl. Anbindung im CLI und Backend Plugin)
 * [[Unterstützung von YAML als einheitliches Konfigurationsformat | Configuration Files]]
