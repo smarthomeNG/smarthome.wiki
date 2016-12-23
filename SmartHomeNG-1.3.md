@@ -6,9 +6,9 @@
 
 * (Wunderground Unterstützung als Plugin)
 
-### Steckbrief (was steckt bereit im DEV der 1.3)
+### Steckbrief (was steckt bereits im DEV der 1.3)
 Core:
-* Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbared machen. 
+* Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbarer machen. 
 * [[Relative Adressierung von Items in Config Dateien | Items:-Relative-Item-Referenzen]]
 * Matching von Items basierend auf ihrem Wert
 * Logiken zur Laufzeit neu laden und deaktivieren (inkl. Anbindung im CLI und Backend Plugin)
