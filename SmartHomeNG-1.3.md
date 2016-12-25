@@ -29,6 +29,7 @@ neue Plugins / Pluginerweiterungen:
 * influxdata Plugin
 * yamaha Plugin
 * systemair Plugin (Updates, SmartPlugin Migration)
+* 2N Intercom Plugin
 * Erweiterungen am Backend Plugin: 
     * grafische Logikeditierung mit blockly (mind. als Alpha Version), 
     * Browser-based Logik-Code-Editor, 
