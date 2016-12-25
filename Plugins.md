@@ -91,6 +91,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[simulation|https://github.com/smarthomeNG/plugins/blob/master/simulation/README.md]] ```SP``` | Aufnahme und Abspielen von Aktionsreihenfolgen, ***seit SmartHomeNG v1.2***  | ?           |  
 | skeleton  | [[Vorlage zur Erstellung neuer Plugins|https://github.com/smarthomeNG/smarthome/wiki/Write-a-plugin-5-minutes]]   | -           |  
 | [[sma|https://github.com/smarthomeNG/plugins/blob/master/sma/README.md]]  | Unterstützung für SMA Inverter SunnyBoy 5000TL-21, Sunny Tripower 8000TL-10, Sunny Tripower 12000TL-10   | ? (Robert Budde)  |  
+| [[(sma_em)|https://github.com/smarthomeNG/plugins/tree/develop/sma_em]] ```SP```| Plugin zum Auslesen der SMA Energy Meter Netzwerk Multicasts, ***ab SmartHome v1.3***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/1030610-sma_em-plugin]]  |  
 | [[smarttv|https://github.com/smarthomeNG/plugins/blob/master/smarttv]] ```SP``` | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  
 | [[smawb|https://github.com/smarthomeNG/plugins/blob/master/smawb/README.md]]  | Anbindung einer oder mehrerer SMA-Sunny-WebBox(en) | ? (Brootux)  |  
 | [[sml|https://github.com/smarthomeNG/plugins/blob/master/sml/README.md]]  | Auslesen von Stromzählern via SML-Protokoll | ohinckel   |  
