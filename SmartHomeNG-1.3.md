@@ -19,17 +19,18 @@ Core:
 
 neue Plugins / Pluginerweiterungen: 
 * einige Bestands-Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
-* Amazon Alexa Plugin
-* Database Plugin, welches den o.g. DB-API2 Layer nutzt
-* Squeezebox Plugin (Updates, SmartPlugin Migration)
-* Amazon Dashbutton Plugin
-* odlinfo Plugin (Daten zu radioaktiver Strahlung)
-* gpio Plugin
-* Xiaomi Mi Flora Plant Sensor Plugin
-* influxdata Plugin
-* yamaha Plugin
-* systemair Plugin (Updates, SmartPlugin Migration)
 * 2N Intercom Plugin
+* Amazon Alexa Plugin
+* Amazon Dashbutton Plugin
+* Database Plugin, welches den o.g. DB-API2 Layer nutzt
+* gpio Plugin
+* influxdata Plugin
+* odlinfo Plugin (Daten zu radioaktiver Strahlung)
+* sma em Plugin (Auslesen der Daten des SMA Energy Meters)
+* Squeezebox Plugin (Updates, SmartPlugin Migration)
+* systemair Plugin (Updates, SmartPlugin Migration)
+* xiaomi Mi Flora Plant Sensor Plugin
+* yamaha Plugin
 * Erweiterungen am Backend Plugin: 
     * grafische Logikeditierung mit blockly (mind. als Alpha Version), 
     * Browser-based Logik-Code-Editor, 
