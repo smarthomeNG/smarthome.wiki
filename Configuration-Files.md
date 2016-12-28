@@ -192,13 +192,14 @@ wohnung:
 
 ### Konvertierung von .conf Dateien in das YAML Format
 
-Im Verzeichnis **`/lib`** von SmartHomeNG liegt ein Tool zur Konvertierung der .conf Dateien in YAML Dateien.
+Im Verzeichnis **`/tools`** von SmartHomeNG liegt ein Tool (conf_to_yaml_converter.py) zur Konvertierung der .conf Dateien in YAML Dateien. 
 
-> #### ACHTUNG:
-> Die Version der Konverters, die aktuell im **`/lib`** Verzeichins liegt erhält noch keine Kommentare, sondern wandelt diese in **comment: \<Kommentar\>** Wertepaare um. Die .conf Dateien bleiben erhalten und müssen anschließend händisch aus dem **`/items`** Verzeichnis entfernt werden.
+Der Konverter konvertiert sowohl die .conf Dateien im **`/items`** Verzeichnis, als auch die .conf Dateien im **`/etc`** Verzeichnis. Nachdem Start des Konverters fragt er für jedes der beiden Verzeichnisse ab, ob die Dateien in dem Verzeichnis konvertiert werden sollen.
 
-> Die endgültige Version des Konverters wird die Kommentare der .conf Dateien erhalten und diese in die YAML Dateien überführen. Aktuell konvertiert das Tool Dateien im /items Verzeichnis. 
+Die ursprünglichen .conf Dateien bleiben bei der Konvertierung unverändert in den Verzeichnissen liegen.
 
-Der Konverter wird in der endgültigen Version sowohl die .conf Dateien im **`/items`** Verzeichnis, als auch die .conf Dateien im **`/etc`** Verzeichnis konvertieren.
+#### Nacharbeiten
 
-...to be continued
+**`/items`**-Verzeichnis: Als Nacharbeiten **müssen** die .conf Dateien aus dem **`/items`** Verzeichnis heraus bewegt werden, da SmartHomeNG im **/items** Verzeichnis alle .conf und alle .yaml Dateien einliest. Dabei würden die Definitionen der Items zweimal eingelesen (einmal aus der .conf Datei und einmal aus der .yaml Datei).
+
+**`/etc`**-Verzeichnis: Als Nacharbeiten sollten die .conf Dateien aus dem **`/etc`** Verzeichnis heraus bewegt werden, um Verwirrungen zu vermeiden. Das herausbewegen ist nicht unbedingt notwendig, da die SmartHomeNG beim Einlesen der Konfigurationsdateien nur eine Version einliest. Ist eine .yaml Datei vorhanden, wird diese eingelesen. Nur wenn keine .yaml Datei vorhanden ist, wird die .conf Datei gelesen.
