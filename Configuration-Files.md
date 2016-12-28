@@ -46,10 +46,11 @@ Für Items können Sektionen (Itemdefinitionen) weitere Unter-Sektionen (weitere
 
 - Standard Dateiformat
 - bessere Lesbarkeit
-- leichtere Editierbarkeit
 - Tools zur formalen Prüfung der YAML-Konformität von Dateien verfügbar
-- Sytax Highlighting mit diversen Editoren möglich
-- Code-Faltung zur besser Übersicht in großen Dateien mit diversen Editoren möglich
+- leichtere Editierbarkeit:
+    - Sytax Highlighting mit diversen Editoren möglich
+    - Code-Faltung zur besser Übersicht in großen Dateien mit diversen Editoren möglich
+    - Ein- und Ausrücken von Items (bzw. Item-Strukturen) mit diversen einfach möglich, ohne Notwendigkeit weiterer Anpassungen (Anzahl eckiger Klammern bei jedem bewegtem Item)
 
 
 ## Neues Dateiformat - .yaml Dateien
