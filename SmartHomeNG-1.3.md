@@ -5,6 +5,8 @@
 ### Ein Blick in die weitere Zukunft (noch offen?).
 
 * (Wunderground Unterstützung als Plugin)
+* Für das **`autotimer`**-Attribut von Items können als Angaben für `time` und `value` an Stelle von festen Werten optional Items angegeben werden.
+* Für die Item-Attribute **`autotimer`** und **`cycle`** kann gewählt werden, ob die `value` Werte beim Auslösen als String (wie bisher) oder im Typ des Items (bool und num) zugewiesen werden.
 
 ### Steckbrief (was steckt bereits im DEV der 1.3)
 Core:
