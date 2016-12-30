@@ -110,7 +110,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[visu_websocket|https://github.com/smarthomeNG/plugins/blob/master/visu_websocket/README.md]] ```SP``` | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***seit SmartHomeNG v1.2***  | msinn    |  psilo909 |
 | [[volkszähler|https://github.com/smarthomeNG/plugins/blob/master/volkszaehler/README.md]]  | Auslesen von Energiemessern und Sensoren, die das S0 Protokoll unterstützen  | ? (st0ne)   |   |  
 | [[vr100|https://github.com/smarthomeNG/plugins/blob/master/vr100/README.md]]  | Anbindung eines Vorwerk Kobold VR100 Staubsaugers. Der Kobold muss mit einem Bluetooth Modul ausgerüstet sein | ? (Robert Budde)  |   |  
-| [[wettercom|https://github.com/smarthomeNG/plugins/blob/master/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) |   |  
+| [[wettercom|https://github.com/smarthomeNG/plugins/blob/master/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) | psilo909  |  
 | [[whatsapp|https://github.com/smarthomeNG/plugins/blob/master/whatsapp/README.md]]  | Anbindung von Whatsapp über Yowsup 2 | ? (mode2k) |   |  
 | [[wol|https://github.com/smarthomeNG/plugins/blob/master/wol/README.md]] ```SP``` | Wake on LAN     | cstrassburg           |   |  
 | (wunderground) ```SP``` ```MI``` |  Abfrage der Daten des Wetterdienstes Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |   |  
