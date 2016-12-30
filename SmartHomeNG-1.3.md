@@ -4,14 +4,17 @@
 
 ### Ein Blick in die weitere Zukunft (noch offen?).
 
+neue Plugins:
 * Wunderground Unterstützung als Plugin
 
 ### Steckbrief (was noch nicht im DEV der 1.3 steckt)
 
+Core:
 * Für das **`autotimer`**-Attribut von Items können als Angaben für `time` und `value` an Stelle von festen Werten optional Items angegeben werden.
 * Für die Item-Attribute **`autotimer`** und **`cycle`** kann gewählt werden, ob die `value` Werte beim Auslösen als String (wie bisher) oder im Typ des Items (bool und num) zugewiesen werden.
 
 ### Steckbrief (was steckt bereits im DEV der 1.3)
+
 Core:
 * Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbarer machen. 
 * [[Relative Adressierung von Items in Config Dateien | Items:-Relative-Item-Referenzen]]
@@ -37,10 +40,10 @@ neue Plugins / Pluginerweiterungen:
 * xiaomi Mi Flora Plant Sensor Plugin
 * yamaha Plugin
 * Erweiterungen am Backend Plugin: 
-    * grafische Logikeditierung mit blockly (mind. als Alpha Version), 
-    * Browser-based Logik-Code-Editor, 
-    * Erweiterte Informationen zu Logiken, 
-    * Logiken reloaden und speichern, 
+    * evtl. grafische Logikeditierung mit blockly (mind. als Alpha Version), 
+      Browser-based Logik-Code-Editor
+    * Erweiterte Informationen zu Logiken 
+    * Logiken reloaden und speichern
     * pypi Paketcheck inkl. requirements 
     * Informationen zu Plugins
     * Übersetzung auf Polnisch
