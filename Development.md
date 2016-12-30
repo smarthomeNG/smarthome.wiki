@@ -7,6 +7,9 @@
 [[ReleaseManagement]]
 
 [[Versionsnummern]]
+
+[[Plugin-Nutzer]]
+
 ***
 
 # Anleitungen
