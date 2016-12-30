@@ -4,7 +4,10 @@
 
 ### Ein Blick in die weitere Zukunft (noch offen?).
 
-* (Wunderground Unterstützung als Plugin)
+* Wunderground Unterstützung als Plugin
+
+### Steckbrief (was noch nicht im DEV der 1.3 steckt)
+
 * Für das **`autotimer`**-Attribut von Items können als Angaben für `time` und `value` an Stelle von festen Werten optional Items angegeben werden.
 * Für die Item-Attribute **`autotimer`** und **`cycle`** kann gewählt werden, ob die `value` Werte beim Auslösen als String (wie bisher) oder im Typ des Items (bool und num) zugewiesen werden.
 
