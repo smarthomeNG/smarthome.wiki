@@ -26,7 +26,7 @@ Core:
 * Unterstützung für das Python Modul "math" im Rahmen von eval Ausdrücken
 
 neue Plugins / Pluginerweiterungen: 
-* einige Bestands-Plugins können nun mehrfach eingebunden werden (Multiinstanzfähigkeit)
+* Die Bestands-Plugins wurden zu großen Teilen auf das SmartPlugin migriert und können nun teilweise mehrfach eingebunden werden (Multiinstanzfähigkeit)
 * 2N Intercom Plugin
 * Amazon Alexa Plugin
 * Amazon Dashbutton Plugin
