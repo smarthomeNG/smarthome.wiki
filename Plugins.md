@@ -39,7 +39,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[cli|https://github.com/smarthomeNG/plugins/blob/master/cli]]  | [[ Command Line Interface für SmartHomeNG|CLI Plugin]]   | ? (mknx)  |   |  
 | [[comfoair|https://github.com/smarthomeNG/plugins/blob/master/comfoair]]  | [Unterstützung für Zehnder ComfoAir 350 & 500 KWL](https://github.com/smarthomeNG/smarthome/wiki/Comfoair-Plugin)  | [[? (SvStefan)|https://knx-user-forum.de/forum/supportforen/smarthome-py/31291-neues-plugin-comfoair-kwl-wohnraumlüftung-zehnder-paul-wernig]] | |  
 | [[(dashbutton)|https://github.com/smarthomeNG/plugins/blob/develop/dashbutton/README.md]] ```SP``` | Amazon Dashbutton plugin, ***ab SmartHomeNG v1.3***    | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1005266-plugin-amazon-dashbutton]] |  
-| [[(database)|https://github.com/smarthomeNG/plugins/blob/develop/database/README.md]] ```SP``` ```MI``` | Database plugin, ***ab SmartHomeNG v1.3***    | ohinckel         |     |  
+| [[(database)|https://github.com/smarthomeNG/plugins/blob/develop/database/README.md]] ```SP``` ```MI``` | Database plugin, ***ab SmartHomeNG v1.3***    | ohinckel         | psilo909, ?    |  
 | [[datalog|https://github.com/smarthomeNG/plugins/blob/master/datalog/README.md]]  | Loggen von Daten in ein anderes Logfile als das Standard Log  | ohinckel  |   |  
 | [[dlms|https://github.com/smarthomeNG/plugins/blob/master/dlms/README.md]]  | Unterstützung für Smartmeters, welche die DLMS (Device Language Message Specification, IEC 62056-21) nutzen    | (JuMi2006)           |   |  
 | [[dmx|https://github.com/smarthomeNG/plugins/blob/master/dmx/README.md]]  | Unterstützt die DMX Interfaces NanoDMX und DMXking (RS-232)     | ? (mknx)     |   |  
@@ -51,7 +51,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[elro|https://github.com/smarthomeNG/plugins/blob/master/elro/README.md]]  | Unterstützt elro-basierter Remote-Control-Switches  | ? (Brootux)   |   |  
 | [[enigma2|https://github.com/smarthomeNG/plugins/blob/master/enigma2]] ```SP``` ```MI``` | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***seit SmartHome v1.2***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/943871-enigma2-plugin]]  |   |  
 | [[enocean|https://github.com/smarthomeNG/plugins/blob/master/enocean/README.md]]  | Enocean Unterstützung     | ? (Robert Budde / aschwith)   |   |  
-| [[eta_pu|https://github.com/smarthomeNG/plugins/blob/master/eta_pu]] ```SP``` | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   | |  
+| [[eta_pu|https://github.com/smarthomeNG/plugins/blob/master/eta_pu]] ```SP``` | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   | psilo909, ? |  
 | [[(gpio) |https://github.com/smarthomeNG/plugins/blob/develop/gpio/README.md]] ```SP```  | GPIO Unterstützung für Rasberry Pi, ***ab SmartHomeNG v1.3***    | onkelandy   |   |  
 | [[homematic|https://github.com/smarthomeNG/plugins/blob/master/buderus/README.md]]  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung), ***seit SmartHomeNG v1.2***    | rthill    |  
 | [[hue|https://github.com/smarthomeNG/plugins/blob/master/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | [[mworion|https://knx-user-forum.de/forum/supportforen/smarthome-py/41379-philips-hue-plugin-neu-v1-0-released]]   |   |  
@@ -61,11 +61,11 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[intercom_2n|https://github.com/smarthomeNG/plugins/tree/develop/intercom_2n]] | Integration von 2N SIP-Türsprechanlagen | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1030539-plugin-2n-intercom]] |
 | [[jointspace|https://github.com/smarthomeNG/plugins/blob/master/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | Foxi352  |  
 | [[katrein|https://github.com/smarthomeNG/plugins/blob/master/kathrein/README.md]]  | Kathrein Receiver  | ? (Johannes Mayr)  |   |  
-| [[knx|https://github.com/smarthomeNG/plugins/blob/master/knx/README.md]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |   |  
+| [[knx|https://github.com/smarthomeNG/plugins/blob/master/knx/README.md]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | ?           |  psilo909, ?  |  
 | [[kostal|https://github.com/smarthomeNG/plugins/blob/master/kostal/README.md]]  | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |   |  
 | [[logo|https://github.com/smarthomeNG/plugins/blob/master/logo/README.md]]  | Ansteuerung einer Siemens LOGO PLC  | ?           |   |  
 | [[luxtronic2|https://github.com/smarthomeNG/plugins/blob/master/luxtronic2/README.md]]  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? (2ndsky) |   |  
-| [[mail|https://github.com/smarthomeNG/plugins/blob/master/mail]]  | Integration von E-Mail-Accounts   | ? (mknx)  |  
+| [[mail|https://github.com/smarthomeNG/plugins/blob/master/mail]]  | Integration von E-Mail-Accounts   | ? (mknx)  |  psilo909, ? |
 | [[memlog|https://github.com/smarthomeNG/plugins/blob/master/memlog/README.md]]  | Speicher Logeinträge im Speicher zur Anzeige in der VISU | ohinckel    |   |  
 | [[milight|https://github.com/smarthomeNG/plugins/blob/master/milight/README.md]]  | Unterstützung von MiLight Leuchtmitteln  | ? (Stephan Schaade) |   |  
 | [[mlgw|https://github.com/smarthomeNG/plugins/blob/master/mlgw/README.md]] ```SP``` | Bang & Olufsen Masterlink Gateway, ***seit SmartHomeNG v1.2***   | msinn   |   |  
