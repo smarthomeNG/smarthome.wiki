@@ -8,7 +8,7 @@ Die Codebasis von SmartHomeNG ist in der Programmiersprache Python geschrieben. 
 * objektorientiert
 * Open-Source-Software
 * plattformunabhängig 
-(allerdings werden derzeit bei SmartHomeNG Linux-Besonderheiten genutzt so das z.B. Windows derzeit nicht genutzt werden kann)
+(allerdings werden derzeit bei SmartHomeNG Linux-Besonderheiten genutzt so dass z.B. Windows derzeit nicht genutzt werden kann)
 * multi-threaded
 
 Wichtig für den Einsteiger ist es zu wissen, dass Python peinlich genau auf Einrückungen achtet. Etwas wie
