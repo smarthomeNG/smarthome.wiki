@@ -41,13 +41,14 @@ Die folgenden Beispiele beziehen sich auf diese Item Struktur:
 
 Folgende Beispiele zeigen, wie ausgehend vom Attribut **`eval_trigger`** des Items **`my_item`** andere Items referenziert werden.
 
-| absolut | relativ  |
-| ------- | --------- |
-| item_tree.grandparent.parent.my_item.child | .child |
-| item_tree.grandparent.parent.my_item.child.grandchild | .child.grandchild |
-| item_tree.grandparent.parent | .. |
-| item_tree.grandparent.parent.sister | ..sister |
-| item_tree.grandparent | ... |
+| absolut | relativ  | alternativ  |
+| ------- | --------- | --------- |
+| item_tree.grandparent.parent.my_item | . | .self |
+| item_tree.grandparent.parent.my_item.child | .child | |
+| item_tree.grandparent.parent.my_item.child.grandchild | .child.grandchild | |
+| item_tree.grandparent.parent | .. | ..self |
+| item_tree.grandparent.parent.sister | ..sister | |
+| item_tree.grandparent | ... | ...self |
 
 
 ## Nutzung in **`eval_trigger`** und **`eval`**
@@ -63,6 +64,16 @@ Angenommen **`my_item`** soll neu berechnet werden soll, falls **`my_item.child`
 ```
 
 **Beachten:** **`eval`** enthält 2 Punkte. Um das Item Objekt zu referenzieren `sh.` und `.child`für die relative Referenz. Nach dem Start von SmartHomeNG enthält das Attribut **`eval`** dann `3 * sh.item_tree.grandparent.parent.my_item.child()`.
+
+> ### Nutzung im Zusammenhang mit Item-Attributen
+>
+>Eine Besonderheit ist bei der Nutzung der relativen Adressierung im Zusammenhang mit Item-Attributen zu beachten:
+>
+>Wenn in einem eval-Parameter z.B. der Zugriff auf ```item_tree.grandparent.parent.my_item.changed_by()``` über relative Adressierung erfolgen soll, so würde das nach den obigen Beschreibungen so aussehen: ```sh...changed_by()```
+>
+> Das würde jedoch nach Entfernung von 'sh.' und '()' als ```..changed_by```interpretiert, also als ein Sister-Item namens 'changed_by'.
+>
+> In diesem Fall ist es notwendig, das Item selbst statt über ```.``` über die alternative Notation ```.self``` anzusprechen, also ```sh..self.changed_by()``` statt ```sh...changed_by()``` zu verwenden.
 
 ## Nutzung relativer Item Referenzen in Plugins
 
@@ -119,4 +130,3 @@ Das **visu_smart_visu** Plugin unterstützt relative Item-Pfade in 4 Attributen.
         item.expand_relativepathes('sv_nav_aside', "'", "'")	# ab Release 1.3
         item.expand_relativepathes('sv_nav_aside2', "'", "'")	# ab Release 1.3
 ```
-
