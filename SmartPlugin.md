@@ -91,10 +91,10 @@ Aus `plugin.conf`:
 
 ```MI``` steht für Multiinstanz-Fähigkeit
 
-* [[avm|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/avm]] ```MI```
-* [[backend|https://github.com/smarthomeNG/smarthome/blob/develop/plugins/backend/README.md]]
-* [[enigma2|https://github.com/smarthomeNG/smarthome/tree/develop/plugins/enigma2]] ```MI```
-* [[wol|https://github.com/smarthomeNG/smarthome/blob/master/plugins/wol/README.md]] (sehr minimalistisches Beispiel, gut, um in die Materie hineinzukommen!)
+* [[avm|https://github.com/smarthomeNG/plugins/avm]] ```MI```
+* [[backend|https://github.com/smarthomeNG/plugins/backend/README.md]]
+* [[enigma2|https://github.com/smarthomeNG/plugins/enigma2]] ```MI```
+* [[wol|https://github.com/smarthomeNG/plugins/wol/README.md]] (sehr minimalistisches Beispiel, gut, um in die Materie hineinzukommen!)
 
 Weitere Beispiele siehe Liste unter [Plugins](Plugins)
 
