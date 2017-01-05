@@ -477,44 +477,36 @@ Mit Debian 8.6 funktionierte nur ein
 sudo pip3 install -r requirements_all.txt
 ```
 
-Nun muß noch eine Startup-Datei für systemd erstellt werden. Dazu den Texteditor anwerfen mit
-```
-sudo nano /lib/systemd/system/smarthome.service
-```
-
-und folgenden Text hineinkopieren:
-
-```
-[Unit]
-Description=SmartHomeNG daemon
-After=network.target
-
-[Service]
-Type=forking
-ExecStart=/usr/bin/python3 /usr/local/smarthome/bin/smarthome.py
-User=smarthome
-PIDFile=/usr/local/smarthome/var/run/smarthome.pid
-Restart=on-abort
-
-[Install]
-WantedBy=default.target
-```
-
-
 # SmartHomeNG starten
-Der Dienst kann über den systemctl Befehl gestartet werden.
-```
-sudo systemctl start smarthome.service
-```
-Im Log schauen, ob keine Fehlermeldung beim Starten geschrieben wurde.
+Erstmalig bietet es sich an, SmartHomeNG im Debugmodus zu starten um zu sehen was passiert und ob Fehler auftauchen.
+Dafür ausführen:
 
 ```
-tail /usr/local/smarthome/var/log/smarthome.log
+cd /usr/local/smarthome/bin
+python3 ./smarthome.py -d
 ```
-Autostart aktivieren:
+
+Jetzt sollten jede Menge Logging-Meldungen über den Bildschirm laufen, die sehen in etwa so aus:
+
 ```
-sudo systemctl enable smarthome.service
+2017-01-05  00:00:07 DEBUG    M:lib.scheduler  T:Scheduler    IT.SwitchB next time: 2017-01-05 00:02:07+01:00
+2017-01-05  00:00:14 WARNING  M:plugins.dlms   T:DLMS         update is alrady running, maybe it really takes very long or you should use longer query interval time
+2017-01-05  00:00:14 DEBUG    M:lib.scheduler  T:Scheduler    DLMS next time: 2017-01-05 00:01:44+01:00
 ```
+Vorne steht Datum und Uhrzeit, dann der Loglevel (DEBUG, ERROR, WARNING, INFO), dann je nach Setup in der Datei logging.yaml noch Modul, Thread und ein Meldungstext der den Logeintrag beschreibt.
+
+Wir schauen nach ERROR und WARNING und versuchen diese zu vermeiden.
+ToDo: Erweitern.
+
+Wenn jetzt erstmal SmartHomeNG am Laufen ist, sollte auch das Backend funktionieren. Dazu prüfen wir im Browser unter der Adresse **http:\\<IP vom SmartHomeNG>:8383** den Zugriff.
+Bei der Frage nach Benutzer und Passwort geben wir **admin** und **xxxx** ein. Jetzt ist erstmal die Spielwiese eröffnet. Der Backendserver ist unabhängig von der SmartVISU und funktioniert auch dann, wenn ihr kein visu Plugin geladen habt. Ein paar Bilder vom Backendserver:
+
+![Backend Items](assets/Backend_Items.png)
+
+![Backend Dienste](assets/Backend_Dienste.png)
+
+![Backend Logiken](assets/Backend_Logiken.png)
+
 #SmartVISU installieren
 
 
@@ -559,7 +551,7 @@ Dann ganz unten auf "Save" drücken.
 
 #Installation Onewire
 
-Damit Onewire von smarthome.py genutzt werden kann müsst ihr in der plugin.conf den Paragraphen für [ow] eingefügt haben (siehe weiter oben in dieser Anleitung) und die benötigten Komponenten nachinstallieren:
+Damit Onewire von smartHomeNG genutzt werden kann müsst ihr in der plugin.conf den Paragraphen für [ow] eingefügt haben (siehe weiter oben in dieser Anleitung) und die benötigten Komponenten nachinstallieren:
 ```
 sudo apt-get -y install owhttpd owserver
 ```
@@ -699,4 +691,68 @@ cd ~
 nano .bashrc
 ```
 
+# SmartHomeNG als Dienst einrichten
+Um SmartHomeNG als Dienst zu betreiben muß dazu noch eine Startup-Datei für systemd erstellt werden. Dazu den Texteditor anwerfen mit
+```
+sudo nano /lib/systemd/system/smarthome.service
+```
 
+und folgenden Text hineinkopieren:
+
+```
+[Unit]
+Description=SmartHomeNG daemon
+After=network.target
+
+[Service]
+Type=forking
+ExecStart=/usr/bin/python3 /usr/local/smarthome/bin/smarthome.py
+User=smarthome
+PIDFile=/usr/local/smarthome/var/run/smarthome.pid
+Restart=on-abort
+
+[Install]
+WantedBy=default.target
+```
+
+Der so vorbereitete Dienst kann über den systemctl Befehl gestartet werden.
+```
+sudo systemctl start smarthome.service
+```
+Im Log schauen, ob keine Fehlermeldung beim Starten geschrieben wurde.
+
+```
+tail /usr/local/smarthome/var/log/smarthome.log
+```
+
+Wenn alles ok ist, kann der Autostart aktiviert werden:
+```
+sudo systemctl enable smarthome.service
+```
+Bei Systemstart wird nun SmartHomeNG automatisch gestartet.
+
+Um den Dienst wieder auszuschalten und den Neustart bei Systemstart zu verhindern nutzt man:
+```
+sudo systemctl disable smarthome.service
+```
+
+Um zu sehen, ob SmartHomeNG läuft, genügt ein
+
+```
+sudo systemctl status smarthome.service
+```
+
+Läuft es noch nicht und man möchte sozusagen manuell starten reicht ein:
+
+```
+sudo systemctl start smarthome.service
+```
+
+Ein Neustart von SmartHomeNG würde mit 
+```
+sudo systemctl restart smarthome.service
+```
+funktionieren, ein Stop von SmartHomeNG entsprechend
+```
+sudo systemctl stop smarthome.service
+```
