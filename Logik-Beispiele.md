@@ -16,3 +16,5 @@
 * [Flexible Automatik für Raffstores](Logik-RaffstoreAutomatik)
 * [Zirkulationspumpe](Logik-Zirkulation-Anwesend-Warmwasser-Pulsweite)
 * [433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern](433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern)
+* [Status eines remote Servers mittels ssh auslesen und kritische Zustände alarmieren](Status eines remote Servers mittels ssh auslesen und kritische Zustände alarmieren)
+
