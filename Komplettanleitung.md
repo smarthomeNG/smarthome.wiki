@@ -1,4 +1,4 @@
-#Komplettanleitung Installation knxd, SmartHomeNG, smartVISU, 1-Wire (Debian 8.3)
+# Komplettanleitung Installation knxd, SmartHomeNG, smartVISU, 1-Wire (Debian 8.3)
 
 <!-- TOC -->
 
@@ -14,6 +14,8 @@
         - [Optional: Installation der Gästeerweiterungen bei Verwendung als virtuelle Maschine unter Oracle VM VirtualBox](#optional-installation-der-g%C3%A4steerweiterungen-bei-verwendung-als-virtuelle-maschine-unter-oracle-vm-virtualbox)
     - [Restarbeiten am System](#restarbeiten-am-system)
 - [knxd installieren](#knxd-installieren)
+    - [pthsem installieren](#pthsem-installieren)
+    - [knxd sourcen laden und compilieren](#knxd-sourcen-laden-und-compilieren)
 - [SmartHomeNG installieren](#smarthomeng-installieren)
 - [SmartHomeNG starten](#smarthomeng-starten)
 - [SmartVISU installieren](#smartvisu-installieren)
@@ -24,12 +26,12 @@
 
 <!-- /TOC -->
 
-##Ziel dieser Anleitung
+## Ziel dieser Anleitung
 Diese Anleitung beschreibt ein komplettes Installieren von SmartHomeNG inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.3 64bit (Jessie).
 Debian 8.x (Jessie) nutzt als init System den Systemd. Das hat den Effekt, das die Scripte zum Start der Services wegfallen und stattdessen nur Konfig-Dateien genutzt werden. Für einige optionale Module wie den knxd, ofws sind bereits entsprechende config-Dateien in den Paketen enthalten.
 Es bietet sich an die allererste Installation einfach in einer virtuellen Maschine (VirtualBox, VMWare, etc.) durchzuführen um den Ablauf einmal gesehen und erlebt zu haben. Beim Installieren als VM solltet Ihr darauf achten, das die neue VM auch eine IP aus dem internen Netzwerk bekommt. Bei VirtualBox geht das z.B. über den Verbindungsmodus "bridged".
 
-#Installieren von Debian
+# Installieren von Debian
 Die genaue Step-by-Step Installation des Betriebsystemes wird hier nicht beschrieben, das hier ist der falsche Ort dafür. Jedoch werden als Referenz die Paketauswahlen während der Installation hier beschrieben. 
 Am kompaktesten ist die Netinstall ISO-Datei. Wenn ihr auf einem externen Rechner (z.B. NUC o.ä.) installiert, kann die ISO-Datei mit Tools wie z.B. [Linux Live USB Creator](http://www.linuxliveusb.com/), [Universal-USB-Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) oder [UNetbootin](https://unetbootin.github.io/) auf einen USB Stick übertragen werden.
 
@@ -45,17 +47,15 @@ Jetzt erfolgt die Grundinstallation des Systems aus dem Netinst Basispaket. Ansc
 Nach der Festlegung konfiguriert das System apt und lädt Pakete aus dem Spiegelserver nach. Das ist die Gelegenheit sich ein Heiß- oder Kaltgetränk nach Wahl zu holen da der Vorgang je nach Hardware und Netzwerkgeschwindigkeit  zwischen 4 und 8 Minuten dauert.
 Die Rückmeldung des Systems an die Entwicklung darf abgelehnt werden.
 
-##Softwareauswahl:
+## Softwareauswahl:
 
 Wenn ihre keine grafische Benutzeroberfläche braucht, dann bitte **abwählen**:
 
 * Debian Desktop Environment 
 
-Den
+**abwählen**:
 
 * Druckserver 
-
-könnt ihr für smarthome auch **abwählen**.
 
 **auswählen**:
 
@@ -66,7 +66,7 @@ könnt ihr für smarthome auch **abwählen**.
 Nun ist es Zeit für das nächste Getränk, das nachladen der zu installierenden Pakete dauert jetzt wiederum 5 bis 20 Minuten. 
 Die angebotene  Installation von GRUB wird akzeptiert und anschließend neu gestartet.
 
-##Einloggen via SSH  oder an der Konsole
+## Einloggen via SSH  oder an der Konsole
 
 Mit einem **SSH Client** jetzt auf den frisch installierten smarthome Server einloggen:
 Unter OSX dazu einfach eine Kommandozeile öffnen und folgendes eintippen: `ssh <ip_des_servers>`.  
@@ -81,10 +81,12 @@ Benutzer zum Anmelden ist "smarthome" und das weiter oben erstellte Passwort fü
 ## Systemaktualisierung
 
 Nach der Anmeldung ist zunächst mit 
+
 ```
 sudo apt-get update
 sudo apt-get upgrade
 ```
+
 das frisch installierte System mit den neuesten Systemupdates zu versorgen. Eigentlich sollte dabei nix zu installieren sein aber sicher ist sicher.
 
 Für den Fall einer virtuellen Maschine ist jetzt eine gute Gelegenheit einen Snapshot zu erstellen um einen definierten Punkt zur Rückkehr zu haben falls im weiteren etwas schiefläuft. Alternativ kann der Snapshot auch nach Abschluß der Restarbeiten weiter unten ausgeführt werden.
@@ -115,6 +117,7 @@ sudo apt-get install open-vm-tools-desktop
 ```
 
 ### Optional: Installation der Gästeerweiterungen bei Verwendung als virtuelle Maschine unter Oracle VM VirtualBox
+
 Um die Gästeerweiterungen zu installieren zuerst unter "Geräte" -> "Gästeerweiterungen einlegen" anklicken. Diese nun via Terminal/Shell ausführen und den Anweisungen folgen: 
 
 ```
@@ -146,10 +149,18 @@ sudo poweroff
 ```
 
 
-#knxd installieren
+# knxd installieren
 
 Es kann natürlich nach wie vor auch der eibd installiert werden. Da aber der knxd einige Weiterentwicklungen und Bugfixes erfahren hat, wird der knxd installiert.
 Grundsätzlich findet sich auf der [knxd-Seite](https://github.com/knxd/knxd) die Anleitung für die Installation. Für den Fall, das die knxd Installation ausgelassen wird, kann es sein, das für weitere Module wie SmartHomeNG einige Pakete fehlen. Diese müßten dann per **sudo apt-get install paketname** nachinstalliert werden.
+
+> **Anmerkung:** 
+> Der knxd wird derzeit oft weiterentwickelt, unter anderem auch um pthsem loszuwerden.
+> Wer genügend Wissen zum Testen hat ist herzlich eingeladen hier mitzuhelfen oder zu spenden.
+> Auch bitte **vor** der Installation hier noch einen Blick auf [knxd-Seite](https://github.com/knxd/knxd)
+> werfen um aktuelles nicht zu verpassen.
+> 
+> Diese Anleitung wird zwar in regelmäßigen Abständen aktualisiert aber eben nicht unbedingt wöchentlich oder gar täglich.
 
 Zunächst einige grundlegende Tools installieren:
 
@@ -157,16 +168,23 @@ Zunächst einige grundlegende Tools installieren:
 sudo apt-get install git-core build-essential cdbs
 ```
 
-Für pthsem-2.0.8 brauchen wir noch ein wenig Hilfe durch debhelper
+## pthsem installieren
+<!-- 
+    in Future this package will be replaced by libev 
+    check knxd page for correct libraries
+-->
+
+Für **pthsem-2.0.8** brauchen wir noch ein wenig Hilfe durch debhelper
 
 ```
 sudo apt-get install debhelper
 ```
-Bei Neuinstallation von Raspbian "2016-05-10-raspbian-jessie-lite" wird noch folgedes Paket benötigt:
+
+Bei Neuinstallation von Raspbian "2016-05-10-raspbian-jessie-lite" (und vermutlich den Nachfolgeversionen ebenfalls) wird noch folgedes Paket benötigt:
+
 ```
 sudo apt-get install debsums
 ```
-
 
 Download der Quellen für pthsem:
 
@@ -177,6 +195,7 @@ cd pthsem-2.0.8
 ```
 
 Das Paket erstellen lassen:
+
 ```
 dpkg-buildpackage -b -uc
 ```
@@ -188,6 +207,8 @@ Wichtig ist, das am Ende der Paketerstellung keine Fehler gemeldet wurden. Nun m
 cd ..
 sudo dpkg -i libpthsem*.deb
 ```
+
+## knxd sourcen laden und compilieren
 
 Nun die Dateien für den knxd laden:
 
@@ -379,6 +400,14 @@ Dann noch PIP auf den neuesten Stand bringen:
 sudo easy_install3 -U pip
 ```
 
+Alternativ sollte auch ein
+
+```
+sudo python3 -m pip install --upgrade pip
+```
+
+zum Ergebnis führen.
+
 SmartHomeNG Dateien vom github holen
 
 ```
@@ -534,7 +563,7 @@ Bei der Frage nach Benutzer und Passwort geben wir **admin** und **xxxx** ein. J
 
 ![Backend Logiken](assets/Backend_Logiken.png)
 
-#SmartVISU installieren
+# SmartVISU installieren
 
 
 ```
@@ -576,7 +605,7 @@ Hier NICHT localhost oder 127.0.0.1 eingeben, denn diese Adresse wird vom Client
 Wenn du mit dem Autogenerator arbeiten willst, dann stelle noch im Tab "Interfaces" die Auswahl "Pages" auf "Smarthome".
 Dann ganz unten auf "Save" drücken.  
 
-#Installation Onewire
+# Installation Onewire
 
 Damit Onewire von smartHomeNG genutzt werden kann müsst ihr in der plugin.conf den Paragraphen für [ow] eingefügt haben (siehe weiter oben in dieser Anleitung) und die benötigten Komponenten nachinstallieren:
 ```
@@ -629,7 +658,7 @@ Bei der Installation werden owserver und owhttp automatisch gestartet. Wenn wir 
 sudo systemctl restart owserver
 ```
 
-#Samba einrichten
+# Samba einrichten
 Es macht Sinn, SAMBA richtig einzurichten, damit man von seinem Rechner auf die Configuration des Smarthome / SmartVISU zugreifen kann.
 
 ```
