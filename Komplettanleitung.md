@@ -1,11 +1,35 @@
 #Komplettanleitung Installation knxd, SmartHomeNG, smartVISU, 1-Wire (Debian 8.3)
 
+<!-- TOC -->
+
+- [Komplettanleitung Installation knxd, SmartHomeNG, smartVISU, 1-Wire (Debian 8.3)](#komplettanleitung-installation-knxd-smarthomeng-smartvisu-1-wire-debian-83)
+    - [Ziel dieser Anleitung](#ziel-dieser-anleitung)
+- [Installieren von Debian](#installieren-von-debian)
+    - [Softwareauswahl:](#softwareauswahl)
+    - [Einloggen via SSH  oder an der Konsole](#einloggen-via-ssh--oder-an-der-konsole)
+    - [Systemaktualisierung](#systemaktualisierung)
+        - [Optional: System herunterfahren für Snapshop](#optional-system-herunterfahren-f%C3%BCr-snapshop)
+        - [Optional: alternative Netzwerk Konfiguration für feste IP](#optional-alternative-netzwerk-konfiguration-f%C3%BCr-feste-ip)
+        - [Optional: Installation der Open VM Tools bei Verwendung als virtuelle Maschine unter VMWare Workstation oder ESXi](#optional-installation-der-open-vm-tools-bei-verwendung-als-virtuelle-maschine-unter-vmware-workstation-oder-esxi)
+        - [Optional: Installation der Gästeerweiterungen bei Verwendung als virtuelle Maschine unter Oracle VM VirtualBox](#optional-installation-der-g%C3%A4steerweiterungen-bei-verwendung-als-virtuelle-maschine-unter-oracle-vm-virtualbox)
+    - [Restarbeiten am System](#restarbeiten-am-system)
+- [knxd installieren](#knxd-installieren)
+- [SmartHomeNG installieren](#smarthomeng-installieren)
+- [SmartHomeNG starten](#smarthomeng-starten)
+- [SmartVISU installieren](#smartvisu-installieren)
+- [Installation Onewire](#installation-onewire)
+- [Samba einrichten](#samba-einrichten)
+- [Weitere Nettigkeiten](#weitere-nettigkeiten)
+- [SmartHomeNG als Dienst einrichten](#smarthomeng-als-dienst-einrichten)
+
+<!-- /TOC -->
+
 ##Ziel dieser Anleitung
 Diese Anleitung beschreibt ein komplettes Installieren von SmartHomeNG inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.3 64bit (Jessie).
 Debian 8.x (Jessie) nutzt als init System den Systemd. Das hat den Effekt, das die Scripte zum Start der Services wegfallen und stattdessen nur Konfig-Dateien genutzt werden. Für einige optionale Module wie den knxd, ofws sind bereits entsprechende config-Dateien in den Paketen enthalten.
 Es bietet sich an die allererste Installation einfach in einer virtuellen Maschine (VirtualBox, VMWare, etc.) durchzuführen um den Ablauf einmal gesehen und erlebt zu haben. Beim Installieren als VM solltet Ihr darauf achten, das die neue VM auch eine IP aus dem internen Netzwerk bekommt. Bei VirtualBox geht das z.B. über den Verbindungsmodus "bridged".
 
-##Installieren von Debian
+#Installieren von Debian
 Die genaue Step-by-Step Installation des Betriebsystemes wird hier nicht beschrieben, das hier ist der falsche Ort dafür. Jedoch werden als Referenz die Paketauswahlen während der Installation hier beschrieben. 
 Am kompaktesten ist die Netinstall ISO-Datei. Wenn ihr auf einem externen Rechner (z.B. NUC o.ä.) installiert, kann die ISO-Datei mit Tools wie z.B. [Linux Live USB Creator](http://www.linuxliveusb.com/), [Universal-USB-Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) oder [UNetbootin](https://unetbootin.github.io/) auf einen USB Stick übertragen werden.
 
@@ -21,7 +45,7 @@ Jetzt erfolgt die Grundinstallation des Systems aus dem Netinst Basispaket. Ansc
 Nach der Festlegung konfiguriert das System apt und lädt Pakete aus dem Spiegelserver nach. Das ist die Gelegenheit sich ein Heiß- oder Kaltgetränk nach Wahl zu holen da der Vorgang je nach Hardware und Netzwerkgeschwindigkeit  zwischen 4 und 8 Minuten dauert.
 Die Rückmeldung des Systems an die Entwicklung darf abgelehnt werden.
 
-###Softwareauswahl:
+##Softwareauswahl:
 
 Wenn ihre keine grafische Benutzeroberfläche braucht, dann bitte **abwählen**:
 
@@ -42,7 +66,7 @@ könnt ihr für smarthome auch **abwählen**.
 Nun ist es Zeit für das nächste Getränk, das nachladen der zu installierenden Pakete dauert jetzt wiederum 5 bis 20 Minuten. 
 Die angebotene  Installation von GRUB wird akzeptiert und anschließend neu gestartet.
 
-###Einloggen via SSH  oder an der Konsole
+##Einloggen via SSH  oder an der Konsole
 
 Mit einem **SSH Client** jetzt auf den frisch installierten smarthome Server einloggen:
 Unter OSX dazu einfach eine Kommandozeile öffnen und folgendes eintippen: `ssh <ip_des_servers>`.  
@@ -54,7 +78,7 @@ Oder alternativ direkt an der **Konsole** anmelden.
 
 Benutzer zum Anmelden ist "smarthome" und das weiter oben erstellte Passwort für diesen User.
 
-### Systemaktualisierung
+## Systemaktualisierung
 
 Nach der Anmeldung ist zunächst mit 
 ```
@@ -99,7 +123,7 @@ sudo sh /media/cdrom/VBoxLinuxAdditions.run
 
 Nach einem Neustart passt sich nun bspw. bei Verwendung einer GUI die Auflösung dynamisch an.
 
-### Restarbeiten am System
+## Restarbeiten am System
 
 Wenn kein Passwort für root vergeben wurde, dann wird der bei der Installation erstellte User (hier: smarthome) automatisch in die Gruppe für sudo aufgenommen.
 
@@ -364,11 +388,13 @@ sudo chown -R smarthome:smarthome /usr/local/smarthome
 cd /usr/local/smarthome/etc
 touch logic.conf
 ```
+
 Folgende Kommandos immer von der "cat" Zeile an bis zur Zeile unter "EOL" auswählen und an einem Stück ins ssh pasten.
 Alternativ die Dateien mit "nano" oder sonst einem Editor erstellen.
 Die smarthome.conf ist natürlich anzupassen. Diese lat / lon Werte werden gebraucht, um unter anderem Sonnenaufgang / -untergang zu berechnen [Koordinaten ermitteln](http://www.mapcoordinates.net/de)
 Der [knx] Teil kann weggelassen werden, falls kein KNX benutzt wird.
 Der [ow] Teil **muß** weggelassen werden, falls kein 1-Wire benutzt wird.
+
 ```
 cat >smarthome.conf <<EOL
 # smarthome.conf
@@ -378,6 +404,7 @@ elev = 36
 tz = 'Europe/Berlin'
 EOL
 ```
+
 ```
 cat >plugin.conf <<EOL
 # plugin.conf
