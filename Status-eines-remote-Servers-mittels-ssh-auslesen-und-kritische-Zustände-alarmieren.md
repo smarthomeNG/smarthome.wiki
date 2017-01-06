@@ -1,10 +1,13 @@
-    `
+Python Lib paramiko für die SSH-Kommunikation installieren:
+
+
     sudo apt-get install build-essential libssl-dev libffi-dev python-dev
     pip install paramiko
-    `
+
+
 
 item.conf:
-    `
+
     [server]
      [[smarthome_local]]
       [[[loadavg]]]
@@ -74,19 +77,18 @@ item.conf:
               type = bool
               eval = sh...s() < 300
               eval_trigger = ..s
-    `
+
 
 etc/logic.conf
 
-    `
     [sshserver]
         filename = sshserver.py
         cycle = 300
-    `
+
 
 logics/sshserver.conf
     
-    `
+
     #!/usr/bin/env python
     #
     # (c) Dirk Wallmeier
@@ -144,5 +146,5 @@ logics/sshserver.conf
         stdin, stdout, stderr = ssh[host].exec_command(cmd)
         stdout.readlines()
         item(0)
-    `
+
 
