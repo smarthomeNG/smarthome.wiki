@@ -36,7 +36,7 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 
 |Attribut|Beschreibung|
 | ---     | :--- |
-|    type| Um Werte zu speichern, muss ein Typ vorgegeben werden. Unterstützte Typen sind bool, num, str, list, dict, foo, scene (siehe Tabelle unten)
+|    [type](#attribut-type)| Um Werte zu speichern, muss ein Typ vorgegeben werden. Unterstützte Typen sind bool, num, str, list, dict, foo, scene (siehe Tabelle unten)
 |   name | ein optionaler Name für das Item
 |   remark | ein optionaler Kommentar für das Item. Es ist sinnvoll Kommentare zu einem Item als **`remark`** Attribut zu erfassen und nicht als Kommentar (**`#`**) in die Konfigurationsdatei zu schreiben. Dadurch können Kommentare bei einer kommenden Umstellung des Formates der Konfigurationsdateien automatisch konvertiert werden.
 |    value | Ein optionaler Startwert für dieses Item
