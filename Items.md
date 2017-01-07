@@ -261,10 +261,10 @@ Bei der Nutzung von `autotimer`und `cycle` ist eine Besonderheit zu beachten: Un
 
 **Ab SmartHomeNG v1.3** kann alternativ die Zuweisung des Wertes in dem Datentyp erfolgen, der mit `type = ` angegebenen wurde. Das kann jedoch zu Kompatibilitätsproblemen führen, falls jemand in `eval`-Ausdrücken berücksichtigt hat, dass bisher die Wertzuweisung immer als String erfolgte. Um diese Probleme zu umgehen, kann das Verhalten (Zuweisung als String oder Zuweisung im richtigen Datentyp) angegeben werden. Die beiden Modi sind:
 
-- `compat_v1.2` - Verhalten, wie in den vorherigen Versionen von smarthome.py/SmartHomeNG
+- `compat_1.2` - Verhalten, wie in den vorherigen Versionen von smarthome.py/SmartHomeNG
 - `latest` - Zuweisung der Werte in dem Datentyp, der für das Item angegeben ist.
 
-Diese Modi können in den Attributen `autotimer`und `cycle` als optionaler dritter Parameter angegeben werden. Wenn keine Angabe des Kompatibilitätsmodus erfolgt, wird die globale Voreinstellung genutzt. Aus Kompatibilitätsgründen ist diese in V1.3 `compat_v1.2`.
+Diese Modi können in den Attributen `autotimer`und `cycle` als optionaler dritter Parameter angegeben werden. Wenn keine Angabe des Kompatibilitätsmodus erfolgt, wird die globale Voreinstellung genutzt. Aus Kompatibilitätsgründen ist diese in V1.3 `compat_1.2`.
 
 Die Angabe des Kompatibilitätsmodus erfolgt folgendermaßen:
 ```
