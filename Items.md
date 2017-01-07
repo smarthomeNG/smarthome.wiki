@@ -180,18 +180,76 @@ crontab = 0 0 * * = 20 | sunrise
 ```
 
 ## Attribut `cycle`
-Das Attribut definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). **`cycle = 10`** ruft das Itemm alle 10 Sekunden auf. **`cycle = 10 = 0`** setzt zudem den Wert immer auf 0. Hierbei sollte das enforce_updates Attribut auf On stehen. 
+Das Attribut definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). 
+```
+[item]
+    cycle = 10
+    enforce_updates = true
+```
+ruft das Itemm alle 10 Sekunden auf und sorgt dadurch für das triggern von verknüpften Logiken und/oder Eval-Funktionen. Dazu muss `enforce_updates` auf `true`stehen, damit das Triggern erfolgt, auch wenn sich der Wert des Items nicht ändert.
+
+```
+[item]
+    cycle = 10 = 0
+#    enforce_updates = true
+```
+setzt alle 10 Sekunden den Wert des Items auf 0. Wenn mit diesem Item Logiken und/oder Eval-Funktionen verknüpft sind, muss `enforce_updates` auf `true`stehen, damit das Triggern erfolgt, auch wenn sich der Wert des Items nicht ändert.
+
+Bitte beachten: [Datentyp der Wertzuweisung](#Datentyp-der-Wertzuweisung)
 
 ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert.
 
-Beschreibung folgt...
+Der Wert für `dauer` kann auf folgende Weise angegeben werden:
+
+1. eine Zahl, die die Anzahl an Sekunden angibt
+1. eine Zahl gefolgt von `m`, gibt die Anzahl an Minuten an
+1. eine Zahl gefolgt von `s`, gibt die Anzahl an Sekunden an (alternative Schreibweise zur Variante 1)
+
 
 ## Attribut `autotimer`
-Das Attribut setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. **`autotimer = 5m = 0`** setzt nach 5 Minuten den Wert des Items auf 0.
+Das Attribut setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. 
 
-***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert.
+```
+[item]
+    autotimer = 5m = 0
+```
+setzt nach 5 Minuten den Wert des Items auf 0.
 
-Beschreibung folgt...
+Das allgemeine Format für die Angabe des **`autotimer`** Attributs ist:
+
+```
+[item]
+    autotimer = <dauer> = <wert>
+```
+
+Der Wert für `dauer` kann auf folgende Weise angegeben werden:
+
+1. eine Zahl, die die Anzahl an Sekunden angibt
+1. eine Zahl gefolgt von `m`, gibt die Anzahl an Minuten an
+
+***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert:
+
+Alternativ zur Angabe von absoluten Werten für `dauer` und `wert`, können nun auch Items als `dauer` und/oder `wert` angegeben werden:
+
+```
+[item]
+    autotimer = sh.item.dauer() = 0
+    [[dauer]]
+    value = 45
+```
+setzt nach der in `item.dauer` angegebenen Dauer (hier initial 45 Sekunden) den Wert des Items auf 0. Die Angabe des Items kann auch als relative Angabe erfolgen (`sh..dauer()`)
+
+
+Der Wert für `dauer` kann auf folgende Weise angegeben werden:
+
+1. eine Zahl, die die Anzahl an Sekunden angibt
+1. eine Zahl gefolgt von `m`, gibt die Anzahl an Minuten an
+1. eine Zahl gefolgt von `s`, gibt die Anzahl an Sekunden an (alternative Schreibweise zur Variante 1)
+
+
+## Datentyp der Wertzuweisung
+Bei der Nutzung von `autotimer`und `cycle` ist eine Besonderheit zu beachten: Unabhängig vom mit `type = ` angegebenen Datentyp erfolgt in smarthome.py und SmartHomeNG bis v1.2 die Zuweisung **immer** als String. Das kann zu unerwarteten Ergebnissen führen, wenn das Item in `eval`-Ausdrücken verwendet wird.
+
 
 ## env-Items
 "env" steht für "Environment" (=Umgebung).
