@@ -41,7 +41,7 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 |   remark | ein optionaler Kommentar für das Item. Es ist sinnvoll Kommentare zu einem Item als **`remark`** Attribut zu erfassen und nicht als Kommentar (**`#`**) in die Konfigurationsdatei zu schreiben. Dadurch können Kommentare bei einer kommenden Umstellung des Formates der Konfigurationsdateien automatisch konvertiert werden.
 |    value | Ein optionaler Startwert für dieses Item
 |    cache| Wenn 'On', dann wird der Wert des Items zwischengespeichert und beim erneuten Start von SmartHomeNG wird der alte Wert aus dem Zwischenspeicher geladen (vergleichbar mit dem Permanentspeicher vom HS)
-|   enforce_updates| Wenn 'On' führt jede Wertzuweisung ans Item dazu, das abhängige Logiken und item Evaluationen getriggert werden
+|   enforce_updates| Wenn das Attribut auf 'Yes' gesetzt wird, führt jede Wertzuweisung ans Item dazu, das abhängige Logiken und item Evaluationen getriggert werden, auch wenn sich der Wert des Items dabei nicht ändert.
 |   threshold| legt einen Schwellwert oder einen Schwellwertbereich fest., z.B. 21.4|25.0 der eine Logik triggert, wenn der Wert höher als 25.0 or niedriger als 21.4 ist. Es kann auch ein einzelner Wert notiert werden
 |    [eval](#attribut-eval) | eval legt einen Ausdruck fest, nach dem der Wert des Items berechnet wird. Mit eval_trigger wird festgelegt, wann eine (Neu)berechnung erfolgt (siehe Beschreibung unten)
 |    [eval_trigger](#attribut-eval_trigger)| Liste von Items, bei deren Veränderung eine Neuberechnung der in eval definierten Formel erfolgen soll (siehe Beschreibung unten)
