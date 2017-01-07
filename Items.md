@@ -4,7 +4,7 @@
 Das einfachste Item ist eines nur mit dem Itemnamen:
 
 ```
-# myitem.conf
+#myitem.conf
 [One]
 ```
 Für den Itemnamen sollten nur die Zeichen A-Z und a-z verwendet werden. Ein Unterstrich oder eine Ziffer kann innerhalb des Itemnamens vorkommen. Einen Itemname wie `[1w_Bus]`, `[42]` oder `[_Bus]` sollte man nicht machen. ACHTUNG: Itemnamen sind Groß-/Kleinschreib-sensitiv.
@@ -46,7 +46,7 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 |    eval | eval legt einen Ausdruck fest, nach dem der Wert des Items berechnet wird. Mit eval_trigger wird festgelegt, wann eine (Neu)berechnung erfolgt (siehe Beschreibung unten)
 |    eval_trigger| Liste von Items, bei deren Veränderung eine Neuberechnung der in eval definierten Formel erfolgen soll (siehe Beschreibung unten)
 |    crontab| Die Evaluierung des Items findet zu angegebenen Zeitpunkten statt (siehe Beschreibung unten)
-|    [cycle](## Attribut `cycle`) | Definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). cycle = 10 ruft das Itemm alle 10 Sekunden auf. cycle = 10 = 0 setzt zudem den Wert immer auf 0. Hierbei sollte das enforce_updates Attribut auf On stehen. ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert (siehe Beschreibung unten).
+|    [cycle](#myitem.conf) | Definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). cycle = 10 ruft das Itemm alle 10 Sekunden auf. cycle = 10 = 0 setzt zudem den Wert immer auf 0. Hierbei sollte das enforce_updates Attribut auf On stehen. ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert (siehe Beschreibung unten).
 |    autotimer | setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. 'autotimer = 5m = 0' setzt nach 5 Minuten den Wert des Items auf 0. ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert (siehe Beschreibung unten).
 
 ## Attribut `type`
