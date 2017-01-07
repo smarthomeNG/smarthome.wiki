@@ -190,6 +190,7 @@ ruft das Itemm alle 10 Sekunden auf und sorgt dadurch für das triggern von verk
 
 ```
 [item]
+    type = num
     cycle = 10 = 0
 #    enforce_updates = true
 ```
@@ -213,6 +214,7 @@ Das Attribut setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten
 
 ```
 [item]
+    type = num
     autotimer = 5m = 0
 ```
 setzt nach 5 Minuten den Wert des Items auf 0.
@@ -237,6 +239,7 @@ Alternativ zur Angabe von absoluten Werten für `dauer` und `wert`, können nun 
 
 ```
 [item]
+    type = num
     autotimer = sh.item.dauer() = 0
     [[dauer]]
     value = 45
@@ -256,7 +259,25 @@ Außerdem kann ab SmartHomeNG v1.3 der [Datentyp der Wertzuweisung](#datentyp-de
 ## Datentyp der Wertzuweisung
 Bei der Nutzung von `autotimer`und `cycle` ist eine Besonderheit zu beachten: Unabhängig vom mit `type = ` angegebenen Datentyp erfolgt in smarthome.py und SmartHomeNG **bis v1.2** die Zuweisung **immer** als String. Das kann zu unerwarteten Ergebnissen führen, wenn das Item in `eval`-Ausdrücken verwendet wird.
 
-to be continued...
+Ab SmartHomeNG v1.3 kann alternativ die Zuweisung des Wertes in dem Datentyp erfolgen, der mit `type = ` angegebenen wurde. Das kann jedoch zu Kompatibilitätsproblemen führen, falls jemand in `eval`-Ausdrücken berücksichtigt hat, dass bisher die Wertzuweisung immer als String erfolgte. Um diese Probleme zu umgehen, kann das Verhalten (Zuweisung als String oder Zuweisung im richtigen Datentyp) angegeben werden. Die beiden Modi sind:
+
+- `compat_v1.2` - Verhalten, wie in den vorherigen Versionen von smarthome.py/SmartHomeNG
+- `latest` - Zuweisung der Werte in dem Datentyp, der für das Item angegeben ist.
+
+Diese Modi können in den Attributen `autotimer`und `cycle` als optionaler dritter Parameter angegeben werden. Wenn keine Angabe des Kompatibilitätsmodus erfolgt, wird die globale Voreinstellung genutzt. Aus Kompatibilitätsgründen ist diese in V1.3 `compat_v1.2`.
+
+Die Angabe des Kompatibilitätsmodus erfolgt folgendermaßen:
+```
+[item]
+    autotimer = <dauer> = <wert> = <kompatibilität>
+```
+
+Beispiel:
+```
+[item]
+    type = num
+    autotimer = 5m = 0 = latest
+```
 
 
 ## env-Items
