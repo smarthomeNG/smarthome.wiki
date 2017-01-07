@@ -30,6 +30,8 @@ Attribute eines Items werden in der Konfigurationsdatei in der Form
  
 angegeben. Als Attribut Wert wird alles bis zum Zeilenende oder bis zum Beginn eines Kommentars (`#`) angenommen. Aktuell können Attributs also nur einzeilig in der Konfigurationsdatei sein. (Ab dem Release 1.3 werden mehrzeilige Attribute unterstützt werden.)
 
+**Bitte beachten**:  ***Ab SmartHomeNG v1.3*** wir ein neues Dateiformat für Konfigurationsdateien eingeführt. Das bisherige Format der Konfigurationsdateien wird vorerst weiter unterstützt. Informationen zum neuen Dateiformat finden Sie [hier](https://github.com/smarthomeNG/smarthome/wiki/Configuration-Files).
+
 ## Standard Attribute
 
 In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sind in der folgenden Liste aufgeführt. Zusätzlich können Plugins Attribute definieren. Die Bedeutung und Verwendung dieser Attribute ist in der Dokumentation des jeweiligen Plugins nachzulesen.
