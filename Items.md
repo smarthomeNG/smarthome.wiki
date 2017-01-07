@@ -257,9 +257,9 @@ Außerdem kann ab SmartHomeNG v1.3 der [Datentyp der Wertzuweisung](#datentyp-de
 
 
 ## Datentyp der Wertzuweisung
-Bei der Nutzung von `autotimer`und `cycle` ist eine Besonderheit zu beachten: Unabhängig vom mit `type = ` angegebenen Datentyp erfolgt in smarthome.py und SmartHomeNG **bis v1.2** die Zuweisung **immer** als String. Das kann zu unerwarteten Ergebnissen führen, wenn das Item in `eval`-Ausdrücken verwendet wird.
+Bei der Nutzung von `autotimer`und `cycle` ist eine Besonderheit zu beachten: Unabhängig vom mit `type = ` angegebenen Datentyp erfolgt in smarthome.py und SmartHomeNG **bis v1.2** die Zuweisung **immer** als String! Das ist inkonsistent und kann zu unerwarteten Ergebnissen führen, wenn das Item in `eval`-Ausdrücken verwendet wird.
 
-Ab SmartHomeNG v1.3 kann alternativ die Zuweisung des Wertes in dem Datentyp erfolgen, der mit `type = ` angegebenen wurde. Das kann jedoch zu Kompatibilitätsproblemen führen, falls jemand in `eval`-Ausdrücken berücksichtigt hat, dass bisher die Wertzuweisung immer als String erfolgte. Um diese Probleme zu umgehen, kann das Verhalten (Zuweisung als String oder Zuweisung im richtigen Datentyp) angegeben werden. Die beiden Modi sind:
+**Ab SmartHomeNG v1.3** kann alternativ die Zuweisung des Wertes in dem Datentyp erfolgen, der mit `type = ` angegebenen wurde. Das kann jedoch zu Kompatibilitätsproblemen führen, falls jemand in `eval`-Ausdrücken berücksichtigt hat, dass bisher die Wertzuweisung immer als String erfolgte. Um diese Probleme zu umgehen, kann das Verhalten (Zuweisung als String oder Zuweisung im richtigen Datentyp) angegeben werden. Die beiden Modi sind:
 
 - `compat_v1.2` - Verhalten, wie in den vorherigen Versionen von smarthome.py/SmartHomeNG
 - `latest` - Zuweisung der Werte in dem Datentyp, der für das Item angegeben ist.
@@ -277,6 +277,10 @@ Beispiel:
 [item]
     type = num
     autotimer = 5m = 0 = latest
+
+[item2]
+    type = bool
+    autotimer = 5m = true = latest
 ```
 
 
