@@ -276,12 +276,13 @@ Beispiel:
 ```
 [item]
     type = num
-    autotimer = 5m = 0 = latest
+    autotimer = 5m = 0 = compat_1.2
 
 [item2]
     type = bool
     autotimer = 5m = true = latest
 ```
+Nach auslösen der Autotimer wird `item` der String `'0'`zugewiesen und `item2` wird der boolsche Wert `True`zugewiesen.
 
 
 ## env-Items
