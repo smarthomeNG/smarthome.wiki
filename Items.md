@@ -4,7 +4,7 @@
 Das einfachste Item ist eines nur mit dem Itemnamen:
 
 ```
-#myitem.conf
+# myitem.conf
 [One]
 ```
 Für den Itemnamen sollten nur die Zeichen A-Z und a-z verwendet werden. Ein Unterstrich oder eine Ziffer kann innerhalb des Itemnamens vorkommen. Einen Itemname wie `[1w_Bus]`, `[42]` oder `[_Bus]` sollte man nicht machen. ACHTUNG: Itemnamen sind Groß-/Kleinschreib-sensitiv.
@@ -22,7 +22,7 @@ Die richtige Referenzierung der Items wäre hier **Opa**, **Opa.Papa** und **Opa
 
 So wie die Items oben stehen, erfüllen Sie noch keine Funktion außer einer gewissen Gliederung. Aus diesem Grund kann man den Items Attribute zuweisen. 
 
-## Attribute 
+##Attribute 
 
 Attribute eines Items werden in der Konfigurationsdatei in der Form 
 
