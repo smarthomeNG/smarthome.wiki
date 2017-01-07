@@ -12,6 +12,7 @@ neue Plugins:
 Core:
 * Für das **`autotimer`**-Attribut von Items können als Angaben für `time` und `value` an Stelle von festen Werten optional Items angegeben werden.
 * Für die Item-Attribute **`autotimer`** und **`cycle`** kann gewählt werden, ob die `value` Werte beim Auslösen als String (wie bisher) oder im Typ des Items (bool und num) zugewiesen werden.
+* Die Möglichkeiten eine Dauer (time Angabe in den Attributen `autotimer`und `cycle`) anzugeben wurden vereinheitlicht/erweitert.
 
 ### Steckbrief (was steckt bereits im DEV der 1.3)
 
