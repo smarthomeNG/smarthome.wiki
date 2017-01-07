@@ -48,8 +48,8 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 |    [eval](#attribut-eval) | eval legt einen Ausdruck fest, nach dem der Wert des Items berechnet wird. Mit eval_trigger wird festgelegt, wann eine (Neu)berechnung erfolgt (siehe Beschreibung unten)
 |    [eval_trigger](#attribut-eval_trigger)| Liste von Items, bei deren Veränderung eine Neuberechnung der in eval definierten Formel erfolgen soll (siehe Beschreibung unten)
 |    [crontab](#attribut-crontab)| Die Evaluierung des Items findet zu angegebenen Zeitpunkten statt (siehe Beschreibung unten)
-|    [cycle](#attribut-cycle) | Definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). cycle = 10 ruft das Itemm alle 10 Sekunden auf. cycle = 10 = 0 setzt zudem den Wert immer auf 0. Hierbei sollte das enforce_updates Attribut auf On stehen. ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert (siehe [Beschreibung unten](#attribut-cycle)).
-|    [autotimer](#attribut-autotimer) | setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. 'autotimer = 5m = 0' setzt nach 5 Minuten den Wert des Items auf 0. ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert (siehe [Beschreibung unten](#attribut-autotimer)).
+|    [cycle](#attribut-cycle) | Definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert (siehe [Beschreibung unten](#attribut-cycle)).
+|    [autotimer](#attribut-autotimer) | setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert (siehe [Beschreibung unten](#attribut-autotimer)).
 
 ## Attribut `type`
 |type|Beschreibung|
