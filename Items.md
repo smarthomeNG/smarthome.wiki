@@ -195,7 +195,7 @@ ruft das Itemm alle 10 Sekunden auf und sorgt dadurch für das triggern von verk
 ```
 setzt alle 10 Sekunden den Wert des Items auf 0. Wenn mit diesem Item Logiken und/oder Eval-Funktionen verknüpft sind, muss `enforce_updates` auf `true`stehen, damit das Triggern erfolgt, auch wenn sich der Wert des Items nicht ändert.
 
-Bitte beachten: [Datentyp der Wertzuweisung](#Datentyp-der-Wertzuweisung)
+Bitte beachten: [Datentyp der Wertzuweisung](#datentyp-der-wertzuweisung)
 
 ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert.
 
@@ -204,6 +204,8 @@ Der Wert für `dauer` kann auf folgende Weise angegeben werden:
 1. eine Zahl, die die Anzahl an Sekunden angibt
 1. eine Zahl gefolgt von `m`, gibt die Anzahl an Minuten an
 1. eine Zahl gefolgt von `s`, gibt die Anzahl an Sekunden an (alternative Schreibweise zur Variante 1)
+
+Außerdem kann ab SmartHomeNG v1.3 der [Datentyp der Wertzuweisung](#datentyp-der-wertzuweisung) beeinflusst werden.
 
 
 ## Attribut `autotimer`
@@ -227,6 +229,8 @@ Der Wert für `dauer` kann auf folgende Weise angegeben werden:
 1. eine Zahl, die die Anzahl an Sekunden angibt
 1. eine Zahl gefolgt von `m`, gibt die Anzahl an Minuten an
 
+Bitte beachten: [Datentyp der Wertzuweisung](#datentyp-der-wertzuweisung)
+
 ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert:
 
 Alternativ zur Angabe von absoluten Werten für `dauer` und `wert`, können nun auch Items als `dauer` und/oder `wert` angegeben werden:
@@ -246,9 +250,13 @@ Der Wert für `dauer` kann auf folgende Weise angegeben werden:
 1. eine Zahl gefolgt von `m`, gibt die Anzahl an Minuten an
 1. eine Zahl gefolgt von `s`, gibt die Anzahl an Sekunden an (alternative Schreibweise zur Variante 1)
 
+Außerdem kann ab SmartHomeNG v1.3 der [Datentyp der Wertzuweisung](#datentyp-der-wertzuweisung) beeinflusst werden.
+
 
 ## Datentyp der Wertzuweisung
-Bei der Nutzung von `autotimer`und `cycle` ist eine Besonderheit zu beachten: Unabhängig vom mit `type = ` angegebenen Datentyp erfolgt in smarthome.py und SmartHomeNG bis v1.2 die Zuweisung **immer** als String. Das kann zu unerwarteten Ergebnissen führen, wenn das Item in `eval`-Ausdrücken verwendet wird.
+Bei der Nutzung von `autotimer`und `cycle` ist eine Besonderheit zu beachten: Unabhängig vom mit `type = ` angegebenen Datentyp erfolgt in smarthome.py und SmartHomeNG **bis v1.2** die Zuweisung **immer** als String. Das kann zu unerwarteten Ergebnissen führen, wenn das Item in `eval`-Ausdrücken verwendet wird.
+
+to be continued...
 
 
 ## env-Items
