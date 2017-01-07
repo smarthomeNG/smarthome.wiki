@@ -210,7 +210,7 @@ Außerdem kann ab SmartHomeNG v1.3 der [Datentyp der Wertzuweisung](#datentyp-de
 
 
 ## Attribut `autotimer`
-Das Attribut setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. 
+Das Attribut setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. Der Timer beginnt zu laufen, wenn dem Item ein Wert zugewiesen wird. Wenn während der Autotimer läuft dem Item erneut ein Wert zugewiesen wird, beginnt der Timer erneut zu laufen. Damit lässt sich z.B. ein Treppenhauslicht realisieren.
 
 ```
 [item]
