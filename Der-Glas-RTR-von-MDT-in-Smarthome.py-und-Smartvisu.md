@@ -175,12 +175,15 @@ anzeigt. Somit wird das Icon abhängig vom Stellwert immer roter.
     {% endmacro %}
 
 
-Die png Dateien für orange gibt es 
+Die png Dateien für orange gibt es hier:
 
-[hier](http://www.buchmann.ruhr/smarthome/sani_heating_series.zip). 
+[PNG und SVG Dateien](http://www.buchmann.ruhr/smarthome/sani_heating_series.zip). 
 
 Dort findet sich auch die svg Datei womit ich sie
-erzeugt habe. 
+erzeugt habe. Wer die Version 2.8 oder neuer der Visu verwendet muss trotzdem die 
+png Versionen benutzen. Die kann man genauso in den icons/or oder icons/ws Ordner kopieren
+wie bei Version 2.7 auch. Ein dynamiamisches Icon gibts noch nicht. 
+
 Zum Schluss wird das Widget in die html Seite eingebunden:
 
     <div class="block">
