@@ -10,12 +10,13 @@ item.conf:
 
     [server]
      [[smarthome_local]]
-      [[[loadavg]]]
-        type = list
-        ssh_cmd_pull = 'cat /proc/loadavg'
+        ssh_server = 'smarthome localhost'
         ssh_host = 'localhost'
         ssh_user = 'smarthome'
         ssh_passwd = 'smarthome'
+      [[[loadavg]]]
+        type = list
+        ssh_cmd_pull = 'cat /proc/loadavg'
         [[[[avg1min]]]]
           type = num
           eval = sh...()[0]
@@ -37,11 +38,6 @@ item.conf:
           name = 'Load Avg 5min > 2.0!'
           type = bool
           eval = sh...avg5min() > 2.0
-          eval_trigger = ..avg5min
-        [[[[alarm3]]]]
-          name = 'Load Avg 5min > 1.0!'
-          type = bool
-          eval = sh...avg5min() > 3.0
           eval_trigger = ..avg5min
     
           [[[uptime]]]
