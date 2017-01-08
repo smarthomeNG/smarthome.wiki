@@ -1,6 +1,8 @@
 
 ![Dashboard im Backend](https://github.com/walldi/smarthome-wiki/raw/master/images/dashboard.png)
 
+__Mit Anregungen von [SshSysMon](https://www.zdyn.net/tools/2016/04/01/sshsysmon.html) von Christopher LaPointe 
+
 Python Lib paramiko für die SSH-Kommunikation installieren:
 
 
