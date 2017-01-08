@@ -1,5 +1,5 @@
 
-![Dashboard im Backend](https://knx-user-forum.de/filedata/fetch?filedataid=56455&type=full)
+![Dashboard im Backend](https://github.com/walldi/smarthome-wiki/raw/master/images/dashboard.png)
 
 Python Lib paramiko für die SSH-Kommunikation installieren:
 
