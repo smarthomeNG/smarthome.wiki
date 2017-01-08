@@ -1,6 +1,7 @@
 ![Dashboard im Backend](https://github.com/walldi/smarthome-wiki/raw/master/images/dashboard.png)
 
 > Mit Anregungen von [SshSysMon](https://www.zdyn.net/tools/2016/04/01/sshsysmon.html) von Christopher LaPointe 
+> und der Frage von [sisamiwe](https://knx-user-forum.de/member/26878-sisamiwe) im KNX-User-Forum 
 
 Python Lib paramiko für die SSH-Kommunikation installieren:
 
