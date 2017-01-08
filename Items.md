@@ -7,7 +7,9 @@ Das einfachste Item ist eines nur mit dem Itemnamen:
 # myitem.conf
 [One]
 ```
-Für den Itemnamen sollten nur die Zeichen A-Z und a-z verwendet werden. Ein Unterstrich oder eine Ziffer kann innerhalb des Itemnamens vorkommen. Einen Itemname wie `[1w_Bus]`, `[42]` oder `[_Bus]` sollte man nicht machen. ACHTUNG: Itemnamen sind Groß-/Kleinschreib-sensitiv.
+Für den Itemnamen sollten nur die Zeichen **A-Z** und **a-z** verwendet werden. Ein **Unterstrich** oder eine Ziffer **0-9** kann _innerhalb_ des Itemnamens vorkommen. 
+Einen Itemname wie `[1w_Bus]`, `[42]` oder `[_Bus]` sollte man nicht erstellen. 
+**ACHTUNG**: Bei Item wird zwischen Groß- und Kleinschreibung unterschieden.
 
 Items können Hierarchisch aufgebaut sein, ein Item kann Kinder Items haben, die ihrerseits wiederum Kinderitems haben. Zur Kennzeichnung der Hierarchieebene werden eckige Klammern um den Itemnamen gesetzt. Dabei werden Kinderitems aber immer mit ihrem vollen Pfad angesprochen. Beispiel:
 
@@ -22,7 +24,7 @@ Die richtige Referenzierung der Items wäre hier **Opa**, **Opa.Papa** und **Opa
 
 So wie die Items oben stehen, erfüllen Sie noch keine Funktion außer einer gewissen Gliederung. Aus diesem Grund kann man den Items Attribute zuweisen. 
 
-##Attribute 
+## Attribute 
 
 Attribute eines Items werden in der Konfigurationsdatei in der Form 
 
@@ -88,15 +90,14 @@ Das Eval Attribut kann auch bis zu einem gewissen Grad Logiken beinhalten. Wicht
         eval_trigger = Temperatur
 ```
 
-Weiters ist es möglich, direkt die Werte der eval_trigger im eval entsprechend auszuwerten:
+Weiter ist es möglich, direkt die Werte der eval_trigger im eval entsprechend auszuwerten:
 
-sum: Errechnet die Summe aller eval_trigger Items.
-
-avg: Errechnet den Mittelwert aller eval_trigger Items.
-
-and: Setzt den Wert des Items auf True, wenn alle eval_triggers Items True sind.
-
-or: Setzt den Wert des Items auf True, wenn eines der eval_triggers Items True sind.
+| keyword | Beschreibung |
+| --- | --- |
+| **sum**| Errechnet die Summe aller eval_trigger Items.
+| **avg**| Errechnet den Mittelwert aller Items auf die sich eval_trigger bezieht.
+| **and**| Setzt den Wert des Items auf True, wenn alle Items auf die sich eval_triggers bezieht den Wert True haben.
+| **or**| Setzt den Wert des Items auf True, wenn eines der Items auf die sich eval_triggers bezieht den Wert True haben.
 
 Beispiel:
 ```
@@ -113,6 +114,15 @@ Beispiel:
         eval = or
         eval_trigger = room_a.presence | room_b.presence
 ```
+
+Ab 1.3 wird das Python Modul [math](https://docs.python.org/3.4/library/math.html) bereitgestellt und es können entsprechende Funktionen genutzt werden. Beispiel:
+
+```
+[oneitem]
+  type = num
+  eval = ceil(sh.otheritem() / 60.0)
+```
+
 ## Attribut `eval_trigger`
 
 Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald sich diese im Wert ändern, wird eine Neuberechnung gestartet. Das obige Beispiel könnte so erweitert werden:
