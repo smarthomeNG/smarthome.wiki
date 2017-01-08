@@ -255,3 +255,6 @@ The value that the item is set to. For a binary item is it True or False.
 `caller=string`
 
 A name you choose the names the one who made the change to the item. This is passed caller argument of the function update_item.
+
+#Summary
+![Summary](http://www.buchmann.ruhr/smarthome/pluginsummary.png)
