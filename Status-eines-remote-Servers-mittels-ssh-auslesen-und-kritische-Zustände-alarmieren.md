@@ -1,3 +1,6 @@
+
+![Dashboard im Backend](https://knx-user-forum.de/filedata/fetch?filedataid=56455&type=full)
+
 Python Lib paramiko für die SSH-Kommunikation installieren:
 
 
