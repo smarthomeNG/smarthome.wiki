@@ -444,11 +444,23 @@ Folgende Seite im BackendCore.py hinzufügen:
     @cherrypy.expose
     def dashboard_html(self, sshserver='smarthome localhost'):
         tmpl = self.env.get_template('dashboard.html')
-        for server in self._sh.find_items('ssh_server'):
-            if server.conf['ssh_server'] == sshserver:
-                break
+        server = self._sh.match_items('*.'+sshserver)[0]
         return tmpl.render( sh = self._sh, server=server)
 
 
+Template navbar.html:
+
+    ....
+    			<!-- S Y S T E M  -->
+			<li class="nav-item dropdown">
+				<a class="nav-link dropdown-toggle" id="supportedContentDropdown"
+					 data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{ _('System', 'menu') }}<span class="caret"></span></a>
+					<ul class="dropdown-menu" aria-labelledby="supportedContentDropdown">
+ 						<li><a class="dropdown-item" href="system.html">{{ _('Systeminfo', 'menu') }}</a></li>
+						<li role="separator" class="divider"></li>
+						<li><a class="dropdown-item" href="/dashboard.html?sshserver=wallmeier_info">{{ _('Server Dashboard wallmeier.info', 'menu') }}</a></li>
+						<li><a class="dropdown-item" href="/dashboard.html?sshserver=smarthome_local">{{ _('Server Dashboard smarthome_local', 'menu') }}</a></li>
+					</ul>
+			</li>
 
 
