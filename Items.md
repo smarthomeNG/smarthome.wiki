@@ -274,7 +274,15 @@ Bei der Nutzung von `autotimer`und `cycle` ist eine Besonderheit zu beachten: Un
 - `compat_1.2` - Verhalten, wie in den vorherigen Versionen von smarthome.py/SmartHomeNG
 - `latest` - Zuweisung der Werte in dem Datentyp, der für das Item angegeben ist.
 
-Diese Modi können in den Attributen `autotimer`und `cycle` als optionaler dritter Parameter angegeben werden. Wenn keine Angabe des Kompatibilitätsmodus erfolgt, wird die globale Voreinstellung genutzt. Aus Kompatibilitätsgründen ist diese in V1.3 `compat_1.2`.
+Aus Kompatibilitätsgründen ist der voreingestellte Modus in SmartHomeNG v1.3 `compat_1.2`.
+
+Das Verhalten kann global für die SmartHomeNG Installation vorgegeben werden, indem der Konfigurationsdatei **etc/smarthome.yaml** der Eintrag
+```yaml
+assign_compatibility: latest
+```
+hinzugefügt wird.
+
+Falls eine Umstellung nicht installations-weit erfolgen soll, kann der Modus bei jedem `autotimer` oder `cycle` Attribut als optionaler dritter Parameter angegeben werden. Wenn keine Angabe des Kompatibilitätsmodus erfolgt, wird die globale Voreinstellung genutzt. 
 
 Die Angabe des Kompatibilitätsmodus erfolgt folgendermaßen:
 ```
