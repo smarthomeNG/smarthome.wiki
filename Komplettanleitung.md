@@ -194,7 +194,7 @@ tar xzf pthsem_2.0.8.tar.gz
 cd pthsem-2.0.8
 ```
 
-Das Paket erstellen lassen:
+Das Paket erstellen lassen (bitte **ohne** sudo!):
 
 ```
 dpkg-buildpackage -b -uc
