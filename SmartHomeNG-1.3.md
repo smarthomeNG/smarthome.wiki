@@ -25,6 +25,7 @@ Core:
 * Erweiterte Überprüfung von erlaubten Itemnamen
 * allgemeine Datenbankunterstützung (DB-API2 database abstraction layer) in SH.py
 * Unterstützung für das Python Modul "math" im Rahmen von eval Ausdrücken
+* einbinden externer Drittanbieter Bibliotheken mit der `module_pathes` Einstellung in SmartHome Konfiguration
 
 neue Plugins / Pluginerweiterungen: 
 * Die Bestands-Plugins wurden zu großen Teilen auf das SmartPlugin migriert und können nun teilweise mehrfach eingebunden werden (Multiinstanzfähigkeit)
