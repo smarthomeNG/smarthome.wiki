@@ -2,8 +2,6 @@
 
 <!-- TOC -->
 
-- [Komplettanleitung Installation knxd, SmartHomeNG, smartVISU, 1-Wire (Debian 8.3)](#komplettanleitung-installation-knxd-smarthomeng-smartvisu-1-wire-debian-83)
-    - [Ziel dieser Anleitung](#ziel-dieser-anleitung)
 - [Installieren von Debian](#installieren-von-debian)
     - [Softwareauswahl:](#softwareauswahl)
     - [Einloggen via SSH  oder an der Konsole](#einloggen-via-ssh--oder-an-der-konsole)
@@ -397,18 +395,19 @@ sudo apt-get install python3-pip
 Dann noch PIP auf den neuesten Stand bringen:
 
 ```
-sudo easy_install3 -U pip
+sudo python3 -m pip install --upgrade pip
 ```
-
+<!--
 Alternativ sollte auch ein
 
 ```
-sudo python3 -m pip install --upgrade pip
+sudo easy_install3 -U pip
 ```
 
 zum Ergebnis führen.
+--> 
 
-SmartHomeNG Dateien vom github holen
+SmartHomeNG Dateien vom github holen:
 
 ```
 cd /usr/local
@@ -418,11 +417,12 @@ cd /usr/local/smarthome/etc
 touch logic.conf
 ```
 
-Folgende Kommandos immer von der "cat" Zeile an bis zur Zeile unter "EOL" auswählen und an einem Stück ins ssh pasten.
-Alternativ die Dateien mit "nano" oder sonst einem Editor erstellen.
-Die smarthome.conf ist natürlich anzupassen. Diese lat / lon Werte werden gebraucht, um unter anderem Sonnenaufgang / -untergang zu berechnen [Koordinaten ermitteln](http://www.mapcoordinates.net/de)
-Der [knx] Teil kann weggelassen werden, falls kein KNX benutzt wird.
-Der [ow] Teil **muß** weggelassen werden, falls kein 1-Wire benutzt wird.
+### smarthome.conf
+
+In der **smarthome.conf** stehen die Koordinaten des Standortes der Installation. Die Koordinaten werden benötigt um unter anderem Sonnenaufgang / -untergang zu berechnen. 
+Die Koordinaten für einen Standort kann man z.B. [hier](http://www.mapcoordinates.net/de) ermitteln.
+
+Alternativ kann die mitgelieferte **smarthome.conf.default** kopiert werden in **smarthome.conf** ``cp smarthome.conf.default smarthome.conf`` oder das folgende Code snippet kann von der **cat** Zeile an bis zur Zeile unter **EOL** ausgewählt und ins ssh kopiert werden.
 
 ```
 cat >smarthome.conf <<EOL
@@ -433,6 +433,13 @@ elev = 36
 tz = 'Europe/Berlin'
 EOL
 ```
+
+In beiden Fällen sollte der Inhalt von **smarthome.conf** nun mit einem Editor (z.B. **nano**) angepasst werden.
+
+
+### plugin.conf 
+
+Auch hier wird eine **plugin.conf.default** mitgeliefert mit den meisten Voreinstellungen die per ``cp plugin.conf.default plugin.conf`` kopiert werden kann, allerdings sind in dieser Datei alle Einstellungen zunächst auskommentiert **#**. Alternativ dazu kann analog zur obigen smarthome.conf das folgende Code snippet von der **cat** Zeile an bis zur Zeile unter **EOL** ausgewählt und ins ssh kopiert werden:
 
 ```
 cat >plugin.conf <<EOL
@@ -506,14 +513,18 @@ cat >plugin.conf <<EOL
     class_path = plugins.sqlite_visu2_8
 
 # Onewire Plugin
-[ow]
-    class_name = OneWire
-    class_path = plugins.onewire
+#[ow]
+#    class_name = OneWire
+#    class_path = plugins.onewire
 
 EOL
 ```
 
-wieder zurück nach **/usr/local/smarthome** mit ```cd ..``` oder ```cd /usr/local/smarthome```
+Wenn Onewire benutzt werden soll, müssen beim **[ow]**-Teil die führenden Kommentarzeichen entfernt werden.
+
+### zusätzliche module
+
+Wieder zurück nach **/usr/local/smarthome** mit ```cd ..``` oder ```cd /usr/local/smarthome```
 
 Für den ersten Start müssen noch einige Module nachgeladen werden, unter anderem epham und pyyaml.
 Man kann die Module einzeln und von Hand nachladen wie hier z.B. 
@@ -524,11 +535,13 @@ sudo pip install pyyaml
 oder aber man nutzt die mitgelieferte requirements_all.txt Datei und läßt das automatisch erledigen:
 
 ```
-sudo pip install -r requirements_all.txt
+sudo pip3 install -r requirements_all.txt
 ```
 
 Es kann sein, das die Installation standardmäßig versucht Python2 zu starten. In dem Fall muß man statt pip dann ggf. explizit z.B. pip-3.2 ausführen in den o.a. Kommandos. Bei Raspbian Jessie muss pip mit dem Befehl "pip3" aufgerufen werden. Bitte Erfahrungen hier mitteilen und einpflegen!
+
 Mit Debian 8.6 funktionierte nur ein
+
 ```
 sudo pip3 install -r requirements_all.txt
 ```
