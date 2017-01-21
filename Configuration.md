@@ -70,9 +70,15 @@ lat = 50.123
 lon = 14.67
 elev = 36
 tz = 'Europe/Berlin'
+
+# Version 1.3
+# db = sqlite:sqlite3 | mysql:pymysql     # Format: <name>:<python-module>
+# module_pathes = /usr/local/python/lib   # Format: /path/one | /path/two
 ```
 
-Ab Version 1.3 (aktueller Develop Branch), werden hier auch noch die verwendeten Datenbanken wie pymysql oder sqlite konfiguriert. Details siehe: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/database
+Ab Version 1.3 (aktueller Develop Branch), werden hier auch noch die verwendeten Datenbanken wie pymysql oder sqlite konfiguriert. Details siehe: https://github.com/smarthomeNG/plugins/tree/develop/database
+
+Mit dieser Version können auch zusätzliche Modulpfade konfiguriert werden, in denen Drittanbieter-Bibliotheken abgelegt sind. Somit können Bibliotheken, beispielsweise in Logiken, verwendet werden die nicht direkt mit ausgeliefert bzw. installiert werden. Es kann ein oder mehrere absolute Pfade angegeben werden.
 
 ### plugin.conf
 
