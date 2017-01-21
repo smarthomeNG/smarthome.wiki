@@ -6,7 +6,7 @@ This plugin has no requirements or dependencies. It is completely based on the T
 
 I have tested it with a FritzBox 7490 (FRITZ!OS 06.51), a FRITZ! WLAN Repeater 1750E (FRITZ!OS 06.32) and a WLAN Repeater 300E (FRITZ!OS 06.30).
 
-'''README.md:''' https://github.com/smarthomeNG/smarthome/tree/develop/plugins/avm
+'''README.md:''' https://github.com/smarthomeNG/plugins/tree/develop/avm
 
 '''Thread to the plugin:''' https://knx-user-forum.de/forum/supportforen/smarthome-py/934835-avm-plugin
 
