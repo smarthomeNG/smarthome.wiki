@@ -10,7 +10,7 @@ You need your own personal API key for TankerKoenig. For your own key register t
 
 **BASIC Information on Configuration etc see:**<br/>
 Thread im KNX-User-Forum: https://knx-user-forum.de/forum/supportforen/smarthome-py/938924-benzinpreis-plugin<br>
-README.md: https://github.com/smarthomeNG/smarthome/tree/develop/plugins/tankerkoenig
+README.md: https://github.com/smarthomeNG/plugins/tree/develop/tankerkoenig
 
 ## Further possibilities: Integration of petrol station list into SmartVISU:
 
