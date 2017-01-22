@@ -49,7 +49,6 @@ neue Plugins / Pluginerweiterungen:
     * pypi Paketcheck inkl. requirements 
     * Informationen zu Plugins
     * Übersetzung auf Polnisch
-    * YAML Konverter (das Backend Plugin benötigt dazu ab 1.3 das ruamel.yaml Paket)
 * Erweiterungen am AVM Plugin
     * Neue Funktionen get_phone_name und get_call_origin + dokumentierte CURLs dazu.
     * 4 neue AVM_Data_Types: 'wan_current_packets_sent', 'wan_current_packets_received', 'wan_current_bytes_sent', 'wan_current_bytes_received'
