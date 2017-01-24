@@ -1,4 +1,4 @@
-
+![Pi 3 mit PiUPS](http://www.harz-ferienhaus-mohnblume.de/smarthome/pi_ups_bild1.jpg)
 
 Der Raspberry 1 ist in die Jahre gekommen. Da muss ein neuer her. Ich habe mir also die folgenden Teile besorgt: 
 
@@ -13,6 +13,9 @@ Darüber sitzt noch eine Platine die ich für Erweiterungen vorgesehen habe. Bis
 Darüber gesteckt ist noch eine kleinere Platine welche hinter der Frontplatte sitzt. Hier sind zwei Schalter für Strom und Batterie sowie zwei LEDs welche an zwei GPIOs des Pi hängen. Die kann man für irgendetwas benutzen, oder auch nicht. 
 
 Bei diesem Aufbau sieht man leider die LEDs der USV nicht mehr .daher habe ich hier einen kleinen Halter gefeilt und gebohrt der vier Lichtleitstäbe über den LEDs hält. Diese gehen bis oben unter die Frontplatte. Dann kann man den Status der USV stets gut sehen.
+
+![Pi 3 mit PiUPS](http://www.harz-ferienhaus-mohnblume.de/smarthome/pi_ups_bild5.jpg)
+![Pi 3 mit PiUPS](http://www.harz-ferienhaus-mohnblume.de/smarthome/pi_ups_bild6.jpg)
 
 ## Noch ein paar Worte zur Software. 
 Zur PiUPS+ wird ein Paket geliefert welches auf dem Pi installiert werden muss. Wie man das macht ist in der PiUPS+ Doku gut beschreiben. Der Deamon sorgt dafür das bei Stromausfall nach einer Wartezeit ein shutdown ausgeführt wird. Kommt der Strom innerhalb dieser Wartezeit wieder, findet keine Shutdowm statt. Das funktioniert einwandfrei. Aber mehr kann er nicht. Trotzdem hätte ich gerne den Powerstatus in der Visu angezeigt.
@@ -39,4 +42,9 @@ Powerd ist ein Shellscript:
     m=`tail -1 $piupslog | awk '{ for(i=1; i<NF; i++){ if ($i=="to") print $(i+1) }}'`
     knxtool groupswrite ip:localhost 5/1/0 $m
 
-Das Scrip benutzt awk um die letzte Zeile der Logdatei zu zerlegen. Es sucht darin nach dem Wort „to“ und nimmt die folgende Zahl als Status. Dieser wird auf den Bus geschrieben. Der Rest ist einfach.
+Das Scrip benutzt awk um die letzte Zeile der Logdatei zu zerlegen. Es sucht darin nach dem Wort „to“ und nimmt die folgende Zahl als Status. Dieser wird auf den Bus geschrieben. Die Das Kommando groupswrite muss man 
+natürlich an die jeweilige Installation anpassen. 
+
+Die KNX Adresse kann dann wie gehabt über ein Item in die Visu wandern.
+
+![Pi 3 mit PiUPS](http://www.harz-ferienhaus-mohnblume.de/smarthome/pi_ups_bild4.jpg)
