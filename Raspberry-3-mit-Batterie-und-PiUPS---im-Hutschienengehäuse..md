@@ -3,7 +3,7 @@
 Der Raspberry 1 ist in die Jahre gekommen. Da muss ein neuer her. Ich habe mir also die folgenden Teile besorgt: 
 
 * Raspberry Pi3
-* Hutschienenhehäuse dafür
+* Hutschienengehäuse dafür
 * PiUPS+
 
 Der Pi3 passt nicht genau in das Gehäuse von Pollin. Man muss die Löcher etwas nacharbeiten. Ist aber keine Problem. Daneben sitzt der Akku. Dieser sorgt zusammen mit der PiUPS+ dafür dass der Pi bei Stromausfall sauber runter gefahren wird. Anderenfalls gibt es gelegentlich Probleme beim reboot.
