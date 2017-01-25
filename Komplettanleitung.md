@@ -1,4 +1,4 @@
-# Komplettanleitung Installation knxd, SmartHomeNG, smartVISU, 1-Wire (Debian 8.3)
+# Komplettanleitung
 
 <!-- TOC -->
 
@@ -825,3 +825,7 @@ funktionieren, ein Stop von SmartHomeNG entsprechend
 ```
 sudo systemctl stop smarthome.service
 ```
+
+## Weitere Konfiguration
+
+Wer noch keine Erfahrung mit dem Erstellen von Items und der Konfiguration hat, kann als weiteren Einstieg [[hier|Initiale_Item-Konfiguration]] weiterlesen.
