@@ -34,6 +34,7 @@ neue Plugins / Pluginerweiterungen:
 * Amazon Dashbutton Plugin
 * Database Plugin, welches den o.g. DB-API2 Layer nutzt
 * gpio Plugin
+* Helios / Vallox KWL Plugin
 * influxdata Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
 * sma em Plugin (Auslesen der Daten des SMA Energy Meters)
