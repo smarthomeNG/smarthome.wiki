@@ -92,7 +92,7 @@ Beispiel:
                     knx_send = 1/1/130
 ```
 
-Ein solches Schema hat den Vorteil, dass man mit    *.*.Licht.*.schalten    z.B. alle Lampen im Haus ein- oder ausschalten kann.
+Ein solches Schema hat den Vorteil, dass man mit #*.*.Licht.*.schalten# z.B. alle Lampen im Haus ein- oder ausschalten kann.
 
 Bislang ist das ganze aber immer noch langweilig. Du möchtest nämlich z.B. mittels der smartVisu ein Item verändern.
 Kein Problem, dazu muss das nur dem Item mitgeteilt werden. Dazu muss das Item nur das entsprechende Attribut bekommen.
