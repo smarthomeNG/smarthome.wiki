@@ -1,6 +1,9 @@
 # Für Release 1.4 geplante Features
 
-## Anpassungen des aktuell in DEV befindlich (Pre-)Release Stands
+Auf diesen Seiten sammeln wir Dinge, die in der 1.3 nicht mehr realisiert werden konnten oder sollten.
+Ist also derzeit alles Zukunftsmusik
+
+## Anpassungen des aktuell in DEV befindlichen (Pre-)Release Stands
 
 ### Ein Blick in die weitere Zukunft (noch offen?).
 
