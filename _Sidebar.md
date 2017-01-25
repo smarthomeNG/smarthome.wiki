@@ -19,7 +19,7 @@
 ***
 
 * [[Entwicklung|Development]]
-* [[Wunschliste|Feature development]]
+* [[Wunschliste|Wunschliste]]
 
 ### Release Notes
 
