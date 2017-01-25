@@ -42,8 +42,7 @@ neue Plugins / Pluginerweiterungen:
 * xiaomi Mi Flora Plant Sensor Plugin
 * yamaha Plugin
 * Erweiterungen am Backend Plugin: 
-    * evtl. grafische Logikeditierung mit blockly (mind. als Alpha Version), 
-      Browser-based Logik-Code-Editor
+    * Browser-based Logik-Code-Editor
     * Erweiterte Informationen zu Logiken 
     * Logiken reloaden und speichern
     * pypi Paketcheck inkl. requirements 
