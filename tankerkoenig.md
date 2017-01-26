@@ -204,7 +204,6 @@ class fuel extends service
 	}
 }
 ?>
-</php>
 ```
 Neues Widget fuel.html:
 
