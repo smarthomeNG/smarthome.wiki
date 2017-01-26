@@ -16,3 +16,4 @@
 * [Flexible Automatik für Raffstores](Logik-RaffstoreAutomatik)
 * [Zirkulationspumpe](Logik-Zirkulation-Anwesend-Warmwasser-Pulsweite)
 * [433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern](433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern)
+* [Erzeugung eines Benzinpreise-CSV mit dem Tankerkönig Plugin und SmartVISU Integration](https://github.com/smarthomeNG/smarthome/wiki/tankerkoenig)
