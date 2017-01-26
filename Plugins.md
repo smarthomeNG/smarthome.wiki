@@ -82,7 +82,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[operationlog|https://github.com/smarthomeNG/plugins/blob/master/operationlog/README.md]]  | Implementierung seperater Logs    | ? (JanT112)  | Sandman60, onkelandy   |  
 | [[(plex)|https://github.com/smarthomeNG/plugins/blob/develop/plex/README.md]] ```SP``` | Erlaubt das Senden von Notifications an Plex Clients (wie RasPlex), ***ab SmartHomeNG v1.3***     | rthill  |   |  
 | [[pluggit|https://github.com/smarthomeNG/plugins/blob/master/pluggit/README.md]]  | Anbindung einer KWL Pluggit AP310 über das Modbus Protokoll | ? (Henning Behrend / ratzi82)  |   |  
-| [[prowl|https://github.com/smarthomeNG/plugins/blob/master/prowl/README.md]]  | Prowl Unterstützung  | ? (mknx)  |  
+| [[prowl|https://github.com/smarthomeNG/plugins/blob/master/prowl/README.md]]  | Prowl Unterstützung  | Foxi352 (mknx)  |  
 | [[pushbullet|https://github.com/smarthomeNG/plugins/blob/master/pushbullet/README.md]] (```SP```) | Anbindung des Pushbullet Service   | ? (lbernau)   | onkelandy, psilo909, Sandman60  |  
 | [[raumfeld|https://github.com/smarthomeNG/plugins/blob/master/raumfeld/README.md]]  | Prototyp einer einfachen Anbindung von Teufel Raumfeld   | ? (hholle)  |   |  
 | [[roomba|https://github.com/smarthomeNG/plugins/blob/master/roomba/README.md]]  | Anbindung von iRobot Roomba Staubsaugern   | ? (Mirko Hirsch)  | Sandman60  |  
