@@ -4,7 +4,7 @@
 
 Das folgende Beispiel zeigt die Möglichkeiten zur Anzeige von Trennern in der Navigation. Zwischen den Navigationseinträgen können mehrere Trenner angezeigt werden. Das Beispiel zeigt nicht die Raum-Navigation, sondern die Navigation auf der Konfigurationsseite.
 
-<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/divider.jpg" width="350">
+<img src="https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/screenshots/divider.jpg" width="350">
 
 Das Beispiel zeigt folgende Trenner: 
 - Tests
