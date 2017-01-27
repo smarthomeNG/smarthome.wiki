@@ -8,17 +8,17 @@ Im aktuellen Release können auch diese Dual-Blöcke in der automatischen Seiten
 
 Hier ein Beispiel, wie ein solcher DualBlock aussehen kann:
 
-<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/blocktype_dual_1.jpg">
+<img src="https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/screenshots/blocktype_dual_1.jpg">
 Erste Seite des Dual-Blocks
 
-<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/blocktype_dual_2.jpg">
+<img src="https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/screenshots/blocktype_dual_2.jpg">
 Zweite Seite des Dual-Blocks
 
 Ein solcher Dual-Block hat immer die Größe eines großen Blocks. Damit die Visu-Seite "aufgeräumt" aussieht, sollte für den daneben liegenden Block die große Form gewählt werden (``sv_blocksize = 1``). Diehe dazu auch Seite [Unterschiedliche Blockgrößen](https://github.com/smarthomeNG/smarthome/wiki/visu_smartvisu_autogen_blocksizes).
 
 Hier ist ein Beispiel auf einer Visu Seite:
 
-<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/blocktype_dual_visu.jpg" width="600">
+<img src="https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/screenshots/blocktype_dual_visu.jpg" width="600">
 
 
 ### Weitere Seiten
