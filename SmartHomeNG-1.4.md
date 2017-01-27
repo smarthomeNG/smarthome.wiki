@@ -25,3 +25,4 @@ neue Plugins / Pluginerweiterungen:
 * Erweiterungen am Backend Plugin: 
     * Konverter *.conf --> *.YAML 
 * Blockly Plugin um Logiken über Webinterface visuell zu konfigurieren
+* Google Directions Plugin
