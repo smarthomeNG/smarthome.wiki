@@ -4,7 +4,7 @@
 
 Das folgende Beispiel zeigt die Möglichkeiten zur Anzeige von zusätzlichen Informationen in der Navigation. Es können zwei Zeilen angezeigt werden. Im Beispiel wird in der ersten Zeile die aktuelle Raumtemperatur angezeigt und in der zweiten Zeile werden Icons angezeigt, die den Zustand von Geräten in dem Raum anzeigen.
 
-<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/navigation.jpg" width="350">
+<img src="https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/screenshots/navigation.jpg" width="350">
 
 Das Beispiel zeigt folgendes an: 
 - Kaffeemaschine auf Standby in der Küche
