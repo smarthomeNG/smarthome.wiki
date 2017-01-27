@@ -235,17 +235,17 @@ Neues Widget fuel.html:
 
 					for (var i in data) {
 						data[i].price = data[i].price.toString()
-                                                ret = '<img class="icon ' + data[i].openalt + '" src="pics/fuel/' + data[i].pic + '" />';
-                                                ret += '<img class="dir" src="lib/fuel/pics/' + data[i].openpic + '" />';
-                                                ret += '<h3>' + data[i].text + '&nbsp;</h3>';
-                                                ret += '<p>' + data[i].address + '&nbsp;</p>';
-                                                ret += '<span class="ui-li-count fuelpreis">' + data[i].price.substr(0, 4) + '<sup>' + data[i].price.substr(4, 1) + '</sup>' + data[i].price.substr(5) + ' €</span>';
-                                                ret = '<a ' + (data[i].gmaps_link ? 'href="' + data[i].gmaps_link : '') + '">' + ret + '</a>';
+						ret = '<img class="icon ' + data[i].openalt + '" src="pics/fuel/' + data[i].pic + '" />';
+						ret += '<img class="dir" src="lib/fuel/pics/' + data[i].openpic + '" />';
+						ret += '<h3>' + data[i].text + '&nbsp;</h3>';
+						ret += '<p>' + data[i].address + '&nbsp;</p>';
+						ret += '<span class="ui-li-count fuelpreis">' + data[i].price.substr(0, 4) + '<sup>' + data[i].price.substr(4, 1) + '</sup>' + data[i].price.substr(5) + ' €</span>';
+						ret = '<a ' + (data[i].gmaps_link ? 'href="' + data[i].gmaps_link : '') + '">' + ret + '</a>';
 
-                                                line += '<li data-icon="false">' + ret + '</li>';
-                                                if (sum++ == {{ count|default(10) }}) {
-                                                    break;
-                                                }
+						line += '<li data-icon="false">' + ret + '</li>';
+						if (sum++ == {{ count|default(10) }}) {
+							break;
+						}
 					}
 
 					$('#{{ uid }}-phonelist ul').html(line).trigger('prepare').listview('refresh').trigger('redraw');
