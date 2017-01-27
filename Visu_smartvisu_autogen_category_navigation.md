@@ -4,7 +4,7 @@
 
 Das folgende Beispiel zeigt die Möglichkeiten zum generieren einer Kategorie Navigation. Die Kategorie Navigation wird durch anklicken des Hand-Symbols in der Titelzeile der smartVISU aktiviert.
 
-<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/category_nav.jpg" width="350">
+<img src="https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/screenshots/category_nav.jpg" width="350">
 
 
 Am Beispiel der obigen Konfigurations-Navigation zeigt die nachfolgende Konfig-Datei, wie die Navigation konfiguriert wird:
