@@ -42,6 +42,7 @@ neue Plugins / Pluginerweiterungen:
 * systemair Plugin (Updates, SmartPlugin Migration)
 * xiaomi Mi Flora Plant Sensor Plugin
 * yamaha Plugin
+* Logitech Harmony Plugin 
 * Erweiterungen am Backend Plugin: 
     * Browser-based Logik-Code-Editor
     * Erweiterte Informationen zu Logiken 
