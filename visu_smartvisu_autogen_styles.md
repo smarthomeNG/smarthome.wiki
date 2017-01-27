@@ -6,17 +6,17 @@ Das folgende Beispiel zeigt die Möglichkeiten zur Auswahl des Styles der für s
 
 Bisher wurden Blöcke generiert, die so aussahen (Style 'Standard'):
 
-<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/style_std.jpg">
+<img src="https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/screenshots/style_std.jpg">
 
 In der aktuellen Version ist es möglich, die Blöcke in folgender Optik generieren zu lassen (Style 'Black'):
 
-<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/style_blk.jpg">
+<img src="https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/screenshots/style_blk.jpg">
 
 Dieses ist eine Visu-weite Einstellung, die in der Datei /etc/plugin.conf vorgenommen wird. Dort kann **``visu_style = std``** oder **``visu_style = blk``** eingetragen werden.
 
 Eine vollständige Seite im Style 'Black' sieht z.B. folgendermaßen aus:
 
-<img src="https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/screenshots/style_blk_visu.jpg" width="600">
+<img src="https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/screenshots/style_blk_visu.jpg" width="600">
 
 
 ### Weitere Seiten
