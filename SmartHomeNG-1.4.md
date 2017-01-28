@@ -23,5 +23,5 @@ Core:
 neue Plugins / Pluginerweiterungen: 
 * Alle Bestands-Plugins sind alle als SmartPlugin bereitgestellt und können teilweise mehrfach eingebunden werden (Multiinstanzfähigkeit)
 * Erweiterungen am Backend Plugin: 
-    * Konverter *.conf --> *.YAML 
+    * derzeit leer
 * Blockly Plugin um Logiken über Webinterface visuell zu konfigurieren
