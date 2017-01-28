@@ -1,3 +1,8 @@
+
+
+> ATTENTION: Starting in SmartHomeNG v1.3 you can use a plugin for accessing wunderground weather info. The Plugin is inspired by the logic described in this article.
+
+
 ## Item
 Mandatory:
 
