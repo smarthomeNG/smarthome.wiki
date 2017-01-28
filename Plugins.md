@@ -148,6 +148,3 @@ Die folgenden Plugins sind in den Repositories der jeweiligen Autoren zu finden.
 | [[twitter |https://github.com/pfischi/shTwitter/blob/master/README.md]]  | Twitter Anbindung   | pfischi  |  
 | [[vdr |https://github.com/mworion/vdr/blob/master/README.md]]  | Ansteuerung der VDR Software auf Linux Systemen    | mworion  |  
 
-
-## Weather 
-* [[Weather-Underground|Weather-Underground-(wunderground)]] Logik, wird ab SmartHomeNG v1.3 als Plugin zur Verfügung stehen
