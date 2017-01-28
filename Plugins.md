@@ -74,7 +74,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | modbus  | KEINE README VORHANDEN  | ? (Robert Budde) |   |  
 | [[mpd|https://github.com/smarthomeNG/plugins/blob/master/mpd/README.md]]  | Music Player Deamon (MPD) Unterstützung  | ? (mknx) |   |  
 | [[mqtt|https://github.com/smarthomeNG/plugins/blob/master/mqtt/README.md]]  | Unterstützung für das MQTT protokoll | cmalo           |   |  
-| [[netio230b|https://github.com/smarthomeNG/plugins/blob/master/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware | ?           |   |  
+| [[netio230b|https://github.com/smarthomeNG/plugins/blob/master/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware, eine über Ethernet schaltbare 4-fach-Steckdose | ?           |   |  
 | [[network|https://github.com/smarthomeNG/plugins/blob/master/network/README.md]] (```SP```) | UDP und TCP Protokoll Unterstützung | cmalo (mknx)     | onkelandy, psilo909 |  
 | [[nma|https://github.com/smarthomeNG/plugins/blob/master/nma/README.md]]  | Notify My Android Anbindung  | ?           |  
 | [[(odlinfo)|https://github.com/smarthomeNG/plugins/blob/develop/odlinfo]] ```SP``` | Anbindung der Datenschnittstelle des Bundesamts für Strahlenschutz, ***ab SmartHomeNG v1.3*** | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-f%C3%BCr-strahlungsdaten]] |  Sandman60 |  
