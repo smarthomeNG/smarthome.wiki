@@ -2,18 +2,6 @@
 
 ## Anpassungen des aktuell in DEV befindlich (Pre-)Release Stands
 
-### Ein Blick in die weitere Zukunft (noch offen?).
-
-neue Plugins:
-* Wunderground Unterstützung als Plugin
-
-### Steckbrief (was noch nicht im DEV der 1.3 steckt)
-
-Core:
-* Für das **`autotimer`**-Attribut von Items können als Angaben für `time` und `value` an Stelle von festen Werten optional Items angegeben werden.
-* Für die Item-Attribute **`autotimer`** und **`cycle`** kann gewählt werden, ob die `value` Werte beim Auslösen als String (wie bisher) oder im Typ des Items (bool und num) zugewiesen werden.
-* Die Möglichkeiten eine Dauer (time Angabe in den Attributen `autotimer`und `cycle`) anzugeben wurden vereinheitlicht/erweitert.
-
 ### Steckbrief (was steckt bereits im DEV der 1.3)
 
 Core:
@@ -26,6 +14,9 @@ Core:
 * allgemeine Datenbankunterstützung (DB-API2 database abstraction layer) in SH.py
 * Unterstützung für das Python Modul "math" im Rahmen von eval Ausdrücken
 * einbinden externer Drittanbieter Bibliotheken mit der `module_paths` Einstellung in SmartHome Konfiguration
+* Für das **`autotimer`**-Attribut von Items können als Angaben für `time` und `value` an Stelle von festen Werten optional Items angegeben werden.
+* Für die Item-Attribute **`autotimer`** und **`cycle`** kann gewählt werden, ob die `value` Werte beim Auslösen als String (wie bisher) oder im Typ des Items (bool und num) zugewiesen werden.
+* Die Möglichkeiten eine Dauer (time Angabe in den Attributen `autotimer`und `cycle`) anzugeben wurden vereinheitlicht/erweitert.
 
 neue Plugins / Pluginerweiterungen: 
 * Die Bestands-Plugins wurden zu großen Teilen auf das SmartPlugin migriert und können nun teilweise mehrfach eingebunden werden (Multiinstanzfähigkeit)
@@ -55,3 +46,4 @@ neue Plugins / Pluginerweiterungen:
     * Neue Funktionen get_phone_name und get_call_origin + dokumentierte CURLs dazu.
     * 4 neue AVM_Data_Types: 'wan_current_packets_sent', 'wan_current_packets_received', 'wan_current_bytes_sent', 'wan_current_bytes_received'
 * Bugfixes (RTR-Plugin)
+* Wunderground Unterstützung als Plugin
