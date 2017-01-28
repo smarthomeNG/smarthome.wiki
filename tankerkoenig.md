@@ -158,7 +158,7 @@ class fuel extends service
 	 */
 	public function prepare()
 	{
-		        foreach ($this->data as $id => $ds)
+        foreach ($this->data as $id => $ds)
         {
             if ($ds['name'] != '')
             {
