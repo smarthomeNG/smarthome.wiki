@@ -158,49 +158,49 @@ class fuel extends service
 	 */
 	public function prepare()
 	{
-		foreach ($this->data as $id => $ds)
-		{
-			if ($ds['name'] != '')
-			{
-                                if ($ds['brand'] == '' || $ds['brand'] == 'Freie' || $ds['brand'] == 'Freie Tankstelle') {
-                                    if (strpos($ds['name'], "BK-Tankstelle") !== false ) {                          
-                                        $ds['brand'] = 'BK';
-                                    } else if (strpos($ds['name'], "AEZ") !== false ) {                          
-                                        $ds['brand'] = 'aez';
-                                    } else if (strpos($ds['name'], "Sued") !== false ) {                          
-                                        $ds['brand'] = 'ST';
-                                    }
-                                }
-				if ($ds['brand'] != '' and is_file(const_path.'pics/fuel/'.$ds['brand'].'.jpg'))
-					$ds['pic'] = $ds['brand'].'.jpg';
-				elseif ($ds['brand'] != '' and is_file(const_path.'pics/fuel/'.$ds['brand'].'.png'))
-					$ds['pic'] = $ds['brand'].'.png';
-				else
-					$ds['pic'] = 'fuel_station.svg';
-                                
-                                if (strlen($ds['name']) > 22) {
-                                    $ds['text'] = substr($ds['name'],0,22)."...";
-                                } else {
-                                    $ds['text'] = $ds['name'];
-                                }
-                                $ds['gmaps_link'] = "http://www.google.com/maps/place/".$ds['lat'].",".$ds['lng'];
-                               
-				if ($ds['isOpen'] == 'True')
-				{
-					$ds['openpic'] = 'open.png';
-					$ds['openalt'] = trans('fuel', 'open');
-				} else
-				{
-					$ds['openpic'] = 'closed.png';
-					$ds['openalt'] = trans('fuel', 'closed');
-				}   
-                           
+		        foreach ($this->data as $id => $ds)
+        {
+            if ($ds['name'] != '')
+            {
+				if ($ds['brand'] == '' || $ds['brand'] == 'Freie' || $ds['brand'] == 'Freie Tankstelle') {
+					if (strpos($ds['name'], "BK-Tankstelle") !== false ) {                          
+						$ds['brand'] = 'BK';
+					} else if (strpos($ds['name'], "AEZ") !== false ) {                          
+						$ds['brand'] = 'aez';
+					} else if (strpos($ds['name'], "Sued") !== false ) {                          
+						$ds['brand'] = 'ST';
+					}
+				}
+                if ($ds['brand'] != '' and is_file(const_path.'pics/fuel/'.$ds['brand'].'.jpg'))
+                    $ds['pic'] = $ds['brand'].'.jpg';
+                elseif ($ds['brand'] != '' and is_file(const_path.'pics/fuel/'.$ds['brand'].'.png'))
+                    $ds['pic'] = $ds['brand'].'.png';
+                else
+                    $ds['pic'] = 'fuel_station.svg';
+
+				if (strlen($ds['name']) > 22) {
+					$ds['text'] = substr($ds['name'],0,22)."...";
+				} else {
+					$ds['text'] = $ds['name'];
+				}
+				$ds['gmaps_link'] = "http://www.google.com/maps/place/".$ds['lat'].",".$ds['lng'];
+
+                if ($ds['isOpen'] == 'True')
+                {
+                    $ds['openpic'] = 'open.png';
+                    $ds['openalt'] = trans('fuel', 'open');
+                } else
+                {
+                    $ds['openpic'] = 'closed.png';
+                    $ds['openalt'] = trans('fuel', 'closed');
+                }   
+
                                 $ds['address'] = $ds['place'].", ".$ds['street']." ".$ds['housenumber'];
-				
-				$ret[] = $ds;
-			}
-		}
-		$this->data = $ret;
+
+                $ret[] = $ds;
+            }
+        }
+        $this->data = $ret;
 	}
 }
 ?>
