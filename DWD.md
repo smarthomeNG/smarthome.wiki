@@ -352,7 +352,7 @@ def forecaststring(day, forecast, images):
     fc = ''
     for date in sorted(forecast):
         if date.strftime("%Y%m%d") == day:
-            if forecast[date][0] != '':
+            if forecast[date][0] != '' and forecast[date][0] != '---':
                 fc += '&lt;img src="/img/weather/{1}"&gt; {0} °C '.format(forecast[date][0], images[forecast[date][1]])
     return fc
 
@@ -367,7 +367,7 @@ for date in sorted(forecast):
     if date.strftime("%A") != day:
         vorhersage.append('&lt;li data-role="list-divider"&gt;{0:%A}&lt;p class="ui-li-aside"&gt;{0:%d.%m.%Y}&lt;/p&gt;&lt;/li&gt;'.format(date))
         day = date.strftime("%A")
-    if forecast[date][0] != '':
+    if forecast[date][0] != '' and forecast[date][0] != '---':
         if forecast[date][1] in images:
             vorhersage.append('&lt;li&gt;&lt;img src="/img/weather/{1}"&gt; {0} °C {2} {3}&lt;/li&gt;'.format(forecast[date][0], images[forecast[date][1]], forecast[date][1], forecast[date][2]))
         else:
