@@ -25,6 +25,7 @@ neue Plugins / Pluginerweiterungen:
 * Amazon Dashbutton Plugin
 * Database Plugin, welches den o.g. DB-API2 Layer nutzt
 * gpio Plugin
+* DWD Plugin: Bugfix für die forecast Methode
 * Helios / Vallox KWL Plugin
 * influxdata Plugin
 * odlinfo Plugin (Daten zu radioaktiver Strahlung)
