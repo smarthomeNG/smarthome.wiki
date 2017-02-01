@@ -69,7 +69,7 @@ def parse_item(self, item):
 
 def parse_logic(self, logic):
     if 'xxx' in logic.conf:
-        return self.logic_run
+        return self.run_logic
 
 def update_item(self, item, caller=None, source=None, dest=None):
 …
