@@ -149,16 +149,24 @@ sudo poweroff
 
 # knxd installieren
 
-Es kann natürlich nach wie vor auch der eibd installiert werden. Da aber der knxd einige Weiterentwicklungen und Bugfixes erfahren hat, wird der knxd installiert.
-Grundsätzlich findet sich auf der [knxd-Seite](https://github.com/knxd/knxd) die Anleitung für die Installation. Für den Fall, das die knxd Installation ausgelassen wird, kann es sein, das für weitere Module wie SmartHomeNG einige Pakete fehlen. Diese müßten dann per **sudo apt-get install paketname** nachinstalliert werden.
+Der knxd implementiert Zugriffe auf verschiedenste Schnittstellen zum KNX Bus (z.B. IP-Router, IP-Schnittstelle, USB-Schnittstelle, etc.) und bietet dafür eine dokumentierte Softwareschnittstelle für Programme an.
+SmartHomeNG nutzt den knxd über seine tcp Schnittstelle um Daten auf den KNX Bus zu schreiben oder zu lesen.
 
-> **Anmerkung:** 
-> Der knxd wird derzeit oft weiterentwickelt, unter anderem auch um pthsem loszuwerden.
+Wer keinen KNX-Bus einsetzt, kann diesen Installationsschritt überspringen. Für den Fall, das die knxd Installation ausgelassen wird, kann es sein, das für weitere Module wie SmartHomeNG einige Pakete fehlen. Diese müßten dann per **sudo apt-get install paketname** nachinstalliert werden.
+
+Grundsätzlich findet sich auf der [knxd-Seite](https://github.com/knxd/knxd) die Anleitung für die Installation.
+Auf der Github Seite kann unter **Code** immer der Branch ausgewählt werden. Jeder Branch hat sein eigenes Read.me.
+
+> **Wichtig:** 
+> Der knxd wird derzeit aktiv weiterentwickelt. Ab Version 0.12.x ist pthsem nicht mehr notwendig und es wird libev eingesetzt.
 > Wer genügend Wissen zum Testen hat ist herzlich eingeladen hier mitzuhelfen oder zu spenden.
 > Auch bitte **vor** der Installation hier noch einen Blick auf [knxd-Seite](https://github.com/knxd/knxd)
 > werfen um aktuelles nicht zu verpassen.
 > 
 > Diese Anleitung wird zwar in regelmäßigen Abständen aktualisiert aber eben nicht unbedingt wöchentlich oder gar täglich.
+
+## knxd 0.10
+Die folgenden Installationsschritte beziehen sich also auf Version 0.10. In dieser Version gibt es bekannte Probleme wie z.B. die Schwierigkeiten den knxd als Schnittstelle für die Programmierung mit der ETS5 zu nutzen oder aber auch Timing-Probleme mit USB Schnittstellen. 
 
 Zunächst einige grundlegende Tools installieren:
 
@@ -166,12 +174,7 @@ Zunächst einige grundlegende Tools installieren:
 sudo apt-get install git-core build-essential cdbs
 ```
 
-## pthsem installieren
-<!-- 
-    in Future this package will be replaced by libev 
-    check knxd page for correct libraries
--->
-
+### pthsem installieren
 Für **pthsem-2.0.8** brauchen wir noch ein wenig Hilfe durch debhelper
 
 ```
@@ -206,22 +209,15 @@ cd ..
 sudo dpkg -i libpthsem*.deb
 ```
 
-## knxd sourcen laden und compilieren
+### knxd sourcen laden und compilieren
 
 Nun die Dateien für den knxd laden:
 
 ```
 git clone https://github.com/knxd/knxd.git
-```
-
-```
 cd knxd
+git checkout v0.10
 ```
-
-<!---
-install maybe also these: libusb-1.0-0
---->
-
 
 Erstellt automatisch configure-Skripte
 
@@ -283,12 +279,13 @@ dpkg-buildpackage -b -uc
 ```
 
 Wichtig ist ebenfalls, das am Ende der Paketerstellung keine Fehler gemeldet wurden. Nun noch installieren:
+
 ```
 cd ..
 sudo dpkg -i knxd_*.deb knxd-tools_*.deb
 ```
 
-Jetzt sollte noch der knxd auf die verwendete Schnittstelle angepasst werden. Dazu muß die Datei /etc/knxd.conf bearbeitet werden:
+Nun muß die Konfiguration des knxd für die zu verwendende Schnittstelle angepasst werden. Dazu muß bei Systemen mit systemd die Datei /etc/knxd.conf bearbeitet werden:
 
 ```
 sudo nano /etc/knxd.conf
@@ -300,9 +297,11 @@ Details zu Schnittstellen finden sich auf der [Github-Seite vom knxd](https://gi
 
 * IP Schnittstelle: **KNXD_OPTS="-c -b ipt:_IP der knx Schnittstelle_"**
 * IP Router: **KNXD_OPTS="-c -b ip:_IP des knx Routers_"**
-* USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd#adding-a-tpuart-usb-interface) konsultieren, oder nach alternativen Anleitungen googlen wie z.B. [Michel's Techblog](http://michlstechblog.info/blog/raspberry-pi-eibd-with-a-knx-usb-interface/), bei [FHEM](https://forum.fhem.de/index.php?topic=54031.0).
+* USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd/tree/v0.10) konsultieren, oder nach alternativen Anleitungen googlen wie z.B. [Michel's Techblog](http://michlstechblog.info/blog/raspberry-pi-eibd-with-a-knx-usb-interface/), bei [FHEM](https://forum.fhem.de/index.php?topic=54031.0).
 
 Es kann sein, das bei KNXD_OPTS hinter dem **-c** bei einigen Interfaces noch ein **--no-tunnel-client-queuing** eingefügt werden muß um Telegrammverlust bei hohen Lasten zu minimieren. Es wird damit zwischen den Paketen eine kleine Pause eingelegt um ein überfahren der Schnittstelle zu vermeiden. (Es wird am knxd gearbeitet, um diese Pause konfigurierbar zu machen, insofern kann der Parameter sich irgenwann als unnötig erweisen)
+
+### Zusammenarbeit zwischen knxd und systemd
 
 Um die Änderungen wirksam werden zu lassen, muß der knxd die neue Konfiguration noch berücksichtigen dazu muß er ggf. beendet und neu gestartet werden. Der knxd hat dazu zwei Einträge, zum einen ```knxd.socket``` der die normalerweise die Kommunikation über der Port 6720 übernimmt und der ```knxd.service``` der die restlichen Aufgaben übernimmt.
 
@@ -353,7 +352,7 @@ $ sudo systemctl status knxd.socket
            [::]:6720 (Stream)
 ```
 
-Die Funktion des knxd läßt sich z.B.  testen mit einer Gruppenadresse (hier: 1/0/170) für einen Schaltaktor mit 1 oder 0.
+Die Funktion des knxd läßt sich z.B. testen mit einer Gruppenadresse (hier: 1/0/170) für einen Schaltaktor mit 1 oder 0.
 
 ```
 knxtool groupswrite ip:localhost 1/0/170 1
