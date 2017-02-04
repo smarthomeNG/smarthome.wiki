@@ -1,35 +1,41 @@
 # Komplettanleitung
 
-<!-- TOC -->
-
-- [Installieren von Debian](#installieren-von-debian)
-    - [Softwareauswahl:](#softwareauswahl)
-    - [Einloggen via SSH  oder an der Konsole](#einloggen-via-ssh--oder-an-der-konsole)
-    - [Systemaktualisierung](#systemaktualisierung)
-        - [Optional: System herunterfahren für Snapshop](#optional-system-herunterfahren-f%C3%BCr-snapshop)
-        - [Optional: alternative Netzwerk Konfiguration für feste IP](#optional-alternative-netzwerk-konfiguration-f%C3%BCr-feste-ip)
-        - [Optional: Installation der Open VM Tools bei Verwendung als virtuelle Maschine unter VMWare Workstation oder ESXi](#optional-installation-der-open-vm-tools-bei-verwendung-als-virtuelle-maschine-unter-vmware-workstation-oder-esxi)
-        - [Optional: Installation der Gästeerweiterungen bei Verwendung als virtuelle Maschine unter Oracle VM VirtualBox](#optional-installation-der-g%C3%A4steerweiterungen-bei-verwendung-als-virtuelle-maschine-unter-oracle-vm-virtualbox)
-    - [Restarbeiten am System](#restarbeiten-am-system)
-- [knxd installieren](#knxd-installieren)
-    - [pthsem installieren](#pthsem-installieren)
-    - [knxd sourcen laden und compilieren](#knxd-sourcen-laden-und-compilieren)
-- [SmartHomeNG installieren](#smarthomeng-installieren)
-- [SmartHomeNG starten](#smarthomeng-starten)
-- [SmartVISU installieren](#smartvisu-installieren)
-- [Installation Onewire](#installation-onewire)
-- [Samba einrichten](#samba-einrichten)
-- [Weitere Nettigkeiten](#weitere-nettigkeiten)
-- [SmartHomeNG als Dienst einrichten](#smarthomeng-als-dienst-einrichten)
-
-<!-- /TOC -->
-
 ## Ziel dieser Anleitung
 Diese Anleitung beschreibt ein komplettes Installieren von SmartHomeNG inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.3 64bit (Jessie).
 Debian 8.x (Jessie) nutzt als init System den Systemd. Das hat den Effekt, das die Scripte zum Start der Services wegfallen und stattdessen nur Konfig-Dateien genutzt werden. Für einige optionale Module wie den knxd, ofws sind bereits entsprechende config-Dateien in den Paketen enthalten.
 Es bietet sich an die allererste Installation einfach in einer virtuellen Maschine (VirtualBox, VMWare, etc.) durchzuführen um den Ablauf einmal gesehen und erlebt zu haben. Beim Installieren als VM solltet Ihr darauf achten, das die neue VM auch eine IP aus dem internen Netzwerk bekommt. Bei VirtualBox geht das z.B. über den Verbindungsmodus "bridged".
 
-# Installieren von Debian
+- [Debian Jessie](#debian-jessie)
+    - [Softwareauswahl](#softwareauswahl)
+    - [Einloggen via SSH  oder an der Konsole](#einloggen-via-ssh--oder-an-der-konsole)
+    - [Systemaktualisierung](#systemaktualisierung)
+    - [Restarbeiten am System](#restarbeiten-am-system)
+- [knxd installieren](#knxd-installieren)
+    - [zusätzliche Pakete installieren](#zusätzliche-pakete-installieren)
+    - [Quellcode laden, compilieren und ein Paket schnüren](#quellcode-laden-compilieren-und-ein-paket-schnüren)
+    - [knxd konfigurieren](#knxd-konfigurieren)
+    - [knxd und systemd](#knxd-und-systemd)
+- [SmartHomeNG installieren](#smarthomeng-installieren)
+    - [zusätzliche Pakete installieren](#zusätzliche-pakete-installieren-1)
+    - [Quellcode laden](#quellcode-laden)
+    - [Erstmalige Konfiguration erstellen](#erstmalige-konfiguration-erstellen)
+    - [Zusätzliche Python Module](#zusätzliche-python-module)
+    - [SmartHomeNG starten](#smarthomeng-starten)
+    - [Backend Plugin nutzen](#backend-plugin-nutzen)
+- [SmartVISU installieren](#smartvisu-installieren)
+    - [zusätzliche Pakete installieren](#zusätzliche-pakete-installieren-2)
+    - [SmartVISU Quellcode laden](#smartvisu-quellcode-laden)
+- [Onewire installieren](#onewire-installieren)
+    - [zusätzliche Pakete installieren](#zusätzliche-pakete-installieren-3)
+    - [owfs konfigurieren](#owfs-konfigurieren)
+- [Samba installieren](#samba-installieren)
+- [Abschlussarbeiten](#abschlussarbeiten)
+    - [Weitere Konfiguration](#weitere-konfiguration)
+    - [Mehr Komfort via SSH Zugriff](#mehr-komfort-via-ssh-zugriff)
+    - [SmartHomeNG als Dienst einrichten](#smarthomeng-als-dienst-einrichten)
+
+
+# Debian Jessie
 Die genaue Step-by-Step Installation des Betriebsystemes wird hier nicht beschrieben, das hier ist der falsche Ort dafür. Jedoch werden als Referenz die Paketauswahlen während der Installation hier beschrieben. 
 Am kompaktesten ist die Netinstall ISO-Datei. Wenn ihr auf einem externen Rechner (z.B. NUC o.ä.) installiert, kann die ISO-Datei mit Tools wie z.B. [Linux Live USB Creator](http://www.linuxliveusb.com/), [Universal-USB-Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) oder [UNetbootin](https://unetbootin.github.io/) auf einen USB Stick übertragen werden.
 
@@ -45,7 +51,7 @@ Jetzt erfolgt die Grundinstallation des Systems aus dem Netinst Basispaket. Ansc
 Nach der Festlegung konfiguriert das System apt und lädt Pakete aus dem Spiegelserver nach. Das ist die Gelegenheit sich ein Heiß- oder Kaltgetränk nach Wahl zu holen da der Vorgang je nach Hardware und Netzwerkgeschwindigkeit  zwischen 4 und 8 Minuten dauert.
 Die Rückmeldung des Systems an die Entwicklung darf abgelehnt werden.
 
-## Softwareauswahl:
+## Softwareauswahl
 
 Wenn ihre keine grafische Benutzeroberfläche braucht, dann bitte **abwählen**:
 
@@ -165,10 +171,9 @@ Auf der Github Seite kann unter **Code** immer der Branch ausgewählt werden. Je
 > 
 > Diese Anleitung wird zwar in regelmäßigen Abständen aktualisiert aber eben nicht unbedingt wöchentlich oder gar täglich.
 
-## knxd 0.12
-Die folgenden Installationsschritte beziehen sich auf Version 0.12.
+Die folgenden Installationsschritte beziehen sich auf Version **0.12**.
 
-### zusätzliche Pakete installieren
+## zusätzliche Pakete installieren
 
 Zunächst müssen für den Bau einige grundlegende Tools installiert werden:
 
@@ -242,7 +247,7 @@ sudo apt-get install libev-dev
 ```
 
 
-### Quellcode laden, compilieren und ein Paket schnüren
+## Quellcode laden, compilieren und ein Paket schnüren
 
 Zunächst den Quellcode für den knxd vom github laden und sicherstellen, das der 0.12 branch gewählt wird:
 
@@ -267,7 +272,7 @@ cd ..
 sudo dpkg -i knxd_*.deb knxd-tools_*.deb
 ```
 
-### knxd Konfiguration
+## knxd konfigurieren
 
 Als nächstes muß die Konfiguration des knxd für die zu verwendende Schnittstelle angepasst werden.
 Dazu muß bei Systemen mit systemd die Datei **/etc/knxd.conf** bearbeitet werden:
@@ -292,7 +297,7 @@ Die 30 bedeutet dabei eine zusätzliche Wartezeit von 30msec.
 Es wird damit zwischen den Paketen eine kleine Pause eingelegt um ein überfahren der Schnittstelle zu vermeiden.
 Der Parameter **--no-tunnel-client-queuing** ist obsolet und sollte nicht mehr eingesetzt werden.
 
-### Zusammenarbeit zwischen knxd und systemd
+## knxd und systemd
 
 Um die Änderungen wirksam werden zu lassen, muß der knxd die neue Konfiguration noch berücksichtigen dazu muß er ggf. beendet und neu gestartet werden. Der knxd hat dazu zwei Einträge, zum einen ```knxd.socket``` der die normalerweise die Kommunikation über der Port 6720 übernimmt und der ```knxd.service``` der die restlichen Aufgaben übernimmt.
 
@@ -364,7 +369,9 @@ dann folgende Einträge anpassen:
 
 # SmartHomeNG installieren
 
-Zunächst einige Vorbedingungen erfüllen:
+## zusätzliche Pakete installieren
+
+Zunächst müssen einige zusätzlichen Pakete erfüllt werden:
 <!---
 apt-get update nicht notwendig
 openssh-server apache2  git-core wget bereits installiert
@@ -382,7 +389,7 @@ sudo apt-get -y install dialog python3 python3-dev python3-setuptools unzip buil
 sudo apt-get install python3-pip
 ```
 
-Dann noch PIP auf den neuesten Stand bringen:
+Dann noch Pythons Paketmanager PIP auf den neuesten Stand bringen:
 
 ```
 sudo python3 -m pip install --upgrade pip
@@ -397,6 +404,7 @@ sudo easy_install3 -U pip
 zum Ergebnis führen.
 --> 
 
+## Quellcode laden
 SmartHomeNG Dateien vom github holen:
 
 ```
@@ -406,6 +414,8 @@ sudo chown -R smarthome:smarthome /usr/local/smarthome
 cd /usr/local/smarthome/etc
 touch logic.conf
 ```
+
+## Erstmalige Konfiguration erstellen
 
 ### smarthome.conf
 
@@ -510,9 +520,7 @@ cat >plugin.conf <<EOL
 EOL
 ```
 
-Wenn Onewire benutzt werden soll, müssen beim **[ow]**-Teil die führenden Kommentarzeichen entfernt werden.
-
-### zusätzliche module
+## Zusätzliche Python Module
 
 Wieder zurück nach **/usr/local/smarthome** mit ```cd ..``` oder ```cd /usr/local/smarthome```
 
@@ -536,7 +544,7 @@ Mit Debian 8.6 funktionierte nur ein
 sudo pip3 install -r requirements_all.txt
 ```
 
-# SmartHomeNG starten
+## SmartHomeNG starten
 Erstmalig bietet es sich an, SmartHomeNG im Debugmodus zu starten um zu sehen was passiert und ob Fehler auftauchen.
 Dafür ausführen:
 
@@ -557,6 +565,7 @@ Vorne steht Datum und Uhrzeit, dann der Loglevel (DEBUG, ERROR, WARNING, INFO), 
 Wir schauen nach ERROR und WARNING und versuchen diese zu vermeiden.
 ToDo: Erweitern.
 
+## Backend Plugin nutzen
 Wenn jetzt erstmal SmartHomeNG am Laufen ist, sollte auch das Backend funktionieren. Dazu prüfen wir im Browser unter der Adresse **http:\\<IP vom SmartHomeNG>:8383** den Zugriff.
 Bei der Frage nach Benutzer und Passwort geben wir **admin** und **xxxx** ein. Jetzt ist erstmal die Spielwiese eröffnet. Der Backendserver ist unabhängig von der SmartVISU und funktioniert auch dann, wenn ihr kein visu Plugin geladen habt. Ein paar Bilder vom Backendserver:
 
@@ -568,13 +577,27 @@ Bei der Frage nach Benutzer und Passwort geben wir **admin** und **xxxx** ein. J
 
 # SmartVISU installieren
 
+Die SmartVISU ist eine Sammlung von HTML-Dateien und PHP Scripten die es ermöglicht 
+Items vom SmartHomeNG anzuzeigen. Im wesentlichen wird dazu ein Webserver benötigt,
+hier der Apache2 und für die Variablen Daten des SmartHomeNG braucht die SmartVisu 
+noch eine Websocket-Verbindung zum SmartHomeNG.
+
+## zusätzliche Pakete installieren
+
+Der Apache2 braucht noch ein paar Pakete wie PHP um die Webseiten der SmartVISU
+liefern zu können:
 
 ```
 sudo apt-get install libawl-php php5-curl php5 php5-json
 ```
-SmartVISU web Dateien installieren. Stand 3. Oktober 2016 ist SmartVISU 2.8 die letzte verfügbare Master-Version.
-Da das Projekt fortgeführt wird, sollte vor dem Installieren [auf der Projektseite](http://www.smartvisu.de/) nachschaut und der Pfad gegebenfalls angepasst werden.
 
+## SmartVISU Quellcode laden 
+Stand 3. Oktober 2016 ist SmartVISU 2.8 die letzte verfügbare Master-Version.
+Da das Projekt fortgeführt wird, 
+sollte vor dem Installieren [auf der Projektseite](http://www.smartvisu.de/) nachschaut und der Pfad gegebenfalls angepasst werden.
+Die Dateien der SmartVISU werden in einem Unterverzeichnis ab, das für den Apache2 zugänglich ist:
+
+<!--
 ```
 cd /var/www/html
 sudo rm index.html
@@ -582,8 +605,8 @@ sudo wget http://smartvisu.de/download/smartVISU_2.8.zip
 sudo unzip smartVISU_2.8.zip
 sudo rm smartVISU_2.8.zip
 ```
+-->
 
-Alternativ kann die SmartVISU auch von Github aus installiert werden:
 
 ```
 cd /var/www/html
@@ -592,7 +615,7 @@ sudo git clone git://github.com/Martin-Gleiss/smartvisu.git
 sudo mv smartvisu smartVISU
 ```
 
-Rechte und Benutzer richtig setzen
+Nun müssen die Zugriffsrechte und der Standardbenutzer richtig gesetzt werden:
 ```
 sudo chown -R www-data:www-data smartVISU
 sudo chmod -R 775 smartVISU
@@ -600,7 +623,8 @@ sudo chmod -R 775 smartVISU
 
 
 Dann versuchen, mit einem Browser von einem anderen Rechner aus auf SmartVISU zuzugreifen.
-<ip-des-servers> natürlich mit der IP oder dem Name deines SmartVISU Servers ersetzen: `http://<ip-des-servers>/smartVISU`
+<ip-des-servers> natürlich mit der IP oder dem Name deines SmartVISU Servers ersetzen: 
+`http://<ip-des-servers>/smartVISU`
 Bei "Checking your configuration" sollte alles mit einem grünen Häckchen versehen sein.
 Jetzt auf den "Config" Knopf drücken. Damit müsstest du in das SmartVISU Interface gelangen, direkt auf die Config Seite.
 Bei I/O Connection "Smarthome.py" auswählen. ACHTUNG: Bei Adresse (URL / IP) die Interface Adresse des Servers eingeben oder den DNS Namen.
@@ -608,13 +632,19 @@ Hier NICHT localhost oder 127.0.0.1 eingeben, denn diese Adresse wird vom Client
 Wenn du mit dem Autogenerator arbeiten willst, dann stelle noch im Tab "Interfaces" die Auswahl "Pages" auf "Smarthome".
 Dann ganz unten auf "Save" drücken.  
 
-# Installation Onewire
+#  Onewire installieren
 
-Damit Onewire von smartHomeNG genutzt werden kann müsst ihr in der plugin.conf den Paragraphen für [ow] eingefügt haben (siehe weiter oben in dieser Anleitung) und die benötigten Komponenten nachinstallieren:
+## zusätzliche Pakete installieren
+
+Für den Zugriff von SmartHomeNG auf einen OneWire Bus kann das owserver Paket genutzt werden.
+Die dazu benötigten Komponenten werden installier mit:
 ```
 sudo apt-get -y install owhttpd owserver
 ```
-Evtl. muss die owfs Konfigurationsdatei noch auf den verwendeten Adapter angepasst werden:
+
+## owfs konfigurieren
+Die owfs Konfigurationsdatei noch auf den verwendeten Adapter angepasst werden:
+
 ```
 sudo nano /etc/owfs.conf
 ```
@@ -656,13 +686,20 @@ server: port = 127.0.0.1:4304
 ```
 Wichtig dabei ist vor allem das in der Config nicht localhost steht sondern 127.0.0.1 explizit angegeben wird. Dadurch wird eine Bindung des Ports 4304 an eine normale IP erreicht und nicht an tcp6 wie es sonst der Fall wäre. Mit tcp6 wiederum könnte das Smarthome.py derzeit nichts anfangen.
 
-Bei der Installation werden owserver und owhttp automatisch gestartet. Wenn wir die Konfiguration wie oben angepaßt haben, müssen wir also für einen Neustart dieser Dienste sorgen:
+Bei der Installation werden owserver und owhttp automatisch gestartet.
+Nach der Konfigurationsänderung muß der owserver neu gestartet werden:
 ```
 sudo systemctl restart owserver
 ```
 
-# Samba einrichten
-Es macht Sinn, SAMBA richtig einzurichten, damit man von seinem Rechner auf die Configuration des Smarthome / SmartVISU zugreifen kann.
+Damit das Onewire-Plugin von smartHomeNG genutzt werden kann, muß in der **/etc/plugin.conf**
+müssen beim **[ow]**-Teil und den direkt nachfolgenden Zeilen die führenden Kommentarzeichen **#**
+entfernt werden.
+
+
+# Samba installieren
+Wer mit einem Windows-Rechner auf die Dateien von SmartHomeNG und SmartVISU zugreifen möchte,
+kann dazu **Samba** installieren:
 
 ```
 sudo apt-get install samba
@@ -725,9 +762,19 @@ In die Datei folgendes einfügen:
 
 Nun muß der User smarthome noch bekannt gemacht werden mit ```sudo smbpasswd -a smarthome```.
 
-Jetzt müsste alles installiert sein und alles funktionieren. Wenn nicht, dann bitte prüfen, ob wirklich alles so durchgeführt wurde wie beschrieben. Ansonsten siehe Fehlersuche[Fehlersuche](https://github.com/smarthomeNG/smarthome/wiki/SolveProblems).
+Im Windows Explorer sollten nun via **\\<IP des Rechners oder hostname>** zwei Freigaben angezeigt werden.
 
-# Weitere Nettigkeiten
+# Abschlussarbeiten
+
+Jetzt müsste alles installiert sein und alles funktionieren. Wenn nicht, dann bitte prüfen,
+ob wirklich alles so durchgeführt wurde wie beschrieben. 
+Ansonsten siehe [Fehlersuche](https://github.com/smarthomeNG/smarthome/wiki/SolveProblems).
+
+## Weitere Konfiguration
+
+Wer noch keine Erfahrung mit dem Erstellen von Items und der Konfiguration hat, kann als weiteren Einstieg [[hier|Initiale_Item-Konfiguration]] weiterlesen.
+
+## Mehr Komfort via SSH Zugriff
 
 Manche Kommandos auf der Shell gehen einfacher von der Hand, wenn man Abkürzungen nutzen kann. 
 Folgende Kommandos bieten sich an:
@@ -743,14 +790,14 @@ alias sh.error='tail -f -n 500 /var/log/smarthome/smarthome.log | e | colorize y
 alias sh.log='tail -f -n 50 /var/log/smarthome/smarthome.log | colorize green .*INFO.* yellow .*WARNING.* purple .*ERROR.* gray .*DEBUG.* red .*CRITICAL.* red .*FATAL.* '
 ```
 
-Ein guter Ort die einzufügen ist die ```.bashrc``` des Users smarthome.
+Ein guter Ort die einzufügen ist die ``.bashrc`` des Benutzers **smarthome**.
 
 ```
 cd ~
 nano .bashrc
 ```
 
-# SmartHomeNG als Dienst einrichten
+## SmartHomeNG als Dienst einrichten
 Um SmartHomeNG als Dienst zu betreiben muß dazu noch eine Startup-Datei für systemd erstellt werden. Dazu den Texteditor anwerfen mit
 ```
 sudo nano /lib/systemd/system/smarthome.service
@@ -815,7 +862,3 @@ funktionieren, ein Stop von SmartHomeNG entsprechend
 ```
 sudo systemctl stop smarthome.service
 ```
-
-## Weitere Konfiguration
-
-Wer noch keine Erfahrung mit dem Erstellen von Items und der Konfiguration hat, kann als weiteren Einstieg [[hier|Initiale_Item-Konfiguration]] weiterlesen.
