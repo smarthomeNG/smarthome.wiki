@@ -165,84 +165,58 @@ Auf der Github Seite kann unter **Code** immer der Branch ausgewählt werden. Je
 > 
 > Diese Anleitung wird zwar in regelmäßigen Abständen aktualisiert aber eben nicht unbedingt wöchentlich oder gar täglich.
 
-## knxd 0.10
-Die folgenden Installationsschritte beziehen sich also auf Version 0.10. In dieser Version gibt es bekannte Probleme wie z.B. die Schwierigkeiten den knxd als Schnittstelle für die Programmierung mit der ETS5 zu nutzen oder aber auch Timing-Probleme mit USB Schnittstellen. 
+## knxd 0.12
+Die folgenden Installationsschritte beziehen sich auf Version 0.12.
 
-Zunächst einige grundlegende Tools installieren:
+### zusätzliche Pakete installieren
 
-```
-sudo apt-get install git-core build-essential cdbs
-```
-
-### pthsem installieren
-Für **pthsem-2.0.8** brauchen wir noch ein wenig Hilfe durch debhelper
+Zunächst müssen für den Bau einige grundlegende Tools installiert werden:
 
 ```
-sudo apt-get install debhelper
+sudo apt-get install git-core build-essential
 ```
 
-Bei Neuinstallation von Raspbian "2016-05-10-raspbian-jessie-lite" (und vermutlich den Nachfolgeversionen ebenfalls) wird noch folgedes Paket benötigt:
+<!-- Die Installation auf einem frischen Jessie zeigt 
+folgende nicht erfüllte Bauabhängigkeiten:
+debhelper (>= 7.0.0)
+autotools-dev
+autoconf
+automake
+libtool
+libusb-1.0-0-dev (>= 1.0.9) pkg-config
+libsystemd-dev (>= 228) | libsystemd-daemon-dev (>= 200) | base-files (<< 8)
+dh-systemd | base-files (<< 8) libev-dev
+
+Diese Abhängigkeiten werden mit den nachfolgenden Paketinstallationen aufgelöst.
+Wenn sich **dpkg-buildpackage** über weitere fehlende Pakete beschweren sollte,
+("Unmet build dependencies"): dann sollten sie nachinstalliert
+(``sudo apt-get install …``) und ein neuer Versuch gestartet werden.<br>
+Wenn **x | y** gefordert wird, erstmal nur **x** installieren.
+Wenn das nicht funktioniert, kann auch **y** installiert werden<br>
+Bei Beschwerden über inkompatible Pakete können diese ggf. entfernt werden.
+Bitte in obigem Fall die Komplettanleitung anpassen !!!
+-->
+
+debhelper-Erweiterung zur Behandlung von systemd-Dateien
 
 ```
-sudo apt-get install debsums
+sudo apt-get install dh-systemd
 ```
 
-Download der Quellen für pthsem:
-
-```
-wget https://www.auto.tuwien.ac.at/~mkoegler/pth/pthsem_2.0.8.tar.gz
-tar xzf pthsem_2.0.8.tar.gz
-cd pthsem-2.0.8
-```
-
-Das Paket erstellen lassen (bitte **ohne** sudo!):
-
-```
-dpkg-buildpackage -b -uc
-```
-
-Bei der Paketerstellung scrollen jede Menge Meldungen über den Bildschirm. 
-Wichtig ist, das am Ende der Paketerstellung keine Fehler gemeldet wurden. Nun müssen die Pakete noch installiert werden:
-
-```
-cd ..
-sudo dpkg -i libpthsem*.deb
-```
-
-### knxd sourcen laden und compilieren
-
-Nun die Dateien für den knxd laden:
-
-```
-git clone https://github.com/knxd/knxd.git
-cd knxd
-git checkout v0.10
-```
 
 Erstellt automatisch configure-Skripte
 
 ```
-sudo apt-get install autoconf 
+sudo apt-get install autoconf
 ```
 
-<!---
-Werkzeug zum Erzeugen von Makefiles, die den GNU-Standards folgen 
-(ist hier bereits installiert worden)
+Generisches Skript zur Unterstützung von Bibliotheken
 
 ```
-sudo apt-get install automake 
+sudo apt-get install libtool
 ```
 
---->
-
-
-Generisches Skript zur Unterstützung von Bibliotheken 
-
-```
-sudo apt-get install libtool 
-```
-
-Bibliothek zum Programmieren von USB-Anwendungen ohne  Kenntnis der Linux-Kernel-Interna 
+Bibliothek zum Programmieren von USB-Anwendungen ohne Kenntnis der Linux-Kernel-Interna
 
 ```
 sudo apt-get install libusb-1.0-0-dev
@@ -255,51 +229,68 @@ das mit automake und autoconf arbeitet.
 sudo apt-get install pkg-config
 ```
 
-Die Bibliothek sd-daemon stellt eine Referenzimplementierung mehrerer APIs für neuartige Daemons bereit, 
-wie sie vom Initialisierungssystem systemd implementiert werden 
+Die Bibliothek sd-daemon stellt eine Referenzimplementierung mehrerer APIs für neuartige Daemons bereit,
+wie sie vom Initialisierungssystem systemd implementiert werden
 
 ```
 sudo apt-get install libsystemd-daemon-dev
 ```
-Hinweis: Bei der Installation auf Ubuntu 16.04 funktionierte der o.g. Befehl nicht, es wurden folgende Pakete vorgeschlagen.
+
+Nun noch libev-dev installieren
 ```
-sudo apt-get install libsystemd-dev:i386 libsystemd-dev
+sudo apt-get install libev-dev
 ```
 
-debhelper-Erweiterung zur Behandlung von systemd-Dateien 
+
+### Quellcode laden, compilieren und ein Paket schnüren
+
+Zunächst den Quellcode für den knxd vom github laden und sicherstellen, das der 0.12 branch gewählt wird:
 
 ```
-sudo apt-get install dh-systemd
+git clone https://github.com/knxd/knxd.git
+cd knxd
+git checkout v0.12
 ```
 
-Jetzt noch übersetzen und das Paket schnüren:
+Dann übersetzen und das Paket schnüren:
 
 ```
 dpkg-buildpackage -b -uc
 ```
 
-Wichtig ist ebenfalls, das am Ende der Paketerstellung keine Fehler gemeldet wurden. Nun noch installieren:
+Wichtig ist, das am Ende der Paketerstellung keine Fehler gemeldet wurden.
+
+Sollte die Paketerstellung fehlerfrei ablaufen, dann kann das Paket nun noch installiert werden mit:
 
 ```
 cd ..
 sudo dpkg -i knxd_*.deb knxd-tools_*.deb
 ```
 
-Nun muß die Konfiguration des knxd für die zu verwendende Schnittstelle angepasst werden. Dazu muß bei Systemen mit systemd die Datei /etc/knxd.conf bearbeitet werden:
+### knxd Konfiguration
+
+Als nächstes muß die Konfiguration des knxd für die zu verwendende Schnittstelle angepasst werden.
+Dazu muß bei Systemen mit systemd die Datei **/etc/knxd.conf** bearbeitet werden:
 
 ```
 sudo nano /etc/knxd.conf
 ```
 
-Die Originalzeile **KNXD_OPTS="-u /tmp/eib -b ip:"** am besten auskommentieren und in der Zeile darunter dann die gewählten Parameter eintragen.
+Die Originalzeile **KNXD_OPTS="-e 0.0.1 -E 0.0.2:8 -u /tmp/eib -b ip:"** am besten auskommentieren und in der Zeile
+darunter dann die gewählten Parameter eintragen.
 
-Details zu Schnittstellen finden sich auf der [Github-Seite vom knxd](https://github.com/knxd/knxd). Das **-c** ist für den knxd eigenen Cache. Danach folgen die Optionen für die Verwendung der Schnittstelle:
+Details zu Schnittstellen finden sich auf der [Github-Seite vom knxd](https://github.com/knxd/knxd).
+Das **-c** ist für den knxd eigenen Cache. Danach folgen die Optionen für die Verwendung der Schnittstelle:
 
-* IP Schnittstelle: **KNXD_OPTS="-c -b ipt:_IP der knx Schnittstelle_"**
-* IP Router: **KNXD_OPTS="-c -b ip:_IP des knx Routers_"**
-* USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd/tree/v0.10) konsultieren.
+* IP Schnittstelle: **KNXD_OPTS="-e 0.0.1 -E 0.0.2:8 -c -b ipt:_IP der knx Schnittstelle_"**
+* IP Router: **KNXD_OPTS="-e 0.0.1 -E 0.0.2:8 -c -b ip:_IP des knx Routers_"**
+* USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd/tree/v0.12) konsultieren.
 
-Es kann sein, das bei KNXD_OPTS hinter dem **-c** bei einigen Interfaces noch ein **--no-tunnel-client-queuing** eingefügt werden muß um Telegrammverlust bei hohen Lasten zu minimieren. Es wird damit zwischen den Paketen eine kleine Pause eingelegt um ein überfahren der Schnittstelle zu vermeiden. (Es wird am knxd gearbeitet, um diese Pause konfigurierbar zu machen, insofern kann der Parameter sich irgenwann als unnötig erweisen)
+Es kann sein, das bei KNXD_OPTS hinter dem **-c** bei einigen Interfaces noch ein **--send-delay=30**
+eingefügt werden muß um Telegrammverlust bei hohen Lasten zu minimieren. 
+Die 30 bedeutet dabei eine zusätzliche Wartezeit von 30msec.
+Es wird damit zwischen den Paketen eine kleine Pause eingelegt um ein überfahren der Schnittstelle zu vermeiden.
+Der Parameter **--no-tunnel-client-queuing** ist obsolet und sollte nicht mehr eingesetzt werden.
 
 ### Zusammenarbeit zwischen knxd und systemd
 
