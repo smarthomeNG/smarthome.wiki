@@ -297,7 +297,7 @@ Details zu Schnittstellen finden sich auf der [Github-Seite vom knxd](https://gi
 
 * IP Schnittstelle: **KNXD_OPTS="-c -b ipt:_IP der knx Schnittstelle_"**
 * IP Router: **KNXD_OPTS="-c -b ip:_IP des knx Routers_"**
-* USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd/tree/v0.10) konsultieren, oder nach alternativen Anleitungen googlen wie z.B. [Michel's Techblog](http://michlstechblog.info/blog/raspberry-pi-eibd-with-a-knx-usb-interface/), bei [FHEM](https://forum.fhem.de/index.php?topic=54031.0).
+* USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd/tree/v0.10) konsultieren.
 
 Es kann sein, das bei KNXD_OPTS hinter dem **-c** bei einigen Interfaces noch ein **--no-tunnel-client-queuing** eingefügt werden muß um Telegrammverlust bei hohen Lasten zu minimieren. Es wird damit zwischen den Paketen eine kleine Pause eingelegt um ein überfahren der Schnittstelle zu vermeiden. (Es wird am knxd gearbeitet, um diese Pause konfigurierbar zu machen, insofern kann der Parameter sich irgenwann als unnötig erweisen)
 
