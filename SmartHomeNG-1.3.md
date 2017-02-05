@@ -36,6 +36,7 @@ neue Plugins / Pluginerweiterungen:
 * yamaha Plugin
 * Traffic (Google Directions API) Plugin
 * Logitech Harmony Plugin 
+* Nuki Lock Plugin
 * Erweiterungen am Backend Plugin: 
     * Browser-based Logik-Code-Editor
     * Erweiterte Informationen zu Logiken 
