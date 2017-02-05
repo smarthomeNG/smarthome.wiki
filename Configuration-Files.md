@@ -195,7 +195,8 @@ wohnung:
 
 Im Verzeichnis **`/tools`** von SmartHomeNG liegt ein Tool (conf_to_yaml_converter.py) zur Konvertierung der .conf Dateien in YAML Dateien. 
 
-Der Konverter konvertiert sowohl die .conf Dateien im **`/items`** Verzeichnis, als auch die .conf Dateien im **`/etc`** Verzeichnis. Nachdem Start des Konverters fragt er für jedes der beiden Verzeichnisse ab, ob die Dateien in dem Verzeichnis konvertiert werden sollen.
+Der Konverter konvertiert sowohl die .conf Dateien im **`/items`** Verzeichnis, als auch die .conf Dateien im **`/etc`** Verzeichnis. Nach dem Start des Konverters fragt er für jedes der beiden Verzeichnisse ab, ob die Dateien in dem Verzeichnis konvertiert werden sollen.
+Wichtig: Der Konverter muss vom Verzeichnis tools gestartet werden.
 
 > Wenn in den .conf Dateien Blöcke auskommentiert sind, so werden diese als Kommentare übernommen und nicht konvertiert. Falls es gewünscht ist diese Blöcke zu konvertieren, so muss die Auskommentierung der Zeilen vor der Konvertierung entfernt werden und nach der Konvertierung wieder hinzugefügt werden.
 
