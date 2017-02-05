@@ -77,6 +77,8 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[netio230b|https://github.com/smarthomeNG/plugins/blob/master/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware, eine über Ethernet schaltbare 4-fach-Steckdose | ?           |   |  
 | [[network|https://github.com/smarthomeNG/plugins/blob/master/network/README.md]] (```SP```) | UDP und TCP Protokoll Unterstützung | cmalo (mknx)     | onkelandy, psilo909 |  
 | [[nma|https://github.com/smarthomeNG/plugins/blob/master/nma/README.md]]  | Notify My Android Anbindung  | ?           |  
+| [[nuki|https://github.com/smarthomeNG/plugins/blob/develop/nuki/README.md]] (```SP```) | Unterstützung fü Nuki Smart-Lock | [[fuppy, pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1052437-nuki-smartlock-plugin-support-thread]] | |  
+
 | [[(odlinfo)|https://github.com/smarthomeNG/plugins/blob/develop/odlinfo]] ```SP``` | Anbindung der Datenschnittstelle des Bundesamts für Strahlenschutz, ***ab SmartHomeNG v1.3*** | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-f%C3%BCr-strahlungsdaten]] |  Sandman60 |  
 | [[onewire|https://github.com/smarthomeNG/plugins/blob/master/onewire/README.md]]  | 1-Wire Unterstützung über owserver  | cmalo (mknx) |   |  
 | [[OpenEnergyMonitor|https://github.com/smarthomeNG/plugins/blob/master/OpenEnergyMonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  |   
