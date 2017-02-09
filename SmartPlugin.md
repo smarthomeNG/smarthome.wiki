@@ -100,4 +100,4 @@ Weitere Beispiele siehe Liste unter [Plugins](Plugins)
 
 # Eigenes Plugin schreiben
 
-Als gute Basis um ein eigenes Plugin zu schreiben kann ein bereits vorhandenes (aktuelles) Plugin dienen wie z.B. das wol Plugin oder aber auch eine Kopie von ```/dev/sample_plugin/``` (https://github.com/smarthomeNG/smarthome/blob/master/dev/sample_plugin/__init__.py).
+Als gute Basis um ein eigenes Plugin zu schreiben kann ein bereits vorhandenes (aktuelles) Plugin dienen wie z.B. das wol Plugin oder aber auch eine Kopie von ```/dev/sample_plugin/``` (https://github.com/smarthomeNG/smarthome/blob/master/dev/sample_plugin/).
