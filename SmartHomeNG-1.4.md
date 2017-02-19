@@ -5,6 +5,10 @@ Ist also derzeit alles Zukunftsmusik
 
 ## Anpassungen des aktuell in DEV befindlichen (Pre-)Release Stands
 
+Bitte beachten: Ab Release 1.4 wollen wir die aktive Unterstützung älterer Python Versionen einstellen. Die älteste unterstützte Python Version wird dann Python 3.4 sein.
+
+Das bedeutet nicht unbedingt, dass SmartHomeNG ab Release 1.4 nicht mehr unter älteren Python Versionen läuft. Es bedeutet, dass SmartHomeNG nicht mehr mit älteren Python Versionen getestet wird und das gemeldete Fehler mit älteren Python Versionen nicht mehr zu Buxfixen führen.
+
 ### Ein Blick in die weitere Zukunft (noch offen?).
 
 Allgemeines zu Plugins:
