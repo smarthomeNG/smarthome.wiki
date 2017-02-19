@@ -41,6 +41,7 @@ neue Plugins / Pluginerweiterungen:
     * Browser-based Logik-Code-Editor
     * Erweiterte Informationen zu Logiken 
     * Logiken reloaden und speichern
+    * Beim Reload von Logiken wird die Konfiguration aus etc/logics.conf (bzw. etc/logics.yaml) neu eingelesen und ausgewertet
     * pypi Paketcheck inkl. requirements 
     * Informationen zu Plugins
     * Übersetzung auf Polnisch
