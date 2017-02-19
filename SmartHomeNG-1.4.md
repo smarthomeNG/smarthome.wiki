@@ -7,13 +7,22 @@ Ist also derzeit alles Zukunftsmusik
 
 ### Ein Blick in die weitere Zukunft (noch offen?).
 
+Allgemeines zu Plugins:
+* Klassifizierung der Plugins zur bessern Übersicht
+* Metadaten zu Plugins können/sollen in einer plugin.yaml im Plugin Verzeichnis abgelegt werden.
+
 neue Plugins:
 * derzeit leer
 
 ### Steckbrief (was noch nicht im DEV der 1.4 steckt)
 
+Plugin Erweiterungen:
+* Backend: Konfiguration der Logiken (etc/logic.yaml) wird zur Laufzeit änderbar
+* Backend: Neue Logiken können im Backend angelegt werden
+* Backend: Integration von Blockly um Logiken über Webinterface visuell zu konfigurieren
+
 Core:
-* derzeit leer
+* Schreibender Zugriff auf Konfigurationsdateien (yaml)
 
 ### Steckbrief (was steckt bereits im DEV der 1.4)
 
@@ -22,6 +31,3 @@ Core:
 
 neue Plugins / Pluginerweiterungen: 
 * Alle Bestands-Plugins sind alle als SmartPlugin bereitgestellt und können teilweise mehrfach eingebunden werden (Multiinstanzfähigkeit)
-* Erweiterungen am Backend Plugin: 
-    * derzeit leer
-* Blockly Plugin um Logiken über Webinterface visuell zu konfigurieren
