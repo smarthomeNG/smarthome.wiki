@@ -52,3 +52,4 @@ neue Plugins / Pluginerweiterungen:
     * Neue Methode: get_phone_numbers_by_name
 * Bugfixes (RTR-Plugin)
 * Wunderground Unterstützung als Plugin
+* visu_websocket: Funktion url() hinzugefügt, um bei smartVISU Clients einen Seitenwechsel zu veranlassen. (Benötigt einen modifizierten io_smarthome.py.js Treiber in der smartVISU 2.8 oder die noch nicht releaste smartVISU 2.9)
