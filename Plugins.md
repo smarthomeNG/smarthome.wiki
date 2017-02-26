@@ -15,7 +15,7 @@ Für das oft benutzte KNX-Plugin sieht das z.B. so aus:
    date_ga = 8/0/1
 ```
 
-bzw.:
+bzw. im neuen Format:
 ```yaml
 # etc/plugin.yaml
 knx:
