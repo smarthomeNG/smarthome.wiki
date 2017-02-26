@@ -74,6 +74,9 @@ tz = 'Europe/Berlin'
 # Version 1.3
 # db = sqlite:sqlite3 | mysql:pymysql     # Format: <name>:<python-module>
 # module_paths = /usr/local/python/lib    # Format: /path/one | /path/two
+
+# Version 1.3: control type casting when assiging values to items
+#assign_compatibility = latest            # latest or compat_1.2 (compat_1.2 is default for shNG v1.3)
 ```
 
 Ab Version 1.3 (aktueller Develop Branch), werden hier auch noch die verwendeten Datenbanken wie pymysql oder sqlite konfiguriert (`db` Einstellung). Details siehe: https://github.com/smarthomeNG/plugins/tree/develop/database
