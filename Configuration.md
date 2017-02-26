@@ -83,6 +83,7 @@ Ab Version 1.3 (aktueller Develop Branch), werden hier auch noch die verwendeten
 
 Mit dieser Version können auch zusätzliche Modulpfade konfiguriert werden, in denen Drittanbieter-Bibliotheken abgelegt sind (`module_paths` Einstellung). Somit können Bibliotheken, beispielsweise in Logiken, verwendet werden die nicht direkt mit ausgeliefert bzw. installiert werden. Es kann ein oder mehrere absolute Pfade angegeben werden.
 
+Außerdem kann der Datentyp einer Wertzuweisung bei der Nutzung von `autotimer` und `cycle`beeinflusst werden. [Weiterführende Informationen](https://github.com/smarthomeNG/smarthome/wiki/Items#datentyp-der-wertzuweisung) dazu gibt es [hier](https://github.com/smarthomeNG/smarthome/wiki/Items#datentyp-der-wertzuweisung).
 ### plugin.conf
 
 Die **plugin.conf** enthält die Konfigurationsanweisungen für alle Plugins, die benutzt werden sollen.
