@@ -9,6 +9,7 @@
       * [[Systemitems|env]]
       * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
    * [[Plugins|Plugins]]
+         * [[Liste der Plugins|Liste der Plugins]]
          * [[UZSU|UZSU-(Universelle-Zeitschaltuhr)]]
    * [[Logiken|Logic]]
       * [[Beispiele|Logik-Beispiele]]
