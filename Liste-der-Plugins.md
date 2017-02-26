@@ -28,6 +28,7 @@ Ein System Plugin erweitert die generelle Funktionalität von SmartHomeNG.
 | [[visu_smartvisu|https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/README.md]] ```SP``` | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***seit SmartHomeNG v1.2***  | msinn   | psilo909  |  
 | [[visu_websocket|https://github.com/smarthomeNG/plugins/blob/master/visu_websocket/README.md]] ```SP``` | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***seit SmartHomeNG v1.2***  | msinn    |  psilo909 |
 
+.
 
 ## Gateway Plugins
 
@@ -53,17 +54,29 @@ Ein Gateway Plugin stellt je Instanz die Kommunikation zu mehreren Geräten her,
 | [[snom|https://github.com/smarthomeNG/plugins/blob/master/snom/README.md]]  | Telefonbuch Anbindung für Snom Telefone  | ? (mknx)  |   |  
 | [[sonos|https://github.com/smarthomeNG/plugins/blob/master/sonos/README.md]]  ```SP```| Anbindung von Sonos Geräten ([[Hinweise auf neue Versionen|https://knx-user-forum.de/forum/supportforen/smarthome-py/35587-immer-aktuell-sonos-broker-und-sonos-plugin-howto]])  | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/25151-sonos-anbindung]]   |   |  
 
+.
 
 ## Interface Plugins 
 
+
 ## Protokoll Plugins
 
-Ein Protokoll Plugin implementiert ein Kommunikationsprotokoll (ohne explizit Geräte zu unterstützen).
+Ein Protokoll Plugin implementiert ein Kommunikationsprotokoll (ohne explizite Geräte zu unterstützen).
 
 | Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
 |  ------------- |-----------------------------	| :-------------------------: |  :-------------------------: |  
+| [[mqtt|https://github.com/smarthomeNG/plugins/blob/master/mqtt/README.md]]  | Unterstützung für das MQTT protokoll | cmalo           |   |  
+| [[network|https://github.com/smarthomeNG/plugins/blob/master/network/README.md]] (```SP```) | UDP und TCP Protokoll Unterstützung | cmalo (mknx)     | onkelandy, psilo909 |  
+| [[wol|https://github.com/smarthomeNG/plugins/blob/master/wol/README.md]] ```SP``` | Wake on LAN     | cmalo           |   |  
+| [[xmpp|https://github.com/smarthomeNG/plugins/blob/master/xmpp/README.md]]  | Unterstützung des  Extensible Messaging and Presence Protocol (XMPP). Unterstützt z.Zt. nur das Senden von Nachrichten  | ? (Skender Haxhimolla)  |   |  
+
+.
 
 ## Web / Cloud Plugins
+
+Ein Web- bzw. Cloud Plugin implementiert den Zugriff auf Netzwerk-/Internetdienste
+
+.
 
 # Liste der Plugins (bisher nicht kategorisiert)
 
@@ -100,9 +113,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[luxtronic2|https://github.com/smarthomeNG/plugins/blob/master/luxtronic2/README.md]]  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? (2ndsky) | ohinckel  |  
 | [[mail|https://github.com/smarthomeNG/plugins/blob/master/mail]] (```SP```) | Integration von E-Mail-Accounts   | cmalo (mknx)  |  psilo909, onkelandy, Sandman60 |
 | modbus  | KEINE README VORHANDEN  | ? (Robert Budde) |   |  
-| [[mqtt|https://github.com/smarthomeNG/plugins/blob/master/mqtt/README.md]]  | Unterstützung für das MQTT protokoll | cmalo           |   |  
 | [[netio230b|https://github.com/smarthomeNG/plugins/blob/master/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware, eine über Ethernet schaltbare 4-fach-Steckdose | ?           |   |  
-| [[network|https://github.com/smarthomeNG/plugins/blob/master/network/README.md]] (```SP```) | UDP und TCP Protokoll Unterstützung | cmalo (mknx)     | onkelandy, psilo909 |  
 | [[nma|https://github.com/smarthomeNG/plugins/blob/master/nma/README.md]]  | Notify My Android Anbindung  | ?           |  
 | [[nuki|https://github.com/smarthomeNG/plugins/blob/develop/nuki/README.md]] (```SP```) | Unterstützung fü Nuki Smart-Lock | [[fuppy, pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1052437-nuki-smartlock-plugin-support-thread]] |    |
 | [[(odlinfo)|https://github.com/smarthomeNG/plugins/blob/develop/odlinfo]] ```SP``` | Anbindung der Datenschnittstelle des Bundesamts für Strahlenschutz, ***ab SmartHomeNG v1.3*** | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-f%C3%BCr-strahlungsdaten]] |  Sandman60 |  
@@ -128,11 +139,9 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[volkszähler|https://github.com/smarthomeNG/plugins/blob/master/volkszaehler/README.md]]  | Auslesen von Energiemessern und Sensoren, die das S0 Protokoll unterstützen  | ? (st0ne)   | brandst |  
 | [[vr100|https://github.com/smarthomeNG/plugins/blob/master/vr100/README.md]]  | Anbindung eines Vorwerk Kobold VR100 Staubsaugers. Der Kobold muss mit einem Bluetooth Modul ausgerüstet sein | ? (Robert Budde)  |   |  
 | [[wettercom|https://github.com/smarthomeNG/plugins/blob/master/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) | psilo909  |  
-| [[wol|https://github.com/smarthomeNG/plugins/blob/master/wol/README.md]] ```SP``` | Wake on LAN     | cmalo           |   |  
 | [[(wunderground) |https://github.com/smarthomeNG/plugins/blob/develop/wunderground/README.md]] ```SP``` ```MI```  | Abfrage der Daten des Wetterdienstes Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |   |  
 | [[xbmc|https://github.com/smarthomeNG/plugins/blob/master/xbmc/README.md]]  | Anbindung von XBMC v12 (Frodo) oder neuer  | ggf. cmalo (mknx) |  onkelandy |
 | [[(Xiaomi) |https://github.com/smarthomeNG/plugins/blob/develop/xiaomi/README.md]] ```SP``` ```MI```  | Auslesen von Xiaomi Mi Flora Pflanzensensoren, ***ab SmartHomeNG v1.3***    | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/1027133-plugin-xiaomi-mi-plant-flowers-tester-light-monitor]]  |  Sandman60 |  
-| [[xmpp|https://github.com/smarthomeNG/plugins/blob/master/xmpp/README.md]]  | Unterstützung des  Extensible Messaging and Presence Protocol (XMPP). Unterstützt z.Zt. nur das Senden von Nachrichten  | ? (Skender Haxhimolla)  |   |  
 | [[(yamaha) |https://github.com/smarthomeNG/plugins/blob/develop/yamaha/README.md]] ```SP```  | Plugin um Yamaha RX-V und RX-S Receiver zu kontrollieren, ***ab SmartHomeNG v1.3***    | rthill   |  Sandman60 |  
 
 Hinweise zu der Liste:
