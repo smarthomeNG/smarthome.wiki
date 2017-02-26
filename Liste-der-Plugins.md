@@ -11,7 +11,7 @@ Zur Verbesserung der Übersichtlichkeit werden die Plugins in Klassen unterteilt
 * [Interface Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#interface-plugins)
 * [Protokoll Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#protokoll-plugins)
 * [Web / Cloud Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#web--cloud-plugins)
-* [Nicht klassifizierte Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#Nicht-klassifizierte-plugins)
+* [Nicht klassifizierte Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#nicht-klassifizierte-plugins)    (Falls Unsicherheit besteht, neue Plugins bitte hier eintragen)
 
 * [Plugins außerhalb des SmartHomeNG Repository](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#plugins-außerhalb-des-smarthomeng-repository)
 
