@@ -11,6 +11,9 @@ Zur Verbesserung der Übersichtlichkeit werden die Plugins in Klassen unterteilt
 * [Interface Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#interface-plugins)
 * [Protokoll Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#protokoll-plugins)
 * [Web / Cloud Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#web--cloud-plugins)
+* [Nicht klassifizierte Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#Nicht-klassifizierte-plugins)
+
+* [Plugins außerhalb des SmartHomeNG Repository](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#plugins-außerhalb-des-smarthomeng-repository)
 
 .
 
@@ -149,11 +152,8 @@ Ein Web- bzw. Cloud Plugin implementiert den Zugriff auf Netzwerk-/Internetdiens
 
 .
 
-# Liste der Plugins (bisher nicht klassifiziert)
+# Nicht klassifizierte Plugins
 
-In der folgenden Liste verlinkt der Plugin Name auf die entsprechende README Datei des Plugins (English). Soweit vorhanden, verlinkt die Beschreibung des Plugins auf eine entsprechende Wiki Seite (vorwiegend Deutsch).
-
-Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch) noch nicht enthalten. Sie werden in kommenden Releases enthalten sein und stehen im Moment **nur Beta-Testern** zur Verfügung, die nicht das offizielle Release (MASTER-Branch) nutzen. Diese Plugins sind häufig nicht kompatibel mit älteren SmartHomeNG Versionen als bei dem Plugin angegeben.
 
 | Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
 |  ------------- |-----------------------------	| :-------------------------: |  :-------------------------: |  
@@ -161,7 +161,7 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 | [[nuki|https://github.com/smarthomeNG/plugins/blob/develop/nuki/README.md]] (```SP```) | Unterstützung fü Nuki Smart-Lock | [[fuppy, pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1052437-nuki-smartlock-plugin-support-thread]] |    |
 | [[(rcswitch)|https://github.com/smarthomeNG/plugins/blob/develop/rcswitch/README.md]] ```SP```  | Schalten von 433 MHz Funksteckdosen ***ab SmartHomeNG v1.3***  | [[dafra|https://knx-user-forum.de/forum/supportforen/smarthome-py/39094-logic-und-howto-f%C3%BCr-433mhz-steckdosen]]  |   |
 
-Hinweise zu der Liste:
+Hinweise zu den Listen:
 
 <sup>1</sup> Links am Plugin Namen verweisen auf die README.md Datei des Plugins
 
