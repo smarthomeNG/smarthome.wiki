@@ -88,8 +88,11 @@ elev: 36
 tz: Europe/Berlin
 
 # Version 1.3
-# db = sqlite:sqlite3 | mysql:pymysql     # Format: <name>:<python-module>
-# module_paths = /usr/local/python/lib    # Format: /path/one | /path/two
+# db: Format: <name>:<python-module>, list of database-entries is possible
+# db:
+#   - sqlite:sqlite3
+#   - mysql:pymysql
+# module_paths = /usr/local/python/lib    # list of path-entries is possible
 
 # Version 1.3: control type casting when assiging values to items
 # assign_compatibility = latest            # latest or compat_1.2 (compat_1.2 is default for shNG v1.3)
