@@ -6,11 +6,11 @@ Plugins, deren Name in Klammern steht, sind im aktuellen Release (MASTER-Branch)
 
 Zur Verbesserung der Übersichtlichkeit werden die Plugins in Klassen unterteilt:
 
-* System Plugins
-* Gateway Plugins
-* Interface Plugins
-* Protokoll Plugins
-* Web / Cloud Plugins
+* [System Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#system-plugins)
+* [Gateway Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#gateway-plugins)
+* [Interface Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#interface-plugins)
+* [Protokoll Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#protokoll-plugins)
+* [Web / Cloud Plugins](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#web--cloud-plugins)
 
 .
 
