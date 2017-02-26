@@ -1,5 +1,5 @@
 # Plugins
-Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert werden. Ein Plugin ist ein Zusatzmodul in einem Unterverzeichnis unterhalb von **plugins**. Um ein Plugin in SmartHomeNG zu verwenden muß eine Sektion für das gewünschte Plugin in der Datei **etc/plugin.conf** erstellt werden. 
+Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert werden. Ein Plugin ist ein Zusatzmodul in einem Unterverzeichnis unterhalb von **plugins**. Um ein Plugin in SmartHomeNG zu verwenden (eine Instanz des Plugins zu laden) muß eine Sektion für das gewünschte Plugin in der Datei **etc/plugin.conf** erstellt werden. 
 
 Für das oft benutzte KNX-Plugin sieht das z.B. so aus:
 
