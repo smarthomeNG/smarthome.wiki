@@ -150,7 +150,7 @@ Ein Web- bzw. Cloud Plugin implementiert den Zugriff auf Netzwerk-/Internetdiens
 | [[tankerkoenig|https://github.com/smarthomeNG/plugins/blob/master/tankerkoenig/README.md]] ```SP``` | [[Benzinpreise|tankerkoenig]], ***seit SmartHomeNG v1.2***   | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/938924-benzinpreis-plugin]]  | Sandman60  |  
 | [[(traffic)|https://github.com/smarthomeNG/plugins/tree/develop/traffic]] ```SP``` | Abfrage der Reisezeit über die Google Directions API | psilo909  |   |  
 | [[wettercom|https://github.com/smarthomeNG/plugins/blob/master/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) | psilo909  |  
-| [[(wunderground) |https://github.com/smarthomeNG/plugins/blob/develop/wunderground/README.md]] ```SP``` ```MI```  | Abfrage der Daten des Wetterdienstes Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   |   |  
+| [[(wunderground) |https://github.com/smarthomeNG/plugins/blob/develop/wunderground/README.md]] ```SP``` ```MI```  | Abfrage der Daten des Wetterdienstes Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   | psilo909  |  
 
 .
 
