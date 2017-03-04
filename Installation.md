@@ -21,7 +21,8 @@ Wenn man schon weiter ist und sich dazu entschieden hat das System dauerhaft zu 
 ## NAS wie z.B. Synology
 ### Vorteile:
 * zumeist bereits vorhanden
-* Leistung reicht für SmartHomeNG meist aus.
+* Leistung reicht für SmartHomeNG meist aus
+* Installation über Docker-Container leicht möglich
 
 ### Nachteile:
 * Es sind nicht immer alle Pakete verfügbar, abhängig von der Plattform und vom Prozessortyp
@@ -32,12 +33,16 @@ Wenn man schon weiter ist und sich dazu entschieden hat das System dauerhaft zu 
 * verschiedene Hardwareausstattungen möglich
 * niedriger Verbrauch
 * SSD kann verwendet werden (60GB oder 120GB macht Sinn)
+* Installation über Docker-Container leicht möglich
 
 ### Nachteile:
 * teurer (z.B. bei 4GB RAM, 60GB SSD um 200 EUR)
 
 Wenn nun die Hardware beschafft ist bzw. die Entscheidung für eine VM getroffen wurde, kann es losgehen mit der Installation.
 
+#Installation mit Docker (alle x86/amd64 Systeme)
+
+[[Installation über Docker|Smarthome.py,-KNXD,-OneWire-und-SmartVisu-in-Docker-Containern]]
 
 #Aktuell für Debian 8.3
 
