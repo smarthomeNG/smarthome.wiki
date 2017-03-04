@@ -15,6 +15,7 @@ oder für den knxd
 Danach muss die jeweilige Applikation natürlich noch gestartet werden. Hierbei ist zu beachten, dass die jeweilige Applikation zunächst vollkommen abgeschottet ist. Nur wenn Ports (Netzwerk) oder Verzeichnisse (Massenspeicher) in den Container gemappt werden, sind diese Ports vom Host-System im Container sichtbar.
 
 Dies geschieht über die Parameter -p und -v
+
 `docker run henfri/smarthome-ng -p 123:456`
 
 Würde den Container starten und den Port 123 vom Host auf den Port 456 im Container mappen.
