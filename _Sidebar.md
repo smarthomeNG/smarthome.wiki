@@ -1,6 +1,7 @@
 ### [[Übersicht|Home]]
 * [[Installation|Installation]]
    * [[Komplettanleitung|Komplettanleitung]]
+   * [[Installation über Docker|Smarthome.py,-KNXD,-OneWire-und-SmartVisu-in-Docker-Containern]]
    * [[Update/Upgrade|Update]]
 * [[Konfiguration|Configuration]]
    * [[Konfigurationsdateien - *.conf / *.yaml|Configuration Files]]
