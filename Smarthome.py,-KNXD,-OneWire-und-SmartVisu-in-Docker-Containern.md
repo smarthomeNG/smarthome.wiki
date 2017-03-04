@@ -27,6 +27,7 @@ Für unsere Belange werden mehrere Container verwendet:
 * knxd
 * owfs
 * smartvisu
+
 Damit diese in der richtigen Reihenfolge gestartet werden, gibt es Docker-Compose. In der docker-compose.yml. Hier werden dann auch alle Mappings (Ports und Verzeichnisse) angegeben.
 
 # Anleitung 
