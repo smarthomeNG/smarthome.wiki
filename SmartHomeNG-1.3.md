@@ -38,14 +38,20 @@ neue Plugins / Pluginerweiterungen:
 * Logitech Harmony Plugin 
 * Nuki Lock Plugin
 * Erweiterungen am Backend Plugin: 
-    * Browser-based Logik-Code-Editor
-    * Erweiterte Informationen zu Logiken 
-    * Logiken reloaden und speichern
-    * Beim Reload von Logiken wird die Konfiguration aus etc/logics.conf (bzw. etc/logics.yaml) neu eingelesen und ausgewertet
-    * pypi Paketcheck inkl. requirements 
-    * Informationen zu Plugins
     * Übersetzung auf Polnisch
-    * Konverter um Konfigurations-Snippets vom CONF-Format zum YAML-Format zu konvertieren
+    * Systeminfo
+        * pypi Paketcheck inkl. requirements 
+    * Dienste
+        * Konverter implementiert um Konfigurations-Snippets vom CONF-Format zum YAML-Format zu konvertieren
+    * Logiken
+        * Browser-based Logik-Code-Editor
+        * Erweiterte Informationen zu Logiken 
+        * Logiken reloaden und speichern
+        * Beim Reload von Logiken wird die Konfiguration aus etc/logics.conf (bzw. etc/logics.yaml) neu eingelesen und ausgewertet
+    * Plugins
+        * Informationen zu Plugins erweitert
+    * Logging
+        * Liste der konfigurierten Logger mit der Möglichkeit alle konfigurierten Logfiles anzuzeigen
 * Erweiterungen am AVM Plugin
     * Neue Funktionen get_phone_name und get_call_origin + dokumentierte CURLs dazu.
     * 4 neue AVM_Data_Types: 'wan_current_packets_sent', 'wan_current_packets_received', 'wan_current_bytes_sent', 'wan_current_bytes_received'
