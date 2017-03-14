@@ -4,7 +4,7 @@
 
 ### Steckbrief (was steckt bereits im DEV der 1.3)
 
-Core:
+#### Core:
 * Lange Zeilen in Config Dateien (item.conf, plugin.conf) durch Multiline Unterstützung lesbarer/handhabbarer machen. 
 * [[Relative Adressierung von Items in Config Dateien | Items:-Relative-Item-Referenzen]]
 * Matching von Items basierend auf ihrem Wert
@@ -18,7 +18,7 @@ Core:
 * Für die Item-Attribute **`autotimer`** und **`cycle`** kann gewählt werden, ob die `value` Werte beim Auslösen als String (wie bisher) oder im Typ des Items (bool und num) zugewiesen werden.
 * Die Möglichkeiten eine Dauer (time Angabe in den Attributen `autotimer`und `cycle`) anzugeben wurden vereinheitlicht/erweitert.
 
-neue Plugins / Pluginerweiterungen: 
+#### neue Plugins / Pluginerweiterungen: 
 * Die Bestands-Plugins wurden zu großen Teilen auf das SmartPlugin migriert und können nun teilweise mehrfach eingebunden werden (Multiinstanzfähigkeit)
 * 2N Intercom Plugin
 * Amazon Alexa Plugin
@@ -37,6 +37,7 @@ neue Plugins / Pluginerweiterungen:
 * Traffic (Google Directions API) Plugin
 * Logitech Harmony Plugin 
 * Nuki Lock Plugin
+* Wunderground Plugin
 * Erweiterungen am Backend Plugin: 
     * Übersetzung auf Polnisch
     * Systeminfo
@@ -56,6 +57,6 @@ neue Plugins / Pluginerweiterungen:
     * Neue Funktionen get_phone_name und get_call_origin + dokumentierte CURLs dazu.
     * 4 neue AVM_Data_Types: 'wan_current_packets_sent', 'wan_current_packets_received', 'wan_current_bytes_sent', 'wan_current_bytes_received'
     * Neue Methode: get_phone_numbers_by_name
-* Bugfixes (RTR-Plugin)
-* Wunderground Unterstützung als Plugin
-* visu_websocket: Funktion url() hinzugefügt, um bei smartVISU Clients einen Seitenwechsel zu veranlassen. (Benötigt einen modifizierten io_smarthome.py.js Treiber in der smartVISU 2.8 oder die noch nicht releaste smartVISU 2.9)
+* RTR-Plugin: Bugfixes
+* visu_websocket
+    * Funktion url() hinzugefügt, um bei smartVISU Clients einen Seitenwechsel zu veranlassen. (Benötigt einen modifizierten io_smarthome.py.js Treiber in der smartVISU 2.8 oder die noch nicht releaste smartVISU 2.9)
