@@ -52,9 +52,9 @@ Im Release 1.2 sind für die vollständige smartVISU Unterstützung zwei Plugins
 ```
 
 Für die vollständige Dokumentation der Parameter 
-- für das **``visu_websocket``** Plugin bitte in der [README des Plugins](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_websocket/README.md) nachlesen.
+- für das **``visu_websocket``** Plugin bitte in der [README des Plugins](https://github.com/smarthomeNG/plugins/blob/develop/visu_websocket/README.md) nachlesen.
 
-- für das **``visu_smartvisu``** Plugin bitte in der [README des Plugins](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README.md) nachlesen.
+- für das **``visu_smartvisu``** Plugin bitte in der [README des Plugins](https://github.com/smarthomeNG/plugins/blob/develop/visu_smartvisu/README.md) nachlesen.
 
 Falls die Funktionalitäten zur automatischen Generierung von smartVISU Seiten und zur Installation von Widgets in die smartVISU nicht benötigt werden, ist es hinreichend das Plugin **``visu_websocket``** zu konfigurieren.
 
