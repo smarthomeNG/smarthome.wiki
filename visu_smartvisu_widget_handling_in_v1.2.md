@@ -19,7 +19,7 @@ Wenn jemand an einem Widget Veränderungen vornimmt, muss er in der smartVISU ei
 
 ## Einbindung von Widgets in Plugins
 
-Für Plugin Entwickler, die Widgets mit ihren Plugins ausliefern wollen, is die Lektüre der Datei [README_for_developers](https://github.com/smarthomeNG/smarthome/blob/develop/plugins/visu_smartvisu/README_for_developers.md) empfohlen.
+Für Plugin Entwickler, die Widgets mit ihren Plugins ausliefern wollen, is die Lektüre der Datei [README_for_developers](https://github.com/smarthomeNG/plugins/blob/develop/visu_smartvisu/README_for_developers.md) empfohlen.
 
 
 ### Weitere Seiten
