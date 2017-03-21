@@ -304,9 +304,10 @@ Um die Änderungen wirksam werden zu lassen, muß der knxd die neue Konfiguratio
 Zunächst beenden des knxd:
 
 ```
-sudo systemctl stop knxd.service
 sudo systemctl stop knxd.socket
+sudo systemctl stop knxd.service
 ```
+Die Reihenfolge ist wichtig: beenden wir erst den knxd, kann ein Prozess genau dann einen Socket öffnen und der systemd startet ihn sofort wieder.
 
 Um sicher zu gehen, das der knxd mit dem Systemstart auch gestartet wird muß dem systemd mitgeteilt werden das diese beiden Einträge auch eingeschaltet also ```enabled``` sind.
 
@@ -321,6 +322,7 @@ Jetzt können wir den knxd starten mit
 sudo systemctl start knxd.socket
 sudo systemctl start knxd.service
 ```
+Auch hier ist die Reihenfolge wichtig: Starten wir erst den Service, werden dem knxd die Sockets nicht vom systemd übergeben.
 
 Mit den folgenden Kommandos kann geprüft werden, ob die beiden Einträge ordnungsgemäßt funktionieren:
 
