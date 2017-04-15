@@ -35,7 +35,7 @@ Ein System Plugin erweitert die generelle Funktionalität von SmartHomeNG.
 | [[simulation|https://github.com/smarthomeNG/plugins/blob/master/simulation/README.md]] ```SP``` | Aufnahme und Abspielen von Aktionsreihenfolgen, ***seit SmartHomeNG v1.2***  | ggf. cmalo (?)           |  psilo909, Sandman60, cmalo |  
 | [[sqlite|https://github.com/smarthomeNG/plugins/blob/master/sqlite/README.md]] ```SP``` | Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |   |  
 | [[sqlite_visu2_8|https://github.com/smarthomeNG/plugins/blob/master/sqlite_visu2_8/README.md]] ```SP``` | Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |   |  
-| [[uzsu|https://github.com/smarthomeNG/plugins/blob/master/uzsu/README.md]] | Universelle Zeitschaltuhr   | cmalo (Niko Will)  | Sandman60, cmalo  |  
+| [[uzsu|https://github.com/smarthomeNG/plugins/blob/master/uzsu/README.md]] ```SP``` | [[Universelle Zeitschaltuhr|UZSU-(Universelle-Zeitschaltuhr)]]   | cmalo (Niko Will)  | Sandman60, cmalo  |  
 | [[visu_smartvisu|https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/README.md]] ```SP``` | [[smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling|Visu_Unterstützung_in_v1.2]], ***seit SmartHomeNG v1.2***  | msinn   | psilo909  |  
 | [[visu_websocket|https://github.com/smarthomeNG/plugins/blob/master/visu_websocket/README.md]] ```SP``` | [[Websocket Protokoll für Visus (smartVISU, etc.)|Visu_Unterstützung_in_v1.2]], ***seit SmartHomeNG v1.2***  | msinn    |  psilo909 |
 
