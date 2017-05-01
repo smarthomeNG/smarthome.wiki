@@ -121,9 +121,10 @@ Ein Interface Plugin stellt je Instanz die Kommunikation zu einem Gerät her, in
 
 Ein Protokoll Plugin implementiert ein Kommunikationsprotokoll (ohne explizite Geräte zu unterstützen).
 
-| Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
+| Plugin&nbsp;Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
 |  ------------- |-----------------------------	| :-------------------------: |  :-------------------------: |  
-| [[mqtt|https://github.com/smarthomeNG/plugins/blob/master/mqtt/README.md]]  | Unterstützung für das MQTT protokoll | cmalo           |   |  
+| [[(mqtt)|https://github.com/smarthomeNG/plugins/blob/develop/mqtt/README.md]] ```SP``` ```MI``` | Umfassendere Implementierung des MQTT Protokolls, ***Ab SmartHomeNG v1.3*** | [[msinn|https://knx-user-forum.de/forum/supportforen/smarthome-py/1089334-neues-mqtt-plugin]]           |   |  
+| [[mqtt_1_0|https://github.com/smarthomeNG/plugins/blob/master/mqtt/README.md]]  | Unterstützung für das MQTT protokoll, ***bis SmartHomeNG v1.2***, to be retired | cmalo           |   |  
 | [[network|https://github.com/smarthomeNG/plugins/blob/master/network/README.md]] (```SP```) | UDP und TCP Protokoll Unterstützung | cmalo (mknx)     | onkelandy, psilo909 |  
 | [[wol|https://github.com/smarthomeNG/plugins/blob/master/wol/README.md]] ```SP``` | Wake on LAN     | cmalo           |   |  
 | [[xmpp|https://github.com/smarthomeNG/plugins/blob/master/xmpp/README.md]]  | Unterstützung des  Extensible Messaging and Presence Protocol (XMPP). Unterstützt z.Zt. nur das Senden von Nachrichten  | ? (Skender Haxhimolla)  |   |  
