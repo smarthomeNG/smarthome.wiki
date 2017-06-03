@@ -40,11 +40,11 @@ Wenn man schon weiter ist und sich dazu entschieden hat das System dauerhaft zu 
 
 Wenn nun die Hardware beschafft ist bzw. die Entscheidung für eine VM getroffen wurde, kann es losgehen mit der Installation.
 
-#Installation mit Docker (alle x86/amd64 Systeme)
+# Installation mit Docker (alle x86/amd64 Systeme)
 
 [[Installation über Docker|Smarthome.py,-KNXD,-OneWire-und-SmartVisu-in-Docker-Containern]]
 
-#Aktuell für Debian 8.3
+# Aktuell für Debian 8.3
 
 [[Komplettanleitung Installation knxd, SmartHomeNG, smartVISU, 1-Wire (Debian 8.3)|https://github.com/smarthomeNG/smarthome/wiki/Komplettanleitung]]
 
@@ -56,12 +56,12 @@ Wenn nun die Hardware beschafft ist bzw. die Entscheidung für eine VM getroffen
 
 [[Grafana Server|Installation_Grafana]]
 
-#Support für Komponenten, die nicht Teil von SmartHomeNG sind
+# Support für Komponenten, die nicht Teil von SmartHomeNG sind
 
 [[KNXD Support Thread|https://knx-user-forum.de/forum/öffentlicher-bereich/knx-eib-forum/39972-eibd-war-bcusdk-fork-knxd]]
 
 
-#Veraltete Anleitungen
+# Veraltete Anleitungen
 
 hier sind nicht mehr alle Daten aktuell und müssen ggf. auf neue Pfade und Gegebenheiten angepaßt werden
 
