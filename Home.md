@@ -1,4 +1,4 @@
-![LogoSmartHomeNG](assets/logo_long_path_optimized.svg)
+![LogoSmartHomeNG](assets/logo_lang.png)
 
 # Übersicht über SmartHomeNG
 
@@ -9,6 +9,11 @@ Viele haben in die Konfiguration Ihres Smarthome.py Systems viel Arbeit gesteckt
 Hilfe gibt es im [KNX-User-Forum](https://knx-user-forum.de/forum/supportforen/smarthome-py) oder im [Gitter Chat](https://gitter.im/smarthomeNG/smarthome?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 Natürlich lebt dieses Projekt wie alles an Open Source vom mitmachen und alle sind eingeladen, das im Rahmen ihrer Möglichkeiten zu tun. Das z.B. kann gerne die Erweiterung eines How-To, die Kommentierung bestehenden Codes oder auch Beispiele sein.
+
+# Wie alles zusammenhängt
+
+![LogoSmartHomeNG](assets/SmarthomeNG_V5.png)
+
 
 # Overview of smarthomeNG
 
