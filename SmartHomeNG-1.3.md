@@ -35,6 +35,7 @@
 * xiaomi Mi Flora Plant Sensor Plugin
 * yamaha Plugin
 * Traffic (Google Directions API) Plugin
+* MVG_Live Plugin
 * Logitech Harmony Plugin 
 * Nuki Lock Plugin
 * Wunderground Plugin
