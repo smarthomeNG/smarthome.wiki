@@ -590,7 +590,7 @@ Der Apache2 braucht noch ein paar Pakete wie PHP um die Webseiten der SmartVISU
 liefern zu können:
 
 ```
-sudo apt-get install libawl-php php5-curl php5 php5-json
+sudo apt-get install libawl-php php5-curl php5 php5-json php-xml
 ```
 
 ## SmartVISU Quellcode laden 
