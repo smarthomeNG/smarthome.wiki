@@ -72,7 +72,6 @@ elev = 36
 tz = 'Europe/Berlin'
 
 # Version 1.3
-# db = sqlite:sqlite3 | mysql:pymysql     # Format: <name>:<python-module>
 # module_paths = /usr/local/python/lib    # Format: /path/one | /path/two
 
 # Version 1.3: control type casting when assiging values to items
@@ -88,17 +87,11 @@ elev: 36
 tz: Europe/Berlin
 
 # Version 1.3
-# db: Format: <name>:<python-module>, list of database-entries is possible
-# db:
-#   - sqlite:sqlite3
-#   - mysql:pymysql
 # module_paths = /usr/local/python/lib    # list of path-entries is possible
 
 # Version 1.3: control type casting when assiging values to items
 # assign_compatibility = latest            # latest or compat_1.2 (compat_1.2 is default for shNG v1.3)
 ```
-
-Ab Version 1.3 (aktueller Develop Branch), werden hier auch noch die verwendeten Datenbanken wie pymysql oder sqlite konfiguriert (`db` Einstellung). Details siehe: https://github.com/smarthomeNG/plugins/tree/develop/database
 
 Mit dieser Version können auch zusätzliche Modulpfade konfiguriert werden, in denen Drittanbieter-Bibliotheken abgelegt sind (`module_paths` Einstellung). Somit können Bibliotheken, beispielsweise in Logiken, verwendet werden die nicht direkt mit ausgeliefert bzw. installiert werden. Es kann ein oder mehrere absolute Pfade angegeben werden.
 
