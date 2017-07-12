@@ -41,6 +41,7 @@
 * Wunderground Plugin
 * Kostal Plugin (zusätzlich zum HTML-Format wird nun das JSON-Format unterstützt - Feldnamen haben sich geändert!)
 * NUT Plugin
+* KNX Plugin: Feature Pollen einer GA (via knx_poll)
 * Erweiterungen am Backend Plugin: 
     * Übersetzung auf Polnisch
     * Systeminfo
