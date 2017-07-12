@@ -39,6 +39,7 @@
 * Logitech Harmony Plugin 
 * Nuki Lock Plugin
 * Wunderground Plugin
+* Kostal Plugin (zusätzlich zum HTML-Format wird nun das JSON-Format unterstützt - Feldnamen haben sich geändert!)
 * Erweiterungen am Backend Plugin: 
     * Übersetzung auf Polnisch
     * Systeminfo
