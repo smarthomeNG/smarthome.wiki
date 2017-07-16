@@ -1,5 +1,6 @@
 ### [[Übersicht|Home]]
-* [[Installation|Installation]]
+* Installation
+   * [[Hardwareanforderungen|Hardware]]
    * [[Komplettanleitung|Komplettanleitung]]
    * [[Installation über Docker|Smarthome.py,-KNXD,-OneWire-und-SmartVisu-in-Docker-Containern]]
    * [[Update/Upgrade|Update]]
