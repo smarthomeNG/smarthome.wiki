@@ -87,14 +87,14 @@ Ein Interface Plugin stellt je Instanz die Kommunikation zu einem Gerät her, in
 | [[ebus|https://github.com/smarthomeNG/plugins/blob/master/ebus/README.md]]  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           | Sandman60  |  
 | [[enigma2|https://github.com/smarthomeNG/plugins/blob/master/enigma2]] ```SP``` ```MI``` | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif, ***seit SmartHome v1.2***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/943871-enigma2-plugin]]  |  Sandman60, cmalo |  
 | [[eta_pu|https://github.com/smarthomeNG/plugins/blob/master/eta_pu]] ```SP``` | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   | psilo909, ? |  
-| [[(gpio) |https://github.com/smarthomeNG/plugins/blob/develop/gpio/README.md]] ```SP```  | GPIO Unterstützung für Rasberry Pi, ***ab SmartHomeNG v1.3***    | onkelandy   | cmalo |  
+| [[(gpio) |https://github.com/smarthomeNG/plugins/blob/develop/gpio/README.md]] ```SP```  | GPIO Unterstützung für Rasberry Pi, ***ab SmartHomeNG v1.3***    | onkelandy   | cmalo, ohinckel |  
 | [[(harmony)|https://github.com/smarthomeNG/plugins/blob/develop/harmony/README.md]] ```SP``` | Harmony Hub plugin, ***ab SmartHomeNG v1.3***    | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1046500-harmony-hub-plugin]] |   |
 | [[homematic|https://github.com/smarthomeNG/plugins/blob/master/buderus/README.md]]  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung), ***seit SmartHomeNG v1.2***    | rthill    |  
 | [[(helios)|https://github.com/Tom-Bom-badil/helios/blob/master/README.md]] ```SP``` | [[Helios EC x00 Pro / Vallox SE KWL Plugin (Modellserien bis 2014)|https://github.com/Tom-Bom-badil/helios/wiki]]    | [[mtiews / Tom-Bom-badil|https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin]] |      |  
 | [[intercom_2n|https://github.com/smarthomeNG/plugins/tree/develop/intercom_2n]] | Integration von 2N SIP-Türsprechanlagen | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1030539-plugin-2n-intercom]] |
 | [[jointspace|https://github.com/smarthomeNG/plugins/blob/master/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | Foxi352  |  
 | [[kathrein|https://github.com/smarthomeNG/plugins/blob/master/kathrein/README.md]]  | Kathrein Receiver  | ? (Johannes Mayr)  |   |  
-| [[kostal|https://github.com/smarthomeNG/plugins/blob/master/kostal/README.md]]  | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  ohinckel  |  
+| [[kostal|https://github.com/smarthomeNG/plugins/blob/master/kostal/README.md]]  | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  ohinckel, datenschuft  |  
 | [[logo|https://github.com/smarthomeNG/plugins/blob/master/logo/README.md]]  | Ansteuerung einer Siemens LOGO PLC  | ?           |   |  
 | [[luxtronic2|https://github.com/smarthomeNG/plugins/blob/master/luxtronic2/README.md]]  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? (2ndsky) | ohinckel  |  
 | [[netio230b|https://github.com/smarthomeNG/plugins/blob/master/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware, eine über Ethernet schaltbare 4-fach-Steckdose | ?           |   |  
