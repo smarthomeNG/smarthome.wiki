@@ -94,7 +94,7 @@ Ein Interface Plugin stellt je Instanz die Kommunikation zu einem Gerät her, in
 | [[intercom_2n|https://github.com/smarthomeNG/plugins/tree/develop/intercom_2n]] | Integration von 2N SIP-Türsprechanlagen | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1030539-plugin-2n-intercom]] |
 | [[jointspace|https://github.com/smarthomeNG/plugins/blob/master/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | Foxi352  |  
 | [[kathrein|https://github.com/smarthomeNG/plugins/blob/master/kathrein/README.md]]  | Kathrein Receiver  | ? (Johannes Mayr)  |   |  
-| [[kostal|https://github.com/smarthomeNG/plugins/blob/master/kostal/README.md]]  | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  ohinckel, datenschuft  |  
+| [[kostal|https://github.com/smarthomeNG/plugins/blob/master/kostal/README.md]] (```SP``` ```MP```) | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  ohinckel, datenschuft  |  
 | [[logo|https://github.com/smarthomeNG/plugins/blob/master/logo/README.md]]  | Ansteuerung einer Siemens LOGO PLC  | ?           |   |  
 | [[luxtronic2|https://github.com/smarthomeNG/plugins/blob/master/luxtronic2/README.md]]  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? (2ndsky) | ohinckel  |  
 | [[netio230b|https://github.com/smarthomeNG/plugins/blob/master/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware, eine über Ethernet schaltbare 4-fach-Steckdose | ?           |   |  
