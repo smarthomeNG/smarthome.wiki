@@ -38,6 +38,7 @@
 * Logitech Harmony Plugin 
 * Nuki Lock Plugin
 * Wunderground Plugin
+* Join API Plugin
 * Kostal Plugin (zusätzlich zum HTML-Format wird nun das JSON-Format unterstützt - Feldnamen haben sich geändert!)
 * NUT Plugin
 * KNX Plugin: Feature Pollen einer GA (via knx_poll)
