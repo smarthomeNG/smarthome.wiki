@@ -21,4 +21,11 @@ Als nächstes sollte eine eigene MariaDB Datenbank mit eigenem User für SmartHo
 
 Dazu sollte wie folgt vorgegangen werden:
 
-
+* Einloggen in MariaDB als root (befehl "mysql") mit vergebenem Passwort
+```
+mysql -u root -p
+```
+* In der nun folgenden Shell:
+```
+create database smarthome;
+```
