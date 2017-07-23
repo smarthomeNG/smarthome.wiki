@@ -27,7 +27,7 @@ mysql -u root -p
 ```
 * In der nun folgenden Shell - jede Zeile mit ENTER bestätigen:
 ```
-CREATE DATABASE smarthome;
+CREATE DATABASE smarthome_db;
 CREATE USER 'smarthome'@'<ip of your SmartHomeNG server>' IDENTIFIED BY '<password>';
-```
+GRANT ALL PRIVILEGES ON smarthome_db.* TO 'smarthome'@'<ip of your SmartHomeNG server>';
 ```
