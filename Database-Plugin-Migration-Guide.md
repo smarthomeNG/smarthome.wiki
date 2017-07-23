@@ -89,3 +89,11 @@ database:
 ```
 
 In den jeweiligen Items muss dann ein `database@mysqldb: init` erfolgen (oder das alte `sqlite: init` ersetzen).
+
+## Migration von SQLite (smarthome.db) auf das Database Plugin
+
+tbd (Migrationsscript ?)
+
+## Abschluß
+
+SmartHomeNG neu starten.
