@@ -17,6 +17,8 @@ Achtung: Das sehr ähnlich klingende pymsql3 sollte nicht mehr verwendet werden 
 
 ## Einrichtung einer DB und eines DB Users für SmartHomeNG
 
-Als nächstes sollte eine eigene MariaDB Datenbank mit eigenen User für SmartHomeNG erstellt werden. Dazu sollte wie folgt vorgegangen werden:
+Als nächstes sollte eine eigene MariaDB Datenbank mit eigenem User für SmartHomeNG erstellt werden, da die Verwendung des Root Users aus Sicherheitsgründen (globale root Rechte) nicht zu empfehlen ist.
+
+Dazu sollte wie folgt vorgegangen werden:
 
 
