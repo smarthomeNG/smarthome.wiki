@@ -70,4 +70,4 @@ database:
     instance: mysqldb
 ```
 
-In den jeweiligen Items muss dann ein `database@mysqldb: init` erfolgen.
+In den jeweiligen Items muss dann ein `database@mysqldb: init` erfolgen (oder das alte `sqlite: init` ersetzen).
