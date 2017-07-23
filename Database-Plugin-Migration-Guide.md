@@ -33,7 +33,7 @@ GRANT ALL PRIVILEGES ON smarthome_db.* TO 'smarthome'@'<ip of your SmartHomeNG s
 
 ### Prüfung der Einstellungen:
 
-Mittels `show databases` kann man nun prüfen, ob eine Datenbank namens `smarthome_db` erstellt wurde.
+Mittels `show databases;` kann man nun prüfen, ob eine Datenbank namens `smarthome_db` erstellt wurde.
 Der neue User ist in der Datenbank `mysql` in der Tabelle `users` zu finden:
 ```
 use mysql;
