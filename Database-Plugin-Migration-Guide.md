@@ -69,3 +69,5 @@ database:
       - db:smarthome_db
     instance: mysqldb
 ```
+
+In den jeweiligen Items muss dann ein `database@mysqldb: init` erfolgen.
