@@ -30,7 +30,7 @@ CREATE USER 'smarthome'@'<ip of your SmartHomeNG server>' IDENTIFIED BY '<passwo
 GRANT ALL PRIVILEGES ON smarthome_db.* TO 'smarthome'@'<ip of your SmartHomeNG server>';
 FLUSH PRIVILEGES;
 ```
-SmartHomeNG und Datenbank auf der **gleichen** Maschine: Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, muss anstatt der IP die `127.0.0.1` und `localhost` via jeweiligen `GRANT ALL ...` Statements freigegeben werden. 
+**Wichtig:** Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, muss anstatt der IP die `127.0.0.1` und `localhost` via jeweiligen `GRANT ALL ...` Statements freigegeben werden. 
 
 ### (Optional) Prüfen der Einstellungen:
 
@@ -49,7 +49,9 @@ select * from db;
 ```
 zu sehen. Auch hier sollte der Username, die IP und die Datenbank auftauchen.
 
-SmartHomeNG und Datenbank auf **getrennten **Maschinen/IPs: Sind SmartHomeNG und Datenbank getrennt, muss zusätzlich der Eintrag `bind-address` in der /etc/mysql/my.cnf angepasst werden. Dieser kann entweder auskommentiert werden (jeder Rechner kann mit Angabe von User und Passwort auf die DB verbinden) oder explizit die IP des SmartHomeNG Servers gesetzt werden. Mehrere IPs sind nicht möglich. Soll daher auch vom Datenbank-Server zugegriffen werden (bspw. für ein dort installiertes PhpMyAdmin) hilft nur auskommentieren und das setzen entsprechender Firewall Regeln.
+### SmartHomeNG und Datenbank auf **getrennten** Maschinen/IPs
+
+Sind SmartHomeNG und Datenbank getrennt, muss zusätzlich der Eintrag `bind-address` in der /etc/mysql/my.cnf angepasst werden. Dieser kann entweder auskommentiert werden (jeder Rechner kann mit Angabe von User und Passwort auf die DB verbinden) oder explizit die IP des SmartHomeNG Servers gesetzt werden. Mehrere IPs sind nicht möglich. Soll daher auch vom Datenbank-Server zugegriffen werden (bspw. für ein dort installiertes PhpMyAdmin) hilft nur auskommentieren und das setzen entsprechender Firewall Regeln.
 ```
 ...
 [mysqld]
