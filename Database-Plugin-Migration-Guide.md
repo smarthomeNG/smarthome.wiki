@@ -54,3 +54,18 @@ Nach erfolgter Installation der Datenbank, muss auf dem SmartHomeNG Server das e
 sudo pip3 install --upgrade pymysql
 ```
 Achtung: Das sehr ähnlich klingende pymsql3 sollte nicht mehr verwendet werden (würde theoretisch mit dem Plugin aber auch funktionieren).
+
+Das Database Plugin wird nun wie folgt in der plugin.yaml eingerichtet:
+```yaml
+
+database:
+    class_name: Database
+    class_path: plugins.database
+    driver: pymysql
+    connect:
+      - host:<ip des mysql servers>
+      - user:smarthome
+      - passwd:<passwort des users smarthome>
+      - db:smarthome_db
+    instance: mysqldb
+```
