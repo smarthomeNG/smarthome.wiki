@@ -1,11 +1,13 @@
-# Leitfaden zur Umstellung auf das Database Plugin
+# Leitfaden zur Umstellung auf das Database Plugin in Kombination mit MySQL/MariaDB
 
 ## Installation von MariaDB 
-Eine sinnvolle Alternative zu SQLite ist Maria DB (ein Fork von MySQL). Mit dem Database Plugin sind jedoch auch andere Datenbanken mit Kompatibilität zur Python DB API 2 möglich.
+Eine sinnvolle Alternative zu SQLite ist Maria DB (ein Fork von MySQL). Mit dem Database Plugin sind jedoch auch andere Datenbanken mit Kompatibilität zur Python DB API 2 möglich. Auch das klassische MySQL kann verwendet werden.
 
 ```
 sudo apt-get update
 sudo apt-get install mariadb-server
+#alternativ
+# sudo apt-get install mysql-server
 ```
 Die Installationsroutine fordert dabei zur Eingabe eines Passworts für den User "root" auf. Hier ist darauf zu achten, ein möglichst sicheres Passwort zu wählen.
 
