@@ -11,7 +11,7 @@
 * Logiken zur Laufzeit neu laden und deaktivieren (inkl. Anbindung im CLI und Backend Plugin)
 * [[Unterstützung von YAML als einheitliches Konfigurationsformat | Configuration Files]]
 * Erweiterte Überprüfung von erlaubten Itemnamen
-* allgemeine Datenbankunterstützung (DB-API2 database abstraction layer) in SH.py
+* allgemeine Datenbankunterstützung (DB-API2 database abstraction layer) in SH.py - Installations-/Migrationsanleitung siehe [hier|https://github.com/smarthomeNG/smarthome/wiki/Database-Plugin-Migration-Guide]
 * Unterstützung für das Python Modul "math" im Rahmen von eval Ausdrücken
 * einbinden externer Drittanbieter Bibliotheken mit der `module_paths` Einstellung in SmartHome Konfiguration
 * Für das **`autotimer`**-Attribut von Items können als Angaben für `time` und `value` an Stelle von festen Werten optional Items angegeben werden.
