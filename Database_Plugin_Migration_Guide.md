@@ -1,7 +1,7 @@
 # Umstellung auf das Database Plugin
 
 ## Installation von MariaDB 
-Eine sinnvolle Alternative zu SQlite ist Maria DB. Mit dem Database Plugin sind jedoch auch andere Datenbanken mit Kompatibilität zur Python DB API 2 möglich.
+Eine sinnvolle Alternative zu SQlite ist Maria DB (ein Fork von MySQL). Mit dem Database Plugin sind jedoch auch andere Datenbanken mit Kompatibilität zur Python DB API 2 möglich.
 
 ```
 sudo apt-get update
