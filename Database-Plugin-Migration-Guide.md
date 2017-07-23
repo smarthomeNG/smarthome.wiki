@@ -32,7 +32,7 @@ FLUSH PRIVILEGES;
 ```
 (Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, sollte anstatt der IP die `127.0.0.1` und `localhost` via jeweiligen `GRANT ALL ...` freigegeben werden. Gleiches ist notwendig, wenn man mit dem User smarthome direkt in die Datenbank einloggen will, oder diese via PhpMyAdmin adminstrieren möchte (und root hier nicht verwenden möchte).
 
-Sind SmartHomeNG und Datenbank auf getrennten Maschinen, muss zusätzlich der Eintrag `bind-address` in der /etc/mysql/my.cnf angepasst werden. Dieser kann entweder auskommentiert werden (jeder Rechner kann mit Angabe von User und Passwort auf die DB verbinden) oder explizit die IP des SmartHomeNG Servers gesetzt werden. Mehrere IPs sind nicht möglich. Soll daher sowohl vom Datenbank, als auch vom SmartHomeNG Server zugegriffen werden, hilft nur auskommentieren und das setzen entsprechender Firewall Regeln.
+Sind SmartHomeNG und Datenbank auf getrennten Maschinen/IPs, muss zusätzlich der Eintrag `bind-address` in der /etc/mysql/my.cnf angepasst werden. Dieser kann entweder auskommentiert werden (jeder Rechner kann mit Angabe von User und Passwort auf die DB verbinden) oder explizit die IP des SmartHomeNG Servers gesetzt werden. Mehrere IPs sind nicht möglich. Soll daher sowohl vom Datenbank, als auch vom SmartHomeNG Server zugegriffen werden, hilft nur auskommentieren und das setzen entsprechender Firewall Regeln.
 ```
 ...
 [mysqld]
