@@ -1,7 +1,7 @@
 # Umstellung auf das Database Plugin
 
 ## Installation von MariaDB 
-Eine sinnvolle Alternative zu SQlite ist Maria DB (ein Fork von MySQL). Mit dem Database Plugin sind jedoch auch andere Datenbanken mit Kompatibilität zur Python DB API 2 möglich.
+Eine sinnvolle Alternative zu SQLite ist Maria DB (ein Fork von MySQL). Mit dem Database Plugin sind jedoch auch andere Datenbanken mit Kompatibilität zur Python DB API 2 möglich.
 
 ```
 sudo apt-get update
@@ -14,4 +14,9 @@ Nach erfolgter Installation, sollte das entsprechende Paket für Python3 install
 sudo pip3 install --upgrade pymysql
 ```
 Achtung: Das sehr ähnlich klingende pymsql3 sollte nicht mehr verwendet werden (würde theoretisch mit dem Plugin aber auch gehen).
+
+## Einrichtung einer DB und eines DB Users für SmartHomeNG
+
+Als nächstes sollte eine eigene MariaDB Datenbank mit eigenen User für SmartHomeNG erstellt werden. Dazu sollte wie folgt vorgegangen werden:
+
 
