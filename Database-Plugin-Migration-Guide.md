@@ -6,7 +6,7 @@ Eine sinnvolle Alternative zu SQLite ist Maria DB (ein Fork von MySQL). Mit dem 
 ```
 sudo apt-get update
 sudo apt-get install mariadb-server
-#alternativ
+# alternativ
 # sudo apt-get install mysql-server
 ```
 Die Installationsroutine fordert dabei zur Eingabe eines Passworts für den User "root" auf. Hier ist darauf zu achten, ein möglichst sicheres Passwort zu wählen.
