@@ -45,7 +45,7 @@ bind-address            = <IP des SmartHomeNG Servers>
 ...
 ```
 
-Danach muss der Dienst mit `sudo service mysql restart` neu gestartet werden.
+Nach dem Speichern muss der Dienst mit `sudo service mysql restart` neu gestartet werden.
 
 ### Prüfung der Einstellungen:
 
