@@ -31,3 +31,10 @@ CREATE DATABASE smarthome_db;
 CREATE USER 'smarthome'@'<ip of your SmartHomeNG server>' IDENTIFIED BY '<password>';
 GRANT ALL PRIVILEGES ON smarthome_db.* TO 'smarthome'@'<ip of your SmartHomeNG server>';
 ```
+
+Mittels `show databases` kann man nun prüfen, ob eine Datenbank namens `smarthome_db` erstellt wurde.
+Der neue User ist in der Datenbank `mysql` in der Tabelle `users` zu finden:
+```
+use mysql;
+select * from users;
+```
