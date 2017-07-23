@@ -47,7 +47,7 @@ bind-address            = <IP des SmartHomeNG Servers>
 
 Nach dem Speichern muss der Dienst mit `sudo service mysql restart` neu gestartet werden.
 
-### Prüfung der Einstellungen:
+### (Optional) Prüfen der Einstellungen:
 
 Mittels `show databases;` kann man nun prüfen, ob eine Datenbank namens `smarthome_db` erstellt wurde.
 Der neue User ist in der Datenbank `mysql` in der Tabelle `users` zu finden:
