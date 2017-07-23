@@ -45,10 +45,10 @@ Die vergebenen PRIVILEGES auf die smarthome_db sind via
 ```
 select * from db; 
 ```
-zu sehen.
+zu sehen. Auch hier sollte der Username, die IP und die Datenbank auftauchen.
 
 ## Vorbereitung des SmartHomeNG Servers für die Nutzung via Database Plugin:
-Nach erfolgter Installation, sollte das entsprechende Paket für Python3 installiert werden:
+Nach erfolgter Installation der Datenbank, muss das entsprechende Paket für Python3 installiert werden:
 ```
 sudo pip3 install --upgrade pymysql
 ```
