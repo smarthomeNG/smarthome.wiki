@@ -15,18 +15,23 @@ Als nächstes sollte eine eigene MariaDB Datenbank mit eigenem User für SmartHo
 
 Dazu sollte wie folgt vorgegangen werden:
 
-* Einloggen in MariaDB als root (befehl "mysql") mit vergebenem Passwort
+1. Einloggen in MariaDB als root (befehl "mysql") mit vergebenem Passwort
 ```
 mysql -u root -p
 ```
-* In der nun folgenden Shell - jede Zeile mit den jeweiligen Werten befüllen und mit ENTER bestätigen:
+
+2. Datenbank / User für SmartHomeNG erstellen
+
+In der nun folgenden Shell - jede Zeile mit den jeweiligen Werten befüllen und mit ENTER bestätigen:
+
 ```
 CREATE DATABASE smarthome_db;
 CREATE USER 'smarthome'@'<ip of your SmartHomeNG server>' IDENTIFIED BY '<password>';
 GRANT ALL PRIVILEGES ON smarthome_db.* TO 'smarthome'@'<ip of your SmartHomeNG server>';
 ```
 (Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, sollte ggf. auch die 127.0.0.1 via GRANT ALL ... freigegeben werden.
-* Prüfung der Einstellungen:
+
+3. Prüfung der Einstellungen:
 
 Mittels `show databases` kann man nun prüfen, ob eine Datenbank namens `smarthome_db` erstellt wurde.
 Der neue User ist in der Datenbank `mysql` in der Tabelle `users` zu finden:
