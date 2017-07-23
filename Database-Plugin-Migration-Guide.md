@@ -41,6 +41,12 @@ select * from user;
 ```
 Im Output sollte nun eine Zeile mit IP des SmartHomeNG Servers und dem User "smarthome" sichtbar sein.
 
+Die vergebenen PRIVILEGES auf die smarthome_db sind via
+```
+select * from db; 
+```
+zu sehen.
+
 ## Vorbereitung des SmartHomeNG Servers für die Nutzung via Database Plugin:
 Nach erfolgter Installation, sollte das entsprechende Paket für Python3 installiert werden:
 ```
