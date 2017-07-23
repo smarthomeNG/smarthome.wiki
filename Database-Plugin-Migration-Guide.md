@@ -13,7 +13,7 @@ Nach erfolgter Installation, sollte das entsprechende Paket für Python3 install
 ```
 sudo pip3 install --upgrade pymysql
 ```
-Achtung: Das sehr ähnlich klingende pymsql3 sollte nicht mehr verwendet werden (würde theoretisch mit dem Plugin aber auch gehen).
+Achtung: Das sehr ähnlich klingende pymsql3 sollte nicht mehr verwendet werden (würde theoretisch mit dem Plugin aber auch funktionieren).
 
 ## Einrichtung einer DB und eines DB Users für SmartHomeNG
 
