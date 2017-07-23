@@ -39,8 +39,7 @@ Der neue User ist in der Datenbank `mysql` in der Tabelle `users` zu finden:
 use mysql;
 select * from user;
 ```
-Im Output sollte nun eine Zeile mit folgendem Inhalt sichtbar sein
-`| 192.168.178.100 | smarthome        | *00A51F3F48415C7D4E8908980D443C29C69B60C9 | [...] `
+Im Output sollte nun eine Zeile mit IP des SmartHomeNG Servers und dem User "smarthome" sichtbar sein.
 
 ## Vorbereitung des SmartHomeNG Servers für die Nutzung via Database Plugin:
 Nach erfolgter Installation, sollte das entsprechende Paket für Python3 installiert werden:
