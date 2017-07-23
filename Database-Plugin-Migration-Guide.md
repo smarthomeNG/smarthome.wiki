@@ -1,4 +1,4 @@
-# Umstellung auf das Database Plugin
+# Leitfaden zur Umstellung auf das Database Plugin
 
 ## Installation von MariaDB 
 Eine sinnvolle Alternative zu SQLite ist Maria DB (ein Fork von MySQL). Mit dem Database Plugin sind jedoch auch andere Datenbanken mit Kompatibilität zur Python DB API 2 möglich.
