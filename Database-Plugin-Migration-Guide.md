@@ -73,6 +73,9 @@ bind-address            = <IP des SmartHomeNG Servers>
 Nach dem Speichern muss der Dienst mit `sudo service mysql restart` neu gestartet werden.
 
 ## Vorbereitung des SmartHomeNG Servers für die Nutzung via Database Plugin:
+
+Detaillierte Informationen siehe https://github.com/smarthomeNG/plugins/tree/master/database
+
 Nach erfolgter Installation der Datenbank, muss auf dem SmartHomeNG Server das entsprechende Paket für Python3 installiert werden:
 ```
 sudo pip3 install --upgrade pymysql
