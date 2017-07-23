@@ -25,7 +25,8 @@ CREATE DATABASE smarthome_db;
 CREATE USER 'smarthome'@'<ip of your SmartHomeNG server>' IDENTIFIED BY '<password>';
 GRANT ALL PRIVILEGES ON smarthome_db.* TO 'smarthome'@'<ip of your SmartHomeNG server>';
 ```
-
+(Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, sollte ggf. auch die 127.0.0.1 via GRANT ALL ... freigegeben werden.
+* Prüfung der Einstellungen
 Mittels `show databases` kann man nun prüfen, ob eine Datenbank namens `smarthome_db` erstellt wurde.
 Der neue User ist in der Datenbank `mysql` in der Tabelle `users` zu finden:
 ```
@@ -33,7 +34,7 @@ use mysql;
 select * from users;
 ```
 
-## Vorbereitung für die Nutzung via Database Plugin:
+## Vorbereitung des SmartHomeNG Servers für die Nutzung via Database Plugin:
 Nach erfolgter Installation, sollte das entsprechende Paket für Python3 installiert werden:
 ```
 sudo pip3 install --upgrade pymysql
