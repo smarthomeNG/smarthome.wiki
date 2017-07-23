@@ -30,7 +30,7 @@ CREATE USER 'smarthome'@'<ip of your SmartHomeNG server>' IDENTIFIED BY '<passwo
 GRANT ALL PRIVILEGES ON smarthome_db.* TO 'smarthome'@'<ip of your SmartHomeNG server>';
 FLUSH PRIVILEGES;
 ```
-**Wichtig:** Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, muss anstatt der IP die `127.0.0.1` und `localhost` via jeweiligen `GRANT ALL ...` Statements freigegeben werden. 
+**Wichtig:** Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, muss anstatt der IP die `127.0.0.1` und ggf. `localhost` via jeweiligen `GRANT ALL ...` Statements freigegeben werden. 
 
 ### (Optional) Prüfen der Einstellungen:
 
