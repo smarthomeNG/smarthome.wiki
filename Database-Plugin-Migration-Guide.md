@@ -28,8 +28,9 @@ In der nun folgenden Shell - jede Zeile mit den jeweiligen Werten befüllen und 
 CREATE DATABASE smarthome_db;
 CREATE USER 'smarthome'@'<ip of your SmartHomeNG server>' IDENTIFIED BY '<password>';
 GRANT ALL PRIVILEGES ON smarthome_db.* TO 'smarthome'@'<ip of your SmartHomeNG server>';
+FLUSH PRIVILEGES;
 ```
-(Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, sollte ggf. auch die 127.0.0.1 via GRANT ALL ... freigegeben werden.
+(Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, sollte ggf. auch die 127.0.0.1 und localhost via GRANT ALL ... freigegeben werden.
 
 ### Prüfung der Einstellungen:
 
