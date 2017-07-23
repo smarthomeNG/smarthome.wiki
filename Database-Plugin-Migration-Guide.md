@@ -63,7 +63,7 @@ database:
     class_path: plugins.database
     driver: pymysql
     connect:
-      - host:<ip des mysql servers>
+      - host:<ip des mariadb/mysql servers>
       - user:smarthome
       - passwd:<passwort des users smarthome>
       - db:smarthome_db
