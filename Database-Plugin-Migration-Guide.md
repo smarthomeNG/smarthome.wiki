@@ -32,23 +32,9 @@ FLUSH PRIVILEGES;
 ```
 SmartHomeNG und Datenbank auf der **gleichen** Maschine: Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, muss anstatt der IP die `127.0.0.1` und `localhost` via jeweiligen `GRANT ALL ...` Statements freigegeben werden. 
 
-SmartHomeNG und Datenbank auf **getrennten **Maschinen/IPs: Sind SmartHomeNG und Datenbank getrennt, muss zusätzlich der Eintrag `bind-address` in der /etc/mysql/my.cnf angepasst werden. Dieser kann entweder auskommentiert werden (jeder Rechner kann mit Angabe von User und Passwort auf die DB verbinden) oder explizit die IP des SmartHomeNG Servers gesetzt werden. Mehrere IPs sind nicht möglich. Soll daher auch vom Datenbank-Server zugegriffen werden (bspw. für ein dort installiertes PhpMyAdmin) hilft nur auskommentieren und das setzen entsprechender Firewall Regeln.
-```
-...
-[mysqld]
-...
-# Instead of skip-networking the default is now to listen only on
-# localhost which is more compatible and is not less secure.
-#bind-address           = 127.0.0.1 (auskommentiert)
-#oder alternativ
-bind-address            = <IP des SmartHomeNG Servers>
-...
-```
-
-Nach dem Speichern muss der Dienst mit `sudo service mysql restart` neu gestartet werden.
-
 ### (Optional) Prüfen der Einstellungen:
 
+Auf die Datenbank lokal als root einloggen, mysql -u root -p**
 Mittels `show databases;` kann man nun prüfen, ob eine Datenbank namens `smarthome_db` erstellt wurde.
 Der neue User ist in der Datenbank `mysql` in der Tabelle `users` zu finden:
 ```
@@ -63,7 +49,20 @@ select * from db;
 ```
 zu sehen. Auch hier sollte der Username, die IP und die Datenbank auftauchen.
 
+SmartHomeNG und Datenbank auf **getrennten **Maschinen/IPs: Sind SmartHomeNG und Datenbank getrennt, muss zusätzlich der Eintrag `bind-address` in der /etc/mysql/my.cnf angepasst werden. Dieser kann entweder auskommentiert werden (jeder Rechner kann mit Angabe von User und Passwort auf die DB verbinden) oder explizit die IP des SmartHomeNG Servers gesetzt werden. Mehrere IPs sind nicht möglich. Soll daher auch vom Datenbank-Server zugegriffen werden (bspw. für ein dort installiertes PhpMyAdmin) hilft nur auskommentieren und das setzen entsprechender Firewall Regeln.
+```
+...
+[mysqld]
+...
+# Instead of skip-networking the default is now to listen only on
+# localhost which is more compatible and is not less secure.
+#bind-address           = 127.0.0.1 (auskommentiert)
+#oder alternativ
+bind-address            = <IP des SmartHomeNG Servers>
+...
+```
 
+Nach dem Speichern muss der Dienst mit `sudo service mysql restart` neu gestartet werden.
 
 ## Vorbereitung des SmartHomeNG Servers für die Nutzung via Database Plugin:
 Nach erfolgter Installation der Datenbank, muss auf dem SmartHomeNG Server das entsprechende Paket für Python3 installiert werden:
