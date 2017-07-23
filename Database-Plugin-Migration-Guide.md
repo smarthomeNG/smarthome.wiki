@@ -30,7 +30,7 @@ CREATE USER 'smarthome'@'<ip of your SmartHomeNG server>' IDENTIFIED BY '<passwo
 GRANT ALL PRIVILEGES ON smarthome_db.* TO 'smarthome'@'<ip of your SmartHomeNG server>';
 FLUSH PRIVILEGES;
 ```
-(Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, sollte ggf. auch die 127.0.0.1 und localhost via GRANT ALL ... freigegeben werden.
+(Falls die Datenbank auf dem gleichen Server wie SmartHomeNG betrieben wird, sollte ggf. auch die 127.0.0.1 und localhost via GRANT ALL ... freigegeben werden. Gleiches ist notwendig, wenn man mit dem User smarthome direkt in die Datenbank einloggen will, oder diese via PhpMyAdmin adminstrieren möchte (und root hier nicht verwenden möchte).
 
 ### Prüfung der Einstellungen:
 
