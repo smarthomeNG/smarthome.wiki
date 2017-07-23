@@ -25,7 +25,7 @@ Dazu sollte wie folgt vorgegangen werden:
 ```
 mysql -u root -p
 ```
-* In der nun folgenden Shell - jede Zeile mit ENTER bestätigen:
+* In der nun folgenden Shell - jede Zeile mit den jeweiligen Werten befüllen und mit ENTER bestätigen:
 ```
 CREATE DATABASE smarthome_db;
 CREATE USER 'smarthome'@'<ip of your SmartHomeNG server>' IDENTIFIED BY '<password>';
