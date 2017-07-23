@@ -94,11 +94,12 @@ Ein Interface Plugin stellt je Instanz die Kommunikation zu einem Gerät her, in
 | [[intercom_2n|https://github.com/smarthomeNG/plugins/tree/develop/intercom_2n]] | Integration von 2N SIP-Türsprechanlagen | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1030539-plugin-2n-intercom]] |
 | [[jointspace|https://github.com/smarthomeNG/plugins/blob/master/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | Foxi352  |  
 | [[kathrein|https://github.com/smarthomeNG/plugins/blob/master/kathrein/README.md]]  | Kathrein Receiver  | ? (Johannes Mayr)  |   |  
-| [[kostal|https://github.com/smarthomeNG/plugins/blob/master/kostal/README.md]] (```SP``` ```MP```) | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  ohinckel, datenschuft  |  
+| [[kostal|https://github.com/smarthomeNG/plugins/blob/master/kostal/README.md]] ```SP``` ```MI``` | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  ohinckel, datenschuft  |  
 | [[logo|https://github.com/smarthomeNG/plugins/blob/master/logo/README.md]]  | Ansteuerung einer Siemens LOGO PLC  | ?           |   |  
 | [[luxtronic2|https://github.com/smarthomeNG/plugins/blob/master/luxtronic2/README.md]]  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? (2ndsky) | ohinckel  |  
 | [[netio230b|https://github.com/smarthomeNG/plugins/blob/master/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware, eine über Ethernet schaltbare 4-fach-Steckdose | ?           |   |  
 | [[(nuki)|https://github.com/smarthomeNG/plugins/blob/develop/nuki/README.md]] ```SP``` | Unterstützung für ein Nuki Smart-Lock | [[fuppy, pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1052437-nuki-smartlock-plugin-support-thread]] |    |
+| [[(nut)|https://github.com/smarthomeNG/plugins/blob/develop/nuki/README.md]] ```SP``` ```MI``` | Anbindung an eine UPS über den NUT deamon | 4d4mu |    |
 | [[(plex)|https://github.com/smarthomeNG/plugins/blob/develop/plex/README.md]] ```SP``` | Erlaubt das Senden von Notifications an Plex Clients (wie RasPlex), ***ab SmartHomeNG v1.3***     | rthill  |   |  
 | [[pluggit|https://github.com/smarthomeNG/plugins/blob/master/pluggit/README.md]]  | Anbindung einer KWL Pluggit AP310 über das Modbus Protokoll | ? (Henning Behrend / ratzi82)  |   |  
 | [[roomba|https://github.com/smarthomeNG/plugins/blob/master/roomba/README.md]]  | Anbindung von iRobot Roomba Staubsaugern   | ? (Mirko Hirsch)  | Sandman60  |  
@@ -143,15 +144,16 @@ Ein Web- bzw. Cloud Plugin implementiert den Zugriff auf Netzwerk-/Internetdiens
 | [[ical|https://github.com/smarthomeNG/plugins/blob/master/ical/README.md]]  | Ermöglicht die Verwendung von Kalendern (ICS) | cmalo (mknx)     | ohinckel |  
 | ([[join|https://github.com/smarthomeNG/plugins/tree/develop/join/README.md]]) ```SP``` | Ermöglicht die Verwendung der Join API | [[Knx fan|https://knx-user-forum.de/forum/supportforen/smarthome-py/1113523-neues-plugin-join-tts-sms-phonecall-notification-uvm]] | psilo909 | 
 | [[mail|https://github.com/smarthomeNG/plugins/blob/master/mail]] (```SP```) | Integration von E-Mail-Accounts   | cmalo (mknx)  |  psilo909, onkelandy, Sandman60 |
+| [[(MVG_Live)|https://github.com/smarthomeNG/plugins/blob/develop/mvg_live/]] ```SP``` | Abfrage der Abfahrten in Stationen der Münchner Verkehrsbetriebe (MVG) | psilo909  |   |  
 | [[nma|https://github.com/smarthomeNG/plugins/blob/master/nma/README.md]]  | Notify My Android Anbindung  | ?           |  
 | [[(odlinfo)|https://github.com/smarthomeNG/plugins/blob/develop/odlinfo]] ```SP``` | Anbindung der Datenschnittstelle des Bundesamts für Strahlenschutz, ***ab SmartHomeNG v1.3*** | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-f%C3%BCr-strahlungsdaten]] |  Sandman60 |  
 | [[OpenEnergyMonitor|https://github.com/smarthomeNG/plugins/blob/master/OpenEnergyMonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  |   
 | [[prowl|https://github.com/smarthomeNG/plugins/blob/master/prowl/README.md]]  | Prowl Unterstützung  | Foxi352 (mknx)  |  
-| [[pushbullet|https://github.com/smarthomeNG/plugins/blob/master/pushbullet/README.md]] (```SP```) | Anbindung des Pushbullet Service   | ? (lbernau)   | onkelandy, psilo909, Sandman60  |  
+| [[pushbullet|https://github.com/smarthomeNG/plugins/blob/master/pushbullet/README.md]] ```SP``` | Anbindung des Pushbullet Service   | ? (lbernau)   | onkelandy, psilo909, Sandman60  |  
 | [[speech|https://github.com/smarthomeNG/plugins/blob/master/speech/README.md]]  | Sprach Parser  | ?      |   |  
 | [[tankerkoenig|https://github.com/smarthomeNG/plugins/blob/master/tankerkoenig/README.md]] ```SP``` | [[Benzinpreise|tankerkoenig]], ***seit SmartHomeNG v1.2***   | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/938924-benzinpreis-plugin]]  | Sandman60  |  
 | [[(traffic)|https://github.com/smarthomeNG/plugins/tree/develop/traffic]] ```SP``` | Abfrage der Reisezeit über die Google Directions API | psilo909  |   |  
-| [[(MVG_Live)|https://github.com/smarthomeNG/plugins/blob/develop/mvg_live/]] ```SP``` | Abfrage der Abfahrten in Stationen der Münchner Verkehrsbetriebe (MVG) | psilo909  |   |  
+| [[(telegram)|https://github.com/smarthomeNG/plugins/blob/develop/telegram/]] ```SP``` | Anbindung des Telegram Service | gamade  |   |  
 | [[wettercom|https://github.com/smarthomeNG/plugins/blob/master/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) | psilo909  |  
 | [[(wunderground) |https://github.com/smarthomeNG/plugins/blob/develop/wunderground/README.md]] ```SP``` ```MI```  | Abfrage der Daten des Wetterdienstes Wunderground.com, ***ab SmartHomeNG v1.3***              | msinn   | psilo909  |  
 
