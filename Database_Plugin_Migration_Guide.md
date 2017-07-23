@@ -9,3 +9,9 @@ sudo apt-get install mariadb-server
 ```
 Die Installationsroutine fordert dabei zur Eingabe eines Passworts für den User "root" auf. Hier ist darauf zu achten, ein möglichst sicheres Passwort zu wählen.
 
+Nach erfolgter Installation, sollte das entsprechende Paket für Python3 installiert werden:
+```
+sudo pip3 install --upgrade pymysql
+```
+Achtung: Das sehr ähnlich klingende pymsql3 sollte nicht mehr verwendet werden (würde theoretisch mit dem Plugin aber auch gehen).
+
