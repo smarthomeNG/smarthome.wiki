@@ -4,6 +4,10 @@
 Das Database Plugin setzt auf einer Neuimplementierung der Datenbankanbindung auf, bei der nicht wie beim bisherigen SQLite Plugin alte Daten "aufgeräumt" werden, sondern jeder Datensatz behalten wird. Dies kann zu sehr großen Datenbeständen führen, für die eine "echte" Datenbank wie MySQL oder MariaDB sinnvoller ist.
 Auch können diese Datenbanken mit PhpMyAdmin sehr leicht administriert / betrachtet werden.
 
+Wichtig: eine Nutzung mit SQLite ist auch weiterhin mit dem Database Plugin möglich, so dass ein Wechsel zu anderen Datenbanken nicht zwingend notwendig ist.
+
+Dieser Leitfaden soll trotzdem dazu dienen, den Umstieg zu erleichtern und motivieren.
+
 ## Installation von MariaDB 
 Eine sinnvolle Alternative zu SQLite ist Maria DB (ein Fork von MySQL). Mit dem Database Plugin sind jedoch auch andere Datenbanken mit Kompatibilität zur Python DB API 2 möglich. Auch das klassische MySQL kann verwendet werden.
 
