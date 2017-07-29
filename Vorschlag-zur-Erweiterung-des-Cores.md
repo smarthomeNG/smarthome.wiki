@@ -1,4 +1,3 @@
-# Vorschlag zur Erweiterung des Cores
 
 ## Ausgangslage
 
