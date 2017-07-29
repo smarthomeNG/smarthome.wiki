@@ -8,7 +8,7 @@ Das führt jedoch zu Problemen, wenn diese Features aus anderen Plugins genutzt 
 * Es muss sichergestelt sein, dass das Plugin mit dem Feature vor den nutzenden Plugins geladen/initialisiert wird
 * Wenn nutzende Plugins dazu die Konfiguration des implementierenden Plugins ändern müssen (Blockly/Backend) wird es endgültig unübersichtlich bzw. kaum handlebar
 
-Es ist deshalb sinnvoll weitere Features in den Core zu implementieren. Allerdings sollte die "schlankheit" des Cores dabei erhalten bleiben.
+Es ist deshalb sinnvoll weitere Features in den Core zu implementieren. Allerdings sollte die _Schlankheit_ des Cores dabei erhalten bleiben.
 
 ## Vorschlag
 
@@ -33,18 +33,26 @@ modul1:
 
 Folgende Module schweben mir initial vor:
 
-### backendhtml
+### backend html
 
-Grundkonfiguration von CherryPi. Damit wird es möglich, mehrere voneinander unabhängige Plugins eine html Oberfläche für SmartHomeNG zur Verfügung zu stellen. So kann ein Blockly Logik Editor als unabhängiges Plugin implentiert werden und muss nicht mit dem Backend Plugin verwoben sein.
+Grundkonfiguration von CherryPy. Damit wird es möglich, mehreren voneinander unabhängigen Plugins eine Browserschnittstelle für SmartHomeNG zur Verfügung zu stellen. 
+So kann ein Blockly Logik Editor als unabhängiges Plugin implentiert werden und muss nicht mit dem Backend Plugin verwoben sein.
 
-### database
+### Database
 
 Die Diskussion das Datenbank Layer in den Core zu ziehen ist nicht neu. Damit könnten Plugins Datenbanken für beliebige Zwecke nutzen.
 
-Das bisherige database Plugin zum Aufzeichnen von Timelines würde erhalten bleiben, es würde allerdings das database Modul nutzen, um die Datenbank Krenfunktionen auszuführen.
+Das bisherige database Plugin zum Aufzeichnen von Timelines würde erhalten bleiben, es würde allerdings das database Modul nutzen, um die Datenbank Kernfunktionen auszuführen.
 
 ### mqtt Protokoll (und evtl. auch andere Protokolle)
 
 Wenn das mqtt Protokoll im Core implementiert ist, würde das bisherige mqtt Plugin nur noch ein Interface sein, um direkt auf mqtt Messages zuzugreifen.
 
 Andere Plugins, die ein logisches Protokoll zur Steuerung von Devices auf dem mqtt Protokoll aufsetzen, könnten sehr einfach die mqtt Implementierung nutzen und müssten nur ihr eigenes logisches Protokoll implementieren.
+
+## Kommentar 1
+
+Ich bin auf jeden Fall dafür das CherryPy für 1.4 in den Core verlagert wird um damit weiteren Plugins die Möglichkeiten der Webschnittstelle zu geben. 
+Allerdings bin ich auch der Meinung, das Backend als festen Bestandteil des Cores zu machen. Es ist für Anfänger einfacher wenn man etwas hat wo man schauen kann, was denn nun wirklich von einer Konfiguration angekommen ist.
+Dazu sollten einige Funktionen des Backends erweitert werden.
+BMX
