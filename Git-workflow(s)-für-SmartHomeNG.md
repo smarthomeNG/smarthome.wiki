@@ -76,4 +76,37 @@ Zum Start der Arbeit an einem neuen Feature, erzeuge einen Branch von **develop*
 > $ Git checkout -b myfeature develop
 > ```
 
+#### Einen fertigen Feature-Branch in **develop** integrieren
+
+Fertige Funktionen können in den **develop** Branch gemerged werden, um sie in die kommende Version zu bringen:
+
+> Switch to branch 'develop'
+> ```
+> $ git checkout develop
+> ```
+
+> merge feature
+> ```
+> $ git merge --no-ff myfeature
+>    Updating ea1b82a..05e9557
+>    (Summary of changes)
+> ```
+
+> Delete branch myfeature (was 05e9557).
+> ```
+> $ git branch -d myfeature
+> ```
+
+> Push changes to gitgub
+> ```
+> $ git push origin develop
+> ```
+
+Das -no-ff-Flag veranlasst den Merge, immer ein neues Commit-Objekt zu erstellen, auch wenn der Merge mit einem Fast-Forward durchgeführt werden könnte. Dies vermeidet es, Informationen über die historische Existenz eines Feature-Zweigs zu verlieren und gruppiert alle Commits, die zusammen das Feature hinzugefügt haben.
+
+Vergleiche:
+
+<img width="50%" alt="git-flow merge Feature-Branch" src="http://nvie.com/img/merge-without-ff@2x.png">
+
+
 ### to be continued...
