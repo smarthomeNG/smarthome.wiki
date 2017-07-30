@@ -46,4 +46,22 @@ Jeder dieser Zweige hat einen bestimmten Zweck und ist an strenge Regeln gebunde
 
 Keineswegs sind diese Zweige "besonders" aus technischer Sicht. Die Zweigarten werden durch die Art und Weise, wie wir sie verwenden, kategorisiert. Sie sind natürlich normale Git-Zweige.
 
+### Feature branches 
+
+Können abzweigen von:
+
+> **develop**
+
+Müssen wieder gemerged werden in:
+
+> **develop**
+
+Branch Namenskonvention:
+
+> Alles außer **master**, **develop**, **Release-\*** oder **Hotfix-\***
+
+Feature-Branches werden verwendet, um neue Features für die bevorstehende oder eine ferne Zukunft Release zu entwickeln. Wenn man die Entwicklung eines Merkmals beginnt, kann das Release, in die diese Funktion eingebaut wird, noch unbekannt sein. Das Wesen eines Feature Branches ist, dass er existiert, solange das Feature in der Entwicklung ist. Er wird aber schließlich wieder in **develop** gemerged (um das neue Feature der kommenden Veröffentlichung hinzufügen) oder verworfen (im Falle eines enttäuschenden Experiments).
+
+Feature-Zweige existieren häufig nur im Entwickler-Repos, nicht im **origin**. Es kann jedoch sinnvoll sein, Feature Branches auf github zu pushen, damit Andere die Entwicklung testen und/oder kommentieren können.
+
 ### to be continued...
