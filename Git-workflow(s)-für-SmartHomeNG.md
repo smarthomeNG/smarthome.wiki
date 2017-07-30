@@ -32,4 +32,18 @@ Wenn der Quellcode im **develop** Branch einen stabilen Punkt erreicht und berei
 
 Deshalb ist jedes Mal wenn Änderungen wieder in den **master** gemerged werden, per Definition ein neues Produktions-Release.
 
+## Unterstützende Zweige/Branches
+
+Neben den Hauptzweigen **master** und **develop** nutzt unser Entwicklungsmodell eine Vielzahl von unterstützenden Branches, um die parallele Entwicklung zwischen den Teammitgliedern zu erleichtern, die Verfolgung von Features zu erleichtern, sich auf Produktionsfreigaben vorzubereiten und bei der schnellen Fehlerbehebung zu helfen. Anders als die Hauptzweige haben diese Zweige immer eine begrenzte Lebensdauer, da sie schließlich entfernt werden.
+
+Die verschiedenen Arten von Zweigen, die wir verwenden können, sind:
+
+* Feature Branches
+* Release Branches
+* Hotfix Branches
+
+Jeder dieser Zweige hat einen bestimmten Zweck und ist an strenge Regeln gebunden, welche Zweige ihre Ursprungszweige sein können und welche Zweige ihre Zusammenführungsziele sein müssen. Wir werden in einer Minute durch sie gehen.
+
+Keineswegs sind diese Zweige "besonders" aus technischer Sicht. Die Zweigarten werden durch die Art und Weise, wie wir sie verwenden, kategorisiert. Sie sind natürlich normale Git-Zweige.
+
 ### to be continued...
