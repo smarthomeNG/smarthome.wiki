@@ -1,12 +1,14 @@
 ## Release Management 
 
+Auf dieser Seite werden die notwendigen Schritte zur Erstellung eines neuen Releases von SmartHomeNG beschrieben. Doese Schritte setzen auf dem Git Workflow Git-flow auf.
+
 ## Git Workflow für das Release Management
 
 Der Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-für-SmartHomeNG]] ausführlich beschrieben.
 
 Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet.
 
-### Release einer neuen Version
+### Release einer neuen Version von SmartHomeNG
 
 Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig eine neue Version (master) zu Releasen:
 
@@ -21,3 +23,9 @@ Im smarthome repository:
 
 Nach einer Karenzzeit:
 * im smartome repository den release Zweig löschen
+
+### Release einer neuen Version der Plugins
+
+Liste der Schritte, die notwendig sind um einen neuen **master** Zweig des plugin-Repositories zu erzeugen (Plugin-Release):
+
+#### to be continued...
