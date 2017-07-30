@@ -76,9 +76,11 @@ Zum Start der Arbeit an einem neuen Feature, erzeuge einen Branch von **develop*
 > $ Git checkout -b myfeature develop
 > ```
 
-Oder mit SourceTree mit dem Befehl **Branch**:
+Oder mit **SourceTree**:
 
-<img width="50%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_branch.jpg">
+* mit dem Befehl **Branch**:
+
+    <img width="50%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_branch.jpg">
 
 #### Einen fertigen Feature-Branch in **develop** integrieren
 
@@ -115,5 +117,17 @@ Vergleiche:
 Im zweiten Fall ist es unmöglich, aus der Git-Geschichte zu sehen, welche der Commit-Objekte zusammen ein Feature implementiert haben - man müsste manuell alle Log-Meldungen lesen. Das Zurücksetzen eines ganzen Merkmals (d.h. eine Gruppe von Commits), ist im zweiten Fall gruselig, während es leicht gemacht wird, wenn das Flag --no-ff verwendet wurde.
 
 Ja, es werden ein paar mehr (leere) Commit-Objekte erstellt, aber der Vorteil überwiegt die Nachteile.
+
+Oder mit **SourceTree**:
+
+* den Featurebranch (**myfeature**) auschecken
+* mit dem Befehl **Merge**:
+
+    <img width="70%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_merge.jpg">
+
+* mit dem Befehl **Branch** den Featurebranch löschen
+
+    <img width="50%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_branch_delete.jpg">
+
 
 ### to be continued...
