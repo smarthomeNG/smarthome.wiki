@@ -60,6 +60,8 @@ Branch Namenskonvention:
 
 > Alles außer **master**, **develop**, **Release-\*** oder **Hotfix-\***
 
+<img width="15%" alt="git-flow Feature-Branch" src="http://nvie.com/img/fb@2x.png">
+
 Feature-Branches werden verwendet, um neue Features für die bevorstehende oder eine ferne Zukunft Release zu entwickeln. Wenn man die Entwicklung eines Merkmals beginnt, kann das Release, in die diese Funktion eingebaut wird, noch unbekannt sein. Das Wesen eines Feature Branches ist, dass er existiert, solange das Feature in der Entwicklung ist. Er wird aber schließlich wieder in **develop** gemerged (um das neue Feature der kommenden Veröffentlichung hinzufügen) oder verworfen (im Falle eines enttäuschenden Experiments).
 
 Feature-Zweige existieren häufig nur im Entwickler-Repos, nicht im **origin**. Es kann jedoch sinnvoll sein, Feature Branches auf github zu pushen, damit Andere die Entwicklung testen und/oder kommentieren können.
