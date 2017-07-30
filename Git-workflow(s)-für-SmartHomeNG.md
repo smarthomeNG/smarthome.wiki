@@ -13,6 +13,23 @@ Der graphische Git Client SoureTree von Atlassian unterstützt **Gitflow**. Ein 
 
 ## Gitflow Überblick
 
-<img width="75%" alt="git-flow" src="http://nvie.com/img/git-model@2x.png">
+<img width="50%" alt="git-flow" src="http://nvie.com/img/git-model@2x.png">
 
-To be continued...
+## Die Haupt-Zweige/Branches
+
+Im Kern ist das Entwicklungsmodell sehr stark von vorhandenen Modellen. Der zentrale Repo hält zwei Branches (Zweige) mit einer unendlichen Lebensdauer:
+
+* master
+* develop
+
+Der **master** Branch (origin/master) sollte jedem Git-Benutzer vertraut sein. Parallel zum **master** Branch existiert ein weiterer Branch namens **develop**.
+
+Wir betrachten **origin/master** als Hauptzweig, wo der Quellcode von HEAD immer einen **produktionsbereiten Zustand** reflektiert.
+
+Wir betrachten den **origin/develop** den Hauptzweig, wo der Quellcode von HEAD immer einen Zustand mit den **zuletzt gelieferten Entwicklungsänderungen** für die nächste Version widerspiegelt. Manche nennen dies die "Integration-Branch".
+
+Wenn der Quellcode im **develop** Branch einen stabilen Punkt erreicht und bereit ist, freigegeben zu werden, sollten alle Änderungen wieder in den Master verschmolzen und dann mit einer Freigabenummer versehen werden. Wie dies im Detail geschehen wird, wird unten erörtert.
+
+Deshalb ist jedes Mal wenn Änderungen wieder in den **master** gemerged werden, per Definition ein neues Produktions-Release.
+
+### to be continued...
