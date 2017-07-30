@@ -65,11 +65,11 @@
 * visu_websocket
     * Funktion url() hinzugefügt, um bei smartVISU Clients einen Seitenwechsel zu veranlassen. (Benötigt einen modifizierten io_smarthome.py.js Treiber in der smartVISU 2.8 oder die noch nicht releaste smartVISU 2.9)
 
-## Was ist geändert
+## Was wurde geändert
 
 - OpenEnergyMonitor: Das Plugin Verzeichnis ist jetzt lower-case
 
 ## Was ist nicht mehr enthalten
 
-- visu-Plugin entfernd
+- visu-Plugin entfernt
 - modbus-Plugin entfernt
