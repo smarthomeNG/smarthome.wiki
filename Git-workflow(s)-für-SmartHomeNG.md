@@ -13,6 +13,6 @@ Der graphische Git Client SoureTree von Atlassian unterstützt **Gitflow**. Ein 
 
 ## Gitflow Überblick
 
-![](http://nvie.com/img/git-model@2x.png)
+<img width="75%" alt="git-flow" src="http://nvie.com/img/git-model@2x.png">
 
 To be continued...
