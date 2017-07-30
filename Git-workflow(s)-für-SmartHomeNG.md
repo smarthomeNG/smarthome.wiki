@@ -13,11 +13,7 @@ Der graphische Git Client SoureTree von Atlassian unterstützt **Gitflow**. Ein 
 
 ## Gitflow Überblick
 
-[[assets/gitflow_git-model@2x.png]]
-
-<img width="20%" alt="git-flow" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_git-model@2x.png">
-
-<img width="70%" alt="git-flow" src="http://nvie.com/img/git-model@2x.png">
+<img width="70%" alt="git-flow" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_git-model@2x.png">
 
 ## Die Haupt-Zweige/Branches
 
@@ -52,7 +48,7 @@ Keineswegs sind diese Zweige "besonders" aus technischer Sicht. Die Zweigarten w
 
 ### Feature branches 
 
-<img width="15%" alt="git-flow Feature-Branch" src="http://nvie.com/img/fb@2x.png">
+<img width="15%" alt="git-flow Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_fb@2x.png">
 
 Können abzweigen von:
 
@@ -110,7 +106,7 @@ Das -no-ff-Flag veranlasst den Merge, immer ein neues Commit-Objekt zu erstellen
 
 Vergleiche:
 
-<img width="60%" alt="git-flow merge Feature-Branch" src="http://nvie.com/img/merge-without-ff@2x.png">
+<img width="60%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_merge-without-ff@2x.png">
 
 Im zweiten Fall ist es unmöglich, aus der Git-Geschichte zu sehen, welche der Commit-Objekte zusammen ein Feature implementiert haben - man müsste manuell alle Log-Meldungen lesen. Das Zurücksetzen eines ganzen Merkmals (d.h. eine Gruppe von Commits), ist im zweiten Fall gruselig, während es leicht gemacht wird, wenn das Flag --no-ff verwendet wurde.
 
