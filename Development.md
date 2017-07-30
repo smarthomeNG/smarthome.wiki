@@ -4,6 +4,8 @@
 
 [[Frameworks]]
 
+[[Git-Workflow(s)-für-SmartHomeNG]]
+
 [[ReleaseManagement]]
 
 [[Versionsnummern]]
