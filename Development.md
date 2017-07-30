@@ -48,6 +48,6 @@ Wer sich an der Weiterentwicklung von SmartHomeNG beteiligen möchte, sollte fü
 9. Pull Request stellen
 
 Prinzipiell ist die Vorgehensweise unten abgebildet.
-<img width="50%" alt="git-flow" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_git-model@2x.png">
+<img width="60%" alt="git-flow" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_git-model@2x.png">
 
 Detaillierter auch zu finden unter [[Git-Workflow(s)-für-SmartHomeNG]].
