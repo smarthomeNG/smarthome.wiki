@@ -24,8 +24,16 @@ Im smarthome repository:
 Nach einer Karenzzeit:
 * im smartome repository den release Zweig löschen
 
+
 ### Release einer neuen Version der Plugins
 
 Liste der Schritte, die notwendig sind um einen neuen **master** Zweig des plugin-Repositories zu erzeugen (Plugin-Release):
+
+#### to be continued...
+
+
+### Release einer neuen Version **eines** Plugins
+
+Liste der Schritte, die notwendig sind um ein Plugin in den **master** Zweig des plugin-Repositories zu überführen (Einzel-Release):
 
 #### to be continued...
