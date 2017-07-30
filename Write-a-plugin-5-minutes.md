@@ -1,15 +1,28 @@
 Plugins are additions to the SmartHomeNG code that enable additional functions. Plugins are written in Python. To add a plugin you need the plugin code itself and an additional entry in the plugin.conf file. 
 A good basis for your own plugin is found in ``dev/sample_plugin/__init__.py``
 
-#Plugin description
+# Plugin description
 
 ## The plugin configuration file
-The file plugin.conf is normally located in the subdirectory ``etc`` of SmartHomeNG base directory. It tells SmartHomeNG which plugins to load and where to find them. The following box is a typical entry for your new plugin in that file.
+The file plugin.conf is normally located in the subdirectory ``etc`` of SmartHomeNG base directory. It tells SmartHomeNG which plugins to load and where to find them. The following box is a typical entry for your new plugin in that file (old configuration file format.
 
+```
+    # etc/plugin.conf
     [myplugin]
         class_name = Myplugin
         class_path = plugins.myplugin
         Parameter1 = 42
+```
+
+In the new configuration file format (yaml) the entry looks like this:
+
+```yaml
+    # etc/plugin.yaml
+    myplugin:
+        class_name: Myplugin
+        class_path: plugins.myplugin
+        Parameter1: 42
+```
 
 Let's look at the parameters:
 
@@ -37,7 +50,7 @@ The name of the directory where the plugin files reside **in has to be in lower 
 
 In addition you need to write your own functions for the plugin. Normally those functions are executed by the sharthome.py scheduler. You can program the scheduler to call your functions at specified times or cycles. See chapter “The Scheduler” for more information.
 
-```
+```python
 #!/usr/bin/env python3
 
 import logging
@@ -101,8 +114,10 @@ This is called when SmartHomeNG shuts down. This is the right place to close fil
 
 `def parse_item(self, item):`
 
-This function is called for each item during startup when SmartHomeNG reads the item.conf file. You can access item parameters and start according action here. For example you have the following item defined in …/items/smarthome.conf
+This function is called for each item during startup when SmartHomeNG reads the item.conf file. You can access item parameters and start according action here. For example you have the following item defined in …/items/xxx.conf
 
+``` 
+    # items/xxx.conf
     [upstairs]
         [[lamp]]
             type = bool
@@ -110,14 +125,30 @@ This function is called for each item during startup when SmartHomeNG reads the 
             ivalue = 1
             knx_dpt = 1
             …
+```
+
+Using the new configuration file format the configuration looks like this:
+
+```yaml
+    # items/xxx.yaml
+    upstairs:
+        lamp:
+            type: bool
+            visu_acl: rw
+            ivalue: 1
+            knx_dpt: 1
+            …
+```
 
 You can access the parameter ivalue using the following code:
 
+```python
     if 'ivalue' in item.conf:
         ad=item.conf['ivalue']
         return self.update_item
     else:
         return None
+```
 
 Here you check if the parameter ivalue is defined in the item. It case it is, the variable ad is set to the parameter value and the function update_item is returned. The function update_item is called each time when the item changes. Each time the lamp is switched on or off by KNX or something else, the function update_item is called.
 The paramter values are always string values. Even if you set ivalue=1 in the plugin.conv your code
@@ -128,18 +159,32 @@ If the parameter ivalue is not in the item definition, nothing is done and a cha
 
 This function called for each logic during startup when SmartHomeNG reads the logic.conf file. You can access logic parameters and start according action here. For example you have the following logic defined in …/etc/logic.conf
 
+```
+    etc/logic.conf
     [jalousie_up]
-       filename = jalousie-up.py
-       crontab = sunrise+20m
-       some_plugin_setting = send-notify
+        filename = jalousie-up.py
+        crontab = sunrise+20m
+        some_plugin_setting = send-notify
+```
+
+Using the new configuration fiel format, the configuration looks like this:
+
+```yaml
+    etc/logic.yaml
+    jalousie_up:
+        filename: jalousie-up.py
+        crontab: sunrise+20m
+        some_plugin_setting: send-notify
+```
 
 A plugin can now check the `some_plugin_setting` to find logics where the execution is interesting for it. The following implementation could be used to register a hook for such logics:
 
+```python
     if 'some_plugin_setting' in logic.conf:
         return self.run_logic
     else:
         return None
-
+```
 
 `def update_item(self, item, caller=None, source=None, dest=None):`
 
@@ -163,13 +208,14 @@ This is like the `update_item()` method except that it is called on logic execut
 
 Besides those pre-defined functions you can define additional functions that are needed for your plugin.
 
-#SmartHomeNG functions
+# SmartHomeNG functions
 
-##The Scheduler
+## The Scheduler
 
 The scheduler is one of the most important functions of SmartHomeNG It is the main time machine that starts functions at specified times. In order for your own functions to be executed you need to propagate them to the scheduler. You do this by calling certain scheduler functions. The scheduler is part of SmartHomeNG, so you need to access it using the variable you defined in the __init__ function. The most important function is add:
 
-###Add
+### Add
+```python
     self._sh.scheduler.add(name,
                            obj,
                            prio=3,
@@ -178,6 +224,7 @@ The scheduler is one of the most important functions of SmartHomeNG It is the ma
                            value=None,
                            offset=None,
                            next=None)
+```
 
 scheduler.add adds an entry to the scheduler. You need to call it with at least three parameters, the name, object and one timing parameter. 
 
@@ -201,19 +248,23 @@ Cycle is an integer value of seconds. It tells the scheduler to call your functi
 
 The parameter value allows you to pass parameters to the function that is called be the scheduler. You can use a keyworded variable list of parameters. Define you function in the following way:
 
+```python
     _bla(self, **kwargs):
         if 'heinz' in kwargs:
             logger.info("found")
             em = kwargs['heinz']
+```
 
 In that case you should call the scheduler with a value list:
 
+```python
     self._sh.scheduler.add('name',
                            self._bla,
                            value={'heinz': bla, 'tom': 10},
                            next=_ndate)
+```
 
-****Warning: Passing values via the scheduler only woks when the scheduler is called with one single trigger time using the “next” parameter. When the scheduler is called with cycle, no parameters are passed to the called function.
+> **Warning**: Passing values via the scheduler only works when the scheduler is called with one single trigger time using the “next” parameter. When the scheduler is called with cycle, no parameters are passed to the called function.
 
 `offset=int`
 
@@ -223,19 +274,29 @@ Offset is a value in seconds that works together with cycle. It defines the dela
 
 Next is a time object that tells the scheduler to trigger once at a specified time. It is a date object that you create e.g. using datetime like here:
 
+```python
     nd=datetime.strptime('Jan 14 2015 8:09PM','%b %d %Y %I:%M%p').replace(tzinfo=self._sh.tzinfo())
+```
+
 Important: It is important to include the time zone info in the object. Otherwise the scheduler will crash. Here we use the time zone info from SmartHomeNG.
 
-###Remove
+### Remove
+
+```python
     self._sh.scheduler.remove(name)
+```
+
 The function remove removes an entry from the scheduler.
 
 `Name=string`
 
 Name is a string value with the name of the entry.
 
-##Finding Items
+## Finding Items
+
+```python
     sh.return_item(item_path)
+```
 
 Return_item allows you to find an item by its name.
 
@@ -245,7 +306,7 @@ The path of the item as defined in the items configuration file e.g. Floor1.Room
 The function returns the item object which can be called to modify the value or access other
 properties.
 
-##Modifiy Items
+## Modifiy Items
 An item can be modified by calling it like a function.
 
 `item(value, caller)`
@@ -258,5 +319,5 @@ The value that the item is set to. For a binary item is it True or False.
 
 A name you choose the names the one who made the change to the item. This is passed caller argument of the function update_item.
 
-#Summary
+# Summary
 ![Summary](http://www.buchmann.ruhr/smarthome/pluginsummary.png)
