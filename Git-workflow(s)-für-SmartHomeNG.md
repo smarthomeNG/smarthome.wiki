@@ -60,7 +60,7 @@ Müssen wieder gemerged werden in:
 
 Branch Namenskonvention:
 
-> Alles außer **master**, **develop**, **Release-\*** oder **Hotfix-\***
+> Alles außer **master**, **develop**, **release-\*** oder **hotfix-\***
 
 Feature-Branches werden verwendet, um neue Features für die bevorstehende oder eine ferne Zukunft Release zu entwickeln. Wenn man die Entwicklung eines Merkmals beginnt, kann das Release, in die diese Funktion eingebaut wird, noch unbekannt sein. Das Wesen eines Feature Branches ist, dass er existiert, solange das Feature in der Entwicklung ist. Er wird aber schließlich wieder in **develop** gemerged (um das neue Feature der kommenden Veröffentlichung hinzufügen) oder verworfen (im Falle eines enttäuschenden Experiments).
 
@@ -128,6 +128,80 @@ Oder mit **SourceTree**:
 * mit dem Befehl **Branch** den Featurebranch löschen
 
     <img width="50%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_branch_delete.jpg">
+
+### Release branches 
+
+Können abzweigen von:
+
+> **develop**
+
+Müssen wieder gemerged werden in:
+
+> **develop** und **master
+
+Branch Namenskonvention:
+
+> **release-\***
+
+Relase-Branches unterstützen die Vorbereitung der Freigabe einer neuen Version. Sie erlauben Last-Minute-Fixes. Darüber hinaus erlauben sie die Vorbereitung von Metadaten für eine Freigabe (Versionsnummer, Builddaten usw.). Wenn all diese Arbeit auf einem Release-Zweig gemacht wird, wird der **develop** Branch frei, um Features für die nächste große Version zu entwickeln.
+
+Der entscheidende Moment, um einen neuen Release-Zweig von der Entwicklung zu verzweigen, ist, wenn er (fast) den gewünschten Zustand der neuen Version reflektiert. Zumindest alle Features, die für das Release vorgesehen sind, müssen zu diesem Zeitpunkt in **develop** zusammengeführt worden sein. Alle Funktionen, die auf zukünftige Releases ausgerichtet sind, können nicht - **sie müssen warten**, bis der Release-Zweig abgezweigt ist. Vorher ist eine Entwicklung für zukünftige Releases nur in Feature Branches möglich.
+
+Es ist genau zu Beginn eines Release-Zweigs, dass dem kommenden Release eine Versionsnummer zugewiesen wird - nicht früher. Bis zu diesem Moment spiegelte der Entwicklungszweig Änderungen für die "nächste Version", aber es ist unklar, ob diese "nächste Version" schließlich 0.3 oder 1.0 wird, bis der Release-Zweig gestartet wird. Diese Entscheidung wird zu Beginn des Release-Zweigs getroffen und wird nach den Regeln des Projekts für die Versionsnummerierung durchgeführt.
+
+#### Erstellen eines Release-Branches
+
+Release Branches werden aus dem **develop** Branch erstellt. Zum Beispiel, sagen Version 1.2 ist das aktuelle Produktion Release und wir haben ein größeres Release. Der Entwicklungsstand ist bereit für die "nächste Version" und wir haben beschlossen, dass dies Version 1.3 (statt 1.2.6 oder 2.0) werden wird. So zweigen wir einen Release Branch ab und geben dem Release-Zweig einen Namen, der die neue Versionsnummer widerspiegelt:
+
+> Switch to a new branch "release-1.3"
+> ```
+> $ git checkout -b release-1.3 develop
+> ```
+
+> Modify files to bump version to 1.3 (whatever has to be changed to bump version number).
+> ```
+> $ ./bump-version.sh 1.2
+> ```
+
+> ```
+> $ git commit -a -m "Bumped version number to 1.3"
+>    [release-1.2 74d9424] Bumped version number to 1.3
+>    1 files changed, 1 insertions(+), 1 deletions(-)
+> ```
+
+Nach dem Erstellen eines neuen Branches und dem Umschalten darauf ändern (bumpen) wir die Versionsnummer. Hier ist bump-version.sh ein fiktives Shell-Skript, das einige Dateien in der Arbeitskopie ändert, um die neue Version wiederzugeben. (Das kann natürlich ein manueller Wechsel sein - der Punkt ist, dass sich einige Dateien ändern.) Dann wird die neue Versionsnummer committed.
+
+Dieser neue Zweig kann für eine Weile existieren, bis das Release endgültig ausgerollt werden kann. Während dieser Zeit können Fehlerkorrekturen in diesem Zweig eingefügt werden (und nicht auf dem Entwicklungszweig). Das Hinzufügen großer neuer Features ist hier streng verboten. Sie müssen in **develop** gemerged werden und warten daher auf das nächste Release.
+
+Die Fehlerkorrekturen, die im Release Branch eingefügt wurden, werden (gleich oder) später mit einem Merge des Release Branches in den **develop** Branch überführt.
+
+#### Einen Release Branch abschließen
+
+Wenn der Zustand des Release-Zweigs bereit ist, ein echtes Release zu werden, müssen einige Aktionen durchgeführt werden. Zuerst wird der Release-Zweig in Master verschmolzen (Jeder Commit auf Master ist per Definition ist eine neue Version). Als nächstes muss dieses Commit auf den **master** Branch für eine einfache zukünftige Bezugnahme auf diese historische Version markiert (getagged)  werden. Schließlich müssen die Änderungen, die auf dem Release-Zweig vorgenommen werden, in die Entwicklung zurückgeführt werden, so dass zukünftige Releases auch diese Bug-Fixes enthalten.
+
+Die ersten beiden Schritte in Git:
+
+> Switch to branch 'master'
+> ```
+> $ git checkout master
+> ```
+
+> Merge the release branch into 'master'
+> ```
+> $ git merge --no-ff release-1.2
+>     Merge made by recursive.
+>     (Summary of changes)
+> ```
+
+> Tag the release
+> ```
+> $ git tag -a 1.2
+> ```
+
+Alternativ kann das Tag auf den Commit gebunden werden:
+> ```
+> $ git tag 1.2 <commit>
+> ```
 
 
 ### to be continued...
