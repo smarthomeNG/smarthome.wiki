@@ -1,4 +1,4 @@
-#Einleitung
+# Einleitung
 
 Dieses kleine Tutorial zum Einrichten von PyCharm richtet sich an alle, die Plugins für SmartHomeNG entwickeln und testen wollen. PyCharm bietet die Möglichkeit nicht nur das eigene, sondern auch das komplette SmartHomeNG-Framework zu debuggen. An dieser Stelle ein paar Highlights von PyCharm:
 * Remote-Debugging
@@ -9,7 +9,7 @@ Dieses kleine Tutorial zum Einrichten von PyCharm richtet sich an alle, die Plug
 Die folgende Anleitung bezieht sich auf die Installation von PyCharm (Professional Edition) auf einem Linux-System. Prinzipiell sollten die meisten Schritte / Funktionen auch auf Windows- und Mac OS Systemen funktionieren. Achtung: das hier beschriebene remote debugging funktioniert nur mit der Professional Edition von PyCharm!
 
 
-#Installation
+# Installation
 
 Ladet euch die aktuellste Version von der [Jetbrains-Website](http://www.jetbrains.com/pycharm/download/)
 herunter (Stand 2014-02-07: Version 3.1). Kopiert die heruntergeladene Datei (Stand 2014-02-07: pycharm-professional-3.1.tar.gz) an den Ort, an dem ihr PyCharm installieren wollt. In dieser Beispielinstallation wählen wir das Home-Verzeichnis des Nutzers.
@@ -26,7 +26,7 @@ Wir wechseln in das PyCharm-Verzeichnis und starten PyCharm:
 
 `./pycharm.sh`
 
-#Einrichten des Projekts SmartHomeNG 
+# Einrichten des Projekts SmartHomeNG 
 
 Auf das Erstellen eines Forks von SmartHomeNG möchte ich an dieser Stelle nicht detaillierter Eingehen und verweise stattdessen auf folgende Seite:
 
