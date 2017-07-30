@@ -38,9 +38,9 @@ Neben den Hauptzweigen **master** und **develop** nutzt unser Entwicklungsmodell
 
 Die verschiedenen Arten von Zweigen, die wir verwenden können, sind:
 
-* Feature Branches
-* Release Branches
-* Hotfix Branches
+* [Feature Branches](#feature-branches)
+* [Release Branches](#release-branches)
+* [Hotfix Branches](#hotfix-branches)
 
 Jeder dieser Zweige hat einen bestimmten Zweck und ist an strenge Regeln gebunden, welche Zweige ihre Ursprungszweige sein können und welche Zweige ihre Zusammenführungsziele sein müssen. Wir werden in einer Minute durch sie gehen.
 
@@ -160,7 +160,7 @@ Release Branches werden aus dem **develop** Branch erstellt. Zum Beispiel, sagen
 
 > Modify files to bump version to 1.3 (whatever has to be changed to bump version number).
 > ```
-> $ ./bump-version.sh 1.2
+> $ ./bump-version.sh 1.3
 > ```
 
 > ```
@@ -188,20 +188,52 @@ Die ersten beiden Schritte in Git:
 
 > Merge the release branch into 'master'
 > ```
-> $ git merge --no-ff release-1.2
+> $ git merge --no-ff release-1.3
 >     Merge made by recursive.
 >     (Summary of changes)
 > ```
 
 > Tag the release
 > ```
-> $ git tag -a 1.2
+> $ git tag -a 1.3
 > ```
 
 Alternativ kann das Tag auf den Commit gebunden werden:
 > ```
-> $ git tag 1.2 <commit>
+> $ git tag 1.3 <commit>
 > ```
+
+-----
+
+Das Release ist nun fertig und wurde für zukünftige Referenz markiert.
+
+Um die Änderungen die im Release-Branch gemacht wurden zu erhalten, müssen wir diese wieder in die Entwicklung zu bringen.
+
+In Git:
+
+> Switched to branch 'develop'
+> ```
+> $ git checkout develop
+> ```
+
+> ```
+> $ git merge --no-ff release-1.3
+>     Merge made by recursive.
+>     (Summary of changes)
+> ```
+
+-----
+
+Dieser Schritt kann zu einem Merge-Konflikt führen (wahrscheinlich sogar, da wir die Versionsnummer geändert haben). Wenn ja, beheben und committen.
+
+Jetzt sind wir wirklich fertig und der Release-Zweig kann entfernt werden, da wir es nicht mehr brauchen:
+
+> ```
+> $ git branch -d release-1.3
+>     Deleted branch release-1.3 (was ff452fe).
+> ```
+
+### Hotfix Branches
 
 
 ### to be continued...
