@@ -250,5 +250,11 @@ Branch Namenskonvention:
 
 > **hotfix-\***
 
+Hotfix-Branches sind den Release-Branches sehr ähnlich. Auch sie sollen für eine neue Produktionsfreigabe vorbereiten, wenn auch eine ungeplante. Sie ergeben sich aus der Notwendigkeit, sofort auf einen unerwünschten Zustand einer Live-Produktionsversion zu reagieren. Wenn ein kritischer Fehler in einer Produktionsversion sofort aufgelöst werden muss, kann ein Hotfix-Zweig aus dem entsprechenden Tag auf dem Master-Zweig abgezweigt werden, der die Produktionsversion markiert.
+
+Das Essenzielle ist, dass die Arbeit der Teammitglieder (auf dem **develop** Branch) fortfahren kann, während eine andere Person eine schnelle Produktionsreparatur vorbereitet.
+
+#### Erstellen eines Hotfix-Branches
+
 
 ### to be continued...
