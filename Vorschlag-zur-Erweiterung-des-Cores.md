@@ -18,7 +18,7 @@ Alle konfigurierten Module werden geladen und initialisiert, bevor die Plugins g
 
 Die Module werden in einem Verzeichnis **modules** abgelegt und mit einem Loader ähnlich zum Plugin-Loader geladen.
 
-Die Konfiguration der Module erfolgt durch eine Datei **etc/module.yaml**, die einen zu **etc/plugin,yaml** kompatiblen Syntax hat:
+Die Konfiguration der Module erfolgt durch eine Datei **etc/module.yaml**, die einen zu **etc/plugin.yaml** kompatiblen Syntax hat:
 
 ```yaml
 modul1:
@@ -57,6 +57,8 @@ Allerdings bin ich auch der Meinung, das Backend als festen Bestandteil des Core
 Dazu sollten einige Funktionen des Backends erweitert werden.
 BMX
 
+> Das backend kann man in einem späteren Schritt sicher auch von einem Plugin zu einem Modul machen. Das sehe ich im Moment allerdings nicht als Priorität. Wir haben auch noch andere Plugins, die näher am Core sind, da sie nicht nur das Standard Plugin-Interface nutzen (z.B. CLI). Wir müssen uns bei der Weiterentwicklung nur bewusst sein, dass diese Core-nahen Plugins eine höhere Abhängigkeit zur Core Version haben als die anderen Plugins.
+msinn
 
 ## Kommentar 2
 
@@ -64,3 +66,10 @@ Wie bildest Du Abhängigkeiten zwischen Modulen ab? MQTT würde ich bspw. nicht 
 CherryPy als Pflicht könnte ggf auf schmalen Systemen wie dem Raspi1 problematisch sein. Ich frage mich aber auch, ob wir mit den Hardwareanforderungen nicht zumindest eine Stufe höher gehen wollen. Einen Raspi 3 sollte sich jeder leisten können. Wir sollten diese aber auch mal irgendwo grundlegend definieren. Gerade mit dem Database Plugin könnte eine 16gb SD Karte bspw. schnell eng werden.
 Ansonsten ansich eine gute Idee, ich habe nur Sorge, dass Einsteiger irgendwann schon am Konfigurieren scheitern. Wir brauchen mit einer solchen Sache dringend auch eine Möglichkeit neben dem direkten Editieren von Textfiles das Ganze komfortabler zu machen. Ich würde zudem noch nicht zu viele Modules vorsehen, da die 1.4 dann wieder wegen Aufwand unsererseits Ewigkeiten braucht. Wenn wir das machen sollte bspw. Blockly bis 1.5 warten und nur die Einbindung von Modules + die grafische Konfiguration Vorrang haben.
 psilo909
+
+> Um Module optional zu machen, damit Du MQTT nicht nutzen musst oder CherryPy auf schmalen Systemen nicht zu Problemen führt, ist meine Idee daraus einzelne Module zu machen und die Features nicht fest in den Core zu integrieren. Ob Du ein Modul verwenden möchtest, entscheidest Du in der Datei Datei **etc/module.yaml**, wo Du analog zur **etc/plugin.yaml** Module konfigurieren oder auskommentieren kannst.
+>
+> Ich würde initial auch nur CherryPy als Modul für die v.14 implementieren wollen. Die anderen Module hatte ich nur aufgeführt um die Idee der Module zu verdeutlichen.
+>
+> Die Sorge mit der Komplexität der Konfiguration habe ich auch. Deshalb möchte ich in Richtung einer Konfiguration über das Backend Plugin. Allerdings würde im aktuellen Zustand des Backends das Plugin für uns zu komplex zum maintainen. Deshalb möchte ich die Möglichkeit schaffen die html Oberfläche auf verschiedene Plugins aufzuteilen (im ersten Schritt Blockly ausgliedern). Blockly sehe ich im Moment auch eher in v1.5, schon weil dazu erstmal die Pflege der Logiken (incl. Config) erstmal aus shNG heraus möglich sein muss.
+msinn
