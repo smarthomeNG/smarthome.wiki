@@ -5,13 +5,13 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - Rechteverwaltung auf User und Gruppenbasis für externen Zugriff
 - Generisches REST API um andere Visu oder zusätzliche Programme einbinden zu können
 - Mehrere Instanzen
-- Unterstützung für Items die über mehrere Zeilen hinweg definiert werden (für bessere Lesbarkeit)
-- Unterstützung von YAML als Konfigurationsformat
-- Relative Pfadangaben für Items
+- Unterstützung für Items die über mehrere Zeilen hinweg definiert werden (für bessere Lesbarkeit) -> ist in v1.3 enthalten
+- Unterstützung von YAML als Konfigurationsformat -> ist in v1.3 enthalten
+- Relative Pfadangaben für Items -> ist in v1.3 enthalten
 - Item Schablonen (Templates) für Plugins
 - Multihost Modus (was auch immer das genau heißt?)
 - Gesundheitsprüfung mit Benutzerhinweis
-- Fehlertoleranz
+- Fehlertoleranz (was meint das? msinn)
 - Informationen über Updates von SmarthomeNG über das Backend und optional direktes Upgrade
 
 # Plugins
@@ -28,13 +28,13 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - wetter.at
 
 ## Änderungen im Kern
-- Datenbankschnittstelle optional mit MySQL/MariaSQL oder SQLite (in Entwicklung)
+- Datenbankschnittstelle optional mit MySQL/MariaSQL oder SQLite (in Entwicklung) -> ist in v1.3 enthalten
 - Log-level während der Laufzeit änderbar (--> Backend-Plugin)
 - Items während der Laufzeit ändern, neu erstellen oder löschen
-- Logiken während der Laufzeit ändern, neu erstellen oder löschen
+- Logiken während der Laufzeit ändern, neu erstellen oder löschen -> ist in v1.3 in Teilen enthalten (ändern & neu starten)
 
 ## Änderungen in Plugins
-- Aktualisierung des Plugins für Autogenerierung der smartVISU Seiten auf 2.9 der SmartVISU
+- Aktualisierung des Plugins für Autogenerierung der smartVISU Seiten auf 2.9 der SmartVISU (hat sich die SST auf smartVISU Seite geändert? msinn)
 
 ## Documentation
 - Code Dokumentation für den Kern und die PLugins mit SPHINX: http://www.sphinx-doc.org/en/stable/index.html
