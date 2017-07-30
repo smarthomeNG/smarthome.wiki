@@ -29,6 +29,8 @@ modul1:
     param3: z
 ```
 
+> Module können Parameter haben, müssen aber nicht.
+
 ## Ideen für Module
 
 Folgende Module schweben mir initial vor:
