@@ -66,4 +66,14 @@ Feature-Branches werden verwendet, um neue Features für die bevorstehende oder 
 
 Feature-Zweige existieren häufig nur im Entwickler-Repos, nicht im **origin**. Es kann jedoch sinnvoll sein, Feature Branches auf github zu pushen, damit Andere die Entwicklung testen und/oder kommentieren können.
 
+#### Erstellen eines Feature-Branches
+
+Zum Start der Arbeit an einem neuen Feature, erzeuge einen Branch von **develop**.
+
+> Switch to a new branch "myfeature"
+>
+> ```
+> $ Git checkout -b myfeature develop
+> ```
+
 ### to be continued...
