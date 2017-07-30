@@ -108,5 +108,8 @@ Vergleiche:
 
 <img width="60%" alt="git-flow merge Feature-Branch" src="http://nvie.com/img/merge-without-ff@2x.png">
 
+Im zweiten Fall ist es unmöglich, aus der Git-Geschichte zu sehen, welche der Commit-Objekte zusammen ein Feature implementiert haben - man müsste manuell alle Log-Meldungen lesen. Das Zurücksetzen eines ganzen Merkmals (d.h. eine Gruppe von Commits), ist im zweiten Fall gruselig, während es leicht gemacht wird, wenn das Flag --no-ff verwendet wurde.
+
+Ja, es werden ein paar mehr (leere) Commit-Objekte erstellt, aber der Vorteil überwiegt die Nachteile.
 
 ### to be continued...
