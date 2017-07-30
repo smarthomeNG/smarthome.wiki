@@ -106,7 +106,7 @@ Das -no-ff-Flag veranlasst den Merge, immer ein neues Commit-Objekt zu erstellen
 
 Vergleiche:
 
-<img width="50%" alt="git-flow merge Feature-Branch" src="http://nvie.com/img/merge-without-ff@2x.png">
+<img width="60%" alt="git-flow merge Feature-Branch" src="http://nvie.com/img/merge-without-ff@2x.png">
 
 
 ### to be continued...
