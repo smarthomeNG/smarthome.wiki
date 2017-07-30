@@ -1,6 +1,7 @@
 # Grundlagen
 Mit SmartHomeNG Release 1.2 wird das sog. SmartPlugin eingeführt. Jedes SmartHomeNG Plugin kann dafür von der Klasse SmartPlugin erben:
-```
+
+```python
  from lib.model.smartplugin import SmartPlugin
  [...] 
  class MySmartPlugin(SmartPlugin):
@@ -25,17 +26,32 @@ Für das Logging bitte am neuen [Loggingkonzept](https://github.com/smarthomeNG/
 # Multiinstanzfähigkeit von Plugins
 Instanzabhängige Itemattribute werden mit einen @ an die jew. Instanz des Plugins gebunden:
 `<item_attribute>@<instance_name> = xyz`. Konkret bspw. beim AVM Plugin:
+
 ```
 [...]
-[[wan]]   
-    [[[connection_status]]]
-        type = str
-        visu_acl = ro
-        avm_data_type@fritzbox_7490 = wan_connection_status
+    [[wan]]   
+        [[[connection_status]]]
+            type = str
+            visu_acl = ro
+            avm_data_type@fritzbox_7490 = wan_connection_status
 [...]
 ```
+
+Oder im neuen Konfigurationsformat:
+
+```yaml
+[...]
+    wan:
+        connection_status:
+            type: str
+            visu_acl: ro
+            avm_data_type@fritzbox_7490: wan_connection_status
+[...]
+```
+
 Um auf ein Instanzattribut zu prüfen bzw. auf den Wert des Instanzattributs eines Items aus dem Plugin zugreifen zu können, werden die Funktionen `has_iattr` und `get_iattr_value` verwendet. 
-```
+
+```python
 def has_iattr(self, conf, attr):
     """
         checks item conf for an attribute
@@ -57,13 +73,16 @@ def get_iattr_value(self, conf, attr):
         __value = conf["%s@*"%attr]
     return __value
 ```
+
 Am Beispiel des AVM Plugins ginge das also bspw. wie folgt:
-```
+
+```python
 self.get_iattr_value(item.conf, 'avm_data_type')
 ```
 
 Wird im Plugin ein scheduler verwendet, nimmt er wie im folgenden Beispiel automatisch den Namen der jew. Plugin-Instanz an:
-``` 
+
+```python
 self._sh.scheduler.add(__name__, self._update_loop, prio=5, cycle=self._cycle, offset=2)
 ```
 
