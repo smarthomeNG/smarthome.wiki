@@ -29,6 +29,7 @@ Plugin Erweiterungen:
 
 Core:
 * Schreibender Zugriff auf Konfigurationsdateien (yaml)
+* Einführung von Modulen zur Erweiterung der Core Funktionalität
 
 ### Steckbrief (was steckt bereits im DEV der 1.4)
 
