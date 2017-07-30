@@ -42,7 +42,7 @@ Die verschiedenen Arten von Zweigen, die wir verwenden können, sind:
 * [Release Branches](#release-branches)
 * [Hotfix Branches](#hotfix-branches)
 
-Jeder dieser Zweige hat einen bestimmten Zweck und ist an strenge Regeln gebunden, welche Zweige ihre Ursprungszweige sein können und welche Zweige ihre Zusammenführungsziele sein müssen. Wir werden in einer Minute durch sie gehen.
+Jeder dieser Zweige hat einen bestimmten Zweck und ist an strenge Regeln gebunden, welche Zweige ihre Ursprungszweige sein können und welche Zweige ihre Zusammenführungsziele sein müssen. Wir werden in einer Minute durch die einzelnen Branches gehen.
 
 Keineswegs sind diese Zweige "besonders" aus technischer Sicht. Die Zweigarten werden durch die Art und Weise, wie wir sie verwenden, kategorisiert. Sie sind natürlich normale Git-Zweige.
 
@@ -158,12 +158,9 @@ Release Branches werden aus dem **develop** Branch erstellt. Zum Beispiel, sagen
 > $ git checkout -b release-1.3 develop
 > ```
 
-> Modify files to bump version to 1.3 (whatever has to be changed to bump version number).
+> Modify files to bump version to 1.3.
 > ```
 > $ ./bump-version.sh 1.3
-> ```
-
-> ```
 > $ git commit -a -m "Bumped version number to 1.3"
 >    [release-1.2 74d9424] Bumped version number to 1.3
 >    1 files changed, 1 insertions(+), 1 deletions(-)
@@ -256,5 +253,86 @@ Das Essenzielle ist, dass die Arbeit der Teammitglieder (auf dem **develop** Bra
 
 #### Erstellen eines Hotfix-Branches
 
+Hotfix-Zweige werden aus dem **master Branch erstellt. Zum Beispiel: sagen wir Version 1.3 ist das aktuelle Produktion Release und verursacht Probleme durch einen schweren Bug. Aber Veränderungen in der Entwicklung sind noch nicht stabil. Wir können dann einen Hotfix-Zweig abzweigen und das Problem beheben:
 
-### to be continued...
+> Switch to a new branch "hotfix-1.3.1"
+> ```
+> $ git checkout -b hotfix-1.3.1 master
+> ```
+
+> Modify files to bump version to 1.3.1.
+> ```
+> $ ./bump-version.sh 1.3.1
+> $ git commit -a -m "Bumped version number to 1.3.1"
+>     [hotfix-1.3.1 41e61bb] Bumped version number to 1.3.1
+>     1 files changed, 1 insertions(+), 1 deletions(-)
+> ```
+
+-----
+
+Nicht vergessen die Versionsnummer nach dem Branch anzupassen!
+
+Anschließend den Fehler beheben und den Fix in einem oder mehreren separaten Commits mergen.
+
+> ```
+> $ git commit -m "Fixed severe production problem"
+>     [hotfix-1.3.1 abbe5d6] Fixed severe production problem
+>     5 files changed, 32 insertions(+), 17 deletions(-)
+
+-----
+
+#### Einen Hotfix Branch abschließen
+
+Wenn der Fix fertig ist, muss der Bugfix wieder in den **master** gemerged werden, er muss aber auch in den **develop** Branch integriert werden, um sicherzustellen, dass der Bugfix auch in der nächsten Version enthalten ist. Dies ist sehr ähnlich wie Release-Branches abgeschlossen werden.
+
+Zuerst den Master aktualisieren und das Release Taggen.
+
+> Switch to branch 'master'
+> ```
+> $ git checkout master
+> ```
+
+> Merge hotfix into 'master'
+> ```
+> $ git merge --no-ff hotfix-1.3.1
+>     Merge made by recursive.
+>     (Summary of changes)
+> ```
+
+> Tag 'master'
+> ```
+> $ git tag -a 1.3.1
+> ```
+
+Alternativ kann das Tag auf den Commit gebunden werden:
+> ```
+> $ git tag 1.3.1 <commit>
+> ```
+
+-----
+
+Als nächstes gehört der Bugfix auch in den **develop** Branch:
+
+> Switch to branch 'develop'
+> ```
+> $ git checkout develop
+> ```
+
+> Merge hotfix into 'develop'
+> ```
+> $ git merge --no-ff hotfix-1.2.1
+>     Merge made by recursive.
+>     (Summary of changes)
+> ```
+
+-----
+
+Die einzige Ausnahme von der Regel hier ist, dass wenn ein Release-Zweig derzeit existiert, die Hotfix-Änderungen in diesen Release-Zweig gemerged werden müssen, anstatt in **develop**. Das Back-Merging des Bugfixes in den Release-Zweig wird schließlich dazu führen, dass der Bugfix in **develop** gemerged wird, wenn der Release-Zweig beendet ist. (Wenn die Arbeit in der Entwicklung sofort verlangt dieses Bugfix und kann nicht warten, bis die Release-Zweig beendet werden, kann bereits jetzt der Release Branch mit dem Bugfix in **develop** gemerged werden.)
+
+Abschließend den Hotfix Branch entfernen:
+
+> ```
+> $ git branch -d hotfix-1.3.1
+>     Deleted branch hotfix-1.3.1 (was abbe5d6).
+> ```
+
