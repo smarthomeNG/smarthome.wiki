@@ -49,19 +49,21 @@ Mittels `show databases;` kann man nun prüfen, ob eine Datenbank namens `smarth
 Der neue User ist in der Datenbank `mysql` in der Tabelle `users` zu finden:
 ```
 use mysql;
-select * from user;
+select Host, User from user;
 ```
 Im Output sollte nun eine Zeile mit IP des SmartHomeNG Servers und dem User "smarthome" sichtbar sein.
 
 Die vergebenen PRIVILEGES auf die smarthome_db sind via
 ```
-select * from db; 
+select Host, Db, USer from db; 
 ```
 zu sehen. Auch hier sollte der Username, die IP und die Datenbank auftauchen.
 
+Mit ``exit`` geht es zurück zur Shell.
+
 ### SmartHomeNG und Datenbank auf **getrennten** Maschinen/IPs
 
-Sind SmartHomeNG und Datenbank getrennt, muss zusätzlich der Eintrag `bind-address` in der /etc/mysql/my.cnf angepasst werden. Dieser kann entweder auskommentiert werden (jeder Rechner kann mit Angabe von User und Passwort auf die DB verbinden) oder explizit die IP des SmartHomeNG Servers gesetzt werden. Mehrere IPs sind nicht möglich. Soll daher auch vom Datenbank-Server zugegriffen werden (bspw. für ein dort installiertes PhpMyAdmin) hilft nur auskommentieren und das setzen entsprechender Firewall Regeln.
+Sind SmartHomeNG und Datenbank getrennt, muss zusätzlich der Eintrag `bind-address` in der ``/etc/mysql/my.cnf`` angepasst werden. Dieser kann entweder auskommentiert werden (jeder Rechner kann mit Angabe von User und Passwort auf die DB verbinden) oder explizit die IP des SmartHomeNG Servers gesetzt werden. Mehrere IPs sind nicht möglich. Soll daher auch vom Datenbank-Server zugegriffen werden (bspw. für ein dort installiertes PhpMyAdmin) hilft nur auskommentieren und das setzen entsprechender Firewall Regeln.
 ```
 ...
 [mysqld]
@@ -76,17 +78,23 @@ bind-address            = <IP des SmartHomeNG Servers>
 
 Nach dem Speichern muss der Dienst mit `sudo service mysql restart` neu gestartet werden.
 
+<!-- alternativ
+``sudo systemctl restart mysql.service``
+-->
+
 ## Vorbereitung des SmartHomeNG Servers für die Nutzung via Database Plugin:
 
 Detaillierte Informationen siehe https://github.com/smarthomeNG/plugins/tree/master/database
 
 Nach erfolgter Installation der Datenbank, muss auf dem SmartHomeNG Server das entsprechende Paket für Python3 installiert werden:
+
 ```
 sudo pip3 install --upgrade pymysql
 ```
+
 Achtung: Das sehr ähnlich klingende pymsql3 sollte nicht mehr verwendet werden (würde theoretisch mit dem Plugin aber auch funktionieren).
 
-Das Database Plugin wird nun wie folgt in der plugin.yaml eingerichtet:
+Das Database Plugin wird nun wie folgt in der ``plugin.yaml`` eingerichtet:
 ```yaml
 
 database:
@@ -103,10 +111,19 @@ database:
 
 In den jeweiligen Items muss dann ein `database@mysqldb: init` erfolgen (oder das alte `sqlite: init` ersetzen).
 
-## Migration von SQLite (smarthome.db) auf das Database Plugin
+## Datenkonvertierung von SQLite 
 
-tbd (Migrationsscript ?)
+Das Datenbank Plugin nutzt intern ein anderes Format als die alte smarthome.db Datenbank. Wenn die Daten weiterhin genutzt werden sollen (historische Daten), dann müssen sie konvertiert werden ins neue Format.
+
+Dazu muß auf der Shell ins SmartHomeNG Basisverzeichnis gewechselt und dann ein Konvertierungsscript aufgerufen werden:
+
+```python
+cd /usr/local/smarthome
+python3 plugins/database/convert ./var/db/smarthome.db .... # gibt es leider noch nicht ;)
+```
+
+todo: Skript schreiben für die Migration
 
 ## Abschluß
 
-SmartHomeNG neu starten.
+Nachdem die Änderungen an den Items durchgeführt sind und die Konvertierung erfolgt ist, muß SmartHomeNG neu gestartet werden.
