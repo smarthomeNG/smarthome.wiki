@@ -56,3 +56,11 @@ Ich bin auf jeden Fall dafür das CherryPy für 1.4 in den Core verlagert wird u
 Allerdings bin ich auch der Meinung, das Backend als festen Bestandteil des Cores zu machen. Es ist für Anfänger einfacher wenn man etwas hat wo man schauen kann, was denn nun wirklich von einer Konfiguration angekommen ist.
 Dazu sollten einige Funktionen des Backends erweitert werden.
 BMX
+
+
+## Kommentar 2
+
+Wie bildest Du Abhängigkeiten zwischen Modulen ab? MQTT würde ich bspw. nicht nutzen wollen. Was ist, wenn andere dann aber darauf aufbauen?
+CherryPy als Pflicht könnte ggf auf schmalen Systemen wie dem Raspi1 problematisch sein. Ich frage mich aber auch, ob wir mit den Hardwareanforderungen nicht zumindest eine Stufe höher gehen wollen. Einen Raspi 3 sollte sich jeder leisten können. Wir sollten diese aber auch mal irgendwo grundlegend definieren. Gerade mit dem Database Plugin könnte eine 16gb SD Karte bspw. schnell eng werden.
+Ansonsten ansich eine gute Idee, ich habe nur Sorge, dass Einsteiger irgendwann schon am Konfigurieren scheitern. Wir brauchen mit einer solchen Sache dringend auch eine Möglichkeit neben dem direkten Editieren von Textfiles das Ganze komfortabler zu machen. Ich würde zudem noch nicht zu viele Modules vorsehen, da die 1.4 dann wieder wegen Aufwand unsererseits Ewigkeiten braucht. Wenn wir das machen sollte bspw. Blockly bis 1.5 warten und nur die Einbindung von Modules + die grafische Konfiguration Vorrang haben.
+psilo909
