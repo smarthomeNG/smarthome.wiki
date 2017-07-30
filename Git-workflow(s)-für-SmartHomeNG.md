@@ -46,7 +46,7 @@ Jeder dieser Zweige hat einen bestimmten Zweck und ist an strenge Regeln gebunde
 
 Keineswegs sind diese Zweige "besonders" aus technischer Sicht. Die Zweigarten werden durch die Art und Weise, wie wir sie verwenden, kategorisiert. Sie sind natürlich normale Git-Zweige.
 
-### Feature branches 
+### Feature Branches 
 
 <img width="15%" alt="git-flow Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_fb@2x.png">
 
@@ -129,7 +129,7 @@ Oder mit **SourceTree**:
 
     <img width="50%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_branch_delete.jpg">
 
-### Release branches 
+### Release Branches 
 
 Können abzweigen von:
 
