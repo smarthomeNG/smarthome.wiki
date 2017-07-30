@@ -1,6 +1,7 @@
 Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHomeNG gesammelt werden.
 
 # Weiterentwicklung im Kern
+- Module zur Erweiterung der Funktionalität
 - dpt3 dimmen
 - Rechteverwaltung auf User und Gruppenbasis für externen Zugriff
 - Generisches REST API um andere Visu oder zusätzliche Programme einbinden zu können
