@@ -75,3 +75,6 @@ psilo909
 >
 > Die Sorge mit der Komplexität der Konfiguration habe ich auch. Deshalb möchte ich in Richtung einer Konfiguration über das Backend Plugin. Allerdings würde im aktuellen Zustand des Backends das Plugin für uns zu komplex zum maintainen. Deshalb möchte ich die Möglichkeit schaffen die html Oberfläche auf verschiedene Plugins aufzuteilen (im ersten Schritt Blockly ausgliedern). Blockly sehe ich im Moment auch eher in v1.5, schon weil dazu erstmal die Pflege der Logiken (incl. Config) erstmal aus shNG heraus möglich sein muss.
 msinn
+
+> Btw.: MQTT kann eine gute Möglichkeit sein eine Kopplung zwischen zwei shNG Systemen zu bewerkstelligen.
+msinn
