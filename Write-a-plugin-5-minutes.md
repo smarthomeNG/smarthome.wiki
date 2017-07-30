@@ -3,7 +3,7 @@ A good basis for your own plugin is found in ``dev/sample_plugin/__init__.py``
 
 #Plugin description
 
-##The plugin configuration file
+## The plugin configuration file
 The file plugin.conf is normally located in the subdirectory ``etc`` of SmartHomeNG base directory. It tells SmartHomeNG which plugins to load and where to find them. The following box is a typical entry for your new plugin in that file.
 
     [myplugin]
@@ -15,7 +15,7 @@ Let's look at the parameters:
 
 `[myplugin]`
 
-This is the name you give to the plugin. You can choose whatever you like. 
+This is the name you give to the plugin. You can choose whatever you like. This is the name of the plugin instance when running SmartHomeNG. If you are running multiple instances of the plugin: This name you distinguish the instances.
 
 `class_name`
 
@@ -23,7 +23,7 @@ The Parameter class_name is of course the class name you give to the new python 
 
 `class_path`
 
-The class_path parameter tells SmartHomeNG where to find the python code of the plugin. The example in the box means that your code is in the file ``plugins/myplugin/__init__.py`` where ``plugins`` is a subdirectory of SmartHomeNG base directory.
+The class_path parameter tells SmartHomeNG where to find the python code of the plugin. The example in the box means that your code is in the file ``plugins/myplugin/__init__.py`` where ``plugins`` is a subdirectory of SmartHomeNG base directory and ``myplugin`` is the directory where all files of the plugin reside. It is also the name of the plugin. The name of the directory has to be lower case.
 
 `Parameter1`
 
@@ -32,6 +32,8 @@ You can add several parameters to the init file that are passed to your plugin d
 ## The file plugins/myplugin/__init__.py:
 
 The next thing you need is the plugin itself. The main code is in the file …/plugins/myplugin/__init__.py. All plugins have the same structure. There are several functions that need to exist which are called by SmartHomeNG at certain events. For ease of use you can find an empty plugin at ``dev/sample_plugin/__init__.py``.
+
+The name of the directory where the plugin files reside **in has to be in lower case**!
 
 In addition you need to write your own functions for the plugin. Normally those functions are executed by the sharthome.py scheduler. You can program the scheduler to call your functions at specified times or cycles. See chapter “The Scheduler” for more information.
 
