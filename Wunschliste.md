@@ -9,7 +9,7 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - Unterstützung für Items die über mehrere Zeilen hinweg definiert werden (für bessere Lesbarkeit) -> ist in v1.3 enthalten
 - Unterstützung von YAML als Konfigurationsformat -> ist in v1.3 enthalten
 - Relative Pfadangaben für Items -> ist in v1.3 enthalten
-- Item Schablonen (Templates) für Plugins
+- Item Schablonen (Templates) für Plugins (was ist dafür im Cor zu tun? msinn)
 - Multihost Modus (was auch immer das genau heißt?)
 - Gesundheitsprüfung mit Benutzerhinweis
 - Fehlertoleranz (was meint das? msinn)
