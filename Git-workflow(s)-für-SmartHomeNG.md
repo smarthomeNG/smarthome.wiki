@@ -236,4 +236,19 @@ Jetzt sind wir wirklich fertig und der Release-Zweig kann entfernt werden, da wi
 ### Hotfix Branches
 
 
+<img width="50%" alt="git-flow Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_hotfix-branches@2x.png">
+
+Können abzweigen von:
+
+> **master**
+
+Müssen wieder gemerged werden in:
+
+> **develop** and **master**
+
+Branch Namenskonvention:
+
+> **hotfix-\***
+
+
 ### to be continued...
