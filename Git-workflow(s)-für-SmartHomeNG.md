@@ -76,6 +76,10 @@ Zum Start der Arbeit an einem neuen Feature, erzeuge einen Branch von **develop*
 > $ Git checkout -b myfeature develop
 > ```
 
+Oder mit SourceTree mit dem Befehl **Branch**:
+
+<img width="50%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_branch.jpg">
+
 #### Einen fertigen Feature-Branch in **develop** integrieren
 
 Fertige Funktionen können in den **develop** Branch gemerged werden, um sie in die kommende Version zu bringen:
