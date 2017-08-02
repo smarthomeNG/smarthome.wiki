@@ -22,7 +22,7 @@
 * 2N Intercom Plugin
 * Amazon Alexa Plugin
 * Amazon Dashbutton Plugin
-* Database Plugin, welches den o.g. DB-API2 Layer nutzt - Installations-/Migrationsanleitung siehe [[hier | https://github.com/smarthomeNG/smarthome/wiki/Database-Plugin-Migration-Guide]]
+* Database Plugin, welches den o.g. DB-API2 Layer nutzt - Installations-/Migrationsanleitung siehe [[hier | https://github.com/smarthomeNG/smarthome/wiki/Database-Plugin---Guide-f%C3%BCr-MySQL-MariaDB]]
 * gpio Plugin
 * DWD Plugin: Bugfix für die forecast Methode
 * Helios / Vallox KWL Plugin
