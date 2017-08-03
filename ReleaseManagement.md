@@ -16,7 +16,7 @@ Als erstes muss ein Release-Branch angelegt werden (siehe Git Workflow).
 
 Folgende Anpassungen müssen am Release Branch vorgenommen werden:
 
-* Anpassung der Versionsnummer in bin/smarthome.py
+* Anpassung der Versionsnummer in /bin/smarthome.py
 * Anpassung der Versionsnummer in /doc/source/conf.py
 * ...
 
