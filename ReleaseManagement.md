@@ -10,6 +10,18 @@ Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem g
 
 ### Release einer neuen Version von SmartHomeNG
 
+Als erstes muss ein Release-Branch angelegt werden (siehe Git Workflow).
+
+### Anpassungen am Release Branch
+
+Folgende Anpassungen müssen am Release Branch vorgenommen werden:
+
+* Anpassung der Versionsnummer in bin/smarthome.py
+* Anpassung der Versionsnummer in /doc/source/conf.py
+* ...
+
+### Release the release branch to master
+
 Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig eine neue Version (master) zu Releasen:
 
 Im plugin repository: 
