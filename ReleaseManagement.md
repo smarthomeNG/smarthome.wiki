@@ -8,7 +8,7 @@ Der Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-f�
 
 Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet.
 
-### Release einer neuen Version von SmartHomeNG
+## Release einer neuen Version von SmartHomeNG
 
 Als erstes muss ein Release-Branch angelegt werden (siehe Git Workflow).
 
@@ -25,7 +25,7 @@ Folgende Anpassungen müssen am Release Branch vorgenommen werden:
 Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig eine neue Version (master) zu Releasen:
 
 Im plugin repository: 
-* den develop Zweig in den master Zweig mergen
+* [Release der Plugins](#release-einer-neuen-version-der-plugins) durchführen
 
 Im smarthome repository:
 * den release Zweig in den develop Zweig mergen
