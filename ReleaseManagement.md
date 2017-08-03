@@ -33,6 +33,13 @@ Im smarthome repository:
 * den master Zweig mit der Release Nummer taggen
 * im master Zweig das submodule plugin auf den aktuellen commit des master-Zweiges im plugin repository setzen
 
+Neue Version der Dokumentation bauen
+* master branch auschecken
+* Requirements in ../doc/requirements.txt beachten
+* cd ../doc
+* make clean
+* make html
+
 Nach einer Karenzzeit:
 * im smartome repository den release Zweig löschen
 
