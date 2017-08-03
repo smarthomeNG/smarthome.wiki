@@ -166,6 +166,16 @@ Release Branches werden aus dem **develop** Branch erstellt. Zum Beispiel, sagen
 >    1 files changed, 1 insertions(+), 1 deletions(-)
 > ```
 
+Oder mit **SourceTree**:
+
+* mit dem Befehl **Branch**:
+
+    <img width="50%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_branch_release.jpg">
+
+* und anschließend dem Befehl **Push**:
+
+    <img width="50%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_push_release.jpg">
+
 Nach dem Erstellen eines neuen Branches und dem Umschalten darauf ändern (bumpen) wir die Versionsnummer. Hier ist bump-version.sh ein fiktives Shell-Skript, das einige Dateien in der Arbeitskopie ändert, um die neue Version wiederzugeben. (Das kann natürlich ein manueller Wechsel sein - der Punkt ist, dass sich einige Dateien ändern.) Dann wird die neue Versionsnummer committed.
 
 Dieser neue Zweig kann für eine Weile existieren, bis das Release endgültig ausgerollt werden kann. Während dieser Zeit können Fehlerkorrekturen in diesem Zweig eingefügt werden (und nicht auf dem Entwicklungszweig). Das Hinzufügen großer neuer Features ist hier streng verboten. Sie müssen in **develop** gemerged werden und warten daher auf das nächste Release.
