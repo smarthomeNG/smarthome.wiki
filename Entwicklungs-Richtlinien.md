@@ -2,7 +2,7 @@
 
 - Die Entwicklung sollte sich an [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) anlehnen.
 - Funktions-, Attributs- / Klassenbezeichnungen (etc.) und Kommentare bitte in Englisch
-- Codekommentare so, dass sie mit Sphinx generiert werden können (http://thomascokelaer.info/tutorials/sphinx/docstring_python.html). 
+- Codekommentare so, dass sie mit Sphinx generiert werden können (http://thomas-cokelaer.info/tutorials/sphinx/docstring_python.html). 
 
 Beispiel (Methodenkommentar):
 
