@@ -12,7 +12,12 @@ Beispiel (Methodenkommentar):
         :param action: string of the action
         :param service: string of the service
         :param argument: dictionary (name : value) of arguments
+        :type action: str
+        :type service: str
+        :type argument: dict
+
         :return: string of the soap data
+        :rtype: str
         """
 
 Für die Plugin-Entwicklung werden die o.g. Guidelines empfohlen.
