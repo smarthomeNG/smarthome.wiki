@@ -49,3 +49,22 @@ Eine brauchbare Grundlage um SmartHomeNG auszuprobieren ist eine Virtuelle Masch
 
 #### Nachteile: 
 * es hängt sehr von der Plattform ab ob sich Nachteile ergeben
+
+## Software
+
+Die aktuelle Version 1.3 von SmartHomeNG setzt Python der Version 3.3 oder neuer voraus.
+
+Die Grundregel nach der sich der Support für Python Versionen richten soll ist folgende:
+
+> **Unterstützt werden die bei Enwicklungsstart einer SmartHomeNG Version aktuelle Python Version und die zwei Vorgängerversionen.**
+
+Zur Verdeutlichung:
+
+| SmartHomeNG | akt. Python zu Entwicklungsstart | unterstützte Python Versionen |
+| --------------- | --------------------------------- | ------------------------------ |
+| v1.2 und davor |  diverse                                            | Python 3.2, 3.3, 3.4                  |
+| v1.3                   | Python 3.5                                       | Python 3.3, 3.4, 3.5                   |
+| v1.4                   | Python 3.6                                       | Python 3.4, 3.5, 3.6                   |
+
+
+Das bedeutet nich automatisch, dass SmartHomeNG auf älteren Versionen von Python nicht mehr funktioniert. Die Entwicklung wird nur nicht mehr gegen die älteren Versionen getestet.
