@@ -532,10 +532,10 @@ Man kann die Module einzeln und von Hand nachladen wie hier z.B.
 sudo pip install ephem
 sudo pip install pyyaml
 ```
-oder aber man nutzt die mitgelieferte requirements_all.txt Datei und läßt das automatisch erledigen:
+oder aber man nutzt die mitgelieferte all.txt Datei im requirements Ordner und läßt das automatisch erledigen:
 
 ```
-sudo pip3 install -r requirements_all.txt
+sudo pip3 install -r requirements/all.txt.txt
 ```
 
 Es kann sein, das die Installation standardmäßig versucht Python2 zu starten. In dem Fall muß man statt pip dann ggf. explizit z.B. pip-3.2 ausführen in den o.a. Kommandos. Bei Raspbian Jessie muss pip mit dem Befehl "pip3" aufgerufen werden. Bitte Erfahrungen hier mitteilen und einpflegen!
@@ -543,7 +543,7 @@ Es kann sein, das die Installation standardmäßig versucht Python2 zu starten. 
 Mit Debian 8.6 funktionierte nur ein
 
 ```
-sudo pip3 install -r requirements_all.txt
+sudo pip3 install -r requirements/all.txt
 ```
 
 ## SmartHomeNG starten
