@@ -535,7 +535,7 @@ sudo pip install pyyaml
 oder aber man nutzt die mitgelieferte all.txt Datei im requirements Ordner und läßt das automatisch erledigen:
 
 ```
-sudo pip3 install -r requirements/all.txt.txt
+sudo pip3 install -r requirements/all.txt
 ```
 
 Es kann sein, das die Installation standardmäßig versucht Python2 zu starten. In dem Fall muß man statt pip dann ggf. explizit z.B. pip-3.2 ausführen in den o.a. Kommandos. Bei Raspbian Jessie muss pip mit dem Befehl "pip3" aufgerufen werden. Bitte Erfahrungen hier mitteilen und einpflegen!
