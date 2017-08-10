@@ -1,3 +1,7 @@
+# Entwicklerdokumentation
+
+Seit Release steht eine englischsprachige EntwickleräDokumentation unter [www.smarthomeNG.de](www.smarthomeNG.de) zur Verfügung.
+
 # Für Release 1.3 geplante und bereits umgesetzte Features
 
 ## Anpassungen des aktuell in DEV befindlich (Pre-)Release Stands
