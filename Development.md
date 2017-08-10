@@ -11,6 +11,11 @@
 [[Versionsnummern]]
 
 
+# Entwicklerdokumentation
+
+Seit Release steht eine englischsprachige EntwickleräDokumentation unter [www.smarthomeNG.de](www.smarthomeNG.de) zur Verfügung.
+
+
 ***
 
 # Anleitungen
