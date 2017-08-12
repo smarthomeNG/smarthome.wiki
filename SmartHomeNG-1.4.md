@@ -37,6 +37,5 @@ Core:
 * derzeit leer
 
 neue Plugins / Pluginerweiterungen: 
-* Alle Bestands-Plugins sind alle als SmartPlugin bereitgestellt und können teilweise mehrfach eingebunden werden (Multiinstanzfähigkeit)
 * Backend:
     * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der Pluginliste
