@@ -79,14 +79,18 @@ msinn
 > Btw.: MQTT kann eine gute Möglichkeit sein eine Kopplung zwischen zwei shNG Systemen zu bewerkstelligen.
 msinn
 
-## Kommentar 3 (ohinckel aus dem Gitter Chat)
+## Kommentar 3 (aus dem Gitter Chat)
+
 1: Das mit den Modulen sieht aus als waere das eine Kopie des Plugin-Codes? Kann man da nicht ein einheitliches Interface anbieten? Module oder Plugins oder Logiken koennten alle das gleiche Interface haben um aktiviert, deaktiviert, geladen, gestartet, gestoppt, usw. werden.
+ohinckel
 
 2: Wir braeuchten vermutlich auch Modulabhaengigkeiten wenn ein Modul von einem anderen abhaengt. Gleiches koennten auch die Plugins wieder haben. Backend braucht http-Modul.
 Und wenn man Plugins hat, die von anderen abhaengen koennten (z.B. ein Plugin fuer die Basisfunktion und ein weiteres, welches darauf aufbauend Funtionalitaet anbietet) dann hat man wieder fast das gleiche wie Module.
+ohinckel
 
 3: Ich haette auch eine allgemeine Plugin-Konfiguration in der man z.B. Abhaengigkeiten oder die Parameter oder der Name/Docu ablegen koennte. Die Plugin-Parameter alle in der init-Funktion zu uebergeben finde ich nicht gut geloest - das andere koennte auch im Backend von Vorteil sein um dort entsprechende Funktionen anzubieten und die notwendigen Parametern.
 Vielleicht (wie vorher schon erwaeht) bieten Plugins Funktionen an, die man im Backend aufrufen oder direkt automatisch eingebunden werden. Solche Funktionen koennten auch ducht Module angeboten werden, die dann Plugins verwenden koennten. Der Unterschied zwischen Plugins und Module ist fuer mich ziemlich klein.
+ohinckel
 
 > Der Loader für die Module hat gewisse Ähnlichkeiten mit dem Plugin Loader (von dem er entlehnt und vereinfacht ist.
 Module bekommen jedoch ein ziemlich anderes Interface als Plugins. Sie sind auch keine laufenden Threads sondern „nur“ Instanzen von Klassen.
@@ -94,8 +98,10 @@ Module bekommen jedoch ein ziemlich anderes Interface als Plugins. Sie sind auch
 > Den Loader möchte ich schon separat von dem Plugin Loader halten.
 >
 > Beide Loader können in Zukunft auf eine einheitliche Prüfung und Typenwandlung von Parametern zugreifen. Die Definitionen der Parameter will ich in einer yaml Datei in den jeweiligen Plugin Verzeichnissen ablegen. Aus dieser Definition soll sich dann nicht nur die Überprüfung beim Laden bedienen, sondern auch eine zukünftige Oberfläche zum konfigurieren von SmartHomeNG. Weiterhin kann man daraus auch Doku Seiten generieren (rST oder markdown), die in die allgemeiine Doku einfließen. Damit würde man die Doku für die Parameter an einer Stelle haben (dmit sie konsistent bleibt).
+msinn
 
 4: Zu den Plugins und Thread: ja, die meisten haben einen Thread, aber viele auch nicht (vielleicht ist ein Thread aber auch inerhalb eines Moduls sinvoll). So bieten Plugins nur Funktionen an, die man verwenden kann (z.B. mail, notification plugins etc.). Waere das dann nicht such eher ein Modul als ein Plugin? Die Abgrenzung ist mir noch nicht ganz klar, vielen vielleicht auch nicht. Und koennten Module auch von anderen Entwicklern bereitgestellt werden, aehnlich wie Plugins?
+ohinckel
 
 > Module sind als Erweiterung des Cores gedacht und stellen den Plugins ein erweitertes API zur Verfügung. Damit man dabei den Core nicht zwangsweise aufbläht sind sie ladbar. Dann kann man z.B. aus schmalbrüstigen Systemen einige oder alle der Module weglassen, wenn man sie nicht benötigt.
 >
@@ -107,3 +113,4 @@ Auch wenn ein Plugin die Funktionalität eines anderen Plugins nutzen will, wie 
 > Initial sehe ich nur Core Entwickler in der Rolle/Lage Module zu schreiben. Wenn das Thema Module etwas gereift ist, kann man an eine Freigabe denken und weitere Autoren könnten Module entwickeln.
 >
 > Eine Besonderheit von Modulen ist, dass sie alle vollständig initialisiert sind bevor die Plugins geladen werden und wir die Hoheit über die Ladereihenfolge haben, falls wir in Zukunft Module entwickeln, die andere Module nutzen.
+msinn
