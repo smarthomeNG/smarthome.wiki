@@ -3,10 +3,12 @@
 __Achtung:__
 __knxd 0.10 ist veraltet, bitte wenn möglich neue Versionen nutzen!__
 
-Die folgenden Installationsschritte beziehen sich also auf Version 0.10.
+Die folgenden Installationsschritte beziehen sich also auf **Version 0.10**.
 In dieser Version gibt es bekannte Probleme wie z.B. die Schwierigkeiten
 den knxd als Schnittstelle für die Programmierung mit der ETS5 zu nutzen
 oder aber auch Timing-Probleme mit USB Schnittstellen.
+
+### Abhängigkeiten installieren
 
 Zunächst einige grundlegende Tools installieren:
 
@@ -14,7 +16,8 @@ Zunächst einige grundlegende Tools installieren:
 sudo apt-get install git-core build-essential cdbs
 ```
 
-### pthsem installieren
+### pthsem herunterladen, bauen und installieren
+
 Für **pthsem-2.0.8** brauchen wir noch ein wenig Hilfe durch debhelper
 
 ```

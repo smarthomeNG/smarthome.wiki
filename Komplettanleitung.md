@@ -1,11 +1,15 @@
 # Komplettanleitung
 
 ## Ziel dieser Anleitung
-Diese Anleitung beschreibt ein komplettes Installieren von SmartHomeNG inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.3 64bit (Jessie).
-Debian 8.x (Jessie) nutzt als init System den Systemd. Das hat den Effekt, das die Scripte zum Start der Services wegfallen und stattdessen nur Konfig-Dateien genutzt werden. Für einige optionale Module wie den knxd, ofws sind bereits entsprechende config-Dateien in den Paketen enthalten.
-Es bietet sich an die allererste Installation einfach in einer virtuellen Maschine (VirtualBox, VMWare, etc.) durchzuführen um den Ablauf einmal gesehen und erlebt zu haben. Beim Installieren als VM solltet Ihr darauf achten, das die neue VM auch eine IP aus dem internen Netzwerk bekommt. Bei VirtualBox geht das z.B. über den Verbindungsmodus "bridged".
 
-- [Debian Jessie](#debian-jessie)
+Diese Anleitung beschreibt ein komplettes Installieren von **SmartHomeNG 1.3** inklusive knxd, 1-Wire und SmartVISU auf einem Debian 8.x (Jessie) oder Debian 9.x (Stretch).
+Debian > 8.x nutzt als init System den Systemd. Das hat den Effekt, das die Scripte zum Start der Services wegfallen und stattdessen nur Konfig-Dateien genutzt werden. 
+Für einige optionale Module wie den knxd, ofws sind bereits entsprechende config-Dateien in den Paketen enthalten.
+Es bietet sich an die allererste Installation einfach in einer virtuellen Maschine (VirtualBox, VMWare, etc.) durchzuführen um den Ablauf einmal gesehen und erlebt zu haben. 
+Beim Installieren als VM solltet Ihr darauf achten, das die neue VM auch eine IP aus dem internen Netzwerk bekommt.
+Bei VirtualBox geht das z.B. über den Verbindungsmodus "bridged".
+
+- [Debian](#debian)
     - [Softwareauswahl](#softwareauswahl)
     - [Einloggen via SSH  oder an der Konsole](#einloggen-via-ssh--oder-an-der-konsole)
     - [Systemaktualisierung](#systemaktualisierung)
@@ -35,9 +39,12 @@ Es bietet sich an die allererste Installation einfach in einer virtuellen Maschi
     - [SmartHomeNG als Dienst einrichten](#smarthomeng-als-dienst-einrichten)
 
 
-# Debian Jessie
-Die genaue Step-by-Step Installation des Betriebsystemes wird hier nicht beschrieben, das hier ist der falsche Ort dafür. Jedoch werden als Referenz die Paketauswahlen während der Installation hier beschrieben. 
-Am kompaktesten ist die Netinstall ISO-Datei. Wenn ihr auf einem externen Rechner (z.B. NUC o.ä.) installiert, kann die ISO-Datei mit Tools wie z.B. [Linux Live USB Creator](http://www.linuxliveusb.com/), [Universal-USB-Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) oder [UNetbootin](https://unetbootin.github.io/) auf einen USB Stick übertragen werden.
+# Debian
+Die genaue Step-by-Step Installation des Betriebsystemes wird hier nicht beschrieben, das hier ist der falsche Ort dafür. 
+Jedoch werden als Referenz die Paketauswahlen während der Installation hier beschrieben. 
+Am kompaktesten ist die Netinstall ISO-Datei. Wenn ihr auf einem externen Rechner (z.B. NUC o.ä.) installiert, 
+kann die ISO-Datei mit Tools wie z.B. [Linux Live USB Creator](http://www.linuxliveusb.com/), [Universal-USB-Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) 
+oder [UNetbootin](https://unetbootin.github.io/) auf einen USB Stick übertragen werden.
 
 Im allgemeinen braucht ein Server keine grafische Benutzeroberfläche, also ganz normale Installation wählen. Einige Einstellungen die jetzt vorgenommen werden sind
 * Sprache, Tastaturlayout 
@@ -75,7 +82,9 @@ Die angebotene  Installation von GRUB wird akzeptiert und anschließend neu gest
 Mit einem **SSH Client** jetzt auf den frisch installierten smarthome Server einloggen:
 Unter OSX dazu einfach eine Kommandozeile öffnen und folgendes eintippen: `ssh <ip_des_servers>`.  
 Unter Linux genau das gleiche, Kommandozeile öffnen und folgendes eintippen: `ssh <ip_des_servers>`.  
-Unter Windows gibt es Putty als SSH Client, [download hier](http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe). Noch komfortabler ist [Kitty](http://www.9bis.net/kitty/?page=Download). Einfach zunächst Putty installieren und umbenennen in Putty.exe.bak. Dann Kitty ins Verzeichnis vom Putty schreiben und umbenennen als Putty.exe.
+Unter Windows gibt es Putty als SSH Client, [download hier](http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe). 
+Noch komfortabler ist [Kitty](http://www.9bis.net/kitty/?page=Download). 
+Einfach zunächst Putty installieren und umbenennen in Putty.exe.bak. Dann Kitty ins Verzeichnis vom Putty schreiben und umbenennen als Putty.exe.
 Natürlich `<ip_des_servers>` ersetzen durch die IP Adresse oder den Namen des neuen smarthome Servers.
 
 Oder alternativ direkt an der **Konsole** anmelden.
@@ -93,7 +102,8 @@ sudo apt-get upgrade
 
 das frisch installierte System mit den neuesten Systemupdates zu versorgen. Eigentlich sollte dabei nix zu installieren sein aber sicher ist sicher.
 
-Für den Fall einer virtuellen Maschine ist jetzt eine gute Gelegenheit einen Snapshot zu erstellen um einen definierten Punkt zur Rückkehr zu haben falls im weiteren etwas schiefläuft. Alternativ kann der Snapshot auch nach Abschluß der Restarbeiten weiter unten ausgeführt werden.
+Für den Fall einer virtuellen Maschine ist jetzt eine gute Gelegenheit einen Snapshot zu erstellen um einen definierten Punkt 
+zur Rückkehr zu haben falls im weiteren etwas schiefläuft. Alternativ kann der Snapshot auch nach Abschluß der Restarbeiten weiter unten ausgeführt werden.
 
 ### Optional: System herunterfahren für Snapshop
 
@@ -120,9 +130,12 @@ bei Vorhandensein einer GUI dann alternativ mit
 sudo apt-get install open-vm-tools-desktop
 ```
 
+Die automatische Anpassung der Bildschirmgröße funktioniert erst nach einem Neustart.
+
+
 ### Optional: Installation der Gästeerweiterungen bei Verwendung als virtuelle Maschine unter Oracle VM VirtualBox
 
-Um die Gästeerweiterungen zu installieren zuerst unter "Geräte" -> "Gästeerweiterungen einlegen" anklicken. Diese nun via Terminal/Shell ausführen und den Anweisungen folgen: 
+Um die Gästeerweiterungen zu installieren zuerst unter **Geräte** -> **Gästeerweiterungen einlegen** anklicken. Diese nun via Terminal/Shell ausführen und den Anweisungen folgen: 
 
 ```
 sudo sh /media/cdrom/VBoxLinuxAdditions.run
@@ -171,7 +184,7 @@ Auf der Github Seite kann unter **Code** immer der Branch ausgewählt werden. Je
 > 
 > Diese Anleitung wird zwar in regelmäßigen Abständen aktualisiert aber eben nicht unbedingt wöchentlich oder gar täglich.
 
-Die folgenden Installationsschritte beziehen sich auf Version **0.12**.
+Die folgenden Installationsschritte beziehen sich auf Version **0.14**.
 
 ## zusätzliche Pakete installieren
 
@@ -237,8 +250,14 @@ sudo apt-get install pkg-config
 Die Bibliothek sd-daemon stellt eine Referenzimplementierung mehrerer APIs für neuartige Daemons bereit,
 wie sie vom Initialisierungssystem systemd implementiert werden
 
+Für Debian Jessie wird benötigt:
 ```
 sudo apt-get install libsystemd-daemon-dev
+```
+
+Für Debian Stretch wird benötigt:
+```
+sudo apt-get install libsystemd-dev
 ```
 
 Nun noch libev-dev installieren
@@ -246,15 +265,25 @@ Nun noch libev-dev installieren
 sudo apt-get install libev-dev
 ```
 
+Und es wird noch das cmake tool benötigt
+```
+sudo apt-get install cmake
+```
 
 ## Quellcode laden, compilieren und ein Paket schnüren
 
-Zunächst den Quellcode für den knxd vom github laden und sicherstellen, das der 0.12 branch gewählt wird:
+Zunächst den Quellcode für den knxd vom github laden und sicherstellen, das der 0.14 branch gewählt wird:
 
 ```
 git clone https://github.com/knxd/knxd.git
 cd knxd
-git checkout v0.12
+git checkout v0.14
+```
+
+Im Unterverzeichnis ```tools```findet sich ein Skript was benötigt wird um libfmt herunterzuladen und zu bauen
+
+```
+tools/get_libfmt
 ```
 
 Dann übersetzen und das Paket schnüren:
@@ -289,7 +318,7 @@ Das **-c** ist für den knxd eigenen Cache. Danach folgen die Optionen für die 
 
 * IP Schnittstelle: **KNXD_OPTS="-e 0.0.1 -E 0.0.2:8 -c -b ipt:_IP der knx Schnittstelle_"**
 * IP Router: **KNXD_OPTS="-e 0.0.1 -E 0.0.2:8 -c -b ip:_IP des knx Routers_"**
-* USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd/tree/v0.12) konsultieren.
+* USB-Interface: Bitte [Wiki zum knxd](https://github.com/knxd/knxd/tree/v0.14) konsultieren.
 
 Es kann sein, das bei KNXD_OPTS hinter dem **-c** bei einigen Interfaces noch ein **--send-delay=30**
 eingefügt werden muß um Telegrammverlust bei hohen Lasten zu minimieren. 
@@ -414,111 +443,115 @@ cd /usr/local
 sudo git clone --recursive git://github.com/smarthomeNG/smarthome.git
 sudo chown -R smarthome:smarthome /usr/local/smarthome
 cd /usr/local/smarthome/etc
-touch logic.conf
+touch logic.yaml
 ```
 
 ## Erstmalige Konfiguration erstellen
 
-### smarthome.conf
+### smarthome.yaml
 
-In der **smarthome.conf** stehen die Koordinaten des Standortes der Installation. Die Koordinaten werden benötigt um unter anderem Sonnenaufgang / -untergang zu berechnen. 
+In der **smarthome.yaml** stehen die Koordinaten des Standortes der Installation. Die Koordinaten werden benötigt um unter anderem Sonnenaufgang / -untergang zu berechnen. 
 Die Koordinaten für einen Standort kann man z.B. [hier](http://www.mapcoordinates.net/de) ermitteln.
 
-Alternativ kann die mitgelieferte **smarthome.conf.default** kopiert werden in **smarthome.conf** ``cp smarthome.conf.default smarthome.conf`` oder das folgende Code snippet kann von der **cat** Zeile an bis zur Zeile unter **EOL** ausgewählt und ins ssh kopiert werden.
+Alternativ kann die mitgelieferte **smarthome.yaml.default** kopiert werden in **smarthome.yaml** mit ``cp smarthome.yaml.default smarthome.yaml`` 
+oder das folgende Code snippet kann von der **cat** Zeile an bis zur Zeile unter **EOL** ausgewählt und ins ssh kopiert werden.
 
 ```
-cat >smarthome.conf <<EOL
-# smarthome.conf
-lat = 52.52
-lon = 13.40
-elev = 36
-tz = 'Europe/Berlin'
+cat >smarthome.yaml <<EOL
+# smarthome.yaml
+lat: '52.52'
+lon: '13.40'
+elev: 36
+tz: Europe/Berlin
 EOL
 ```
 
-In beiden Fällen sollte der Inhalt von **smarthome.conf** nun mit einem Editor (z.B. **nano**) angepasst werden.
+In beiden Fällen sollte der Inhalt von **smarthome.yaml** nun mit einem Editor (z.B. **nano**) angepasst werden.
 
 
-### plugin.conf 
+### plugin.yaml 
 
-Auch hier wird eine **plugin.conf.default** mitgeliefert mit den meisten Voreinstellungen die per ``cp plugin.conf.default plugin.conf`` kopiert werden kann, allerdings sind in dieser Datei alle Einstellungen zunächst auskommentiert **#**. Alternativ dazu kann analog zur obigen smarthome.conf das folgende Code snippet von der **cat** Zeile an bis zur Zeile unter **EOL** ausgewählt und ins ssh kopiert werden:
+Auch hier wird eine **plugin.yaml.default** mitgeliefert mit den meisten Voreinstellungen die per ``cp plugin.yaml.default plugin.yaml`` 
+kopiert werden kann, allerdings sind in dieser Datei alle Einstellungen zunächst auskommentiert **#**.
+Alternativ dazu kann analog zur obigen **smarthome.yaml** das folgende Code snippet von der **cat** Zeile an bis zur Zeile unter **EOL** ausgewählt und ins ssh kopiert werden:
 
 ```
-cat >plugin.conf <<EOL
-# plugin.conf
+cat >plugin.yaml <<EOL
+# plugin.yaml
 
 # Der BackendServer stellt eine Übersicht zur Laufzeit dar und liefert Informationen ähnlich wie das CLI Plugin
 # Der Zugriff erfolgt über http://<IP oder Name des SmartHomeNG Servers bzw. ip>:<port>
 # port wird als Attribut weiter unten definiert
 # das Passwort ist zunächst im Klartext anzugeben. In neueren Versionen wird es eine Funktion im Backend geben,
 # die aus einem gegebenen Passwort einen Hash erzeugt. Wenn user oder password fehlen gibt es keine Abfrage
-[BackendServer]
-    class_name = BackendServer
-    class_path = plugins.backend
-    #ip = xxx.xxx.xxx.xxx
-    port = 8383
-    updates_allowed = True
-    threads = 8
-    user = admin
-    password = xxxx
-    language = de
+BackendServer:
+    class_name: BackendServer
+    class_path: plugins.backend
+    # ip: xxx.xxx.xxx.xxx
+    port: 8383
+    updates_allowed: 'True'
+    threads: 8
+    user: admin
+    password: xxxx
+    language: de
 
-[knx]
-   class_name = KNX
-   class_path = plugins.knx
-   host = 127.0.0.1
-   port = 6720
-#   send_time = 600 # update date/time every 600 seconds, default none
-#   time_ga = 1/1/1 # default none
-#   date_ga = 1/1/2 # default none
+# KNX Verbindung via knxd
+knx:
+    class_name: KNX
+    class_path: plugins.knx
+    host: 127.0.0.1
+    port: 6720
+    # send_time: 600 # update date/time every 600 seconds, default none
+    # time_ga: 1/1/1 # default none
+    # date_ga: 1/1/2 # default none
 
 # Bereitstellung eines Websockets zur Kommunikation zwischen SmartVISU und SmartHomeNG
-[visu]
-    class_name = WebSocket
-    class_path = plugins.visu_websocket
-#    ip = 0.0.0.0
-#    port = 2424
-#    tls = no
-    wsproto = 4
-    acl = rw
+visu:
+    class_name: WebSocket
+    class_path: plugins.visu_websocket
+    # ip: 0.0.0.0
+    # port: 2424
+    # tls: no
+    wsproto: 4
+    acl: rw
 
-# Autogenerierung von Webseiten für SmartVISU 
-[smartvisu]
-    class_name = SmartVisu
-    class_path = plugins.visu_smartvisu
-    # "neue" Linux Versionen (z.B. Debian Jessie 8.x, Ubuntu > 14.x)
-    smartvisu_dir = /var/www/html/smartVISU
-    # nur "alte" Linux-Variationen
-    #smartvisu_dir = /var/www/smartVISU
-#    generate_pages = True
-#    handle_widgets = True
-#    overwrite_templates = Yes
-#    visu_style = blk
+# Autogenerierung von Webseiten für SmartVISU
+smartvisu:
+    class_name: SmartVisu
+    class_path: plugins.visu_smartvisu
+    # '"neue" Linux Versionen (z.B. Debian > 8.x, Ubuntu > 14.x)'
+    smartvisu_dir: /var/www/html/smartVISU
+
+    # nur \"alte\" Linux-Variationen
+    # smartvisu_dir: /var/www/smartVISU
+    # generate_pages: True
+    # handle_widgets: True
+    # overwrite_templates: Yes
+    # visu_style: blk
 
 # Command Line Interface
 # wichtig für Funktionsprüfungen solange keine Visu zur Verfügung steht
-[cli]
-    class_name = CLI
-    class_path = plugins.cli
-    ip = 0.0.0.0
-    update = True
+cli:
+    class_name: CLI
+    class_path: plugins.cli
+    ip: 0.0.0.0
+    update: 'True'
 
-# alter SQL-Treiber 
-#[sql]
-#    class_name = SQL
-#    class_path = plugins.sqlite
-
-#SQL-Treiber, unterstützt auch die SmartVISU 2.8/2.9
+# alter SQL-Treiber
+# [sql]
+# class_name: SQL
+# class_path: plugins.sqlite
+# SQL-Treiber, unterstützt auch die SmartVISU 2.8/2.9
 # dazu muß im websocket plugin zwingend die Protokollversion 4 eingetragen sein
-[sql]
-    class_name = SQL
-    class_path = plugins.sqlite_visu2_8
+
+sql:
+    class_name: SQL
+    class_path: plugins.sqlite_visu2_8
 
 # Onewire Plugin
-#[ow]
-#    class_name = OneWire
-#    class_path = plugins.onewire
-
+# [ow]
+# class_name: OneWire
+# class_path: plugins.onewire
 EOL
 ```
 
@@ -526,25 +559,24 @@ EOL
 
 Wieder zurück nach **/usr/local/smarthome** mit ```cd ..``` oder ```cd /usr/local/smarthome```
 
-Für den ersten Start müssen noch einige Module nachgeladen werden, unter anderem epham und pyyaml.
-Man kann die Module einzeln und von Hand nachladen wie hier z.B. 
+Für den ersten Start müssen noch einige Module nachgeladen werden, dazu wird für den Core die mitgelieferte **requirements/base.txt** genutzt:
+
 ```
-sudo pip install ephem
-sudo pip install pyyaml
+sudo pip3 install -r requirements/base.txt
 ```
-oder aber man nutzt die mitgelieferte all.txt Datei im requirements Ordner und läßt das automatisch erledigen:
+
+Jedes Plugin kann weitere Abhängigkeiten mit sich bringen. Diese sind einzeln zu installieren mit
+
+```
+sudo pip3 install -r plugins/<plugin-name-hier-einsetzen>/requirements.txt
+```
+
+oder aber alternativ kann man auch sämtliche von allen Plugins benötigten Module nachladen über 
 
 ```
 sudo pip3 install -r requirements/all.txt
 ```
 
-Es kann sein, das die Installation standardmäßig versucht Python2 zu starten. In dem Fall muß man statt pip dann ggf. explizit z.B. pip-3.2 ausführen in den o.a. Kommandos. Bei Raspbian Jessie muss pip mit dem Befehl "pip3" aufgerufen werden. Bitte Erfahrungen hier mitteilen und einpflegen!
-
-Mit Debian 8.6 funktionierte nur ein
-
-```
-sudo pip3 install -r requirements/all.txt
-```
 
 ## SmartHomeNG starten
 Erstmalig bietet es sich an, SmartHomeNG im Debugmodus zu starten um zu sehen was passiert und ob Fehler auftauchen.
@@ -558,9 +590,9 @@ python3 ./smarthome.py -d
 Jetzt sollten jede Menge Logging-Meldungen über den Bildschirm laufen, die sehen in etwa so aus:
 
 ```
-2017-01-05  00:00:07 DEBUG    M:lib.scheduler  T:Scheduler    IT.SwitchB next time: 2017-01-05 00:02:07+01:00
-2017-01-05  00:00:14 WARNING  M:plugins.dlms   T:DLMS         update is alrady running, maybe it really takes very long or you should use longer query interval time
-2017-01-05  00:00:14 DEBUG    M:lib.scheduler  T:Scheduler    DLMS next time: 2017-01-05 00:01:44+01:00
+2017-08-05  00:00:07 DEBUG    M:lib.scheduler  T:Scheduler    IT.SwitchB next time: 2017-01-05 00:02:07+01:00
+2017-08-05  00:00:14 WARNING  M:plugins.dlms   T:DLMS         update is alrady running, maybe it really takes very long or you should use longer query interval time
+2017-08-05  00:00:14 DEBUG    M:lib.scheduler  T:Scheduler    DLMS next time: 2017-01-05 00:01:44+01:00
 ```
 Vorne steht Datum und Uhrzeit, dann der Loglevel (DEBUG, ERROR, WARNING, INFO), dann je nach Setup in der Datei logging.yaml noch Modul, Thread und ein Meldungstext der den Logeintrag beschreibt.
 
@@ -686,10 +718,13 @@ ftp: port = 2120
 ####################### OWSERVER ########################
 server: port = 127.0.0.1:4304
 ```
-Wichtig dabei ist vor allem das in der Config nicht localhost steht sondern 127.0.0.1 explizit angegeben wird. Dadurch wird eine Bindung des Ports 4304 an eine normale IP erreicht und nicht an tcp6 wie es sonst der Fall wäre. Mit tcp6 wiederum könnte das Smarthome.py derzeit nichts anfangen.
+Wichtig dabei ist vor allem das in der Config nicht localhost steht sondern 127.0.0.1 explizit angegeben wird. 
+Dadurch wird eine Bindung des Ports 4304 an eine normale IP erreicht und nicht an tcp6 wie es sonst der Fall wäre. 
+Mit tcp6 wiederum könnte das Smarthome.py derzeit nichts anfangen.
 
 Bei der Installation werden owserver und owhttp automatisch gestartet.
 Nach der Konfigurationsänderung muß der owserver neu gestartet werden:
+
 ```
 sudo systemctl restart owserver
 ```
@@ -701,7 +736,7 @@ entfernt werden.
 
 # Samba installieren
 Wer mit einem Windows-Rechner auf die Dateien von SmartHomeNG und SmartVISU zugreifen möchte,
-kann dazu **Samba** installieren:
+_kann_ dazu **Samba** installieren:
 
 ```
 sudo apt-get install samba
@@ -765,6 +800,8 @@ In die Datei folgendes einfügen:
 Nun muß der User smarthome noch bekannt gemacht werden mit ```sudo smbpasswd -a smarthome```.
 
 Im Windows Explorer sollten nun via **\\<IP des Rechners oder hostname>** zwei Freigaben angezeigt werden.
+
+Da bei Samba immer wieder Sicherheitslöcher aufgedeckt werden, empfiehlt sich ein Ausschluß des SMB1 Protocols. Näheres dazu [hier](https://www.samba.org/samba/docs/man/manpages-3/smb.conf.5.html)
 
 # Abschlussarbeiten
 
