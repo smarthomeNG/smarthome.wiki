@@ -13,29 +13,33 @@ Das bedeutet nicht unbedingt, dass SmartHomeNG ab Release 1.4 nicht mehr unter �
 
 ### Ein Blick in die weitere Zukunft (noch offen?).
 
-Allgemeines zu Plugins:
+#### Allgemeines zu Plugins:
 * Klassifizierung der Plugins zur bessern Übersicht
 * Metadaten zu Plugins können/sollen in einer plugin.yaml im Plugin Verzeichnis abgelegt werden.
 
-neue Plugins:
+#### neue Plugins:
 * derzeit leer
 
 ### Steckbrief (was noch nicht im DEV der 1.4 steckt)
 
-Plugin Erweiterungen:
+#### Plugin Erweiterungen:
 * Backend: Konfiguration der Logiken (etc/logic.yaml) wird zur Laufzeit änderbar
 * Backend: Neue Logiken können im Backend angelegt werden
 * Backend: Integration von Blockly um Logiken über Webinterface visuell zu konfigurieren
 
-Core:
+#### Core:
 * Schreibender Zugriff auf Konfigurationsdateien (yaml)
-* Einführung von Modulen zur Erweiterung der Core Funktionalität
 
 ### Steckbrief (was steckt bereits im DEV der 1.4)
 
-Core:
-* derzeit leer
+#### Core:
+* Module-Loader: Ermöglicht ladbare Module zur Erweiterung der Core Funktionalität
+* http-Modul: Initiale Version eines Moduls, dass es ermöglicht über CherryPy Webinterfaces zur Verfügung zu stellen
+* SmartPlugin Klasse erweitert
 
-neue Plugins / Pluginerweiterungen: 
+
+#### neue Plugins / Pluginerweiterungen: 
+* sample_plugin basierend auf erweiterter SmartPlugin Klasse (unter /dev)
+* sample_plugin mit Web-Interface (unter /dev)
 * Backend:
     * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der Pluginliste
