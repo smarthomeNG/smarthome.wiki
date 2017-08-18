@@ -13,7 +13,7 @@ Diese Best Practices haben folgende Abschnitte:
   * [Ein besserer simple-Formatter](#ein-besserer-simple-formatter) für das Hauptlog (und das Zusatzlog)
 
   [Erweiterte Konfigurationen des Loggings](#erweiterte-konfigurationen-des-loggings)
-  * [Erweitertes Logging für die Plugin Entwicklung](erweitertes-logging-für-die-plugin-entwicklung)
+  * [Erweitertes Logging für die Plugin Entwicklung](#erweitertes-logging-für-die-plugin-entwicklung)
 
 
 ## Grundkonfiguration des Loggings
