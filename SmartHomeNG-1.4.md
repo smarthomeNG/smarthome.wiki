@@ -43,3 +43,5 @@ Das bedeutet nicht unbedingt, dass SmartHomeNG ab Release 1.4 nicht mehr unter √
 * sample_plugin mit Web-Interface (unter /dev)
 * Backend:
     * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der Pluginliste
+* Simulation:
+    * Unterst√ºtzung eines Filters, so dass nur bestimmte caller erlaubt sind (bspw. KNX oder Visu)
