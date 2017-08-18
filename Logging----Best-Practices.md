@@ -5,9 +5,13 @@ Die im folgenden beschriebene Logging Konfiguration erzeugt zwei Logfiles:
 
 Das hat den Vorteil, dass das Hauptlog übersichtlich bleibt weil dort nur Warnungen und Fehler eingetragen werden. Anderseits kann man für einen oder mehrere Teile von SmartHomeNG der einen besonders interessiert, den Loglevel auf INFO oder DEBUG hochsetzen, ohne den Loglevel des Root-Loggers anzuheben und sich im Hauptlog durch Mengen von Einträgen wühlen zu müssen, die einen nicht interessieren.
 
+## Grundkonfiguration des Loggings
+
 Die grundsätzliche Konfiguration des Loggings sieht dann so aus:
 
 ```yaml
+# etc/logging.yaml
+
 version: 1
 disable_existing_loggers: False
 formatters:
@@ -50,4 +54,47 @@ root:
     handlers: [file]
 ```
 
-Sie loggt nur Warnungen und Fehler in das Hauptlog. Das Zusatzlog wird nicht beschrieben.
+Sie loggt nur Warnungen und Fehler in das Hauptlog. Das Zusatzlog wird nicht beschrieben. Diese Grundkonfiguration definiert drei handler (Ziele für Logausgaben):
+
+* Die Konsole
+* Das Logfile **smarthome.log**, welches nur nur Warnungen und Fehler aufnimmt
+*  Das Logfile **smarthome-additional.log**, welches prinzipiell alle Logmeldungen (von DEBUG bis CRITICAL) aufnimmt
+
+Die beiden Handler die Logfiles schreiben, sind als rotierende Handler ausgelegt, die in eigenen Dateien die Logeinträge der letzten sieben Tage aufheben. 
+
+> Note: Die Rotation der Logfiles erfolgt um Mitternacht GMT, also nicht unbedingt um Mitternacht lokaler Zeit.
+
+## Konfiguration zusätzlicher Logausgaben
+
+Die meisten Plugins schreiben ihre Logausgaben in in einen eigenen Logger, falls dieser definiert ist. Die Logausgaben werden dann in diesen eigenen Logger und in den root-Logger geschrieben. Die Konfiguration des root-Loggers verhindert, das INFO und DEBUG ausgaben ins Hauptlog kommen. 
+
+Welche Ausgaben in das Zusatzlog kommen, wird durch die Konfiguration der einzelnen Logger festgelegt. Prinzipiell kann das Zusatzlog ja alle Loglevel aufnehmen.
+
+Um zum Beispiel für das Plugin **mqtt** INFO Logausgaben zu schreiben, muss ein zusätzlicher Logger folgendermaßen konfiguriert werden:
+
+```yaml
+# Ausschnitt aus etc/logging.yaml
+
+loggers:
+  plugins.mqtt:
+    handlers: [file_additional]
+    level: INFO
+```
+
+Dieser Logger schreibt in das Zusatzlog und zwar bis zum Level INFO.
+
+Wenn jetzt noch zusätzlich für das Plugin **enogw** DEBUG Logausgaben geschrieben werden sollen, muss ein weiterer Logger folgendermaßen konfiguriert werden:
+
+```yaml
+# Ausschnitt aus etc/logging.yaml
+
+loggers:
+  plugins.mqtt:
+    handlers: [file_additional]
+    level: INFO
+  plugins.enogw:
+    handlers: [file_additional]
+    level: DEBUG
+```
+
+Nun werden INFO Logs des mqtt Plugins, sowie DEBUG und INFO Logs des enogw Plugins in das Zusatzlog geschrieben.
