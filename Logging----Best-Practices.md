@@ -5,13 +5,13 @@ Die im folgenden beschriebene Logging Konfiguration erzeugt zwei Logfiles:
 
 Das hat den Vorteil, dass das Hauptlog übersichtlich bleibt weil dort nur Warnungen und Fehler eingetragen werden. Anderseits kann man für einen oder mehrere Teile von SmartHomeNG der einen besonders interessiert, den Loglevel auf INFO oder DEBUG hochsetzen, ohne den Loglevel des Root-Loggers anzuheben und sich im Hauptlog durch Mengen von Einträgen aller Plugins wühlen zu müssen, die einen nicht interessieren.
 
-Diese Best Practices haben folgende Abschnitte
+Diese Best Practices haben folgende Abschnitte:
 
-    * [Grundkonfiguration des Loggings](Logging----Best-Practices/_edit#grundkonfiguration-des-loggings)
-    * Konfiguration zusätzlicher Logausgaben
-    * Identifizieren von Neustarts im Zusatzlog
-    * Ein besserer simple-Formatter für das Hauptlog (und das Zusatzlog)
-    * Erweiterte Konfigurationen des Loggings (jet to come)
+  * [Grundkonfiguration des Loggings](#grundkonfiguration-des-loggings)
+  * [Konfiguration zusätzlicher Logausgaben]()
+  * Identifizieren von Neustarts im Zusatzlog
+  * Ein besserer simple-Formatter für das Hauptlog (und das Zusatzlog)
+  * Erweiterte Konfigurationen des Loggings (jet to come)
 
 
 ## Grundkonfiguration des Loggings
