@@ -8,10 +8,10 @@ Das hat den Vorteil, dass das Hauptlog übersichtlich bleibt weil dort nur Warnu
 Diese Best Practices haben folgende Abschnitte:
 
   * [Grundkonfiguration des Loggings](#grundkonfiguration-des-loggings)
-  * [Konfiguration zusätzlicher Logausgaben]()
-  * Identifizieren von Neustarts im Zusatzlog
-  * Ein besserer simple-Formatter für das Hauptlog (und das Zusatzlog)
-  * Erweiterte Konfigurationen des Loggings (jet to come)
+  * [Konfiguration zusätzlicher Logausgaben](#konfiguration-zusätzlicher-logausgaben)
+  * [Identifizieren von Neustarts im Zusatzlog](#identifizieren-von-neustarts-im-zusatzlog)
+  * [Ein besserer simple-Formatter für das Hauptlog (und das Zusatzlog)](#ein-besserer-simple-formatter)
+  * [Erweiterte Konfigurationen des Loggings (jet to come)](#erweiterte-konfigurationen-des-loggings)
 
 
 ## Grundkonfiguration des Loggings
@@ -138,7 +138,7 @@ loggers:
         level: DEBUG
 ```
 
-## Ein besserer simple-Formatter für das Hauptlog (und das Zusatzlog)
+## Ein besserer simple-Formatter
 
 In der Standardkonfiguration von SmartHomeNG wird bisher nach Datum und Loglevel der Threadname vor der eigentlichen Logmessage ausgegeben:
 
