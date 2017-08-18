@@ -199,3 +199,5 @@ handlers:
         encoding: utf8
 ```
 
+Das bewirkt, dass im Zusatzlog die Funktionsnamen mit geloggt werden, während im Hauptlog das Logging unverändert das `simple` Format nutzt.
+
