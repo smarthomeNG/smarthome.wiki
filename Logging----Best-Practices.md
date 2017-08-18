@@ -123,7 +123,7 @@ Im Hauptlog wird eine Zeile
 ```
 bei jedem Start von SmartHomeNG geschrieben, um die Neustarts im Log einfacher auffinden zu können. Diese Zeile gibt es im Zusatzlog standardmäßig nicht.
 
-Wenn man diese Zeile auch im Zusatzlog haben möchte, muss man die WARNINGs der main-Loggers auch in das Zusatzlog lenken. Das geschieht indem man den logger **__main__** folgendermaßenkonfiguriert:
+Wenn man diese Zeile auch im Zusatzlog haben möchte, muss man die WARNINGs des main-Loggers auch in das Zusatzlog lenken. Das geschieht indem man den logger **`__main__`** folgendermaßenkonfiguriert:
 
 ```yaml
 # Ausschnitt aus etc/logging.yaml
@@ -147,6 +147,7 @@ loggers:
 In der Standardkonfiguration von SmartHomeNG wird bisher nach Datum und Loglevel der Threadname vor der eigentlichen Logmessage ausgegeben:
 
 ```yaml
+formatters:
   simple:
     format: '%(asctime)s %(levelname)-8s %(threadName)-12s %(message)s'
     datefmt: '%Y-%m-%d  %H:%M:%S'
