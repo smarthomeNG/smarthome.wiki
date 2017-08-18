@@ -848,6 +848,8 @@ und folgenden Text hineinkopieren:
 [Unit]
 Description=SmartHomeNG daemon
 After=network.target
+After=knxd.service
+After=knxd.socket
 
 [Service]
 Type=forking
