@@ -797,6 +797,17 @@ In die Datei folgendes einfügen:
     printcap name = /dev/null
     disable spoolss = yes
 
+[Logs]
+    path = /var/log
+    comment = Logfiles
+    available = yes
+    browseable = yes
+    writable = yes
+    force user = root
+    force group = root
+    create mask = 0755
+    directory mask = 0775
+
 [SmartHome.py]
     path = /usr/local/smarthome
     comment = SmartHome.py Directories
@@ -850,6 +861,14 @@ alias cli='rlwrap telnet $IP 2323'
 alias e='grep "FATAL\|ERROR\|WARNING\|CRITICAL"'
 alias sh.error='tail -f -n 500 /var/log/smarthome/smarthome.log | e | colorize yellow .*WARNING.* purple .*ERROR.* red .*CRITICAL.* red .*FATAL.* '
 alias sh.log='tail -f -n 50 /var/log/smarthome/smarthome.log | colorize green .*INFO.* yellow .*WARNING.* purple .*ERROR.* gray .*DEBUG.* red .*CRITICAL.* red .*FATAL.* '
+```
+
+Um das colorize-Skript einzusetzen, muss es zuerst heruntergeladen und korrekt verschoben werden:
+```
+cd ~
+wget http://www.fam.tuwien.ac.at/~schamane/_/_media/bash:mycolorize-r.sh
+mv mycolorize.sh /usr/local/bin/colorize
+chmod u+x /usr/local/bin/colorize
 ```
 
 Ein guter Ort die einzufügen ist die ``.bashrc`` des Benutzers **smarthome**.
