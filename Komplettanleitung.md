@@ -46,6 +46,13 @@ Am kompaktesten ist die Netinstall ISO-Datei. Wenn ihr auf einem externen Rechne
 kann die ISO-Datei mit Tools wie z.B. [Linux Live USB Creator](http://www.linuxliveusb.com/), [Universal-USB-Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) 
 oder [UNetbootin](https://unetbootin.github.io/) auf einen USB Stick übertragen werden.
 
+Wer SmarthomeNG auf einem Raspberry Pi betreiben möchte, startet am besten mit dem aktuellsten [Raspbian Image](https://www.raspberrypi.org/downloads/raspbian/) von der raspberrypi.org Seite. Dieses Image kann mittels [Etcher](https://etcher.io/) oder [Win32Diskimager](https://sourceforge.net/projects/win32diskimager/) auf eine SD-Karte "gebrannt" werden. Die unten stehenden Schritte bis "Einloggen via SSH" entfallen. Es ist allerdings notwendig, sich beim ersten Start direkt am Raspberry Pi einzuloggen (User: pi, Passwort: raspberry - Achtung, englische Tastatur!) und mittels 
+```
+sudo systemctl start ssh
+sudo systemctl enable ssh
+```
+das SSH Service zu starten und für zukünftige Neustarts automatisch zu aktivieren.
+
 Im allgemeinen braucht ein Server keine grafische Benutzeroberfläche, also ganz normale Installation wählen. Einige Einstellungen die jetzt vorgenommen werden sind
 * Sprache, Tastaturlayout 
 * Rechnername z.B. sh
@@ -104,6 +111,14 @@ das frisch installierte System mit den neuesten Systemupdates zu versorgen. Eige
 
 Für den Fall einer virtuellen Maschine ist jetzt eine gute Gelegenheit einen Snapshot zu erstellen um einen definierten Punkt 
 zur Rückkehr zu haben falls im weiteren etwas schiefläuft. Alternativ kann der Snapshot auch nach Abschluß der Restarbeiten weiter unten ausgeführt werden.
+
+### Optional: Einstellen von Tastaturlayout, Sprache, etc.
+
+Hat man das Image auf einem Raspberry Pi installiert, können nach dem ersten Start sämtliche Einstellungen über ein übersichtliches Menü getätigt werden. Es empfiehlt sich, die Sprache auf de_DE.UTF-8 und das Tastaturlayout auf Deutsch umzustellen. Außerdem können hier diverse Services aktiviert und das Filesystem auf die Größe der SD-Karte erweitert werden. 
+
+```
+sudo raspi-config
+```
 
 ### Optional: System herunterfahren für Snapshop
 
