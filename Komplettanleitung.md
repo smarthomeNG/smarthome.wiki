@@ -862,6 +862,12 @@ alias e='grep "FATAL\|ERROR\|WARNING\|CRITICAL"'
 alias sh.error='tail -f -n 500 /var/log/smarthome/smarthome.log | e | colorize yellow .*WARNING.* purple .*ERROR.* red .*CRITICAL.* red .*FATAL.* '
 alias sh.log='tail -f -n 50 /var/log/smarthome/smarthome.log | colorize green .*INFO.* yellow .*WARNING.* purple .*ERROR.* gray .*DEBUG.* red .*CRITICAL.* red .*FATAL.* '
 ```
+Ein guter Ort die einzufügen ist die ``.bashrc`` des Benutzers **smarthome**.
+
+```
+cd ~
+nano .bashrc
+```
 
 Um das colorize-Skript einzusetzen, muss es zuerst heruntergeladen und korrekt verschoben werden:
 ```
@@ -871,12 +877,11 @@ mv mycolorize.sh /usr/local/bin/colorize
 chmod u+x /usr/local/bin/colorize
 ```
 
-Ein guter Ort die einzufügen ist die ``.bashrc`` des Benutzers **smarthome**.
+rlwrap wird voraussichtlich noch zu installieren sein:
+```
+apt-get install rlwrap
+```
 
-```
-cd ~
-nano .bashrc
-```
 
 ## SmartHomeNG als Dienst einrichten
 Um SmartHomeNG als Dienst zu betreiben muß dazu noch eine Startup-Datei für systemd erstellt werden. Dazu den Texteditor anwerfen mit
