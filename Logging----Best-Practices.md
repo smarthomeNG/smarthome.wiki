@@ -74,6 +74,8 @@ Die beiden Handler die Logfiles schreiben, sind als rotierende Handler ausgelegt
 
 > Note: Die Rotation der Logfiles erfolgt um Mitternacht GMT, also nicht unbedingt um Mitternacht lokaler Zeit.
 
+> Note: Die Änderungen in der Konfiguration werden erst bei einem Neustart von SmartHomeNG wirksam.
+
 ## Konfiguration zusätzlicher Logausgaben
 
 Um zusätzliche Logausgaben zu konfigurieren muss nur der Abschnitt **logger:** der Logging Konfiguration angepasst/erweitert werden.
