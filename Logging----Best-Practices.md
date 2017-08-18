@@ -10,7 +10,7 @@ Diese Best Practices haben folgende Abschnitte:
   * [Grundkonfiguration des Loggings](#grundkonfiguration-des-loggings)
   * [Konfiguration zusätzlicher Logausgaben](#konfiguration-zusätzlicher-logausgaben)
   * [Identifizieren von Neustarts im Zusatzlog](#identifizieren-von-neustarts-im-zusatzlog)
-  * [Ein besserer simple-Formatter für das Hauptlog (und das Zusatzlog)](#ein-besserer-simple-formatter)
+  * [Ein besserer simple-Formatter](#ein-besserer-simple-formatter) für das Hauptlog (und das Zusatzlog)
   * [Erweiterte Konfigurationen des Loggings (jet to come)](#erweiterte-konfigurationen-des-loggings)
 
 
