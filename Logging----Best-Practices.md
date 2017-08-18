@@ -5,6 +5,15 @@ Die im folgenden beschriebene Logging Konfiguration erzeugt zwei Logfiles:
 
 Das hat den Vorteil, dass das Hauptlog übersichtlich bleibt weil dort nur Warnungen und Fehler eingetragen werden. Anderseits kann man für einen oder mehrere Teile von SmartHomeNG der einen besonders interessiert, den Loglevel auf INFO oder DEBUG hochsetzen, ohne den Loglevel des Root-Loggers anzuheben und sich im Hauptlog durch Mengen von Einträgen aller Plugins wühlen zu müssen, die einen nicht interessieren.
 
+Diese Best Practices haben folgende Abschnitte
+
+    * [Grundkonfiguration des Loggings](Logging----Best-Practices/_edit#grundkonfiguration-des-loggings)
+    * Konfiguration zusätzlicher Logausgaben
+    * Identifizieren von Neustarts im Zusatzlog
+    * Ein besserer simple-Formatter für das Hauptlog (und das Zusatzlog)
+    * Erweiterte Konfigurationen des Loggings (jet to come)
+
+
 ## Grundkonfiguration des Loggings
 
 Die grundsätzliche Konfiguration des Loggings sieht dann so aus:
@@ -101,7 +110,7 @@ loggers:
 
 Nun werden INFO Logs des mqtt Plugins, sowie DEBUG und INFO Logs des enogw Plugins in das Zusatzlog geschrieben.
 
-## Identifizieren von Neustarts
+## Identifizieren von Neustarts im Zusatzlog
 
 Im Hauptlog wird eine Zeile 
 
@@ -129,6 +138,28 @@ loggers:
         level: DEBUG
 ```
 
-Damit hat man eine übersichtliche Log Umgebung und Konfiguration, die den meisten Anforderungen genügt. Wenn man dennoch darüber hinausgehende Anforderungen hat, kann man dieses Logging Modell auch noch erweitern.
+## Ein besserer simple-Formatter für das Hauptlog (und das Zusatzlog)
+
+In der Standardkonfiguration von SmartHomeNG wird bisher nach Datum und Loglevel der Threadname vor der eigentlichen Logmessage ausgegeben:
+
+```yaml
+  simple:
+    format: '%(asctime)s %(levelname)-8s %(threadName)-12s %(message)s'
+    datefmt: '%Y-%m-%d  %H:%M:%S'
+```
+
+Wenn man die Angabe `%(threadName)-12s`durch `%(name)-16s` ersetzt, wird stattdessen des Name des Loggers ausgegeben:
+
+```yaml
+  simple:
+    format: '%(asctime)s %(levelname)-8s %(name)-16s %(message)s'
+    datefmt: '%Y-%m-%d  %H:%M:%S'
+```
+
+Das ist hilfreicher um zu identifizieren woher die Logmessage stammt.
+
+## Erweiterte Konfigurationen des Loggings
+
+Mit den obigen Hinweisen hat man eine übersichtliche Log Umgebung und Konfiguration, die den meisten Anforderungen genügt. Wenn man dennoch darüber hinausgehende Anforderungen hat, kann man dieses Logging Modell auch noch erweitern.
 
 Dazu später mehr...
