@@ -106,3 +106,7 @@ Beispiel:
      # Logger verwenden:
      self.logger.debug("Debug Message")
 ```
+
+### Best Practices
+
+Wer eine brauchbare leicht konfigurierbare Loggiing Konfiguration sucht, der wird hier [Logging - Best Practices](Logging---Best-practices) fündig.
