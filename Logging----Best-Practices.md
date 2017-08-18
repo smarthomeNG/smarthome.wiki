@@ -110,12 +110,15 @@ Im Hauptlog wird eine Zeile
 ```
 bei jedem Start von SmartHomeNG geschrieben, um die Neustarts im Log einfacher auffinden zu können. Diese Zeile gibt es im Zusatzlog standardmäßig nicht.
 
-Wenn man diese Zeile auch im Zusatzlog haben möchte, muss man die WARNINGs der main-Loggers auch in das Zusatzlog lenken. Das geschieht folgendermaßen:
+Wenn man diese Zeile auch im Zusatzlog haben möchte, muss man die WARNINGs der main-Loggers auch in das Zusatzlog lenken. Das geschieht indem man den logger **__main__** folgendermaßenkonfiguriert:
 
 ```yaml
 # Ausschnitt aus etc/logging.yaml
 
 loggers:
+  __main__:
+    handlers: [file_additional]
+    level: WARNING
   plugins.mqtt:
     handlers: [file_additional]
     level: INFO
