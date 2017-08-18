@@ -96,7 +96,15 @@ Natürlich `<ip_des_servers>` ersetzen durch die IP Adresse oder den Namen des n
 
 Oder alternativ direkt an der **Konsole** anmelden.
 
-Benutzer zum Anmelden ist "smarthome" und das weiter oben erstellte Passwort für diesen User.
+Benutzer zum Anmelden ist "smarthome" und das weiter oben erstellte Passwort für diesen User. Wurde kein Passwort angegeben und möchte man SSH so konfigurieren, dass man sich mit einem leeren Passwort einloggen kann, sind folgende Operationen notwendig:
+```
+sudo sed -i -e 's/#PermitEmptyPasswords no/PermitEmptyPasswords yes/g' /etc/ssh/sshd_config
+sudo sed -i -e '/console/s/.*/&\nssh/' /etc/securetty
+sudo systemctl restart sshd
+```
+
+Generell wird aber empfohlen, den SSH-Zugang mit Zertifikaten abzusichern und ein Einloggen mittels Username/Passwort zu unterbinden. Informationen zum [Erstellen von Zertifikaten](https://www.thomas-krenn.com/de/wiki/SSH_Key_Login) gibt es zB bei Thomas Krenn. 
+
 
 ## Systemaktualisierung
 
@@ -167,10 +175,10 @@ Falls man einen anderen Benutzernamen bei der Installation gewählt hat, muss ma
 sudo  adduser smarthome --disabled-password --gecos "First Last,RoomNumber,WorkPhone,HomePhone" 
 ```
 
-Den Benutzer **smarthome** in die **www-data**  Gruppe hinzufügen:
+Den Benutzer **smarthome** in die **www-data** und **sudo** Gruppe hinzufügen:
 
 ```
-sudo usermod -aG www-data  smarthome
+sudo usermod -aG www-data, sudo  smarthome
 ```
 
 Der Benutzer **smarthome** muß nun abgemeldet und neu angemeldet werden, damit die Rechte neu eingelesen werden. Dies ist eine gute Gelegenheit 
