@@ -11,7 +11,9 @@ Diese Best Practices haben folgende Abschnitte:
   * [Konfiguration zusätzlicher Logausgaben](#konfiguration-zusätzlicher-logausgaben)
   * [Identifizieren von Neustarts im Zusatzlog](#identifizieren-von-neustarts-im-zusatzlog)
   * [Ein besserer simple-Formatter](#ein-besserer-simple-formatter) für das Hauptlog (und das Zusatzlog)
-  * [Erweiterte Konfigurationen des Loggings (jet to come)](#erweiterte-konfigurationen-des-loggings)
+
+  [Erweiterte Konfigurationen des Loggings](#erweiterte-konfigurationen-des-loggings)
+  * [Erweitertes Logging für die Plugin Entwicklung](erweitertes-logging-für-die-plugin-entwicklung)
 
 
 ## Grundkonfiguration des Loggings
@@ -151,9 +153,10 @@ In der Standardkonfiguration von SmartHomeNG wird bisher nach Datum und Loglevel
 Wenn man die Angabe `%(threadName)-12s`durch `%(name)-16s` ersetzt, wird stattdessen des Name des Loggers ausgegeben:
 
 ```yaml
-  simple:
-    format: '%(asctime)s %(levelname)-8s %(name)-16s %(message)s'
-    datefmt: '%Y-%m-%d  %H:%M:%S'
+formatters:
+    simple:
+        format: '%(asctime)s %(levelname)-8s %(name)-16s %(message)s'
+        datefmt: '%Y-%m-%d  %H:%M:%S'
 ```
 
 Das ist hilfreicher um zu identifizieren woher die Logmessage stammt.
@@ -162,4 +165,35 @@ Das ist hilfreicher um zu identifizieren woher die Logmessage stammt.
 
 Mit den obigen Hinweisen hat man eine übersichtliche Log Umgebung und Konfiguration, die den meisten Anforderungen genügt. Wenn man dennoch darüber hinausgehende Anforderungen hat, kann man dieses Logging Modell auch noch erweitern.
 
-Dazu später mehr...
+
+### Erweitertes Logging für die Plugin Entwicklung
+
+Für die Entwicklung von Plugins kann es hilfreich sein, wenn man im Log sehen kann, aus welchem Teil des Plugins die Logmessage kommt. Dazu kann man einen Formatter schreiben, der die Funktion/Methode die das Log geschrieben hat mit anzeigt.
+
+Dazu erzeugt man einen zusätzlichen Formatter als Kopie aus dem (verbesserten) simple Formatter und nennt ihn `funcname`.
+Dann fügt man den Platzhalter `%(funcName)-16s ` in den Format-String ein, der den Funktionsnamen ausgibt.
+
+```yaml
+formatters:
+    simple:
+        format: '%(asctime)s %(levelname)-8s %(name)-16s %(message)s'
+        datefmt: '%Y-%m-%d  %H:%M:%S'
+    funcname:
+        format: '%(asctime)s %(levelname)-8s %(name)-16s %(funcName)-16s %(message)s'
+        datefmt: '%Y-%m-%d  %H:%M:%S'
+```
+
+Damit dieser neue Formatter auch genutzt wird, muss er noch im Handler `file_additional`an Stelle des `simple` Formatters eingetragen werden:
+
+```yaml
+handlers:
+    file_additional:
+        class: logging.handlers.TimedRotatingFileHandler
+        formatter: funcname
+        level: DEBUG
+        when: midnight
+        backupCount: 7
+        filename: ./var/log/smarthome-additional.log
+        encoding: utf8
+```
+
