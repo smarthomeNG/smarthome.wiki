@@ -15,39 +15,38 @@ Die grundsätzliche Konfiguration des Loggings sieht dann so aus:
 version: 1
 disable_existing_loggers: False
 formatters:
-  simple:
-    format: '%(asctime)s %(levelname)-8s %(threadName)-12s %(message)s'
-    datefmt: '%Y-%m-%d  %H:%M:%S'
-  detail:
-    format: '%(asctime)s %(levelname)-8s %(module)-12s %(threadName)-12s %(message)s -- %(filename)s:%(funcName)s:%(lineno)d'
-    datefmt: '%Y-%m-%d %H:%M:%S'
+    simple:
+        format: '%(asctime)s %(levelname)-8s %(threadName)-12s %(message)s'
+        datefmt: '%Y-%m-%d  %H:%M:%S'
 
 handlers:
-  console:
-    class: logging.StreamHandler
-    formatter: simple
-    stream: ext://sys.stdout
-  file:
-    class: logging.handlers.TimedRotatingFileHandler
-    formatter: simple
-    level: WARNING
-    when: midnight
-    backupCount: 7
-    filename: ./var/log/smarthome.log
-    encoding: utf8
-  file_additional:
-    class: logging.handlers.TimedRotatingFileHandler
-    formatter: simple
-    level: DEBUG
-    when: midnight
-    backupCount: 7
-    filename: ./var/log/smarthome-additional.log
-    encoding: utf8
+    console:
+        class: logging.StreamHandler
+        formatter: simple
+        stream: ext://sys.stdout
+
+    file:
+        class: logging.handlers.TimedRotatingFileHandler
+        formatter: simple
+        level: WARNING
+        when: midnight
+        backupCount: 7
+        filename: ./var/log/smarthome.log
+        encoding: utf8
+
+    file_additional:
+        class: logging.handlers.TimedRotatingFileHandler
+        formatter: simple
+        level: DEBUG
+        when: midnight
+        backupCount: 7
+        filename: ./var/log/smarthome-additional.log
+        encoding: utf8
 
 loggers:
-  __main__:
-    level: WARNING
-    handlers: [file]
+    __main__:
+        level: WARNING
+        handlers: [file]
 
 root:
     level: WARNING
@@ -78,9 +77,9 @@ Um zum Beispiel für das Plugin **mqtt** INFO Logausgaben zu schreiben, muss ein
 # Ausschnitt aus etc/logging.yaml
 
 loggers:
-  plugins.mqtt:
-    handlers: [file_additional]
-    level: INFO
+    plugins.mqtt:
+        handlers: [file_additional]
+        level: INFO
 ```
 
 Dieser Logger schreibt in das Zusatzlog und zwar bis zum Level INFO.
@@ -91,12 +90,12 @@ Wenn jetzt noch zusätzlich für das Plugin **enogw** DEBUG Logausgaben geschrie
 # Ausschnitt aus etc/logging.yaml
 
 loggers:
-  plugins.mqtt:
-    handlers: [file_additional]
-    level: INFO
-  plugins.enogw:
-    handlers: [file_additional]
-    level: DEBUG
+    plugins.mqtt:
+        handlers: [file_additional]
+        level: INFO
+    plugins.enogw:
+        handlers: [file_additional]
+        level: DEBUG
 ```
 
 Nun werden INFO Logs des mqtt Plugins, sowie DEBUG und INFO Logs des enogw Plugins in das Zusatzlog geschrieben.
@@ -116,13 +115,13 @@ Wenn man diese Zeile auch im Zusatzlog haben möchte, muss man die WARNINGs der 
 # Ausschnitt aus etc/logging.yaml
 
 loggers:
-  __main__:
-    handlers: [file_additional]
-    level: WARNING
-  plugins.mqtt:
-    handlers: [file_additional]
-    level: INFO
-  plugins.enogw:
-    handlers: [file_additional]
-    level: DEBUG
+    __main__:
+        handlers: [file_additional]
+        level: WARNING
+    plugins.mqtt:
+        handlers: [file_additional]
+        level: INFO
+    plugins.enogw:
+        handlers: [file_additional]
+        level: DEBUG
 ```
