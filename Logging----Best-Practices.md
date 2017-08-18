@@ -125,3 +125,7 @@ loggers:
         handlers: [file_additional]
         level: DEBUG
 ```
+
+Damit hat man eine übersichtliche Log Umgebung und Konfiguration, die den meisten Anforderungen genügt. Wenn man dennoch darüber hinausgehende Anforderungen hat, kann man dieses Logging Modell auch noch erweitern.
+
+Dazu später mehr...
