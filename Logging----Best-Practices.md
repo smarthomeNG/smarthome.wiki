@@ -66,7 +66,9 @@ Die beiden Handler die Logfiles schreiben, sind als rotierende Handler ausgelegt
 
 ## Konfiguration zusätzlicher Logausgaben
 
-Die meisten Plugins schreiben ihre Logausgaben in in einen eigenen Logger, falls dieser definiert ist. Die Logausgaben werden dann in diesen eigenen Logger und in den root-Logger geschrieben. Die Konfiguration des root-Loggers verhindert, das INFO und DEBUG ausgaben ins Hauptlog kommen. 
+Um zusätzliche Logausgaben zu konfigurieren muss nur der Abschnitt **logger:** der Logging Konfiguration angepasst/erweitert werden.
+
+Die meisten Plugins schreiben ihre Logausgaben in in einen eigenen Logger, falls dieser in **logging.yaml** definiert ist. Die Logausgaben werden dann in diesen eigenen Logger und in den root-Logger geschrieben. Die Konfiguration des root-Loggers verhindert, das INFO und DEBUG ausgaben ins Hauptlog kommen. 
 
 Welche Ausgaben in das Zusatzlog kommen, wird durch die Konfiguration der einzelnen Logger festgelegt. Prinzipiell kann das Zusatzlog ja alle Loglevel aufnehmen.
 
@@ -98,3 +100,26 @@ loggers:
 ```
 
 Nun werden INFO Logs des mqtt Plugins, sowie DEBUG und INFO Logs des enogw Plugins in das Zusatzlog geschrieben.
+
+## Identifizieren von Neustarts
+
+Im Hauptlog wird eine Zeile 
+
+```
+2017-08-18  10:44:37 WARNING  Main         --------------------   Init SmartHomeNG 1.3   --------------------
+```
+bei jedem Start von SmartHomeNG geschrieben, um die Neustarts im Log einfacher auffinden zu können. Diese Zeile gibt es im Zusatzlog standardmäßig nicht.
+
+Wenn man diese Zeile auch im Zusatzlog haben möchte, muss man die WARNINGs der main-Loggers auch in das Zusatzlog lenken. Das geschieht folgendermaßen:
+
+```yaml
+# Ausschnitt aus etc/logging.yaml
+
+loggers:
+  plugins.mqtt:
+    handlers: [file_additional]
+    level: INFO
+  plugins.enogw:
+    handlers: [file_additional]
+    level: DEBUG
+```
