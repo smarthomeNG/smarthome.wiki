@@ -16,6 +16,7 @@
    * [[Logiken|Logic]]
       * [[Beispiele|Logik-Beispiele]]
    * [[Logging|Logging]]
+      * [[Best Practices|Logging----Best-Practices]]
 * [[Fehlersuche|SolveProblems]]
 * [[FAQ|FAQ]]
 
