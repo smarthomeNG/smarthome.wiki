@@ -93,6 +93,7 @@ loggers:
     plugins.mqtt:
         handlers: [file_additional]
         level: INFO
+
     plugins.enogw:
         handlers: [file_additional]
         level: DEBUG
@@ -118,9 +119,11 @@ loggers:
     __main__:
         handlers: [file_additional]
         level: WARNING
+
     plugins.mqtt:
         handlers: [file_additional]
         level: INFO
+
     plugins.enogw:
         handlers: [file_additional]
         level: DEBUG
