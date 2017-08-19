@@ -137,7 +137,7 @@ Können abzweigen von:
 
 Müssen wieder gemerged werden in:
 
-> **develop** und **master
+> **develop** und **master**
 
 Branch Namenskonvention:
 
