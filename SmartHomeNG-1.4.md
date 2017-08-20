@@ -41,6 +41,7 @@ Das bedeutet nicht unbedingt, dass SmartHomeNG ab Release 1.4 nicht mehr unter Ã
 #### neue Plugins / Pluginerweiterungen: 
 * sample_plugin basierend auf erweiterter SmartPlugin Klasse (unter /dev)
 * sample_plugin mit Web-Interface (unter /dev)
+* WebServices Plugin, dass das neue Web-Interface nutzt
 * Backend:
     * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der Pluginliste
 * Simulation:
