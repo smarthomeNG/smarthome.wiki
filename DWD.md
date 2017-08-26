@@ -13,7 +13,7 @@ Mit dem Account von DWD auf ftp://ftp-outgoing2.dwd.de anmelden.
 Einen Account kann man hier anlegen http://kunden.dwd.de/gdsRegistration/gdsRegistrationStart.do
 
 **Aktuelle Werte:**
-Nach /gds/specials/observations/tables/germany/ wechseln und eine Datei öffnen. In der Datei steht in der ersten Spalte die vorhandenen Stationen, hier die gewünschte aussuchen und unten in der Datei wetter.py bei "current = sh.dwd.current('Würzburg')" das "Würzburg" damit ersetzen.
+Nach /gds/specials/observations/tables/germany/ wechseln und eine Datei öffnen. In der Datei steht in der ersten Spalte die vorhandenen Stationen, hier die gewünschte aussuchen und unten in der Datei wetter.py bei "current = sh.dwd.current('W\&uuml;rzburg')" das "W\&uuml;rzburg" damit ersetzen. Wichtig: bitte die Bezeichnung exakt wie im File übernehmen, also eben auch das \&uuml; wenn vorhanden.
 
 **Vorhersagen:**
 Nach /gds/specials/forecasts/tables/germany/ wechseln und die passende Datei für sich aussuchen.
@@ -277,7 +277,7 @@ images = {
     'wolkenlos': '31.png'
 }
 
-current = sh.dwd.current('Würzburg')
+current = sh.dwd.current('W\&uuml;rzburg')
 forecast = sh.dwd.forecast('Deutschland', 'W&uuml;rzburg')
 uvi = sh.dwd.uvi('Würzburg')
 pollen = sh.dwd.pollen('Mainfranken')
