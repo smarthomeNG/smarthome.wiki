@@ -17,8 +17,8 @@ Nach /gds/specials/observations/tables/germany/ wechseln und eine Datei öffnen.
 
 **Vorhersagen:**
 Nach /gds/specials/forecasts/tables/germany/ wechseln und die passende Datei für sich aussuchen.
-Datei öffnen und in der ersten Spalte den gewünschten Ort aussuchen. Als Area gibt es derzeit nur Deutschland, in der Location müssen Sonderzeichen wie im HTML zu sehen angegeben werden: Also bspw. durch öffnen einer der Dateien im Folder /gds/specials/forecasts/tables/germany/ den Ort suchen. Am Beispiel Würzburg steht dort "W&uuml;rzburg", welches genau so zu verwenden ist.
-In der Datei wetter.py unten bei "forecast = sh.dwd.forecast('Deutschland', 'W&uuml;rzburg')" dann das "Würzburg" durch den jeweils gewählten Ort ersetzen.
+Datei öffnen und in der ersten Spalte den gewünschten Ort aussuchen. Als Area gibt es derzeit nur Deutschland, in der Location müssen Sonderzeichen wie im HTML zu sehen angegeben werden: Also bspw. durch öffnen einer der Dateien im Folder /gds/specials/forecasts/tables/germany/ den Ort suchen. Am Beispiel Würzburg steht dort "W\&uuml;rzburg", welches genau so zu verwenden ist.
+In der Datei wetter.py unten bei "forecast = sh.dwd.forecast('Deutschland', 'W\&uuml;rzburg')" dann das "W\&uuml;rzburg" durch den jeweils gewählten Ort ersetzen.
 
 **UV-Index:**
 Jetzt in  "gds/specials/alerts/health/s_b31fg.xml for available locations" suchen,
