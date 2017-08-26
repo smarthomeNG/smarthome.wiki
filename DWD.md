@@ -277,7 +277,7 @@ images = {
     'wolkenlos': '31.png'
 }
 
-current = sh.dwd.current('W\&uuml;rzburg')
+current = sh.dwd.current('W&uuml;rzburg')
 forecast = sh.dwd.forecast('Deutschland', 'W&uuml;rzburg')
 uvi = sh.dwd.uvi('Würzburg')
 pollen = sh.dwd.pollen('Mainfranken')
