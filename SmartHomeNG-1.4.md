@@ -47,3 +47,4 @@ Das bedeutet nicht unbedingt, dass SmartHomeNG ab Release 1.4 nicht mehr unter �
 * Simulation:
     * Unterstützung eines Filters, so dass nur bestimmte caller erlaubt sind (bspw. KNX oder Visu)
 * Pushover Plugin zum Versenden von Notifizierungen auf Geräte wie z.B. Smartphones
+* DataLog Plugin enthaelt ein Fix fuer das Feld `stamp`
