@@ -643,11 +643,11 @@ noch eine Websocket-Verbindung zum SmartHomeNG.
 
 Der Apache2 braucht noch ein paar Pakete wie PHP um die Webseiten der SmartVISU
 liefern zu können:
-bis einschließlich Debian 8.x (Jessie) oder Debian 9.x (Stretch)
+Bis einschließlich Debian 8.x (Jessie) mit folgendem Befehl:
 ```
 sudo apt-get install libawl-php php5-curl php5 php5-json php-xml
 ```
-oder ab Debian 9.x (Stretch)
+Oder ab Debian 9.x (Stretch) mit folgendem Befehl:
 ```
 sudo apt-get install libawl-php php-curl php php-json php-xml
 ```
