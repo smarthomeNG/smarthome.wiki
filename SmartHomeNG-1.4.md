@@ -33,9 +33,10 @@ Das bedeutet nicht unbedingt, dass SmartHomeNG ab Release 1.4 nicht mehr unter �
 ### Steckbrief (was steckt bereits im DEV der 1.4)
 
 #### Core:
-* Module-Loader: Ermöglicht ladbare Module zur Erweiterung der Core Funktionalität
-* http-Modul: Initiale Version eines Moduls, dass es ermöglicht über CherryPy Webinterfaces zur Verfügung zu stellen
+* Module-Loader: Ermöglicht ladbare Module zur Erweiterung der Core Funktionalität. Der Loader unterstützt bereits die Prüfung der Parameter gegen Metadata (abgelegt in einer yaml Datei).
+* http-Modul: Ermöglicht Plugins selbst über CherryPy Webinterfaces zur Verfügung zu stellen
 * SmartPlugin Klasse erweitert
+* Warnung, falls LANG Environment Variable nicht sinnvoll gesetzt ist.
 
 
 #### neue Plugins / Pluginerweiterungen: 
