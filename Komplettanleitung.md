@@ -178,7 +178,11 @@ sudo  adduser smarthome --disabled-password --gecos "First Last,RoomNumber,WorkP
 Den Benutzer **smarthome** in die **www-data** und **sudo** Gruppe hinzufügen:
 
 ```
-sudo usermod -aG www-data, sudo  smarthome
+sudo usermod -aG www-data,sudo smarthome
+```
+Auch wenn der Benutzer smarthome schon existiert muss er in die Gruppe www-data mit folgendem Befehl eingetragen werden.
+```
+sudo usermod -aG www-data smarthome
 ```
 
 Der Benutzer **smarthome** muß nun abgemeldet und neu angemeldet werden, damit die Rechte neu eingelesen werden. Dies ist eine gute Gelegenheit 
