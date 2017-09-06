@@ -49,6 +49,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * sample_plugin mit Web-Interface (unter /dev)
 * WebServices Plugin, dass das neue Web-Interface nutzt
 * Backend:
+    * Das Backend Plugin nutzt/benötigt nun das http-Modul
     * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der Pluginliste
 * Simulation:
     * Unterstützung eines Filters, so dass nur bestimmte caller erlaubt sind (bspw. KNX oder Visu)
