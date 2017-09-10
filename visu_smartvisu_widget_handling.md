@@ -1,4 +1,4 @@
-# smartVISU Widget-Handling in Rel. 1.2
+# smartVISU Widget-Handling ab Rel. 1.2
 
 ## Überblick
 
