@@ -149,7 +149,7 @@ Ein Web- bzw. Cloud Plugin implementiert den Zugriff auf Netzwerk-/Internetdiens
 | [[mvg_live|https://github.com/smarthomeNG/plugins/blob/develop/mvg_live/]] ```SP``` | Abfrage der Abfahrten in Stationen der Münchner Verkehrsbetriebe (MVG) | psilo909  |   |  
 | [[nma|https://github.com/smarthomeNG/plugins/blob/master/nma/README.md]]  | Notify My Android Anbindung  | ?           |  
 | [[odlinfo|https://github.com/smarthomeNG/plugins/blob/develop/odlinfo]] ```SP``` | Anbindung der Datenschnittstelle des Bundesamts für Strahlenschutz, ***seit SmartHomeNG v1.3*** | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-f%C3%BCr-strahlungsdaten]] |  Sandman60 |  
-| [[openenergymonitor|https://github.com/smarthomeNG/plugins/blob/master/OpenEnergyMonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  |   
+| [[openenergymonitor|https://github.com/smarthomeNG/plugins/blob/master/openenergymonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  |   
 | [[prowl|https://github.com/smarthomeNG/plugins/blob/master/prowl/README.md]]  | Prowl Unterstützung  | Foxi352 (mknx)  |  
 | [[pushbullet|https://github.com/smarthomeNG/plugins/blob/master/pushbullet/README.md]] ```SP``` | Anbindung des Pushbullet Service   | ? (lbernau)   | onkelandy, psilo909, Sandman60  |  
 | [[speech|https://github.com/smarthomeNG/plugins/blob/master/speech/README.md]]  | Sprach Parser  | ?      |   |  
