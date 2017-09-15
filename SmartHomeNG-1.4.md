@@ -38,10 +38,16 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 ### Steckbrief (was steckt bereits im DEV der 1.4)
 
 #### Core:
-* Module-Loader: Ermöglicht ladbare Module zur Erweiterung der Core Funktionalität. Der Loader unterstützt bereits die Prüfung der Parameter gegen Metadata (abgelegt in einer yaml Datei).
-* http-Modul: Ermöglicht Plugins selbst über CherryPy Webinterfaces zur Verfügung zu stellen
+* Ladbare Core Module:
+  * Module-Loader: Ermöglicht ladbare Module zur Erweiterung der Core Funktionalität. 
+  * Der Module-Loader unterstützt die Prüfung der Parameter gegen Metadaten (analog zu den Plugins).
+  * http-Modul: Ermöglicht Plugins selbst über CherryPy Webinterfaces zur Verfügung zu stellen
 * SmartPlugin Klasse erweitert
 * Warnung, falls LANG Environment Variable nicht sinnvoll gesetzt ist.
+* Erweiterung der Plugins um Metadaten:
+  * Bei existierenden Plugin-Metadaten wird die Versionsverträglichkeit zwischen shNG und Plugin geprüft
+  * Bei existierenden Parameter Definitionen in den Plugin-Metadaten werden die in /etc/plugin.yaml konfigurierten Werte auf formale Gültigkeit (Datentyp, min/max Werte, Werteliste, etc.) geprüft.
+  * Neues Parameter Interface für Plugins: Bei existierenden Parameter Definitionen in den Plugin-Metadaten werden die geprüften Werte im Ziel-Datentyp in einem Dict an das gestartete Plugin übergeben.
 
 
 #### neue Plugins / Pluginerweiterungen: 
