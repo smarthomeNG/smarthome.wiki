@@ -62,3 +62,4 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
     * Unterstützung eines Filters, so dass nur bestimmte caller erlaubt sind (bspw. KNX oder Visu)
 * Pushover Plugin zum Versenden von Notifizierungen auf Geräte wie z.B. Smartphones
 * DataLog Plugin enthaelt ein Fix fuer das Feld `stamp`
+* Weiter Plugins auf SmartPlugin umgestellt: datalog, memlog, comfoair, artnet, luxtronic2
