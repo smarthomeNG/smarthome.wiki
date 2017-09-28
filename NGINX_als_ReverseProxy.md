@@ -1,19 +1,42 @@
+<mydomain>.<myds>.<me>.conf
+
 ```
 server {
     server_tokens off;
+    listen 80 default_server;
+    server_name psinet.myds.me;
+    root /var/www/html;
+    index index.php index.htm index.html;
+    #Anfragen auf Port 80 mit Code 403 abweisen
+    #Der "return 403" muss temporär für die Let's Encrypt Zertifikatserstellung auskommentiert werden!
+    return 403;
+}
 
+server {
+    server_tokens off;
+    
+    # pruefen, ob Zugriff aus einem nicht erlaubten Land erfolgt
     if ($allowed_country = no) {
         return 403;
     }    
-    if ($http_user_agent ~* LWP::Simple|BBBike) {
+    
+    # https://www.cyberciti.biz/tips/linux-unix-bsd-nginx-webserver-security.html
+    ## Block download agents ##
+    if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
         return 403;
     }
-    if ( $http_referer ~* (babes|forsale|girl|jewelry|love|nudit|organic|poker|porn|sex) ) {
-         return 403;
+    ## Block some robots ##
+    if ($http_user_agent ~* msnbot|scrapbot) {
+        return 403;
+    }
+    ## Deny certain Referers ###
+    if ( $http_referer ~* (babes|forsale|girl|jewelry|love|nudit|organic|poker|porn|sex|teen) )
+    {
+        return 403;
     }
 
     listen 443 ssl default_server;
-    server_name xxx.dyndns.de;
+    server_name <mydomain>.<myds>.<me>;
 
     ##
     # SSL
