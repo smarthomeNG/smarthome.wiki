@@ -1,3 +1,10 @@
+# Annahmen
+Diese Anleitung hat folgende Annahmen
+* NGINX wird auf einem frisch aufgesetzten RaspberryPi installiert.
+* Der RaspberryPi dient ausschliesslich der Funktion als ReverseProxy
+* Der Standarduser heißt weiterhin "pi"
+* Eine DynDNS (o.ä.) Domain ist vorhanden und leitet auf die aktuelle Internet IP
+
 # NGINX Installieren:
 ```
 sudo apt-get update
