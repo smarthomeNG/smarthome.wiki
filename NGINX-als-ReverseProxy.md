@@ -68,14 +68,14 @@ server {
     root /var/www/xxx.dyndns.de;
     index index.php index.htm index.html;
 
-  location / {    
+    location / {  
+        #Prüfung, ob Clientzertifikat gültig ist
         if ($ssl_client_verify != SUCCESS) {
-                return 403;
-                break;
+            return 403;
         }
-
+        #Prüfung, ob eine Websocket-Verbindung vorliegt, wenn ja, dann weiterleitung auf die SmartHomeNG-IP auf dem Websocket-Port
         if ($http_upgrade = websocket) {
-            proxy_pass http://192.168.178.100:2424;
+            proxy_pass http://<SmartHomeNG LAN IP>:2424;
         }
         if ($http_upgrade != websocket) {
              return 403;
