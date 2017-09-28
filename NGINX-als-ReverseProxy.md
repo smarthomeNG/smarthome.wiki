@@ -7,8 +7,9 @@ server {
     server_name psinet.myds.me;
     root /var/www/html;
     index index.php index.htm index.html;
-    #Anfragen auf Port 80 mit Code 403 abweisen
-    #Der "return 403" muss temporär für die Let's Encrypt Zertifikatserstellung auskommentiert werden!
+    # Anfragen auf Port 80 mit Code 403 abweisen
+    # Der "return 403" muss temporär für die Let's Encrypt Zertifikatserstellung 
+    # auskommentiert werden!
     return 403;
 }
 
@@ -29,7 +30,7 @@ server {
     if ($http_user_agent ~* msnbot|scrapbot) {
         return 403;
     }
-    ## Deny certain Referers ###
+    ## Deny certain Referers ##
     if ( $http_referer ~* (babes|forsale|girl|jewelry|love|nudit|organic|poker|porn|sex|teen) )
     {
         return 403;
@@ -41,19 +42,23 @@ server {
     ##
     # SSL
     ##
-
+    
+    ## Activate SSL, setze SERVER Zertifikat Informationen ## 
+    # Generiert via Let's Encrypt! 
     ssl on;
-    ssl_certificate /etc/letsencrypt/live/xxx.dyndns.de/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/xxx.dyndns.de/privkey.pem;
+    ssl_certificate /etc/letsencrypt/live/<mydomain>.<myds>.<me>/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/<mydomain>.<myds>.<me>/privkey.pem;
     ssl_session_cache builtin:1000 shared:SSL:10m;
+    # unsichere SSL Ciphers deaktivieren!
     ssl_ciphers    HIGH:!aNULL:!eNULL:!LOW:!3DES:!MD5:!RC4;
-
+    
+    ## This part is for client certificates ##
+    # For client certifcate creation see: 
+    # https://arcweb.co/securing-websites-nginx-and-client-side-certificate-authentication-linux/
     ssl_client_certificate /etc/ssl/ca/certs/ca.crt;
     ssl_crl /etc/ssl/ca/private/ca.crl;
     ssl_verify_client optional;
-    # client certifcate creation: https://arcweb.co/securing-websites-nginx-and-client-side-certificate-authentication-linux/
     ssl_session_timeout 5m;
-
 
     ##
     # HSTS
