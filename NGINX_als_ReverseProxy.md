@@ -79,26 +79,7 @@ server {
         proxy_set_header X-Forwarded-Proto $scheme;
     }
 
-    location /video {
-        if ($ssl_client_verify != SUCCESS) {
-            return 403;
-            break;
-        }
-        #auth_basic "Restricted Area: FlurCam";
-        #auth_basic_user_file /etc/nginx/.flurcam;
-
-        if ($allowed_country = no)  {
-                return 403;
-        }
-        proxy_pass http://192.168.178.40/video;
-        proxy_set_header Host $host;
-        proxy_set_header X-Real-IP $remote_addr;
-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header X-Forwarded-Proto $scheme;
-        proxy_set_header Authorization "Basic xxxxxxxxxxxxxxxxxxxxxxx";
-    }
-
-  location /alexa {
+   location /alexa {
         auth_basic "Restricted Area: Alexa";
         auth_basic_user_file /etc/nginx/.alexa;
 
