@@ -26,10 +26,12 @@ server {
     if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
         return 403;
     }
+
     ## Block some robots ##
     if ($http_user_agent ~* msnbot|scrapbot) {
         return 403;
     }
+
     ## Deny certain Referers ##
     if ( $http_referer ~* (babes|forsale|girl|jewelry|love|nudit|organic|poker|porn|sex|teen) )
     {
@@ -52,8 +54,8 @@ server {
     # unsichere SSL Ciphers deaktivieren!
     ssl_ciphers    HIGH:!aNULL:!eNULL:!LOW:!3DES:!MD5:!RC4;
     
-    ## This part is for client certificates ##
-    # For client certifcate creation see: 
+    ## Client-Zertifikate ##
+    # Informationen zur Erstellung der Zertifikate, siehe: 
     # https://arcweb.co/securing-websites-nginx-and-client-side-certificate-authentication-linux/
     ssl_client_certificate /etc/ssl/ca/certs/ca.crt;
     ssl_crl /etc/ssl/ca/private/ca.crl;
@@ -70,15 +72,20 @@ server {
     # global
     ##
 
-    root /var/www/xxx.dyndns.de;
+    root /var/www/<mydomain>.<myds>.<me>;
     index index.php index.htm index.html;
 
+    # diese Location wird nur für die Websocket-Verbindung zu 
+    # SmartHomeNG benötigt
     location / {  
         #Prüfung, ob Clientzertifikat gültig ist
         if ($ssl_client_verify != SUCCESS) {
             return 403;
         }
-        #Prüfung, ob eine Websocket-Verbindung vorliegt, wenn ja, dann weiterleitung auf die SmartHomeNG-IP auf dem Websocket-Port
+
+        # Prüfung, ob eine Websocket-Verbindung vorliegt
+        # Wenn ja, dann Weiterleitung auf die SmartHomeNG-IP auf dem Websocket-Port
+        # Wenn nein, dann 403er zurückgeben
         if ($http_upgrade = websocket) {
             proxy_pass http://<SmartHomeNG LAN IP>:2424;
         }
