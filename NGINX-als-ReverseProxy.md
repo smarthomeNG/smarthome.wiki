@@ -16,7 +16,7 @@ server {
 server {
     server_tokens off;
     
-    # pruefen, ob Zugriff aus einem nicht erlaubten Land erfolgt
+    ## Blocken, wenn Zugriff aus einem nicht erlaubten Land erfolgt ##
     if ($allowed_country = no) {
         return 403;
     }    
