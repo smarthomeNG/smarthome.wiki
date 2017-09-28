@@ -6,6 +6,13 @@ Diese Anleitung hat folgende Annahmen
 * Eine DynDNS (o.ä.) Domain ist vorhanden und leitet auf die aktuelle Internet IP
 * SmartHomeNG und SmartVISU sind auf einem separaten Rechner im gleichen LAN installiert.
 
+# SSL Zugang auf non default Port legen (zusätzliche Sicherheit!)
+```
+sudo nano /etc/ssh/sshd_config
+# Dort bei "Port" bspw "Port 666" eintragen -> danach geht die SSH Verbindung noch noch über diesen Port!
+sudo /etc/init.d/ssh restart
+```
+
 # NGINX installieren:
 ```
 sudo apt-get update
