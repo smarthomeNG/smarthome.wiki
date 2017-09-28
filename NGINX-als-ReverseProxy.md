@@ -6,13 +6,13 @@ Diese Anleitung hat folgende Annahmen
 * Eine DynDNS (o.ä.) Domain ist vorhanden und leitet auf die aktuelle Internet IP
 * SmartHomeNG und SmartVISU sind auf einem separaten Rechner im gleichen LAN installiert.
 
-# NGINX Installieren:
+# NGINX installieren:
 ```
 sudo apt-get update
 sudo apt-get install nginx-full
 ```
 
-# GeoIP Installieren:
+# GeoIP installieren:
 ```
 apt-get install geoip-database libgeoip1
 mv /usr/share/GeoIP/GeoIP.dat /usr/share/GeoIP/GeoIP.dat_bak
