@@ -70,6 +70,9 @@ http {
 
         ##
         # Logging Settings
+        # access.log: Protokollierung der Zugriffe
+        # error.log: Protokollierung der Fehler
+        # Beide wichtige Quelle für Fehlersuche!!!
         ##
 
         access_log /var/log/nginx/access.log;
@@ -101,7 +104,7 @@ http {
 
         ##
         ##
-        # Harden nginx against DDOS
+        # NGINX gegen Denial Of Service Attacken absichern
         ##
 
         client_header_timeout 10;
