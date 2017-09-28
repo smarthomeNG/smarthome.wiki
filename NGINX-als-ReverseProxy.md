@@ -103,7 +103,6 @@ http {
         include /etc/nginx/sites-enabled/*;
 
         ##
-        ##
         # NGINX gegen Denial Of Service Attacken absichern
         ##
 
