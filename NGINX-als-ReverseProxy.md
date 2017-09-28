@@ -1,13 +1,18 @@
-Vorbereitung
+# NGINX Installieren:
+```
+    sudo apt-get update
+    sudo apt-get install nginx
+```
 
-GeoIP Installieren:
+# GeoIP Installieren:
 ```
 cd /usr/share/GeoIP/
 wget http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoIP.dat.gz
 gunzip GeoIP.dat.gz
 ```
 
-/etc/nginx/nginx.conf bearbeiten:
+# NGINX Konfiguration
+## /etc/nginx/nginx.conf bearbeiten:
 ```
 user www-data;
 worker_processes 4;
@@ -110,8 +115,7 @@ http {
 }
 ```
 
-/etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf erstellen:
-
+## /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf erstellen
 ```
 server {
     server_tokens off;
