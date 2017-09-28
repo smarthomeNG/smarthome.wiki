@@ -4,6 +4,7 @@ Diese Anleitung hat folgende Annahmen
 * Der RaspberryPi dient ausschliesslich der Funktion als ReverseProxy
 * Der Standarduser heißt weiterhin "pi"
 * Eine DynDNS (o.ä.) Domain ist vorhanden und leitet auf die aktuelle Internet IP
+* SmartHomeNG und SmartVISU sind auf einem separaten Rechner im gleichen LAN installiert.
 
 # NGINX Installieren:
 ```
