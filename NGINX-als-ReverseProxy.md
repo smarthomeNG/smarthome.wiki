@@ -1,4 +1,4 @@
-**ACHTUNG: Diese Seite ist noch work in progress - es fehlen eine ganze Menge Schritte !!!**
+**ACHTUNG: Diese Seite ist noch work in progress - es fehlen eine ganze Menge Schritte!**
 
 # Annahmen
 Diese Anleitung hat folgende Annahmen
