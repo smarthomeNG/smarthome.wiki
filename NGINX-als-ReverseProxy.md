@@ -63,8 +63,9 @@ http {
         ##
         # SSL Settings
         ##
-
-        ssl_protocols TLSv1 TLSv1.1 TLSv1.2; # Dropping SSLv3, ref: POODLE
+        
+        # SSLv3 wird hier explizit nicht gelistet (POODLE!)
+        ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
         ssl_prefer_server_ciphers on;
 
         ##
