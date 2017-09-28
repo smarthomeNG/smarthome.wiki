@@ -6,6 +6,9 @@ sudo apt-get install nginx
 
 # GeoIP Installieren:
 ```
+apt-get install geoip-database libgeoip1
+mv /usr/share/GeoIP/GeoIP.dat /usr/share/GeoIP/GeoIP.dat_bak
+
 cd /usr/share/GeoIP/
 wget http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoIP.dat.gz
 gunzip GeoIP.dat.gz
@@ -271,4 +274,9 @@ server {
         proxy_set_header X-Forwarded-Proto $scheme;
     }
 }
+```
+
+## NGINX reloaden:
+```
+/etc/init.d/nginx reload
 ```
