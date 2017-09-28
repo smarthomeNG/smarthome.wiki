@@ -1,4 +1,4 @@
-<mydomain>.<myds>.<me>.conf
+\<mydomain\>.\<myds\>.\<me\>.conf
 
 ```
 server {
