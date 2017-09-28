@@ -94,48 +94,61 @@ server {
         }
     }
 
-  location = /privacy.htm { }    
+    # Spezielle privacy.htm Seite für Amazon Web Services (Alexa) 
+    # öffentlich zugänglich.
+    # Die Datei muss unter /var/www/<mydomain>.<myds>.<me> liegen!
+    location = /privacy.htm { }    
 
-  location /smartVISU {
+    # Zugriff auf die SmartVISU
+    location /smartVISU {
+        # Clientzertifikat gültig?
         if ($ssl_client_verify != SUCCESS) {
             return 403;
             break;
         }
-        #auth_basic "Restricted Area: smartVISU";
-        #auth_basic_user_file /etc/nginx/.htpasswd;
-
+        
+        # Zugreifendes Land erlaubt? 
         if ($allowed_country = no)  {
                 return 403;
         }
-        proxy_pass https://192.168.178.100/smartVISU;
+        proxy_pass http://<SmartVISU Server LAN IP>/smartVISU;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto $scheme;
     }
 
-   location /alexa {
+    # Weiterleitung für Alexa Plugin von SmartHomeNG
+    # Hier keine Clientzertifikate, dafür Basic Auth
+    location /alexa {
         auth_basic "Restricted Area: Alexa";
+        # htpasswd-File für Alexa Zugriff:
         auth_basic_user_file /etc/nginx/.alexa;
-
+        
+        # Zugreifendes Land erlaubt?  
         if ($allowed_country = no) {
             return 403;
         }
-        proxy_pass http://192.168.178.100:9000/;
+        
+        proxy_pass http://<SmartHomeNG LAN IP>:<Port Alexa Plugin>/;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto $scheme;
     }   
-
+    
+    # SmartHomeNG Network Plugin für EgiGeoZone
+    # Absicherung auch nur via Basic Auth
     location /shng {
         auth_basic "Restricted Area: SmartHomeNG";
+        # htpasswd-File für Network Plugin
         auth_basic_user_file /etc/nginx/.shng;
 
+        # Zugreifendes Land erlaubt?      
         if ($allowed_country = no) {
             return 403;
         }
-        proxy_pass http://192.168.178.100:8888/;
+        proxy_pass http://<SmartHomeNG LAN IP>:<Port Network Plugin>/;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
