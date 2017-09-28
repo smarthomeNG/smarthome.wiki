@@ -1,4 +1,4 @@
-nginx.conf
+/etc/nginx/nginx.conf
 ```
 user www-data;
 worker_processes 4;
@@ -13,6 +13,9 @@ http {
 
         ##
         # GeoIP Settings
+        # Nur Länder aus erlaubten IP Bereichen dürfen den ReverseProxy
+        # passieren!
+        # https://www.howtoforge.de/anleitung/nginx-besucher-mit-dem-geoip-modul-nach-landern-blocken-debianubuntu/
         ##
         geoip_country /usr/share/GeoIP/GeoIP.dat;
         map $geoip_country_code $allowed_country {
