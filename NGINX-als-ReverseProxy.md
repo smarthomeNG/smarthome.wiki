@@ -1,4 +1,4 @@
-\<mydomain\>.\<myds\>.\<me\>.conf
+ /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf
 
 ```
 server {
