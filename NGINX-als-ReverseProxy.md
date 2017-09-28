@@ -1,4 +1,104 @@
- /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf
+nginx.conf
+```
+user www-data;
+worker_processes 4;
+pid /run/nginx.pid;
+
+events {
+        worker_connections 768;
+        # multi_accept on;
+}
+
+http {
+
+        ##
+        # GeoIP Settings
+        ##
+        geoip_country /usr/share/GeoIP/GeoIP.dat;
+        map $geoip_country_code $allowed_country {
+                default yes;
+                BY no;
+                BR no;
+                KP no;
+                KR no;
+                RS no;
+                RO no;
+                RU no;
+                CN no;
+                CD no;
+                NE no;
+                GH no;
+                IQ no;
+                IR no;
+                SY no;
+                UA no;
+        }
+
+        ##
+        # Basic Settings
+        ##
+
+        sendfile on;
+        tcp_nopush on;
+        tcp_nodelay on;
+        types_hash_max_size 2048;
+
+        server_names_hash_bucket_size 64;
+
+        include /etc/nginx/mime.types;
+        default_type application/octet-stream;
+
+        ##
+        # SSL Settings
+        ##
+
+        ssl_protocols TLSv1 TLSv1.1 TLSv1.2; # Dropping SSLv3, ref: POODLE
+        ssl_prefer_server_ciphers on;
+
+        ##
+        # Logging Settings
+        ##
+
+        access_log /var/log/nginx/access.log;
+        error_log /var/log/nginx/error.log;
+
+        ##
+        # Gzip Settings
+        ##
+
+        gzip on;
+        gzip_disable "msie6";
+
+        gzip_min_length   1100;
+        gzip_vary         on;
+        gzip_proxied      any;
+        gzip_buffers      16 8k;
+        gzip_comp_level   6;
+        gzip_http_version 1.1;
+        gzip_types        text/plain text/css application/json application/x-javascript text/xml application/xml
+                          application/rss+xml text/javascript images/svg+xml application/x-font-ttf font/opentype
+                          application/vnd.ms-fontobject;
+
+        ##
+        # Virtual Host Configs
+        ##
+
+        include /etc/nginx/conf.d/*.conf;
+        include /etc/nginx/sites-enabled/*;
+
+        ##
+        ##
+        # Harden nginx against DDOS
+        ##
+
+        client_header_timeout 10;
+        client_body_timeout   10;
+        keepalive_timeout     10 10;
+        send_timeout          10;
+}
+```
+
+/etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf
 
 ```
 server {
