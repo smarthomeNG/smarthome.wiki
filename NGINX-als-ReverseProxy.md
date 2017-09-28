@@ -151,7 +151,7 @@ http {
 server {
     server_tokens off;
     listen 80 default_server;
-    server_name psinet.myds.me;
+    server_name <mydomain>.<myds>.<me>;
     root /var/www/html;
     index index.php index.htm index.html;
     # Anfragen auf Port 80 mit Code 403 abweisen
