@@ -24,16 +24,14 @@ gunzip GeoIP.dat.gz
 
 # Let's Encrypt:
 
-Im Router eine Weiterleitung für Port 80 auf den RaspberryPi mit NGINX setzen.
-Das wird temporär benötigt, damit das Zertifikat via LetsEncrypt erstellt werden kann.
+Im Router eine Weiterleitung für Port 443 auf den RaspberryPi mit NGINX setzen.
 ```
 sudo apt-get install git
 cd /home/pi/
 sudo git clone https://github.com/letsencrypt/letsencrypt
-
-sudo /home/pi/letsencrypt/letsencrypt-auto --renew-by-default certonly -d <mydomain>.<myds>.<me> --debug && sudo /etc/init.d/nginx reload
+sudo /home/pi/letsencrypt/letsencrypt-auto --renew-by-default certonly -d <mydomain>.<myds>.<me> --server https://<mydomain>.<myds>.<me>/le --debug && sudo /etc/init.d/nginx reload
 ```
-Die Weiterleitung im Router wieder entfernen.
+
 
 # NGINX Konfiguration
 ## /etc/nginx/nginx.conf bearbeiten:
