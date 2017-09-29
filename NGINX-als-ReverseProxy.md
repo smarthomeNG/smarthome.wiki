@@ -2,7 +2,7 @@
 
 # Annahmen
 Diese Anleitung hat folgende Annahmen
-* NGINX wird auf einem frisch aufgesetzten RaspberryPi installiert.
+* NGINX wird auf einem frisch aufgesetzten RaspberryPi mit "Raspbian Stretch Lite" installiert.
 * Der RaspberryPi dient ausschliesslich der Funktion als ReverseProxy
 * Der Standarduser heißt weiterhin "pi"
 * Eine DynDNS (o.ä.) Domain ist vorhanden und leitet auf die aktuelle Internet IP
