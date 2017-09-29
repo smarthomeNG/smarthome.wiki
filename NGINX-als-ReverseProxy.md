@@ -30,12 +30,10 @@ sudo apt-get install nginx-full
 
 # GeoIP installieren:
 ```
-apt-get install geoip-database libgeoip1
-mv /usr/share/GeoIP/GeoIP.dat /usr/share/GeoIP/GeoIP.dat_bak
-
+sudo apt-get install geoip-database libgeoip1
 cd /usr/share/GeoIP/
-wget http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoIP.dat.gz
-gunzip GeoIP.dat.gz
+sudo wget http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoIP.dat.gz
+sudo gunzip GeoIP.dat.gz
 ```
 
 # Let's Encrypt:
