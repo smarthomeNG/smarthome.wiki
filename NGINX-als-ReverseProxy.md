@@ -84,7 +84,7 @@ Creating CSR: /etc/letsencrypt/csr/0000_csr-certbot.pem
 ```
 enden.
 
-Port 80 im Browser wieder schließen, dafür Port 443 (https) entsprechend auf den ReverseProxy weiterleiten!
+Port 80 im Browser wieder schließen, dafür Port 443 (https) entsprechend auf den ReverseProxy-RaspberryPi weiterleiten!
 
 # NGINX Konfiguration
 /etc/nginx/nginx.conf bearbeiten und direkt im "http" Block die GeoIP Einstellungen hinzufügen. Unter der Konfiguration der "virtual hosts" noch einen Block als Schutz gegen Denial of Service Angriffe ergänzen:
