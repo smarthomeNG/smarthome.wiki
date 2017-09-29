@@ -37,7 +37,7 @@ sudo gunzip GeoIP.dat.gz
 ```
 
 # Let's Encrypt Zertifikate:
-Im Router temporär eine Weiterleitung für Port 443 auf den RaspberryPi mit NGINX setzen.
+Certbot installieren:
 ```
 sudo apt-get install certbot
 ```
