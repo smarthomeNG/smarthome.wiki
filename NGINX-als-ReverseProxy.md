@@ -78,17 +78,8 @@ Creating CSR: /etc/letsencrypt/csr/0000_csr-certbot.pem
 enden.
 
 # NGINX Konfiguration
-## /etc/nginx/nginx.conf bearbeiten:
+## /etc/nginx/nginx.conf bearbeiten und direkt im "http" Block die GeoIP Einstellungen hinzufügen:
 ```
-user www-data;
-worker_processes 4;
-pid /run/nginx.pid;
-
-events {
-    worker_connections 768;
-    # multi_accept on;
-}
-
 http {
     ##
     # GeoIP Settings
@@ -115,70 +106,7 @@ http {
         SY no;
         UA no;
     }
-
-    ##
-    # Basic Settings
-    ##
-
-    sendfile on;
-    tcp_nopush on;
-    tcp_nodelay on;
-    types_hash_max_size 2048;
-    server_names_hash_bucket_size 64;
-
-    include /etc/nginx/mime.types;
-    default_type application/octet-stream;
-
-    ##
-    # SSL Settings
-    ##
-        
-    # SSLv3 wird hier explizit nicht gelistet (POODLE!)
-    ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
-    ssl_prefer_server_ciphers on;
-
-    ##
-    # Logging Settings
-    # access.log: Protokollierung der Zugriffe
-    # error.log: Protokollierung der Fehler
-    # Beide wichtige Quelle für Fehlersuche!!!
-    ##
-
-    access_log /var/log/nginx/access.log;
-    error_log /var/log/nginx/error.log;
-
-    ##
-    # Gzip Settings
-    ##
-
-    gzip on;
-    gzip_disable "msie6";
-    gzip_min_length   1100;
-    gzip_vary         on;
-    gzip_proxied      any;
-    gzip_buffers      16 8k;
-    gzip_comp_level   6;
-    gzip_http_version 1.1;
-    gzip_types        text/plain text/css application/json application/x-javascript text/xml application/xml
-                      application/rss+xml text/javascript images/svg+xml application/x-font-ttf font/opentype
-                      application/vnd.ms-fontobject;
-
-    ##
-    # Virtual Host Configs
-    ##
-
-    include /etc/nginx/conf.d/*.conf;
-    include /etc/nginx/sites-enabled/*;
-
-    ##
-    # NGINX gegen Denial Of Service Attacken absichern
-    ##
-
-    client_header_timeout 10;
-    client_body_timeout   10;
-    keepalive_timeout     10 10;
-    send_timeout          10;
-}
+[...]
 ```
 
 ## /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf erstellen
