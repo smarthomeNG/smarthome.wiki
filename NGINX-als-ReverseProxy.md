@@ -61,7 +61,14 @@ sudo mkdir -p /var/www/letsencrypt/.well-known/acme-challenge
 ```
 sudo nano /etc/nginx/sites-available/default
 ```
-Dort unterhalb von `listen [::]:80 default_server;` die Zeile `include /etc/nginx/snippets/letsencrypt.conf;` einhängen.
+Dort unterhalb von `listen [::]:80 default_server;` die Zeile `include /etc/nginx/snippets/letsencrypt.conf;` einhängen:
+```
+server {
+        listen 80 default_server;
+        listen [::]:80 default_server;
+        include /etc/nginx/snippets/letsencrypt.conf;
+[...]
+```
 ```
 sudo service nginx restart
 ```
