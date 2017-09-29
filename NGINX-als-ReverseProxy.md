@@ -36,7 +36,7 @@ sudo wget http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoI
 sudo gunzip GeoIP.dat.gz
 ```
 
-# Let's Encrypt Zertifikate 
+# Let's Encrypt Server-Zertifikate 
 (nach https://goneuland.de/debian-9-stretch-lets-encrypt-zertifikate-mit-certbot-erstellen/)
 
 Certbot installieren:
@@ -69,6 +69,13 @@ Temporär Port 80 im Router auf den RaspberryPi weiterleiten !
 ```
 sudo certbot certonly --rsa-key-size 4096 --webroot -w /var/www/letsencrypt -d <mydomain>.<myds>.<me> 
 ```
+
+Nachdem man seine E-Mail eingegeben hat, sollte die Generierung erfolgreich durch laufen und mit
+```
+Generating key (4096 bits): /etc/letsencrypt/keys/0000_key-certbot.pem
+Creating CSR: /etc/letsencrypt/csr/0000_csr-certbot.pem
+```
+enden.
 
 # NGINX Konfiguration
 ## /etc/nginx/nginx.conf bearbeiten:
