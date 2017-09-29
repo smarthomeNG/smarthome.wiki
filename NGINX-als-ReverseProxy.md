@@ -107,21 +107,22 @@ http {
         UA no;
     }
 [...]
-        ##
-        # Virtual Host Configs
-        ##
+    ##
+    # Virtual Host Configs
+    ##
 
-        include /etc/nginx/conf.d/*.conf;
-        include /etc/nginx/sites-enabled/*;
+    include /etc/nginx/conf.d/*.conf;
+    include /etc/nginx/sites-enabled/*;
 
-        ##
-        # Harden nginx against DDOS
-        ##
+    ##
+    # Harden nginx against DDOS
+    ##
 
-        client_header_timeout 10;
-        client_body_timeout   10;
-        keepalive_timeout     10 10;
-        send_timeout          10;
+    client_header_timeout 10;
+    client_body_timeout   10;
+    keepalive_timeout     10 10;
+    send_timeout          10;
+}
 ```
 
 ## /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf erstellen
