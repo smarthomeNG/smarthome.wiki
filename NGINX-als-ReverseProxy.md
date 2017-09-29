@@ -78,7 +78,7 @@ Creating CSR: /etc/letsencrypt/csr/0000_csr-certbot.pem
 enden.
 
 # NGINX Konfiguration
-## /etc/nginx/nginx.conf bearbeiten und direkt im "http" Block die GeoIP Einstellungen hinzufügen. Unter der Konfiguration der "virtual hosts" noch einen Block als Schutz gegen Denial of Service Angriffe ergänzen:
+/etc/nginx/nginx.conf bearbeiten und direkt im "http" Block die GeoIP Einstellungen hinzufügen. Unter der Konfiguration der "virtual hosts" noch einen Block als Schutz gegen Denial of Service Angriffe ergänzen:
 ```
 http {
     ##
