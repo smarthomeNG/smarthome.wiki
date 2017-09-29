@@ -8,6 +8,11 @@ Diese Anleitung hat folgende Annahmen
 * Eine DynDNS (o.ä.) Domain ist vorhanden und leitet auf die aktuelle Internet IP
 * SmartHomeNG und SmartVISU sind auf einem separaten Rechner im gleichen LAN installiert.
 
+# Basiskonfiguration
+* Deutsches Keyboard festlegen: /etc/default/keyboard editieren und in der Zeile `XKBLAYOUT="..."` ein "de" eintragen. Danach `sudo reboot now` eingeben.
+* Standard-Passwort für "pi" ändern: Als User "pi" mit Standard-Passwort einloggen und mit `passwd` ein neues Passwort setzen.
+
+
 # SSL Zugang auf non default Port legen (zusätzliche Sicherheit!)
 ```
 sudo nano /etc/ssh/sshd_config
