@@ -120,8 +120,6 @@ http {
 
     client_header_timeout 10;
     client_body_timeout   10;
-    keepalive_timeout     10 10;
-    send_timeout          10;
 }
 ```
 
