@@ -15,9 +15,12 @@ Diese Anleitung hat folgende Annahmen
 # SSH Zugang auf non default Port legen (zusätzliche Sicherheit!)
 ```
 sudo nano /etc/ssh/sshd_config
-# Dort in der Zeile mit "Port" den Kommentar "#" entfernen und bspw. "Port 666" eintragen -> danach geht die SSH Verbindung noch noch über Port 666!
+```
+Dort in der Zeile mit "Port" den Kommentar "#" entfernen und bspw. "Port 666" eintragen -> danach geht die SSH Verbindung noch noch über Port 666!
+```
 sudo /etc/init.d/ssh restart
 ```
+Via ```sudo raspi-config``` und ```Interfacing Options``` noch den remote SSH Zugang aktivieren (sollte im Dauerbetrieb dann wieder deaktiviert werden!)
 
 # NGINX installieren:
 ```
