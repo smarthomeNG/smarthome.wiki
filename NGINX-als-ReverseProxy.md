@@ -36,16 +36,41 @@ sudo wget http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoI
 sudo gunzip GeoIP.dat.gz
 ```
 
-# Let's Encrypt:
-
-Im Router eine Weiterleitung für Port 443 auf den RaspberryPi mit NGINX setzen.
+# Let's Encrypt Zertifikate:
+Im Router temporär eine Weiterleitung für Port 443 auf den RaspberryPi mit NGINX setzen.
 ```
-sudo apt-get install git
-cd /home/pi/
-sudo git clone https://github.com/letsencrypt/letsencrypt
-sudo /home/pi/letsencrypt/letsencrypt-auto --renew-by-default certonly -d <mydomain>.<myds>.<me> --server https://<mydomain>.<myds>.<me>/le --debug && sudo /etc/init.d/nginx reload
+sudo apt-get install certbot
+```
+Nun die Datei /etc/nginx/snippets/letsencrypt.conf bearbeiten:
+```
+sudo nano /etc/nginx/snippets/letsencrypt.conf
+```
+Dort folgenden Inhalt einfügen, damit certbot die Identität überprüfen kann.:
+```
+location ^~ /.well-known/acme-challenge/ {
+ default_type "text/plain";
+ root /var/www/letsencrypt;
+}
 ```
 
+```
+sudo mkdir -p /var/www/letsencrypt/.well-known/acme-challenge
+```
+```
+sudo nano /etc/nginx/sites-available/default
+```
+Dort unter
+listen [::]:80 default_server;
+die Zeile
+include /etc/nginx/snippets/letsencrypt.conf;
+einhängen.
+```
+sudo service nginx restart
+```
+Temporär Port 80 im Router auf den RaspberryPi weiterleiten !
+```
+sudo certbot certonly --rsa-key-size 4096 --webroot -w /var/www/letsencrypt -d <mydomain>.<myds>.<me> 
+```
 
 # NGINX Konfiguration
 ## /etc/nginx/nginx.conf bearbeiten:
