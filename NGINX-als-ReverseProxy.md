@@ -12,7 +12,7 @@ Diese Anleitung hat folgende Annahmen
 * Deutsches Keyboard festlegen: /etc/default/keyboard editieren und in der Zeile `XKBLAYOUT="..."` ein "de" eintragen. Danach `sudo reboot now` eingeben, um neu zu starten.
 * Aus Sicherheitsgründen das Standard-Passwort für "pi" ändern: Als User "pi" mit Standard-Passwort einloggen und mit `passwd` ein neues Passwort setzen.
 
-## SSH Zugang auf non default Port legen: 
+## SSH Zugang auf non default Port legen (optional): 
 ```
 sudo nano /etc/ssh/sshd_config
 ```
