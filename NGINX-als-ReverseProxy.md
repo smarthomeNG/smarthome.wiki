@@ -13,9 +13,13 @@ Diese Anleitung hat folgende Annahmen
 * Aus Sicherheitsgründen das Standard-Passwort für "pi" ändern: Als User "pi" mit Standard-Passwort einloggen und mit `passwd` ein neues Passwort setzen.
 
 # SSH Zugang auf non default Port legen: 
-```sudo nano /etc/ssh/sshd_config```
+```
+sudo nano /etc/ssh/sshd_config
+```
 Dort in der Zeile mit "Port" den Kommentar "#" entfernen und bspw. "Port 666" eintragen -> danach geht die SSH Verbindung noch noch über Port 666!
-```sudo /etc/init.d/ssh restart```
+```
+sudo /etc/init.d/ssh restart
+```
 Via ```sudo raspi-config``` und ```Interfacing Options``` noch den remote SSH Zugang aktivieren (sollte im Dauerbetrieb dann wieder deaktiviert werden!)
 
 # NGINX installieren:
