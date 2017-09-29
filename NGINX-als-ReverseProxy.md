@@ -191,7 +191,7 @@ server {
                 return 403;
         }
         if ($http_upgrade = websocket) {
-                proxy_pass http://<SmartHomeNG LAN IP>:2424;
+                proxy_pass http://<SmartHomeNG LAN IP>:<Websocket Port>;
         }
         if ($http_upgrade != websocket) {
                 return 403;
@@ -208,6 +208,34 @@ server {
                 return 403;
         }
         proxy_pass http://<SmartVISU Server LAN IP>/smartVISU;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    location /alexa {
+        auth_basic "Restricted Area: Alexa";
+        auth_basic_user_file /etc/nginx/.htpasswd;
+        if ($allowed_country = no) {
+                return 403;
+        }
+        proxy_pass http://<SmartHomeNG LAN IP>:<Alexa Plugin Port>/;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    location /shng {
+        auth_basic "Restricted Area: SmartHomeNG";
+        auth_basic_user_file /etc/nginx/.htpasswd;
+
+        if ($allowed_country = no) {
+                return 403;
+                break;
+        }
+        proxy_pass http://<SmartHomeNG LAN IP>:<Network Plugin Port>/;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
