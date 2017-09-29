@@ -20,7 +20,7 @@ Dort in der Zeile mit "Port" den Kommentar "#" entfernen und bspw. "Port 666" ei
 ```
 sudo /etc/init.d/ssh restart
 ```
-Via ```sudo raspi-config``` und ```Interfacing Options``` noch den remote SSH Zugang aktivieren (sollte im Dauerbetrieb dann wieder deaktiviert werden!)
+Falls der RaspberryPI im Weiteren per SSH konfiguriert werden soll: Via ```sudo raspi-config``` und ```Interfacing Options``` noch den remote SSH Zugang aktivieren (sollte im Dauerbetrieb dann wieder deaktiviert werden!)
 
 # NGINX installieren:
 ```
