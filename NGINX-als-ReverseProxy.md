@@ -213,7 +213,8 @@ server {
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto $scheme;
     }
-
+    
+    # Alexa Plugin Weiterleitung
     location /alexa {
         auth_basic "Restricted Area: Alexa";
         auth_basic_user_file /etc/nginx/.htpasswd;
@@ -227,6 +228,7 @@ server {
         proxy_set_header X-Forwarded-Proto $scheme;
     }
 
+    # Network Plugin Weiterleitung
     location /shng {
         auth_basic "Restricted Area: SmartHomeNG";
         auth_basic_user_file /etc/nginx/.htpasswd;
