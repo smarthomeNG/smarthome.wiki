@@ -179,7 +179,23 @@ server {
 
     root /var/www/<mydomain>.<myds>.<me>;
     index index.php index.htm index.html;
-   
+    
+    # Websocket Weiterleitung zu SmartHomeNG mit Basic Auth
+    location / {
+        auth_basic "Restricted Area: smartVISU";
+        auth_basic_user_file /etc/nginx/.htpasswd;
+
+        if ($allowed_country = no) {
+                return 403;
+        }
+        if ($http_upgrade = websocket) {
+                proxy_pass http://<SmartHomeNG LAN IP>:2424;
+        }
+        if ($http_upgrade != websocket) {
+                return 403;
+        }
+    }
+
     # Zugriff auf die SmartVISU mit Basic Auth
     location /smartVISU {      
         auth_basic "Restricted Area: smartVISU";
