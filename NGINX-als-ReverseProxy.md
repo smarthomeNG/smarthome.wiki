@@ -36,7 +36,9 @@ sudo wget http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoI
 sudo gunzip GeoIP.dat.gz
 ```
 
-# Let's Encrypt Zertifikate:
+# Let's Encrypt Zertifikate 
+(nach https://goneuland.de/debian-9-stretch-lets-encrypt-zertifikate-mit-certbot-erstellen/)
+
 Certbot installieren:
 ```
 sudo apt-get install certbot
@@ -59,7 +61,7 @@ sudo mkdir -p /var/www/letsencrypt/.well-known/acme-challenge
 ```
 sudo nano /etc/nginx/sites-available/default
 ```
-Dort unter `listen [::]:80 default_server;` die Zeile `include /etc/nginx/snippets/letsencrypt.conf;` einhängen.
+Dort unterhalb von `listen [::]:80 default_server;` die Zeile `include /etc/nginx/snippets/letsencrypt.conf;` einhängen.
 ```
 sudo service nginx restart
 ```
