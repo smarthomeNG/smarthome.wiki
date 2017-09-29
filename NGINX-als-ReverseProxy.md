@@ -122,21 +122,10 @@ http {
     client_body_timeout   10;
 }
 ```
+NGINX mit `sudo service nginx restart` neu starten.
 
 ## /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf erstellen
 ```
-server {
-    server_tokens off;
-    listen 80 default_server;
-    server_name <mydomain>.<myds>.<me>;
-    root /var/www/html;
-    index index.php index.htm index.html;
-    # Anfragen auf Port 80 mit Code 403 abweisen
-    # Der "return 403" muss temporär für die Let's Encrypt Zertifikatserstellung 
-    # auskommentiert werden!
-    return 403;
-}
-
 server {
     server_tokens off;
     
@@ -178,14 +167,6 @@ server {
     # unsichere SSL Ciphers deaktivieren!
     ssl_ciphers    HIGH:!aNULL:!eNULL:!LOW:!3DES:!MD5:!RC4;
     
-    ## Client-Zertifikate ##
-    # Informationen zur Erstellung der Zertifikate, siehe: 
-    # https://arcweb.co/securing-websites-nginx-and-client-side-certificate-authentication-linux/
-    ssl_client_certificate /etc/ssl/ca/certs/ca.crt;
-    ssl_crl /etc/ssl/ca/private/ca.crl;
-    ssl_verify_client optional;
-    ssl_session_timeout 5m;
-
     ##
     # HSTS
     ##
@@ -198,81 +179,17 @@ server {
 
     root /var/www/<mydomain>.<myds>.<me>;
     index index.php index.htm index.html;
+   
+    # Zugriff auf die SmartVISU mit Basic Auth
+    location /smartVISU {      
+        auth_basic "Restricted Area: smartVISU";
+        auth_basic_user_file /etc/nginx/.htpasswd;
 
-    # diese Location wird nur für die Websocket-Verbindung zu 
-    # SmartHomeNG benötigt
-    location / {  
-        #Prüfung, ob Clientzertifikat gültig ist
-        if ($ssl_client_verify != SUCCESS) {
-            return 403;
-        }
-
-        # Prüfung, ob eine Websocket-Verbindung vorliegt
-        # Wenn ja, dann Weiterleitung auf die SmartHomeNG-IP auf dem Websocket-Port
-        # Wenn nein, dann 403er zurückgeben
-        if ($http_upgrade = websocket) {
-            proxy_pass http://<SmartHomeNG LAN IP>:2424;
-        }
-        if ($http_upgrade != websocket) {
-             return 403;
-        }
-    }
-
-    # Spezielle privacy.htm Seite für Amazon Web Services (Alexa) 
-    # öffentlich zugänglich.
-    # Die Datei muss unter /var/www/<mydomain>.<myds>.<me> liegen!
-    location = /privacy.htm { }    
-
-    # Zugriff auf die SmartVISU
-    location /smartVISU {
-        # Clientzertifikat gültig?
-        if ($ssl_client_verify != SUCCESS) {
-            return 403;
-            break;
-        }
-        
         # Zugreifendes Land erlaubt? 
         if ($allowed_country = no)  {
                 return 403;
         }
         proxy_pass http://<SmartVISU Server LAN IP>/smartVISU;
-        proxy_set_header Host $host;
-        proxy_set_header X-Real-IP $remote_addr;
-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header X-Forwarded-Proto $scheme;
-    }
-
-    # Weiterleitung für Alexa Plugin von SmartHomeNG
-    # Hier keine Clientzertifikate, dafür Basic Auth
-    location /alexa {
-        auth_basic "Restricted Area: Alexa";
-        # htpasswd-File für Alexa Zugriff:
-        auth_basic_user_file /etc/nginx/.alexa;
-        
-        # Zugreifendes Land erlaubt?  
-        if ($allowed_country = no) {
-            return 403;
-        }
-        
-        proxy_pass http://<SmartHomeNG LAN IP>:<Port Alexa Plugin>/;
-        proxy_set_header Host $host;
-        proxy_set_header X-Real-IP $remote_addr;
-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header X-Forwarded-Proto $scheme;
-    }   
-    
-    # SmartHomeNG Network Plugin für EgiGeoZone
-    # Absicherung auch nur via Basic Auth
-    location /shng {
-        auth_basic "Restricted Area: SmartHomeNG";
-        # htpasswd-File für Network Plugin
-        auth_basic_user_file /etc/nginx/.shng;
-
-        # Zugreifendes Land erlaubt?      
-        if ($allowed_country = no) {
-            return 403;
-        }
-        proxy_pass http://<SmartHomeNG LAN IP>:<Port Network Plugin>/;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
@@ -285,6 +202,21 @@ server {
 ```
 /etc/init.d/nginx reload
 ```
+
+## .htaccess File erstellen
+```
+sudo apt-get install apache2-utils
+
+sudo htpasswd -c /etc/nginx/.htpasswd <username>
+```
+Dann ein Passwort vergeben.
+
+
+
+
+
+
+
 
 ## Firewall konfigurieren
 /etc/iptables.firewall.rules
