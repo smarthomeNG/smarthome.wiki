@@ -333,3 +333,27 @@ sudo chown pi <USERNAME>.p12
 ```
 Bspw. nun via SFTP ziehen und aufs Datei aufs Android Handy übertragen und ausführen oder im Browser unter Zertifikate" importieren.
 Dabei muss es mit Export Passwort bestätigt werden.
+
+# Client Zertifikate in NGINX nutzen (optional)
+
+/etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf bearbeiten und die Zeilen im SSL Block ergänzen ("ab Client Zertifikat spezifisch")
+
+```
+    ##
+    # SSL
+    ##
+
+    ## Activate SSL, setze SERVER Zertifikat Informationen ##
+    # Generiert via Let's Encrypt!
+    ssl on;
+    ssl_certificate /etc/letsencrypt/live/psinet.myds.me/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/psinet.myds.me/privkey.pem;
+    ssl_session_cache builtin:1000 shared:SSL:10m;
+    ssl_ciphers    HIGH:!aNULL:!eNULL:!LOW:!3DES:!MD5:!RC4;
+
+    # Client Zertifikat spezifisch
+    ssl_client_certificate /etc/ssl/ca/certs/ca.crt;
+    ssl_crl /etc/ssl/ca/private/ca.crl;
+    ssl_verify_client optional;
+    ssl_session_timeout 5m;
+```
