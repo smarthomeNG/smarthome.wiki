@@ -366,6 +366,7 @@ Die smartVISU relevanten Teile könnten jetzt folgendermaßen über Clientzertif
 ```
     # Websocket Weiterleitung zu SmartHomeNG (Websocket Schnittstelle) mit Basic Auth
     location / {
+        # Clientzertifikat gültig?
         if ($ssl_client_verify != SUCCESS) {
                 return 403;
         }
@@ -382,7 +383,8 @@ Die smartVISU relevanten Teile könnten jetzt folgendermaßen über Clientzertif
     }
 
     # Zugriff auf die SmartVISU mit Basic Auth
-    location /smartVISU {      
+    location /smartVISU {  
+        # Clientzertifikat gültig?    
         if ($ssl_client_verify != SUCCESS) {
                 return 403;
         }
