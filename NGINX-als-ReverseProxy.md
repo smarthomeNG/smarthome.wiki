@@ -344,11 +344,12 @@ Dabei muss es mit Export Passwort bestätigt werden.
     ##
 
     ## Activate SSL, setze SERVER Zertifikat Informationen ##
-    # Generiert via Let's Encrypt!
+    # Generiert via Let's Encrypt!    
     ssl on;
-    ssl_certificate /etc/letsencrypt/live/.myds.me/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/.myds.me/privkey.pem;
+    ssl_certificate /etc/letsencrypt/live/<mydomain>.<myds>.<me>/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/<mydomain>.<myds>.<me>/privkey.pem;
     ssl_session_cache builtin:1000 shared:SSL:10m;
+    # unsichere SSL Ciphers deaktivieren!
     ssl_ciphers    HIGH:!aNULL:!eNULL:!LOW:!3DES:!MD5:!RC4;
 
     # Client Zertifikat spezifisch
