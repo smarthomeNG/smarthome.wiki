@@ -319,11 +319,11 @@ sudo openssl req -new -key /etc/ssl/ca/certs/users/<USERNAME>.key -out /etc/ssl/
 ```
 Bei folgendem Schritt das Passwort für die CA eingeben:
 ```
-sudo openssl x509 -req -days 1095 -in /etc/ssl/ca/certs/users/rene.csr -CA /etc/ssl/ca/certs/ca.crt -CAkey /etc/ssl/ca/private/ca.key -CAserial /etc/ssl/ca/serial -CAcreateserial -out /etc/ssl/ca/certs/users/rene.crt
+sudo openssl x509 -req -days 1095 -in /etc/ssl/ca/certs/users/<USERNAME>.csr -CA /etc/ssl/ca/certs/ca.crt -CAkey /etc/ssl/ca/private/ca.key -CAserial /etc/ssl/ca/serial -CAcreateserial -out /etc/ssl/ca/certs/users/<USERNAME>.crt
 ```
 Bei folgendem Schritt mit dem Passwort für das Client Zertifikat bestätigen und ein Export Passwort wählen:
 ```
-sudo openssl pkcs12 -export -clcerts -in /etc/ssl/ca/certs/users/rene.crt -inkey /etc/ssl/ca/certs/users/rene.key -out /etc/ssl/ca/certs/users/rene.p12 
+sudo openssl pkcs12 -export -clcerts -in /etc/ssl/ca/certs/users/<USERNAME>.crt -inkey /etc/ssl/ca/certs/users/<USERNAME>.key -out /etc/ssl/ca/certs/users/<USERNAME>.p12 
 ```
 \<USERNAME\>.p12 File herunterladen:
 ```
