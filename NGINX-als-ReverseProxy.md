@@ -248,7 +248,7 @@ server {
 /etc/init.d/nginx reload
 ```
 
-## Passwort-Files für unterschiedliche User für smartVISU, Alex, Network Plugin erstellen
+## Passwort-Files für unterschiedliche User für smartVISU, Alexa, Network Plugin erstellen
 ```
 sudo apt-get install apache2-utils
 
