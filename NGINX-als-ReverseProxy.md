@@ -19,7 +19,7 @@ sudo apt-get install nginx-full
 ```
 
 # GeoIP installieren:
-Via GeoIP kann über die anfragende IP lokalisiert werden, aus welchem Land eine Anfrage kommt. Darüber lassen sich bspw. Requests aus Risikoländern blockieren.
+Über GeoIP kann mittels der anfragenden IP herausgefunden werden, aus welchem Land eine Anfrage kommt. Darüber lassen sich bspw. Requests aus Risikoländern blockieren.
 ```
 sudo apt-get install geoip-database libgeoip1
 cd /usr/share/GeoIP/
