@@ -364,7 +364,7 @@ Anleitung nach https://arcweb.co/securing-websites-nginx-and-client-side-certifi
 ```
 Die smartVISU relevanten Teile könnten jetzt folgendermaßen über Clientzertifikate geschützt werden:
 ```
-    # Weiterleitung zu SmartHomeNG (Websocket Schnittstelle) mit Basic Auth
+    # Weiterleitung zu SmartHomeNG (Websocket Schnittstelle) mit Clientzertifikat
     location / {
         # Clientzertifikat gültig?
         if ($ssl_client_verify != SUCCESS) {
@@ -382,7 +382,7 @@ Die smartVISU relevanten Teile könnten jetzt folgendermaßen über Clientzertif
         }
     }
 
-    # Zugriff auf die SmartVISU mit Basic Auth
+    # Zugriff auf die SmartVISU mit Clientzertifikat
     location /smartVISU {  
         # Clientzertifikat gültig?    
         if ($ssl_client_verify != SUCCESS) {
