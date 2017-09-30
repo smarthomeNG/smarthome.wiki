@@ -180,7 +180,7 @@ server {
     root /var/www/<mydomain>.<myds>.<me>;
     index index.php index.htm index.html;
     
-    # Websocket Weiterleitung zu SmartHomeNG (Websocket Schnittstelle) mit Basic Auth
+    # Weiterleitung zu SmartHomeNG (Websocket Schnittstelle) mit Basic Auth
     location / {
         auth_basic "Restricted Area: smartVISU";
         auth_basic_user_file /etc/nginx/.smartvisu;
@@ -364,7 +364,7 @@ Anleitung nach https://arcweb.co/securing-websites-nginx-and-client-side-certifi
 ```
 Die smartVISU relevanten Teile könnten jetzt folgendermaßen über Clientzertifikate geschützt werden:
 ```
-    # Websocket Weiterleitung zu SmartHomeNG (Websocket Schnittstelle) mit Basic Auth
+    # Weiterleitung zu SmartHomeNG (Websocket Schnittstelle) mit Basic Auth
     location / {
         # Clientzertifikat gültig?
         if ($ssl_client_verify != SUCCESS) {
