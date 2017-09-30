@@ -336,6 +336,8 @@ Dabei muss es mit Export Passwort bestätigt werden.
 
 # Client Zertifikate in NGINX nutzen (optional)
 
+Anleitung nach https://arcweb.co/securing-websites-nginx-and-client-side-certificate-authentication-linux/
+
 /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf bearbeiten und die Zeilen im SSL Block ergänzen ("ab Client Zertifikat spezifisch")
 
 ```
