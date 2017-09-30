@@ -274,3 +274,62 @@ server {
 ```
 /etc/init.d/nginx reload
 ```
+
+# Client Zertifikate erstellen (optional)
+## openssl.cnf editieren
+```
+sudo nano /etc/ssl/openssl.cnf
+```
+Folgende Zeilen anpassen:
+```
+dir = /etc/ssl/ca                       # Directory where everything is kept
+[...]
+ew_certs_dir = $dir/certs               # default place for new certs.
+[...]
+certificate = $dir/ca.crt               # The CA certificate
+[...]
+crl = $dir/crl.pem                      # The current CRL
+private_key = $dir/private/ca.key       # The private key
+[...]
+default_md = sha1 # use public key default MD
+```
+Drei neue Verzeichnisse und drei Dateien anlegen:
+```
+sudo mkdir -p /etc/ssl/ca/certs/users
+sudo mkdir -p /etc/ssl/ca/crl
+sudo mkdir -p /etc/ssl/ca/private
+
+sudo touch /etc/ssl/ca/index.txt
+sudo touch /etc/ssl/ca/index.txt.attr
+```
+In der Datei crlnumber den Wert "01" eintragen und speichern.
+```
+sudo nano /etc/ssl/ca/crlnumber
+```
+Zertifikat für Certification Authority (CA) erstellen, Passwort für die CA wählen und eigene Daten eingeben:
+```
+sudo openssl genrsa -des3 -out /etc/ssl/ca/private/ca.key 4096
+sudo openssl req -new -x509 -days 1095 -key /etc/ssl/ca/private/ca.key -out /etc/ssl/ca/certs/ca.crt
+sudo openssl ca -name CA_default -gencrl -keyfile /etc/ssl/ca/private/ca.key -cert /etc/ssl/ca/certs/ca.crt -out /etc/ssl/ca/private/ca.crl -crldays 1095
+```
+Client Zertifikat für einen User erstellen und ein Passwort für das Client Zertifikat vergeben:
+```
+sudo openssl genrsa -des3 -out /etc/ssl/ca/certs/users/<USERNAME>.key 1024
+sudo openssl req -new -key /etc/ssl/ca/certs/users/<USERNAME>.key -out /etc/ssl/ca/certs/users/<USERNAME>.csr
+```
+Bei folgendem Schritt das Passwort für die CA eingeben:
+```
+sudo openssl x509 -req -days 1095 -in /etc/ssl/ca/certs/users/rene.csr -CA /etc/ssl/ca/certs/ca.crt -CAkey /etc/ssl/ca/private/ca.key -CAserial /etc/ssl/ca/serial -CAcreateserial -out /etc/ssl/ca/certs/users/rene.crt
+```
+Bei folgendem Schritt mit dem Passwort für das Client Zertifikat bestätigen und ein Export Passwort wählen:
+```
+sudo openssl pkcs12 -export -clcerts -in /etc/ssl/ca/certs/users/rene.crt -inkey /etc/ssl/ca/certs/users/rene.key -out /etc/ssl/ca/certs/users/rene.p12 
+```
+\<USERNAME\>.p12 File herunterladen:
+```
+sudo cp /etc/ssl/ca/certs/users/<USERNAME>.p12 /home/pi
+cd /home/pi/
+sudo chown pi <USERNAME>.p12
+```
+Bspw. nun via SFTP ziehen und aufs Datei aufs Android Handy übertragen und ausführen oder im Browser unter Zertifikate" importieren.
+Dabei muss es mit Export Passwort bestätigt werden.
