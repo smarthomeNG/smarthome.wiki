@@ -19,6 +19,7 @@ sudo apt-get install nginx-full
 ```
 
 # GeoIP installieren:
+Via GeoIP kann lokalisiert werden, aus welchem Land eine Anfrage kommt. Darüber lassen sich bspw. Requests aus Risikoländern blockieren.
 ```
 sudo apt-get install geoip-database libgeoip1
 cd /usr/share/GeoIP/
@@ -28,6 +29,7 @@ sudo gunzip GeoIP.dat.gz
 
 # Let's Encrypt Server-Zertifikate 
 (nach https://goneuland.de/debian-9-stretch-lets-encrypt-zertifikate-mit-certbot-erstellen/)
+Über Let's Encrypt lassen sich kostenlos SSL Zertifikate, bspw. für dyndns-Domains, ausstellen. 
 
 Certbot installieren:
 ```
