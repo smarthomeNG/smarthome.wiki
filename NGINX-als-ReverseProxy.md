@@ -358,3 +358,42 @@ Dabei muss es mit Export Passwort bestätigt werden.
     ssl_verify_client optional;
     ssl_session_timeout 5m;
 ```
+Die smartVISU relevanten Teile könnten jetzt folgendermaßen über Clientzertifikate geschützt werden:
+```
+    # Websocket Weiterleitung zu SmartHomeNG (Websocket Schnittstelle) mit Basic Auth
+    location / {
+        if ($ssl_client_verify != SUCCESS) {
+                return 403;
+        }
+
+        if ($allowed_country = no) {
+                return 403;
+        }
+        if ($http_upgrade = websocket) {
+                proxy_pass http://<SmartHomeNG LAN IP>:<Websocket Port>;
+        }
+        if ($http_upgrade != websocket) {
+                return 403;
+        }
+    }
+
+    # Zugriff auf die SmartVISU mit Basic Auth
+    location /smartVISU {      
+        if ($ssl_client_verify != SUCCESS) {
+                return 403;
+        }
+
+        # Zugreifendes Land erlaubt? 
+        if ($allowed_country = no)  {
+                return 403;
+        }
+        proxy_pass http://<SmartVISU Server LAN IP>/smartVISU;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+```
+Wer es doppelt sicher haben möchte, kann die Basic Auth in den jew. Blöcken auch beibehalten.
+
+Testbar ist das Ganze, wenn es im Browser ohne Zertifikat einen 403er Fehler gibt und mit Zertifikat die smartVISU aufbaut.
