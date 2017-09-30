@@ -214,7 +214,7 @@ server {
     # Alexa Plugin Weiterleitung
     location /alexa {
         auth_basic "Restricted Area: Alexa";
-        auth_basic_user_file /etc/nginx/.htpasswd;
+        auth_basic_user_file /etc/nginx/.alexa;
         if ($allowed_country = no) {
                 return 403;
         }
@@ -228,7 +228,7 @@ server {
     # Network Plugin Weiterleitung
     location /shng {
         auth_basic "Restricted Area: SmartHomeNG";
-        auth_basic_user_file /etc/nginx/.htpasswd;
+        auth_basic_user_file /etc/nginx/.shng;
 
         if ($allowed_country = no) {
                 return 403;
@@ -248,9 +248,11 @@ server {
 /etc/init.d/nginx reload
 ```
 
-## .htaccess File erstellen
+## Passwort-Files für unterschiedliche User für smartVISU, Alex, Network Plugin erstellen
 ```
 sudo apt-get install apache2-utils
+
+sudo htpasswd -c /etc/nginx/.htpasswd <username>
 
 sudo htpasswd -c /etc/nginx/.htpasswd <username>
 ```
