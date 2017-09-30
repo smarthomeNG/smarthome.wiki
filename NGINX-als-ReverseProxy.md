@@ -179,10 +179,10 @@ server {
     root /var/www/<mydomain>.<myds>.<me>;
     index index.php index.htm index.html;
     
-    # Websocket Weiterleitung zu SmartHomeNG mit Basic Auth
+    # Websocket Weiterleitung zu SmartHomeNG (Websocket Schnittstelle) mit Basic Auth
     location / {
         auth_basic "Restricted Area: smartVISU";
-        auth_basic_user_file /etc/nginx/.htpasswd;
+        auth_basic_user_file /etc/nginx/.smartvisu;
 
         if ($allowed_country = no) {
                 return 403;
@@ -198,7 +198,7 @@ server {
     # Zugriff auf die SmartVISU mit Basic Auth
     location /smartVISU {      
         auth_basic "Restricted Area: smartVISU";
-        auth_basic_user_file /etc/nginx/.htpasswd;
+        auth_basic_user_file /etc/nginx/.smartvisu;
 
         # Zugreifendes Land erlaubt? 
         if ($allowed_country = no)  {
@@ -252,9 +252,9 @@ server {
 ```
 sudo apt-get install apache2-utils
 
-sudo htpasswd -c /etc/nginx/.htpasswd <username>
-
-sudo htpasswd -c /etc/nginx/.htpasswd <username>
+sudo htpasswd -c /etc/nginx/.smartvisu <username>
+sudo htpasswd -c /etc/nginx/.alexa <username>
+sudo htpasswd -c /etc/nginx/.shng <username>
 ```
 Dann ein Passwort vergeben.
 
