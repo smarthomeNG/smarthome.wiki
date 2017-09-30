@@ -29,6 +29,7 @@ sudo gunzip GeoIP.dat.gz
 
 # Let's Encrypt Server-Zertifikate 
 (nach https://goneuland.de/debian-9-stretch-lets-encrypt-zertifikate-mit-certbot-erstellen/)
+
 Über Let's Encrypt lassen sich kostenlos SSL Zertifikate, bspw. für dyndns-Domains, ausstellen. 
 
 Certbot installieren:
