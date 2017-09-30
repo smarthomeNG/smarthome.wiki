@@ -184,10 +184,13 @@ server {
     location / {
         auth_basic "Restricted Area: smartVISU";
         auth_basic_user_file /etc/nginx/.smartvisu;
-
+        
+        # Zugreifendes Land erlaubt?
         if ($allowed_country = no) {
                 return 403;
         }
+
+        # Nur Websocket Verbindungen gegen "/" durchlassen!
         if ($http_upgrade = websocket) {
                 proxy_pass http://<SmartHomeNG LAN IP>:<Websocket Port>;
         }
@@ -205,6 +208,7 @@ server {
         if ($allowed_country = no)  {
                 return 403;
         }
+
         proxy_pass http://<SmartVISU Server LAN IP>/smartVISU;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
@@ -216,9 +220,12 @@ server {
     location /alexa {
         auth_basic "Restricted Area: Alexa";
         auth_basic_user_file /etc/nginx/.alexa;
+
+        # Zugreifendes Land erlaubt?
         if ($allowed_country = no) {
                 return 403;
         }
+
         proxy_pass http://<SmartHomeNG LAN IP>:<Alexa Plugin Port>/;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
@@ -371,9 +378,12 @@ Die smartVISU relevanten Teile könnten jetzt folgendermaßen über Clientzertif
                 return 403;
         }
 
+        # Zugreifendes Land erlaubt?
         if ($allowed_country = no) {
                 return 403;
         }
+
+        # Nur Websocket Verbindungen gegen "/" durchlassen!
         if ($http_upgrade = websocket) {
                 proxy_pass http://<SmartHomeNG LAN IP>:<Websocket Port>;
         }
@@ -393,6 +403,7 @@ Die smartVISU relevanten Teile könnten jetzt folgendermaßen über Clientzertif
         if ($allowed_country = no)  {
                 return 403;
         }
+
         proxy_pass http://<SmartVISU Server LAN IP>/smartVISU;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
