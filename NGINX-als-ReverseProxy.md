@@ -12,16 +12,6 @@ Diese Anleitung hat folgende Annahmen
 * Deutsches Keyboard festlegen: /etc/default/keyboard editieren und in der Zeile `XKBLAYOUT="..."` ein "de" eintragen. Danach `sudo reboot now` eingeben, um neu zu starten.
 * Aus Sicherheitsgründen das Standard-Passwort für "pi" ändern: Als User "pi" mit Standard-Passwort einloggen und mit `passwd` ein neues Passwort setzen.
 
-## SSH Zugang auf non default Port legen (optional): 
-```
-sudo nano /etc/ssh/sshd_config
-```
-Dort in der Zeile mit "Port" den Kommentar "#" entfernen und bspw. "Port 666" eintragen -> danach geht die SSH Verbindung noch noch über Port 666!
-```
-sudo /etc/init.d/ssh restart
-```
-**Falls der RaspberryPI im Weiteren per SSH konfiguriert werden soll:** Via ```sudo raspi-config``` und ```Interfacing Options``` noch den remote SSH Zugang aktivieren (sollte im Dauerbetrieb dann wieder deaktiviert werden!)
-
 # NGINX installieren:
 ```
 sudo apt-get update
