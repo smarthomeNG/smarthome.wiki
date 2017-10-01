@@ -1,5 +1,3 @@
-**ACHTUNG: Diese Seite ist noch work in progress - es fehlen noch eine ganze Menge Schritte!**
-
 # Annahmen
 Diese Anleitung hat folgende Annahmen
 * NGINX wird auf einem frisch aufgesetzten RaspberryPi mit "Raspbian Stretch Lite" installiert.
