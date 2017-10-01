@@ -17,7 +17,7 @@
       * [[Beispiele|Logik-Beispiele]]
    * [[Logging|Logging]]
       * [[Best Practices|Logging----Best-Practices]]
-* [[Erweiterung: Reverse Proxy|NGINX-als-ReverseProxy]]
+* [[Erweiterung: Reverse Proxy|Erweiterung:-NGINX-als-ReverseProxy]]
 * [[Fehlersuche|SolveProblems]]
 * [[FAQ|FAQ]]
 
