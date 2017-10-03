@@ -19,11 +19,9 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 ### Ein Blick in die weitere Zukunft (noch offen?).
 
 #### Allgemeines zu Plugins:
-* Klassifizierung der Plugins zur bessern Übersicht
-* Metadaten zu Plugins können/sollen in einer plugin.yaml im Plugin Verzeichnis abgelegt werden.
 
 #### neue Plugins:
-* derzeit leer
+* Blockly: Graphische Logik Editor
 
 ### Steckbrief (was noch nicht im DEV der 1.4 steckt)
 
@@ -44,10 +42,12 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * SmartPlugin Klasse erweitert
 * Warnung, falls LANG Environment Variable nicht sinnvoll gesetzt ist.
 * Erweiterung der Plugins um Metadaten:
+  * Metadaten zu Plugins werden in einer plugin.yaml im Plugin Verzeichnis abgelegt.
   * Bei existierenden Plugin-Metadaten wird die Versionsverträglichkeit zwischen shNG und Plugin geprüft
   * Bei existierenden Parameter Definitionen in den Plugin-Metadaten werden die in /etc/plugin.yaml konfigurierten Werte auf formale Gültigkeit (Datentyp, min/max Werte, Werteliste, etc.) geprüft.
   * Neues Parameter Interface für Plugins: Bei existierenden Parameter Definitionen in den Plugin-Metadaten werden die geprüften Werte im Ziel-Datentyp in einem Dict an das gestartete Plugin übergeben.
   * Angabe des `classname` in den Metadaten ermöglicht einfachere Konfiguration: Nur `plugin_name:` muss in /etc/plugin.yaml angegeben werden, statt `class_path:` und `class_name:` (`classname` ist zu den Metadaten aller Plugins hinzugefügt worden)
+  * Klassifizierung der Plugins in den Metadaten zur bessern Übersicht. Die Klassifizierung wird zur Erstellung der Doku herangezogen.
 * Implementierung eines APIs für Logiken. Das ermöglicht den Plugins Backend, Blockly und CLI ein erweitertes Handling von Logiken (z.B. Update der Logik-Konfiguration) falls das neue Konfigurationsformat (yaml) verwendet wird.
 
 #### neue Plugins / Pluginerweiterungen: 
