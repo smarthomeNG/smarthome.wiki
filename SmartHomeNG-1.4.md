@@ -21,7 +21,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 #### Allgemeines zu Plugins:
 
 #### neue Plugins:
-* Blockly: Graphische Logik Editor
+* Blockly: Graphischer Logik Editor
 
 ### Steckbrief (was noch nicht im DEV der 1.4 steckt)
 
@@ -57,6 +57,11 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * Backend:
     * Das Backend Plugin nutzt/benötigt nun das http-Modul
     * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der Pluginliste
+    * Erweiterungen des CodeMirror Logikeditors (Python Sourcecode)
+        * Full Screen Modus via F11
+        * Automatische Anpassung an Browserfenster
+        * Autocomplete für Python Befehle und Item-Pfade 
+        * Optionale Zeilenumbrüche
     * Editieren von Logiken
     * Logiken können entladen und geladen werden.
     * Konfiguration der Logiken (etc/logic.yaml) ist zur Laufzeit änderbar.
