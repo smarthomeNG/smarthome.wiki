@@ -273,7 +273,7 @@ Dann ein Passwort vergeben.
 Der Zugriff auf https://<mydomain>.<myds>.<me>/smartVISU sollte nun klappen.
 
 ## Nacharbeiten: Port 80 in NGINX deaktivieren
-Da NGINX im LAN aktuell auf Port 80 noch konfiguriert ist, sollte man in der /etc/nginx/sites-available/default noch ein `return 403` ergänzen und NGINX neu starten: 
+Da NGINX im LAN aktuell noch auf Port 80 konfiguriert ist, sollte man in der /etc/nginx/sites-available/default noch ein `return 403` ergänzen und NGINX neu starten: 
 ```
 server {
         listen 80 default_server;
