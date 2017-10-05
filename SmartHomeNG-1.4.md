@@ -18,19 +18,13 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 
 ### Ein Blick in die weitere Zukunft (noch offen?).
 
-#### Allgemeines zu Plugins:
-
-#### neue Plugins:
-* Blockly: Graphischer Logik Editor
-
 ### Steckbrief (was noch nicht im DEV der 1.4 steckt)
 
 #### Plugin Erweiterungen:
 * Backend: Neue Logiken können im Backend angelegt werden
-* Backend: Integration von Blockly um Logiken über Webinterface visuell zu konfigurieren
 
 #### Core:
-* Schreibender Zugriff auf Konfigurationsdateien (yaml)
+* Schreibender Zugriff auf Konfigurationsdateien (yaml) - Bisher ist ein schreibender Zugriff nur für /etc/logic.yaml über das neue Logics-API implementiert.
 
 ### Steckbrief (was steckt bereits im DEV der 1.4)
 
@@ -39,32 +33,41 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Module-Loader: Ermöglicht ladbare Module zur Erweiterung der Core Funktionalität. 
   * Der Module-Loader unterstützt die Prüfung der Parameter gegen Metadaten (analog zu den Plugins).
   * http-Modul: Ermöglicht Plugins selbst über CherryPy Webinterfaces zur Verfügung zu stellen
+  * Rudimentäres Module API implementiert
 * SmartPlugin Klasse erweitert
 * Warnung, falls LANG Environment Variable nicht sinnvoll gesetzt ist.
-* Erweiterung der Plugins um Metadaten:
+* Plugin Metadaten:
+  * Erweiterung der Plugins um Metadaten.
   * Metadaten zu Plugins werden in einer plugin.yaml im Plugin Verzeichnis abgelegt.
   * Bei existierenden Plugin-Metadaten wird die Versionsverträglichkeit zwischen shNG und Plugin geprüft
   * Bei existierenden Parameter Definitionen in den Plugin-Metadaten werden die in /etc/plugin.yaml konfigurierten Werte auf formale Gültigkeit (Datentyp, min/max Werte, Werteliste, etc.) geprüft.
   * Neues Parameter Interface für Plugins: Bei existierenden Parameter Definitionen in den Plugin-Metadaten werden die geprüften Werte im Ziel-Datentyp in einem Dict an das gestartete Plugin übergeben.
   * Angabe des `classname` in den Metadaten ermöglicht einfachere Konfiguration: Nur `plugin_name:` muss in /etc/plugin.yaml angegeben werden, statt `class_path:` und `class_name:` (`classname` ist zu den Metadaten aller Plugins hinzugefügt worden)
   * Klassifizierung der Plugins in den Metadaten zur bessern Übersicht. Die Klassifizierung wird zur Erstellung der Doku herangezogen.
-* Implementierung eines APIs für Logiken. Das ermöglicht den Plugins Backend, Blockly und CLI ein erweitertes Handling von Logiken (z.B. Update der Logik-Konfiguration) falls das neue Konfigurationsformat (yaml) verwendet wird.
+* Logics API:
+  * Implementierung eines APIs für Logiken. 
+  * Das ermöglicht den Plugins Backend, Blockly und CLI ein erweitertes Handling von Logiken (z.B. Update der Logik-Konfiguration) falls das neue Konfigurationsformat (yaml) verwendet wird.
+  * Details sind der Entwickler Dokumentation zu entnehmen
 
 #### neue Plugins / Pluginerweiterungen: 
-* sample_plugin basierend auf erweiterter SmartPlugin Klasse (unter /dev)
-* sample_plugin mit Web-Interface (unter /dev)
+* Allgemein:
+  * sample_plugin basierend auf erweiterter SmartPlugin Klasse (unter /dev)
+  * sample_plugin mit Web-Interface (unter /dev)
+* Blockly: Graphischer Logik Editor mit Integration in das Backend Plugin
 * WebServices Plugin, dass das neue Web-Interface nutzt
 * Backend:
     * Das Backend Plugin nutzt/benötigt nun das http-Modul
-    * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der Pluginliste
-    * Erweiterungen des CodeMirror Logikeditors (Python Sourcecode)
-        * Full Screen Modus via F11
-        * Automatische Anpassung an Browserfenster
-        * Autocomplete für Python Befehle und Item-Pfade 
-        * Optionale Zeilenumbrüche
+    * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der 
+    * Integration des Blockly Plugins um Logiken über Webinterface visuell zu konfigurieren (über Logik-Liste oder Plugin-Liste)
+    * Pluginliste: Erweiterte Anzeige
     * Editieren von Logiken
-    * Logiken können entladen und geladen werden.
-    * Konfiguration der Logiken (etc/logic.yaml) ist zur Laufzeit änderbar.
+        * Erweiterungen des CodeMirror Logikeditors (Python Sourcecode)
+            * Full Screen Modus via F11
+            * Automatische Anpassung an Browserfenster
+            * Autocomplete für Python Befehle und Item-Pfade 
+            * Optionale Zeilenumbrüche
+        * Logiken können entladen und geladen werden.
+        * Konfiguration der Logiken (etc/logic.yaml) ist zur Laufzeit änderbar.
 
 * Simulation:
     * Unterstützung eines Filters, so dass nur bestimmte caller erlaubt sind (bspw. KNX oder Visu)
