@@ -56,6 +56,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * sample_plugin mit Web-Interface (unter /dev)
 * Blockly: Graphischer Logik Editor mit Integration in das Backend Plugin
 * WebServices Plugin, dass das neue Web-Interface nutzt
+* Nokia Health Plugin
 * Backend:
     * Das Backend Plugin nutzt/benötigt nun das http-Modul
     * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der 
