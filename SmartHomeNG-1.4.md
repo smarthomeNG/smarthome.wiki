@@ -45,7 +45,8 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Angabe des `classname` in den Metadaten ermöglicht einfachere Konfiguration: Nur `plugin_name:` muss in /etc/plugin.yaml angegeben werden, statt `class_path:` und `class_name:` (`classname` ist zu den Metadaten aller Plugins hinzugefügt worden)
   * Klassifizierung der Plugins in den Metadaten zur bessern Übersicht. Die Klassifizierung wird zur Erstellung der Doku herangezogen.
 * Logics API:
-  * Implementierung eines APIs für Logiken. 
+  * Implementierung eines APIs für Logiken
+  * Das enable/disable von Logiken über das API wird persistiert (bleibt also auch über einen Neustart von shNG erhalten)
   * Das ermöglicht den Plugins Backend, Blockly und CLI ein erweitertes Handling von Logiken (z.B. Update der Logik-Konfiguration) falls das neue Konfigurationsformat (yaml) verwendet wird.
   * Details sind der Entwickler Dokumentation zu entnehmen
 
@@ -68,6 +69,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
             * Optionale Zeilenumbrüche
         * Logiken können entladen und geladen werden.
         * Konfiguration der Logiken (etc/logic.yaml) ist zur Laufzeit änderbar.
+        * Es können neue Logiken angelegt werden.
 
 * Simulation:
     * Unterstützung eines Filters, so dass nur bestimmte caller erlaubt sind (bspw. KNX oder Visu)
