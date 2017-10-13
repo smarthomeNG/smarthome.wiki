@@ -418,3 +418,5 @@ Die smartVISU relevanten Teile könnten jetzt folgendermaßen über Clientzertif
 Wer es doppelt sicher haben möchte, kann die Basic Auth in den jew. Blöcken auch beibehalten.
 
 Testbar ist das Ganze, wenn es im Browser ohne Zertifikat einen 403er Fehler gibt und mit Zertifikat die smartVISU aufbaut.
+
+Die Sicherheit der eigenen https-Domain kann unter https://www.ssllabs.com/ssltest/ getestet werden.
