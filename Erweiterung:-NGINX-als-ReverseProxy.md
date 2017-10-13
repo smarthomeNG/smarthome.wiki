@@ -175,7 +175,7 @@ server {
     # HSTS
     ##
 
-    add_header Strict-Transport-Security "max-age 31536000; includeSubDomains";
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
 
     ##
     # global
