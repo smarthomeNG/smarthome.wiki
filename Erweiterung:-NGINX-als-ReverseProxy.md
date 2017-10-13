@@ -420,3 +420,5 @@ Wer es doppelt sicher haben möchte, kann die Basic Auth in den jew. Blöcken au
 Testbar ist das Ganze, wenn es im Browser ohne Zertifikat einen 403er Fehler gibt und mit Zertifikat die smartVISU aufbaut.
 
 Die Sicherheit der eigenen https-Domain kann unter https://www.ssllabs.com/ssltest/ getestet werden.
+
+Der versiertere Nutzer kann sich unter https://mozilla.github.io/server-side-tls/ssl-config-generator/ auch gleich eine eigene Konfiguration generieren lassen.
