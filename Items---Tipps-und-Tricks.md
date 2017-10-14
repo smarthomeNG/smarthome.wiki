@@ -10,7 +10,7 @@ Leider sind die Werte vertauscht, 0 soll 1 sein und umgekehrt, ein geschlossenes
 
 ### Lösung
 
-Ein `eval:` Attribut zum Item hinzufügen. `eval = not value` Value ist der Wert, der vom KNX Bus gelesen wird, der eval Ausdruck verändert diesen Wert, bevor er in das Item geschrieben wird.
+Ein `eval:` Attribut zum Item hinzufügen. `eval = not value` Value ist der Wert, der vom KNX Bus gelesen wird, der eval Ausdruck verändert diesen Wert, bevor er in das Item geschrieben wird. Damit wird dann der invertierte Wert auf den KNX Bus geschrieben.
 
 ```yaml
 OW:
