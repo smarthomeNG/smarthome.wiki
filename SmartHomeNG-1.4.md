@@ -75,6 +75,12 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
         * Löschen von Logiken
     * Threads: Verbesserte Anzeige der aktiven Threads
 
+* CLI:
+    * Umstellung auf das Logics-API
+    * Erweiterter Hilfe Befehl: mit help [group| kann (statt der vollständigen Hilfe) die Hilfe zu einer Gruppe von Befehlen (item, log, logic, scheduler) angezeigt werden.
+    * neuer Befehl zu Anzeige detaillierter Informationen zu einer Logik
+    * Einführung einer neuen (logischeren) Befehlsbenennung: Beispiel: Alle Befehle für Logiken beginnen mit 'l'. Die alten Befehle funktionieren weiterhin (bis auf Namens-Kollisionen).
+
 * Simulation:
     * Unterstützung eines Filters, so dass nur bestimmte caller erlaubt sind (bspw. KNX oder Visu)
 * Pushover Plugin zum Versenden von Notifizierungen auf Geräte wie z.B. Smartphones
