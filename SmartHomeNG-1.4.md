@@ -34,8 +34,8 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * SmartPlugin Klasse erweitert
 * Warnung, falls LANG Environment Variable nicht sinnvoll gesetzt ist.
 * Plugins können ein Webinterface implementieren (durch Nutzung des http-Moduls)
-* Plugin Metadaten:
-  * Erweiterung der Plugins um Metadaten.
+* Einführung von Plugin Metadaten:
+  * Erweiterung der Plugins um eine Metadaten-Datei.
   * Metadaten zu Plugins werden in einer plugin.yaml im Plugin Verzeichnis abgelegt.
   * Bei existierenden Plugin-Metadaten wird die Versionsverträglichkeit zwischen shNG und Plugin geprüft
   * Bei existierenden Parameter Definitionen in den Plugin-Metadaten werden die in /etc/plugin.yaml konfigurierten Werte auf formale Gültigkeit (Datentyp, min/max Werte, Werteliste, etc.) geprüft.
@@ -77,6 +77,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
     * Umstellung auf das Logics-API
     * Erweiterter Hilfe Befehl: mit help [group| kann (statt der vollständigen Hilfe) die Hilfe zu einer Gruppe von Befehlen (item, log, logic, scheduler) angezeigt werden.
     * neuer Befehl zu Anzeige detaillierter Informationen zu einer Logik
+    * Überarbeitung der Ausgab e der Threadliste
     * Einführung einer neuen (logischeren) Befehlsbenennung: Beispiel: Alle Befehle für Logiken beginnen mit 'l'. Die alten Befehle funktionieren weiterhin (bis auf Namens-Kollisionen).
 
 * Simulation:
