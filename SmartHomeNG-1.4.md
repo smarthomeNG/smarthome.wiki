@@ -73,6 +73,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
                 * Autocomplete für Python Befehle und Item-Pfade 
                 * Optionale Zeilenumbrüche
         * Löschen von Logiken
+    * Threads: Verbesserte Anzeige der aktiven Threads
 
 * Simulation:
     * Unterstützung eines Filters, so dass nur bestimmte caller erlaubt sind (bspw. KNX oder Visu)
