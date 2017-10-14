@@ -77,7 +77,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
     * Umstellung auf das Logics-API
     * Erweiterter Hilfe Befehl: mit help [group| kann (statt der vollständigen Hilfe) die Hilfe zu einer Gruppe von Befehlen (item, log, logic, scheduler) angezeigt werden.
     * neuer Befehl zu Anzeige detaillierter Informationen zu einer Logik
-    * Überarbeitung der Ausgab e der Threadliste
+    * Überarbeitung der Ausgabe der Threadliste
     * Einführung einer neuen (logischeren) Befehlsbenennung: Beispiel: Alle Befehle für Logiken beginnen mit 'l'. Die alten Befehle funktionieren weiterhin (bis auf Namens-Kollisionen).
 
 * Simulation:
