@@ -20,9 +20,6 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 
 ### Steckbrief (was noch nicht im DEV der 1.4 steckt)
 
-#### Plugin Erweiterungen:
-* Backend: Neue Logiken können im Backend angelegt werden
-
 #### Core:
 * Schreibender Zugriff auf Konfigurationsdateien (yaml) - Bisher ist ein schreibender Zugriff nur für /etc/logic.yaml über das neue Logics-API implementiert.
 
