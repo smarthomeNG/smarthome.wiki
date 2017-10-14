@@ -33,6 +33,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Rudimentäres Module API implementiert
 * SmartPlugin Klasse erweitert
 * Warnung, falls LANG Environment Variable nicht sinnvoll gesetzt ist.
+* Plugins können ein Webinterface implementieren (durch Nutzung des http-Moduls)
 * Plugin Metadaten:
   * Erweiterung der Plugins um Metadaten.
   * Metadaten zu Plugins werden in einer plugin.yaml im Plugin Verzeichnis abgelegt.
