@@ -434,8 +434,14 @@ Danach ist in der SSL Konfiguration von NGINX folgende Zeile zu ergänzen und NG
 sudo nano /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf 
 ```
 ```
-# Dort folgende Zeile einfügen:
+# Dort folgende Zeile im Block SSL einfügen:
+
+##
+# SSL
+##
+[...]
 ssl_dhparam /etc/ssl/certs/dhparam.pem;
+[...]
 ```
 ```
 # NGINX neu starten
