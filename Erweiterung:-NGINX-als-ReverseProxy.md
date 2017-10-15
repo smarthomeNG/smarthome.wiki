@@ -419,7 +419,7 @@ Wer es doppelt sicher haben möchte, kann die Basic Auth in den jew. Blöcken au
 
 Testbar ist das Ganze, wenn es im Browser ohne Zertifikat einen 403er Fehler gibt und mit Zertifikat die smartVISU aufbaut.
 
-# Erweiterung: Stärkere Diffie Hellman Parameter
+# Erweiterung: Stärkere Diffie-Hellman-Parameter
 Damit die Sicherheit "perfekt" wird, sollten stärkere Diffie-Hellman-Schlüssel verwendet werden. Dazu muss ein neues .pem File generiert werden. Es empfiehlt sich, die Erzeugung dieses Files nicht direkt auf den Raspi sondern auf einem PC mit stärker er CPU durchzuführen. Ein Test auf einem Raspi3 dauerte 24 Stunden (!). Ein Intel 4790k brauchte hingegen nur 30 Minuten. 
 Folgendes ist zu tun:
 ```
@@ -430,7 +430,16 @@ Alternativ kann das File auch einfach unter /etc/ssl/certs reinkopiert werden.
 
 Danach ist in der SSL Konfiguration von NGINX folgende Zeile zu ergänzen und NGINX neu zu starten:
 ```
+# Konfiguration editieren
+sudo nano /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf 
+```
+```
+# Dort folgende Zeile einfügen:
 ssl_dhparam /etc/ssl/certs/dhparam.pem;
+```
+```
+# NGINX neu starten
+sudo service nginx restart
 ```
 
 Die Sicherheit der eigenen https-Domain kann nun unter https://www.ssllabs.com/ssltest/ getestet werden. Mit den oben genannten Maßnahmen sollte ein A+ erreicht werden.
