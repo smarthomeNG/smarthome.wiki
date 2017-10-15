@@ -421,10 +421,11 @@ Testbar ist das Ganze, wenn es im Browser ohne Zertifikat einen 403er Fehler gib
 
 # Erweiterung: Stärkere Diffie-Hellman-Parameter
 Damit die Sicherheit "perfekt" wird, sollten stärkere Diffie-Hellman-Schlüssel verwendet werden. Dazu muss ein neues .pem File generiert werden. Es empfiehlt sich, die Erzeugung dieses Files nicht direkt auf den Raspi sondern auf einem PC mit stärker er CPU durchzuführen. Ein Test auf einem Raspi3 dauerte 24 Stunden (!). Ein Intel 4790k brauchte hingegen nur 30 Minuten. 
+
 Folgendes ist zu tun:
 ```
 cd /etc/ssl/certs
-openssl dhparam -out dhparam.pem 4096
+sudo openssl dhparam -out dhparam.pem 4096
 ```
 Alternativ kann das File auch einfach unter /etc/ssl/certs reinkopiert werden.
 
