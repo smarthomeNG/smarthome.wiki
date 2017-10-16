@@ -47,7 +47,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Das enable/disable von Logiken über das API wird persistiert (bleibt also auch über einen Neustart von shNG erhalten)
   * Das ermöglicht den Plugins Backend, Blockly und CLI ein erweitertes Handling von Logiken (z.B. Update der Logik-Konfiguration) falls das neue Konfigurationsformat (yaml) verwendet wird.
   * Details sind der Entwickler Dokumentation zu entnehmen
-
+* Neue Kommandozeilen Option um den Ort der Verzeichnisse mit den Konfigurationsdateien (/etc, /items und /logics) ändern zu können.
 #### neue Plugins / Pluginerweiterungen: 
 * Allgemein:
   * sample_plugin basierend auf erweiterter SmartPlugin Klasse (unter /dev)
