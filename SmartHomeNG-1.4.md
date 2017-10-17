@@ -71,6 +71,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
                 * Autocomplete für Python Befehle und Item-Pfade 
                 * Optionale Zeilenumbrüche
         * Löschen von Logiken
+    * Scheduler: Anzeige der Item-Schedules, Logik-Schedules, Plugin-Schedules und sonstiger Schedules erfolgt auf eigenen Reitern
     * Threads: Verbesserte Anzeige der aktiven Threads
 
 * CLI:
@@ -89,3 +90,4 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * Enocean: Unterstützung für einfache Schalter (Protokoll D2-01-07), wie z.B. Peha d 451 fu-ebi pf o.t. nr. 00364476 
 * KNX Plugin: Typo Fix in enable_stats() / disable_stats()
 * DLMS Plugin: Pruefsummenbehandlung wieder eingefuehrt/aktiviert
+* visu_smartvisu Plugin: Verbesserte Anzeige der **Category** Seite auf mobilen Endgeräten
