@@ -137,7 +137,16 @@ So geht der RTR immer auf frost wenn eines der beiden Fenster geöffnet ist
 und nur dann wieder zurück wenn beide Fenster geschlossen sind. 
 Kommen wir jetzt zur Visu.
 
-##Die Visu
+## Die Visu
+### ab Version 2.9
+Mit dem Release von 2.9 wird der Standard `device.rtr` um die notwendigen Funktionen erweitert. Es muss kein separates Widget mehr eingerichtet werden.
+
+Dazu muss device.rtr entsprechend folgendem Beispiel aufgerufen werden:
+```
+{{ device.rtr('', '', 'OG.Tobias.Heizung.ist', 'OG.Tobias.Heizung.soll', 'OG.Tobias.Heizung.status', 'OG.Tobias.Heizung.status', 'OG.Tobias.Heizung.status', '', 0.2, 'OG.Tobias.Heizung.sollwertverschiebung', [ device.uzsuicon('','OG.Tobias.Heizung.status.uzsu','Anwesend','','','list',['Da:1','Weg:2','Nacht:3']), icon.heating('','OG.Tobias.Heizung.stellwert','bath.rtr.set',0,90) ]) }}
+```
+
+### bis und mit Version 2.8
 Hier wurde das RTR Widget welches in der Smartvisu bereits vorhanden ist etwas angepasst.
 Ich habe alles rausgenommen was nicht notwendig ist und die UZSU hinzugefügt. 
 Unten rechts gibt es jetzt einen Shifter welcher ein Heizungsicon abhängig vom Stellwert
