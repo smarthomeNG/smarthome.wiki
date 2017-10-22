@@ -2,7 +2,7 @@
 
 Die Seite wird in den nächsten Tagen auf den alternativen Markdown Syntax angepasst...
 
-Die Tabellen **System Plugins**, **Protokoll Plugins** und **Plugins außerhalb des SmartHomeNG Repository** wurden bereits korrigiert
+Die Tabellen **System Plugins**, **Gateway Plugins**, **Protokoll Plugins** und **Plugins außerhalb des SmartHomeNG Repository** wurden bereits korrigiert
 
 # Liste der Plugins
 
@@ -54,26 +54,26 @@ Ein Gateway Plugin stellt je Instanz die Kommunikation zu mehreren Geräten her,
 
 | Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
 |  ------------- |-----------------------------	| :-------------------------: |  :-------------------------: |  
-| [[artnet|https://github.com/smarthomeNG/plugins/blob/master/artnet]]  | Ansteuerung der meisten USB DMX Adapter   | mode2k    | ohinckel |  
-| [[dashbutton|https://github.com/smarthomeNG/plugins/blob/develop/dashbutton/README.md]] ```SP``` | Amazon Dashbutton plugin, ***seit SmartHomeNG v1.3***    | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1005266-plugin-amazon-dashbutton]] |  psilo909 |
-| [[dmx|https://github.com/smarthomeNG/plugins/blob/master/dmx/README.md]]  | Unterstützt die DMX Interfaces NanoDMX und DMXking (RS-232)     | ? (mknx)     |   |  
-| [[ecmd|https://github.com/smarthomeNG/plugins/blob/master/ecmd/README.md]]  | Anbindung eines AVRMicrocontrollers. Das Protokoll gibt Zugriff auf 1wire Sensoren DS1820   | ? (Dirk Wallmeier)  |   |  
-| [[elro|https://github.com/smarthomeNG/plugins/blob/master/elro/README.md]]  | Unterstützt elro-basierter Remote-Control-Switches  | ? (Brootux)   |   |  
-| [[enocean|https://github.com/smarthomeNG/plugins/blob/master/enocean/README.md]]  | Enocean Unterstützung     | ? (Robert Budde / aschwith)   |   |  
-| [[hue|https://github.com/smarthomeNG/plugins/blob/master/hue/README.md]]  | Anbindung einer oder mehrerer Philips HUE Bridges   | [[mworion|https://knx-user-forum.de/forum/supportforen/smarthome-py/41379-philips-hue-plugin-neu-v1-0-released]]   | Sandman60  |  
-| [[iaqstick|https://github.com/smarthomeNG/plugins/blob/master/iaqstick/README.md]]  | Unterstützung für Applied Sensor iAQ Stick und Voltcraft CO-20    | ? (Robert Budde ) |   |  
-| [[knx|https://github.com/smarthomeNG/plugins/blob/master/knx/README.md]]  | Anbindung von KNX Bussystemen via EIBD/KNXD    | cmalo           |  psilo909, onkelandy, Sandman60, brandst |  
-| [[milight|https://github.com/smarthomeNG/plugins/blob/master/milight/README.md]]  | Unterstützung von MiLight Leuchtmitteln  | ? (Stephan Schaade) |   |  
-| [[mlgw|https://github.com/smarthomeNG/plugins/blob/master/mlgw/README.md]] ```SP``` | Bang & Olufsen Masterlink Gateway   | msinn   |   |  
-| [[mpd|https://github.com/smarthomeNG/plugins/blob/master/mpd/README.md]]  | Music Player Deamon (MPD) Unterstützung  | ? (mknx) |   |  
-| [[onewire|https://github.com/smarthomeNG/plugins/blob/master/onewire/README.md]]  | 1-Wire Unterstützung über owserver  | cmalo (mknx) |   |  
-| [[raumfeld|https://github.com/smarthomeNG/plugins/blob/master/raumfeld/README.md]]  | Prototyp einer einfachen Anbindung von Teufel Raumfeld   | ? (hholle)  |   |  
-| [[rcswitch|https://github.com/smarthomeNG/plugins/blob/develop/rcswitch/README.md]] ```SP```  | Schalten von 433 MHz Funksteckdosen ***seit SmartHomeNG v1.3*** | [[dafra|https://knx-user-forum.de/forum/supportforen/smarthome-py/39094-logic-und-howto-f%C3%BCr-433mhz-steckdosen]]  |   |
-| [[smawb|https://github.com/smarthomeNG/plugins/blob/master/smawb/README.md]]  | Anbindung einer oder mehrerer SMA-Sunny-WebBox(en) | ? (Brootux)  |   |  
-| [[snom|https://github.com/smarthomeNG/plugins/blob/master/snom/README.md]]  | Telefonbuch Anbindung für Snom Telefone  | ? (mknx)  |   |  
-| [[sonos|https://github.com/smarthomeNG/plugins/blob/master/sonos/README.md]]  ```SP```| Anbindung von Sonos Geräten ([[Hinweise auf neue Versionen|https://knx-user-forum.de/forum/supportforen/smarthome-py/35587-immer-aktuell-sonos-broker-und-sonos-plugin-howto]])  | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/25151-sonos-anbindung]]   |   |  
-| [[squeezebox|https://github.com/smarthomeNG/plugins/blob/master/squeezebox/README.md]]  | Anbindung von Squeezebox Devices. Eine laufender Logitech Media Server wird benötigt.   | [[Robert|https://knx-user-forum.de/forum/supportforen/smarthome-py/28692-√-neues-plugin-logitech-squeezebox-anregungen]]  | onkelandy, Sandman60, cmalo, brandst |  
-| [[tellstick|https://github.com/smarthomeNG/plugins/blob/master/tellstick/readme.md]]  | Unterstützung für TellStick und TellStick Duo RF Transmitter  | ? (Matthieu Gaigniere)  |   |  
+| [artnet](https://github.com/smarthomeNG/plugins/blob/master/artnet)  | Ansteuerung der meisten USB DMX Adapter   | mode2k    | ohinckel |  
+| [dashbutton](https://github.com/smarthomeNG/plugins/blob/develop/dashbutton/README.md) ```SP``` | Amazon Dashbutton plugin, ***seit SmartHomeNG v1.3***    | [pfischi](https://knx-user-forum.de/forum/supportforen/smarthome-py/1005266-plugin-amazon-dashbutton) |  psilo909 |
+| [dmx](https://github.com/smarthomeNG/plugins/blob/master/dmx/README.md)  | Unterstützt die DMX Interfaces NanoDMX und DMXking (RS-232)     | ? (mknx)     |   |  
+| [ecmd](https://github.com/smarthomeNG/plugins/blob/master/ecmd/README.md)  | Anbindung eines AVRMicrocontrollers. Das Protokoll gibt Zugriff auf 1wire Sensoren DS1820   | ? (Dirk Wallmeier)  |   |  
+| [elro](https://github.com/smarthomeNG/plugins/blob/master/elro/README.md)  | Unterstützt elro-basierter Remote-Control-Switches  | ? (Brootux)   |   |  
+| [enocean](https://github.com/smarthomeNG/plugins/blob/master/enocean/README.md)  | Enocean Unterstützung     | ? (Robert Budde / aschwith)   |   |  
+| [hue](https://github.com/smarthomeNG/plugins/blob/master/hue/README.md)  | Anbindung einer oder mehrerer Philips HUE Bridges   | [mworion](https://knx-user-forum.de/forum/supportforen/smarthome-py/41379-philips-hue-plugin-neu-v1-0-released)   | Sandman60  |  
+| [iaqstick](https://github.com/smarthomeNG/plugins/blob/master/iaqstick/README.md)  | Unterstützung für Applied Sensor iAQ Stick und Voltcraft CO-20    | ? (Robert Budde ) |   |  
+| [knx](https://github.com/smarthomeNG/plugins/blob/master/knx/README.md)  | Anbindung von KNX Bussystemen via EIBD/KNXD    | cmalo           |  psilo909, onkelandy, Sandman60, brandst |  
+| [milight](https://github.com/smarthomeNG/plugins/blob/master/milight/README.md)  | Unterstützung von MiLight Leuchtmitteln  | ? (Stephan Schaade) |   |  
+| [mlgw](https://github.com/smarthomeNG/plugins/blob/master/mlgw/README.md) ```SP``` | Bang & Olufsen Masterlink Gateway   | msinn   |   |  
+| [mpd](https://github.com/smarthomeNG/plugins/blob/master/mpd/README.md)  | Music Player Deamon (MPD) Unterstützung  | ? (mknx) |   |  
+| [onewire](https://github.com/smarthomeNG/plugins/blob/master/onewire/README.md)  | 1-Wire Unterstützung über owserver  | cmalo (mknx) |   |  
+| [raumfeld](https://github.com/smarthomeNG/plugins/blob/master/raumfeld/README.md)  | Prototyp einer einfachen Anbindung von Teufel Raumfeld   | ? (hholle)  |   |  
+| [rcswitch](https://github.com/smarthomeNG/plugins/blob/develop/rcswitch/README.md) ```SP```  | Schalten von 433 MHz Funksteckdosen ***seit SmartHomeNG v1.3*** | [dafra](https://knx-user-forum.de/forum/supportforen/smarthome-py/39094-logic-und-howto-f%C3%BCr-433mhz-steckdosen)  |   |
+| [smawb](https://github.com/smarthomeNG/plugins/blob/master/smawb/README.md)  | Anbindung einer oder mehrerer SMA-Sunny-WebBox(en) | ? (Brootux)  |   |  
+| [snom](https://github.com/smarthomeNG/plugins/blob/master/snom/README.md)  | Telefonbuch Anbindung für Snom Telefone  | ? (mknx)  |   |  
+| [sonos](https://github.com/smarthomeNG/plugins/blob/master/sonos/README.md)  ```SP```| Anbindung von Sonos Geräten ([Hinweise auf neue Versionen](https://knx-user-forum.de/forum/supportforen/smarthome-py/35587-immer-aktuell-sonos-broker-und-sonos-plugin-howto))  | [pfischi](https://knx-user-forum.de/forum/supportforen/smarthome-py/25151-sonos-anbindung)   |   |  
+| [squeezebox](https://github.com/smarthomeNG/plugins/blob/master/squeezebox/README.md)  | Anbindung von Squeezebox Devices. Eine laufender Logitech Media Server wird benötigt.   | [Robert](https://knx-user-forum.de/forum/supportforen/smarthome-py/28692-√-neues-plugin-logitech-squeezebox-anregungen)  | onkelandy, Sandman60, cmalo, brandst |  
+| [tellstick](https://github.com/smarthomeNG/plugins/blob/master/tellstick/readme.md)  | Unterstützung für TellStick und TellStick Duo RF Transmitter  | ? (Matthieu Gaigniere)  |   |  
 
 .
 
