@@ -1,8 +1,7 @@
-# Achtung: Die Seite ist durch eine Änderung von github unlesbar geworden. 
+# Achtung: Die Tabelle Interface Plugins ist durch eine Änderung von github unlesbar geworden. 
 
-Die Seite wird in den nächsten Tagen auf den alternativen Markdown Syntax angepasst...
+Die Tabelle wird in den nächsten Tagen auf den alternativen Markdown Syntax angepasst...
 
-Die Tabellen **System Plugins**, **Gateway Plugins**, **Protokoll Plugins** und **Plugins außerhalb des SmartHomeNG Repository** wurden bereits korrigiert
 
 # Liste der Plugins
 
@@ -146,24 +145,24 @@ Ein Web- bzw. Cloud Plugin implementiert den Zugriff auf Netzwerk-/Internetdiens
 
 | Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
 |  ------------- |-----------------------------	| :-------------------------: |  :-------------------------: |  
-| [[alexa|https://github.com/smarthomeNG/plugins/blob/develop/alexa/README.md]] ```SP``` | Plugin zur Ansteuerung von SmartHomeNG via Amazon Echo / Alexa, ***seit SmartHomeNG v1.3***  | [[hotzen|https://knx-user-forum.de/forum/supportforen/smarthome-py/1021150-amazon-alexa-plugin]]        | psilo909 |  
-| [[boxcar|https://github.com/smarthomeNG/plugins/blob/master/boxcar/README.md]]  | Boxcar Notification Service  | mode2k   |   |  
-| [[dwd|https://github.com/smarthomeNG/plugins/blob/master/dwd]] ```SP``` | [[Anbindung des FTP Servers des Deutschen Wetterdienstes|https://github.com/smarthomeNG/smarthome/wiki/DWD]]    | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/34390-dwd-plugin]] | cmalo  |  
-| [[ical|https://github.com/smarthomeNG/plugins/blob/master/ical/README.md]]  | Ermöglicht die Verwendung von Kalendern (ICS) | cmalo (mknx)     | ohinckel |  
-| [[join|https://github.com/smarthomeNG/plugins/tree/develop/join/README.md]] ```SP``` | Ermöglicht die Verwendung der Join API | [[Knx fan|https://knx-user-forum.de/forum/supportforen/smarthome-py/1113523-neues-plugin-join-tts-sms-phonecall-notification-uvm]] | psilo909 | 
-| [[mail|https://github.com/smarthomeNG/plugins/blob/master/mail]] (```SP```) | Integration von E-Mail-Accounts   | cmalo (mknx)  |  psilo909, onkelandy, Sandman60 |
-| [[mvg_live|https://github.com/smarthomeNG/plugins/blob/develop/mvg_live/]] ```SP``` | Abfrage der Abfahrten in Stationen der Münchner Verkehrsbetriebe (MVG) | psilo909  |   |  
-| [[nma|https://github.com/smarthomeNG/plugins/blob/master/nma/README.md]]  | Notify My Android Anbindung  | ?           |  
-| [[odlinfo|https://github.com/smarthomeNG/plugins/blob/develop/odlinfo]] ```SP``` | Anbindung der Datenschnittstelle des Bundesamts für Strahlenschutz, ***seit SmartHomeNG v1.3*** | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-f%C3%BCr-strahlungsdaten]] |  Sandman60 |  
-| [[openenergymonitor|https://github.com/smarthomeNG/plugins/blob/master/openenergymonitor/README.md]]  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  |   
-| [[prowl|https://github.com/smarthomeNG/plugins/blob/master/prowl/README.md]]  | Prowl Unterstützung  | Foxi352 (mknx)  |  
-| [[pushbullet|https://github.com/smarthomeNG/plugins/blob/master/pushbullet/README.md]] ```SP``` | Anbindung des Pushbullet Service   | ? (lbernau)   | onkelandy, psilo909, Sandman60  |  
-| [[speech|https://github.com/smarthomeNG/plugins/blob/master/speech/README.md]]  | Sprach Parser  | ?      |   |  
-| [[tankerkoenig|https://github.com/smarthomeNG/plugins/blob/master/tankerkoenig/README.md]] ```SP``` | [[Benzinpreise|tankerkoenig]]   | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/938924-benzinpreis-plugin]]  | Sandman60  |  
-| [[traffic|https://github.com/smarthomeNG/plugins/tree/develop/traffic]] ```SP``` | Abfrage der Reisezeit über die Google Directions API | psilo909  |   |  
-| [[telegram|https://github.com/smarthomeNG/plugins/blob/develop/telegram/]] ```SP``` | Anbindung des Telegram Service | gamade  |   |  
-| [[wettercom|https://github.com/smarthomeNG/plugins/blob/master/wettercom/README.md]]  | Integration von Wetter.COM   | ? (Jan N. Klug) | psilo909  |  
-| [[wunderground |https://github.com/smarthomeNG/plugins/blob/develop/wunderground/README.md]] ```SP``` ```MI```  | Abfrage der Daten des Wetterdienstes Wunderground.com, ***seit SmartHomeNG v1.3***              | msinn   | psilo909  |  
+| [alexa](https://github.com/smarthomeNG/plugins/blob/develop/alexa/README.md) ```SP``` | Plugin zur Ansteuerung von SmartHomeNG via Amazon Echo / Alexa, ***seit SmartHomeNG v1.3***  | [hotzen](https://knx-user-forum.de/forum/supportforen/smarthome-py/1021150-amazon-alexa-plugin)        | psilo909 |  
+| [boxcar](https://github.com/smarthomeNG/plugins/blob/master/boxcar/README.md)  | Boxcar Notification Service  | mode2k   |   |  
+| [dwd](https://github.com/smarthomeNG/plugins/blob/master/dwd) ```SP``` | [Anbindung des FTP Servers des Deutschen Wetterdienstes](https://github.com/smarthomeNG/smarthome/wiki/DWD)    | [psilo909](https://knx-user-forum.de/forum/supportforen/smarthome-py/34390-dwd-plugin) | cmalo  |  
+| [ical](https://github.com/smarthomeNG/plugins/blob/master/ical/README.md)  | Ermöglicht die Verwendung von Kalendern (ICS) | cmalo (mknx)     | ohinckel |  
+| [join](https://github.com/smarthomeNG/plugins/tree/develop/join/README.md) ```SP``` | Ermöglicht die Verwendung der Join API | [Knx fan](https://knx-user-forum.de/forum/supportforen/smarthome-py/1113523-neues-plugin-join-tts-sms-phonecall-notification-uvm) | psilo909 | 
+| [mail](https://github.com/smarthomeNG/plugins/blob/master/mail) ```SP``` | Integration von E-Mail-Accounts   | cmalo (mknx)  |  psilo909, onkelandy, Sandman60 |
+| [mvg_live](https://github.com/smarthomeNG/plugins/blob/develop/mvg_live/) ```SP``` | Abfrage der Abfahrten in Stationen der Münchner Verkehrsbetriebe (MVG) | psilo909  |   |  
+| [nma](https://github.com/smarthomeNG/plugins/blob/master/nma/README.md)  | Notify My Android Anbindung  | ?           |  
+| [odlinfo](https://github.com/smarthomeNG/plugins/blob/develop/odlinfo) ```SP``` | Anbindung der Datenschnittstelle des Bundesamts für Strahlenschutz, ***seit SmartHomeNG v1.3*** | [psilo909(https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-f%C3%BCr-strahlungsdaten) |  Sandman60 |  
+| [openenergymonitor](https://github.com/smarthomeNG/plugins/blob/master/openenergymonitor/README.md])  | Upload von Werten zu einer OpenEnergyMonitor Instanz  | ? (ReneHezser) |  |   
+| [prowl](https://github.com/smarthomeNG/plugins/blob/master/prowl/README.md)  | Prowl Unterstützung  | Foxi352 (mknx)  |  
+| [pushbullet](https://github.com/smarthomeNG/plugins/blob/master/pushbullet/README.md) ```SP``` | Anbindung des Pushbullet Service   | ? (lbernau)   | onkelandy, psilo909, Sandman60  |  
+| [speech](https://github.com/smarthomeNG/plugins/blob/master/speech/README.md)  | Sprach Parser  | ?      |   |  
+| [tankerkoenig](https://github.com/smarthomeNG/plugins/blob/master/tankerkoenig/README.md) ```SP``` | Benzinpreise   | [psilo909](https://knx-user-forum.de/forum/supportforen/smarthome-py/938924-benzinpreis-plugin)  | Sandman60  |  
+| [traffic](https://github.com/smarthomeNG/plugins/tree/develop/traffic) ```SP``` | Abfrage der Reisezeit über die Google Directions API | psilo909  |   |  
+| [telegram](https://github.com/smarthomeNG/plugins/blob/develop/telegram/) ```SP``` | Anbindung des Telegram Service | gamade  |   |  
+| [wettercom](https://github.com/smarthomeNG/plugins/blob/master/wettercom/README.md)  | Integration von Wetter.COM   | ? (Jan N. Klug) | psilo909  |  
+| [wunderground](https://github.com/smarthomeNG/plugins/blob/develop/wunderground/README.md) ```SP``` ```MI```  | Abfrage der Daten des Wetterdienstes Wunderground.com, ***seit SmartHomeNG v1.3***              | msinn   | psilo909  |  
 
 .
 
