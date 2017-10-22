@@ -30,11 +30,11 @@ Ein System Plugin erweitert die generelle Funktionalität von SmartHomeNG.
 | Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
 |  ------------- |-----------------------------	| :-------------------------: |  :-------------------------: |  
 | [backend](https://github.com/smarthomeNG/plugins/blob/master/backend/README.md) ```SP``` | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten  | [psilo909, msinn, bmxp, cmalo](https://knx-user-forum.de/forum/supportforen/smarthome-py/959964-support-thread-für-das-backend-plugin)        | Sandman60  |  
-| [cli](https://github.com/smarthomeNG/plugins/blob/master/cli)  | [Command Line Interface für SmartHomeNG](CLI Plugin)   | cmalo (mknx)  | onkelandy, Sandman60, ohinckel  |  
+| [cli](https://github.com/smarthomeNG/plugins/blob/master/cli)  | [Command Line Interface für SmartHomeNG](CLI-Plugin)   | cmalo (mknx)  | onkelandy, Sandman60, ohinckel  |  
 | [database](https://github.com/smarthomeNG/plugins/blob/develop/database/README.md) ```SP``` ```MI``` | Database plugin, ***seit SmartHomeNG v1.3***    | ohinckel         | psilo909, onkelandy, brandst |  
 | [datalog](https://github.com/smarthomeNG/plugins/blob/master/datalog/README.md)  | Loggen von Daten in ein anderes Logfile als das Standard Log  | ohinckel  |  |  
-| [influxdata](https://github.com/smarthomeNG/plugins/blob/develop/influxdata/README.md) ```SP``` | [Ermöglicht Speicherung von Daten in InfluxData TSDB z.B. zur Erzeugung von Graphen mit Grafana oder Chronograf (Plugin aus 2016)](Installation-Influx Grafana) | rthill     | brandst |  
-| [influxdb](https://github.com/smarthomeNG/plugins/blob/develop/influxdb/README.md) ```SP``` | [Ermöglicht Speicherung von Item Werten in einer InfluxData time-series Datenbank (Plugin aus 2017)](Installation-Influx Grafana]] | Kai Meder     | |  
+| [influxdata](https://github.com/smarthomeNG/plugins/blob/develop/influxdata/README.md) ```SP``` | [Ermöglicht Speicherung von Daten in InfluxData TSDB z.B. zur Erzeugung von Graphen mit Grafana oder Chronograf (Plugin aus 2016)](Installation-Influx-Grafana) | rthill     | brandst |  
+| [influxdb](https://github.com/smarthomeNG/plugins/blob/develop/influxdb/README.md) ```SP``` | [Ermöglicht Speicherung von Item Werten in einer InfluxData time-series Datenbank (Plugin aus 2017)](Installation-Influx-rafana) | Kai Meder     | |  
 | [memlog](https://github.com/smarthomeNG/plugins/blob/master/memlog/README.md)  | Speicher Logeinträge im Speicher zur Anzeige in der VISU | ohinckel    | cmalo  |  
 | [operationlog](https://github.com/smarthomeNG/plugins/blob/master/operationlog/README.md)  | Implementierung seperater Logs    | ? (JanT112)  | Sandman60, onkelandy   |  
 | [rrd](https://github.com/smarthomeNG/plugins/blob/master/rrd/README.md)  | Unterstützung für RRD. Kann nicht zusammen mit dem sqlite Plugin genutzt werden.  | ? (mknx)  |   |  
@@ -42,9 +42,9 @@ Ein System Plugin erweitert die generelle Funktionalität von SmartHomeNG.
 | [simulation](https://github.com/smarthomeNG/plugins/blob/master/simulation/README.md) ```SP``` | Aufnahme und Abspielen von Aktionsreihenfolgen  | ggf. cmalo (?)           |  psilo909, Sandman60, cmalo |  
 | [sqlite](https://github.com/smarthomeNG/plugins/blob/master/sqlite/README.md) ```SP``` | Integration einer SQLite Datenbank - kompatibel mit smartVISU 2.7   | ?           |   |  
 | [sqlite_visu2_8](https://github.com/smarthomeNG/plugins/blob/master/sqlite_visu2_8/README.md) ```SP``` | Integration einer SQLite Datenbank - zu verwenden für smartVISU 2.8  | ?           |   |  
-| [uzsu](https://github.com/smarthomeNG/plugins/blob/master/uzsu/README.md) ```SP``` | [Universelle Zeitschaltuhr](UZSU-(Universelle-Zeitschaltuhr)]]   | cmalo (Niko Will)  | Sandman60, cmalo  |  
-| [visu_smartvisu](https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/README.md) ```SP``` | [smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling](Visu_Unterstuetzung]]  | msinn   | psilo909  |  
-| [visu_websocket](https://github.com/smarthomeNG/plugins/blob/master/visu_websocket/README.md) ```SP``` | [Websocket Protokoll für Visus (smartVISU, etc.)](Visu_Unterstuetzung]]  | msinn    |  psilo909 |
+| [uzsu](https://github.com/smarthomeNG/plugins/blob/master/uzsu/README.md) ```SP``` | [Universelle Zeitschaltuhr](UZSU-(Universelle-Zeitschaltuhr))   | cmalo (Niko Will)  | Sandman60, cmalo  |  
+| [visu_smartvisu](https://github.com/smarthomeNG/plugins/blob/master/visu_smartvisu/README.md) ```SP``` | [smartVISU Unterstützung: Autogenerierung von Seiten, Widget Handling](Visu_Unterstuetzung)  | msinn   | psilo909  |  
+| [visu_websocket](https://github.com/smarthomeNG/plugins/blob/master/visu_websocket/README.md) ```SP``` | [Websocket Protokoll für Visus (smartVISU, etc.)](Visu_Unterstuetzung)  | msinn    |  psilo909 |
 
 .
 
