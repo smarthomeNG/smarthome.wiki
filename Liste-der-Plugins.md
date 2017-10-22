@@ -23,7 +23,7 @@ Ein System Plugin erweitert die generelle Funktionalität von SmartHomeNG.
 
 | Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
 |  ------------- |-----------------------------	| :-------------------------: |  :-------------------------: |  
-| [[backend|https://github.com/smarthomeNG/plugins/blob/master/backend/README.md]] ```SP``` | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten  | [[psilo909, msinn, bmxp, cmalo|https://knx-user-forum.de/forum/supportforen/smarthome-py/959964-support-thread-für-das-backend-plugin]]        | Sandman60  |  
+| [backend](https://github.com/smarthomeNG/plugins/blob/master/backend/README.md) ```SP``` | Web Interface zur Anzeige von Informationen zum System und SmartHomeNG Backend-Daten  | [[psilo909, msinn, bmxp, cmalo|https://knx-user-forum.de/forum/supportforen/smarthome-py/959964-support-thread-für-das-backend-plugin]]        | Sandman60  |  
 | [[cli|https://github.com/smarthomeNG/plugins/blob/master/cli]]  | [[ Command Line Interface für SmartHomeNG|CLI Plugin]]   | cmalo (mknx)  | onkelandy, Sandman60, ohinckel  |  
 | [[database|https://github.com/smarthomeNG/plugins/blob/develop/database/README.md]] ```SP``` ```MI``` | Database plugin, ***seit SmartHomeNG v1.3***    | ohinckel         | psilo909, onkelandy, brandst |  
 | [[datalog|https://github.com/smarthomeNG/plugins/blob/master/datalog/README.md]]  | Loggen von Daten in ein anderes Logfile als das Standard Log  | ohinckel  |  |  
