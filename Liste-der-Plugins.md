@@ -2,7 +2,7 @@
 
 Die Seite wird in den nächsten Tagen auf den alternativen Markdown Syntax angepasst...
 
-Die Tabelle **System Plugins** wurde bereits korrigiert
+Die Tabellen **System Plugins**, **Protokoll Plugins** und **Plugins außerhalb des SmartHomeNG Repository** wurden bereits korrigiert
 
 # Liste der Plugins
 
@@ -132,11 +132,11 @@ Ein Protokoll Plugin implementiert ein Kommunikationsprotokoll (ohne explizite G
 
 | Plugin&nbsp;Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
 |  ------------- |-----------------------------	| :-------------------------: |  :-------------------------: |  
-| [[mqtt|https://github.com/smarthomeNG/plugins/blob/develop/mqtt/README.md]] ```SP``` ```MI``` | Umfassendere Implementierung des MQTT Protokolls, ***seit SmartHomeNG v1.3*** | [[msinn|https://knx-user-forum.de/forum/supportforen/smarthome-py/1089334-neues-mqtt-plugin]]           |   |  
-| [[mqtt_1_0|https://github.com/smarthomeNG/plugins/blob/master/mqtt/README.md]]  | Unterstützung für das MQTT protokoll, ***bis SmartHomeNG v1.2***, to be retired | cmalo           |   |  
-| [[network|https://github.com/smarthomeNG/plugins/blob/master/network/README.md]] (```SP```) | UDP und TCP Protokoll Unterstützung | cmalo (mknx)     | onkelandy, psilo909 |  
-| [[wol|https://github.com/smarthomeNG/plugins/blob/master/wol/README.md]] ```SP``` | Wake on LAN     | cmalo           |   |  
-| [[xmpp|https://github.com/smarthomeNG/plugins/blob/master/xmpp/README.md]]  | Unterstützung des  Extensible Messaging and Presence Protocol (XMPP). Unterstützt z.Zt. nur das Senden von Nachrichten  | ? (Skender Haxhimolla)  |   |  
+| [mqtt](https://github.com/smarthomeNG/plugins/blob/develop/mqtt/README.md) ```SP``` ```MI``` | Umfassendere Implementierung des MQTT Protokolls, ***seit SmartHomeNG v1.3*** | [msinn](https://knx-user-forum.de/forum/supportforen/smarthome-py/1089334-neues-mqtt-plugin)           |   |  
+| [mqtt_1_0](https://github.com/smarthomeNG/plugins/blob/master/mqtt/README.md)  | Unterstützung für das MQTT protokoll, ***bis SmartHomeNG v1.2***, to be retired | cmalo           |   |  
+| [network](https://github.com/smarthomeNG/plugins/blob/master/network/README.md) ```SP``` | UDP und TCP Protokoll Unterstützung | cmalo (mknx)     | onkelandy, psilo909 |  
+| [wol](https://github.com/smarthomeNG/plugins/blob/master/wol/README.md) ```SP``` | Wake on LAN     | cmalo           |   |  
+| [xmpp](https://github.com/smarthomeNG/plugins/blob/master/xmpp/README.md)  | Unterstützung des  Extensible Messaging and Presence Protocol (XMPP). Unterstützt z.Zt. nur das Senden von Nachrichten  | ? (Skender Haxhimolla)  |   |  
 
 .
 
@@ -188,8 +188,8 @@ Die folgenden Plugins sind in den Repositories der jeweiligen Autoren zu finden.
 
 | Plugin Name    | Beschreibung / Funktion      | Autor  |  
 |  ------------- |-----------------------------	| :-------------------------: |  
-| [[Autoblind |https://github.com/i-am-offline/smarthome.plugin.autoblind/blob/master/README.md]]  | Zustandsautomat z. B für automatische Steuerung der Beschattung etc.   | [[i-am-offline|https://knx-user-forum.de/forum/supportforen/smarthome-py/824759-automatische-beschattung]]  |  
-| [[denon|https://github.com/mworion/denon/blob/master/README.md]]  | Denon AVR Unterstützung (noch in BETA)  | mworion  |  
-| [[nibeuplink|https://github.com/SgtSeppel/nibeuplink/blob/master/README.md]]  | Anbindung von Nibe Uplink Wärmepumpen   | SgtSeppel  |  
-| [[twitter |https://github.com/pfischi/shTwitter/blob/master/README.md]]  | Twitter Anbindung   | pfischi  |  
-| [[vdr |https://github.com/mworion/vdr/blob/master/README.md]]  | Ansteuerung der VDR Software auf Linux Systemen    | mworion  |  
+| [Autoblind](https://github.com/i-am-offline/smarthome.plugin.autoblind/blob/master/README.md)  | Zustandsautomat z. B für automatische Steuerung der Beschattung etc.   | [i-am-offline](https://knx-user-forum.de/forum/supportforen/smarthome-py/824759-automatische-beschattung)  |  
+| [denon](https://github.com/mworion/denon/blob/master/README.md)  | Denon AVR Unterstützung (noch in BETA)  | mworion  |  
+| [nibeuplink](https://github.com/SgtSeppel/nibeuplink/blob/master/README.md)  | Anbindung von Nibe Uplink Wärmepumpen   | SgtSeppel  |  
+| [twitter](https://github.com/pfischi/shTwitter/blob/master/README.md) | Twitter Anbindung   | pfischi  |  
+| [vdr](https://github.com/mworion/vdr/blob/master/README.md)  | Ansteuerung der VDR Software auf Linux Systemen    | mworion  |  
