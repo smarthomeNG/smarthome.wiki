@@ -1,4 +1,4 @@
-#Achtung: Die Seite ist durch eine Änderung von github unlesbar geworden. 
+# Achtung: Die Seite ist durch eine Änderung von github unlesbar geworden. 
 
 Die Seite wird in den nächsten Tagen auf den alternativen Markdown Syntax angepasst...
 
