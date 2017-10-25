@@ -71,6 +71,7 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 | scene| Spezialtyp für Szenen
 
 ## Attribut `eval`
+
 Wenn ein Item einen neuen Wert zugewiesen bekommen soll (z.B. via KNX oder Logik), wird der neue Wert zunächst in **value** zwischengespeichert. Wenn ein Attribut **eval** existiert, so wird der Ausdruck hinter **eval = ...** ausgeführt und das Ergebnis dieses Ausdrucks als neuer Wert ins Item übernommen.
 Sollten alter und neuer Wert des Items unterschiedlich sein oder ist das Attribut **enforce_updates** vorhanden und auf **True** gesetzt, dann werden abhängige Logiken getriggert. 
 
@@ -121,13 +122,44 @@ Beispiel:
         eval_trigger = room_a.presence | room_b.presence
 ```
 
+```yaml
+# items/sensor.yaml
+Raum:
+
+    Temperatur:
+        type: num
+        name: average temperature
+        eval: avg
+        eval_trigger:
+          - room_a.temp
+          - room_b.temp
+
+    Praesenz:
+        type: bool
+        name: movement in on the rooms
+        eval: or
+        eval_trigger:
+          - room_a.presence
+          - room_b.presence
+```
+
+
 Ab 1.3 wird das Python Modul [math](https://docs.python.org/3.4/library/math.html) bereitgestellt und es können entsprechende Funktionen genutzt werden. Beispiel:
 
-```
+```ini
 [oneitem]
   type = num
   eval = ceil(sh.otheritem() / 60.0)
 ```
+
+```yaml
+oneitem:
+  type: num
+  eval: ceil(sh.otheritem() / 60.0)
+```
+
+Ab 1.3 können für  **eval** auch relative [Relative Item Referenzen](https://github.com/smarthomeNG/smarthome
+/wiki/Items:-Relative-Item-Referenzen) genutzt werden. Dann müssen Bezüge auf andere Items nicht mehr absolut angegeben werden sondern können sich relative auf andere Items beziehen.
 
 ## Attribut `eval_trigger`
 
@@ -144,9 +176,25 @@ Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald
     eval_trigger = TemperaturFahrenheit
 ```
 
+```yaml
+# items/sensor.yaml
+TemperaturFahrenheit:
+    type: num
+TemperaturCelsius:
+    # Formel (°F  -  32)  x  5/9 = °C
+    type: num
+    eval: (sh.TemperaturFahrenheit() - 32 ) * 5 / 9  # Aus 68°F werden somit 20°C
+    eval_trigger: = TemperaturFahrenheit
+```
+
+
+
 Hier gibt es nun ein Attribut **eval_trigger** mit dem Item Namen **TemperaturFahrenheit**. Sobald sich dieses Item ändert, wird auch der Wert von **TemperaturCelsius** neu berechnet.
 
-Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Die Items müssen jeweils durch ein '|' voneinander getrennt werden. Der Ausdruck unter **eval** wird neu berechnet, wenn sich eines dieser Items verändert. Die Items können auch mit einem Stern generalisiert werden. Temperatur.* bedeutet, dass alle Kinderitems des Temperatur-Items zum Evaluieren des Items führen. Oder *.Trigger sorgt dafür, dass das Item durch alle Kind-Items mit dem Namen "Trigger" aktualisiert werden kann, also z.B. durch Temperatur.Trigger, Licht.OG.Trigger, etc.
+Im Attribut **eval_trigger** kann eine Liste mehrerer Items angegeben werden. Die Items müssen für das alte *.conf Format jeweils durch ein '|' voneinander getrennt werden. In der *.yaml kann eine Liste angegeben werden (siehe oben). Der Ausdruck unter **eval** wird neu berechnet, wenn sich eines dieser Items verändert. Die Items können auch mit einem Stern generalisiert werden. Temperatur.* bedeutet, dass alle Kinderitems des Temperatur-Items zum Evaluieren des Items führen. Oder *.Trigger sorgt dafür, dass das Item durch alle Kind-Items mit dem Namen "Trigger" aktualisiert werden kann, also z.B. durch Temperatur.Trigger, Licht.OG.Trigger, etc.
+
+Ab 1.3 können für **eval_trigger** auch relative [Relative Item Referenzen](https://github.com/smarthomeNG/smarthome/wiki/Items:-Relative-Item-Referenzen) genutzt werden. Dann müssen Bezüge auf andere Items nicht mehr absolut angegeben werden sondern können sich relative auf andere Items beziehen.
+
 
 ## Attribut `crontab`
 Das Item wird zum Start von SmarthomeNG aktualisiert und triggert dadurch unter Umständen eine zugewiesene Logik:
