@@ -7,9 +7,16 @@ Das einfachste Item ist eines nur mit dem Itemnamen:
 # myitem.conf
 [One]
 ```
+
+```yaml
+# myitem.yaml
+One:
+```
+
 Für den Itemnamen sollten nur die Zeichen **A-Z** und **a-z** verwendet werden. Ein **Unterstrich** oder eine Ziffer **0-9** kann _innerhalb_ des Itemnamens vorkommen. 
-Einen Itemname wie `[1w_Bus]`, `[42]` oder `[_Bus]` sollte man nicht erstellen. 
-**ACHTUNG**: Bei Item wird zwischen Groß- und Kleinschreibung unterschieden.
+Einen Itemname wie `[1w_Bus]`, `[42]` oder `[_Bus]` sollte man nicht erstellen.
+
+**ACHTUNG**: Bei Items wird zwischen Groß- und Kleinschreibung unterschieden.
 
 Items können Hierarchisch aufgebaut sein, ein Item kann Kinder Items haben, die ihrerseits wiederum Kinderitems haben. Zur Kennzeichnung der Hierarchieebene werden eckige Klammern um den Itemnamen gesetzt. Dabei werden Kinderitems aber immer mit ihrem vollen Pfad angesprochen. Beispiel:
 
@@ -18,6 +25,13 @@ Items können Hierarchisch aufgebaut sein, ein Item kann Kinder Items haben, die
 [Opa]
    [[Papa]]
       [[[Kind]]]
+```
+
+```yaml
+# myitem.yaml
+Opa:
+   Papa:
+      Kind:
 ```
 
 Die richtige Referenzierung der Items wäre hier **Opa**, **Opa.Papa** und **Opa.Papa.Kind**
@@ -85,6 +99,14 @@ Im folgenden Beispiel liefert ein Sensor die Temperatur in Fahrenheit. Das Item 
     eval = (value - 32 ) * 5 / 9  # Aus 68°F werden somit 20°C
 ```
 
+```yaml
+# items/sensor.yaml
+Temperatur:
+    # Formel (°F  -  32)  x  5/9 = °C
+    type: num
+    eval: (value - 32 ) * 5 / 9  # Aus 68°F werden somit 20°C
+```
+
 Das Eval Attribut kann auch bis zu einem gewissen Grad Logiken beinhalten. Wichtig ist, dass bei der Angabe eines if auch ein else implementiert sein muss. Außerdem ist dem Item ein ***sh.*** voran zu setzen. Die () Klammern hinter dem Item sind nötig, um den Item-Wert abzufragen.
 
 ```
@@ -96,6 +118,17 @@ Das Eval Attribut kann auch bis zu einem gewissen Grad Logiken beinhalten. Wicht
         eval = 1 if sh.Temperatur() > 20 else 0
         eval_trigger = Temperatur
 ```
+
+```yaml
+# items/sensor.yaml
+Temperatur:
+    Trigger:
+        # Wird wahr, wenn die Temperatur über 20 Grad wird und falsch, wenn nicht.
+        type: bool
+        eval: 1 if sh.Temperatur() > 20 else 0
+        eval_trigger: Temperatur
+```
+
 
 Weiter ist es möglich, direkt die Werte der eval_trigger im eval entsprechend auszuwerten:
 
@@ -165,7 +198,7 @@ Ab 1.3 können für  **eval** auch relative [Relative Item Referenzen](https://g
 
 Das Attribut eval_trigger legt eine Abhängigkeit von anderen Items fest. Sobald sich diese im Wert ändern, wird eine Neuberechnung gestartet. Das obige Beispiel könnte so erweitert werden:
 
-```
+```ini
 # items/sensor.conf
 [TemperaturFahrenheit]
     type = num
@@ -198,18 +231,31 @@ Ab 1.3 können für **eval_trigger** auch relative [Relative Item Referenzen](ht
 
 ## Attribut `crontab`
 Das Item wird zum Start von SmarthomeNG aktualisiert und triggert dadurch unter Umständen eine zugewiesene Logik:
-```
+
+```ini
 crontab = init
 ```
-Hier kann auch zusätzlich ein Offset angegeben werden um den tatsächlichen Zeitpunkt zu verschieben:
+
+```yaml
+crontab: init
 ```
+
+Hier kann auch zusätzlich ein Offset angegeben werden um den tatsächlichen Zeitpunkt zu verschieben:
+
+```ini
 crontab = init+10    # 10 Sekunden nach Start
 ```
 
+```yaml
+crontab: init+10    # 10 Sekunden nach Start
+```
+
 Das Item soll zu bestimmten Zeitpunkten aktualisiert werden:
+
 ```
 crontab = Minute Stunde Tag Wochentag
 ```
+
 Für jede dieser Zeiteinheiten (Minuten, Stunde, Tag, Wochentag) werden folgende Muster unterstützt (Beispiel jeweils ohne Quotes verwenden):
 * eine einzelne Zahl, z.B. "8" (immer zur/zum 8. Minuten/Stunde/Tag/Wochentag)
 * eine Liste von Zahlen, z.B. "0,8,16" (immer zur/zum 0., 8. und 16. Minute/Stunde/Tag/Wochentag)
@@ -232,33 +278,64 @@ Ausser diesem Muster wird noch ein weiteres Muster in Bezug auf den Sonnenauf- s
 * den Wert (z.B. "sunset") und Grad-Offset, z.B. `crontab = sunset+6` (Sonnenuntergang wenn Sonne 6 Grad am Horizont (Altitude der Sonne) erreicht)
 
 Das Item soll zu einem bestimmten Sonnenstand aktualisiert werden:
-```
+
+```ini
 crontab = sunrise-10m
 crontab = sunset+6
 crontab = sunset
 ```
 
-Sämtliche Optionen können durch '|' kombiniert werden. Durch Anhängen eines weiteren '=' wird der aufzurufenden Logik der entsprechende Wert mitgesendet. Das Beispiel setzt den Wert des Items täglich um Mitternacht auf 20:
+```yaml
+crontab: sunrise-10m
+crontab: sunset+6
+crontab: sunset
 ```
+
+Sämtliche Optionen können in *.conf durch '|' kombiniert werden oder in einer *.yaml durch Listenbildung erstellt. Durch Anhängen eines weiteren '=' wird der aufzurufenden Logik der entsprechende Wert mitgesendet. Das Beispiel setzt den Wert des Items täglich um Mitternacht auf 20:
+
+```ini
 crontab = 0 0 * * = 20 | sunrise
 ```
 
+```yaml
+crontab:
+  - 0 0 * * = 20
+  - sunrise
+```
 ## Attribut `cycle`
 Das Attribut definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). 
-```
+```ini
 [item]
     cycle = 10
     enforce_updates = true
 ```
-ruft das Itemm alle 10 Sekunden auf und sorgt dadurch für das triggern von verknüpften Logiken und/oder Eval-Funktionen. Dazu muss `enforce_updates` auf `true`stehen, damit das Triggern erfolgt, auch wenn sich der Wert des Items nicht ändert.
 
+```yaml
+item:
+    cycle: 10
+    enforce_updates: 'true'
 ```
+
+ruft das Itemm alle 10 Sekunden auf und sorgt dadurch für das triggern von verknüpften Logiken und/oder 
+Eval-Funktionen. Dazu muss `enforce_updates` auf `true`stehen, damit das Triggern erfolgt, auch wenn sich der Wert des Items nicht ändert.
+
+```ini
 [item]
     type = num
     cycle = 10 = 0
 #    enforce_updates = true
 ```
-setzt alle 10 Sekunden den Wert des Items auf 0. Wenn mit diesem Item Logiken und/oder Eval-Funktionen verknüpft sind, muss `enforce_updates` auf `true`stehen, damit das Triggern erfolgt, auch wenn sich der Wert des Items nicht ändert.
+
+```yaml
+item:
+    type: num
+    cycle: 10 = 0
+#    enforce_updates: true
+```
+
+
+setzt alle 10 Sekunden den Wert des Items auf 0. Wenn mit diesem Item Logiken und/oder Eval-Funktionen verknüpft sind, 
+muss `enforce_updates` auf `true`stehen, damit das Triggern erfolgt, auch wenn sich der Wert des Items nicht ändert.
 
 Bitte beachten: [Datentyp der Wertzuweisung](#datentyp-der-wertzuweisung)
 
@@ -276,18 +353,29 @@ Außerdem kann ab SmartHomeNG v1.3 der [Datentyp der Wertzuweisung](#datentyp-de
 ## Attribut `autotimer`
 Das Attribut setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. Der Timer beginnt zu laufen, wenn dem Item ein Wert zugewiesen wird. Wenn während der Autotimer läuft dem Item erneut ein Wert zugewiesen wird, beginnt der Timer erneut zu laufen. Damit lässt sich z.B. ein Treppenhauslicht realisieren.
 
-```
+```ini
 [item]
     type = num
     autotimer = 5m = 0
+```
+
+```yaml
+item:
+    type: num
+    autotimer: 5m = 0
 ```
 setzt nach 5 Minuten den Wert des Items auf 0.
 
 Das allgemeine Format für die Angabe des **`autotimer`** Attributs ist:
 
-```
+```ini
 [item]
     autotimer = <dauer> = <wert>
+```
+
+```yaml
+item:
+    autotimer: <dauer> = <wert>
 ```
 
 Der Wert für `dauer` kann auf folgende Weise angegeben werden:
@@ -306,8 +394,17 @@ Alternativ zur Angabe von absoluten Werten für `dauer` und `wert`, können nun 
     type = num
     autotimer = sh.item.dauer() = 0
     [[dauer]]
-    value = 45
+        value = 45
 ```
+
+```yaml
+item:
+    type: num
+    autotimer: sh.item.dauer() = 0
+    dauer:
+        value: 45
+```
+
 setzt nach der in `item.dauer` angegebenen Dauer (hier initial 45 Sekunden) den Wert des Items auf 0. Die Angabe des Items kann auch als relative Angabe erfolgen (`sh..dauer()`)
 
 
@@ -331,21 +428,25 @@ Bei der Nutzung von `autotimer`und `cycle` ist eine Besonderheit zu beachten: Un
 Aus Kompatibilitätsgründen ist der voreingestellte Modus in SmartHomeNG v1.3 `compat_1.2`.
 
 Das Verhalten kann global für die SmartHomeNG Installation vorgegeben werden, indem der Konfigurationsdatei **etc/smarthome.yaml** der Eintrag
+
 ```yaml
 assign_compatibility: latest
 ```
+
 hinzugefügt wird.
 
-Falls eine Umstellung nicht installations-weit erfolgen soll, kann der Modus bei jedem `autotimer` oder `cycle` Attribut als optionaler dritter Parameter angegeben werden. Wenn keine Angabe des Kompatibilitätsmodus erfolgt, wird die globale Voreinstellung genutzt. 
+Falls eine Umstellung nicht installationsweit erfolgen soll, kann der Modus bei jedem `autotimer` oder `cycle` Attribut als optionaler dritter Parameter angegeben werden. Wenn keine Angabe des Kompatibilitätsmodus erfolgt, wird die globale Voreinstellung genutzt. 
 
 Die Angabe des Kompatibilitätsmodus erfolgt folgendermaßen:
+
 ```
 [item]
     autotimer = <dauer> = <wert> = <kompatibilität>
 ```
 
 Beispiel:
-```
+
+```ini
 [item]
     type = num
     autotimer = 5m = 0 = compat_1.2
@@ -354,6 +455,18 @@ Beispiel:
     type = bool
     autotimer = 5m = true = latest
 ```
+
+```yaml
+item:
+    type: num
+    autotimer: 5m = 0 = compat_1.2
+
+item2:
+    type: bool
+    autotimer: 5m = true = latest
+
+```
+
 Nach auslösen der Autotimer wird `item` der String `'0'`zugewiesen und `item2` wird der boolsche Wert `True`zugewiesen.
 
 
@@ -372,7 +485,7 @@ In den Konfigurationsdateien können Kommentare angegeben werden. Kommentare beg
 Kommentare sollten unter der Item Definition stehen, um sicher dem Item zugeordnet werden zu können.
 
 Beispiel:
-```
+```ini
 # myitem.conf
 [Opa]
    [[Mamma]]
@@ -382,8 +495,21 @@ Beispiel:
       [[[Kind]]]
 ```
 
-Aufgrund der Leerzeile hinter `[[Mamma]]` kann man annehmen, dass der Kommentar zu `[[Papa]]`gehört. Sicher ist das jedoch nicht. Deutlicher (und interpretierbar durch Programme) ist es, wenn man den Kommentar (wenn er zu `[[Papa]]` gehört) so schreibt:
+```yaml
+# myitem.yaml
+Opa:
+
+    Mamma:
+
+    # Zu welchem Item gehört dieser Kommentar?
+    Papa:
+        Kind: {}
+
 ```
+
+Aufgrund der Leerzeile hinter `[[Mamma]]` kann man annehmen, dass der Kommentar zu `[[Papa]]`gehört. Sicher ist das jedoch nicht. Deutlicher (und interpretierbar durch Programme) ist es, wenn man den Kommentar (wenn er zu `[[Papa]]` gehört) so schreibt:
+
+```ini
 # myitem.conf
 [Opa]
    [[Mamma]]
@@ -393,6 +519,15 @@ Aufgrund der Leerzeile hinter `[[Mamma]]` kann man annehmen, dass der Kommentar 
       [[[Kind]]]
 ```
 
+```yaml
+# myitem.yaml
+Opa:
+    Mamma: 
+
+    Papa:
+        # Dieser Kommentar gehört zum Item Papa
+        Kind: 
+```
 
 ## Weiterführende Links
 
