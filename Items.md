@@ -191,8 +191,7 @@ oneitem:
   eval: ceil(sh.otheritem() / 60.0)
 ```
 
-Ab 1.3 können für  **eval** auch relative [Relative Item Referenzen](https://github.com/smarthomeNG/smarthome
-/wiki/Items:-Relative-Item-Referenzen) genutzt werden. Dann müssen Bezüge auf andere Items nicht mehr absolut angegeben werden sondern können sich relative auf andere Items beziehen.
+Ab 1.3 können für  **eval** auch relative [Relative Item Referenzen](https://github.com/smarthomeNG/smarthome/wiki/Items:-Relative-Item-Referenzen) genutzt werden. Dann müssen Bezüge auf andere Items nicht mehr absolut angegeben werden sondern können sich relative auf andere Items beziehen.
 
 ## Attribut `eval_trigger`
 
