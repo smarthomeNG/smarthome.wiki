@@ -23,14 +23,32 @@ Theoretisch ist jedes Item des gesamten Item Baums über eine relative Referenz 
 
 Die folgenden Beispiele beziehen sich auf diese Item Struktur:
 
+```yaml
+item_tree:
+    grandparent:
+
+        parent:
+
+            my_item:
+                eval_trigger: ...
+
+                child:
+
+                    grandchild:
+
+            sister:
 ```
+
+
+```
+# CONF format (deprecated)
 [item_tree]
     [[grandparent]]
 
         [[[parent]]]
 
             [[[[my_item]]]]
-                eval_trigger = 
+                eval_trigger = ...
 
                 [[[[[child]]]]]
 
@@ -57,7 +75,14 @@ Es ist darauf zu achten, dass im **`eval`** Attribut Items durch sh.*\<item\>*()
 
 Angenommen **`my_item`** soll neu berechnet werden soll, falls **`my_item.child`** sich ändert und zwar soll **`my_item`** den dreifachen Wert von **`my_item.child`** erhalten, so würden die Attribute folgendermaßen aussehen:
 
+```yaml
+my_item:
+    eval: 3 * sh..child()
+    eval_trigger: .child
 ```
+
+```
+# CONF format (deprecated)
 [[[[my_item]]]]
     eval = 3 * sh..child()
     eval_trigger = .child
@@ -101,7 +126,13 @@ Die Auflösung zu absoluten Referenzen soll/muss in der `parse_item` Methode des
 
 Im Attribut **`sv_widget`** des Plugins **visu_smartvisu** sind eine oder mehrere Item-Referenzen enthalten.
 
+```yaml
+schreibtischleuchte:
+    sv_widget: {{ basic.switch('id_schreibtischleuchte', 'wohnung.buero.schreibtischleuchte.onoff') }}
 ```
+
+```
+# CONF format (deprecated)
 [[[schreibtischleuchte]]]
     sv_widget = {{ basic.switch('id_schreibtischleuchte', 'wohnung.buero.schreibtischleuchte.onoff') }}
 ```
@@ -114,7 +145,13 @@ Die Item Referenz wird dadurch erkannt, dass sie in `'`Zeichen eingeschlossen is
 
 Da im Beispiel oben ein absoluter Item-Pfad angegeben ist, passiert nichts. Wenn der Item-Pfad jedoch relativ wäre
 
+```yaml
+schreibtischleuchte:
+    sv_widget: {{ basic.switch('id_schreibtischleuchte', '.onoff') }}
 ```
+
+```
+# CONF format (deprecated)
 [[[schreibtischleuchte]]]
     sv_widget = {{ basic.switch('id_schreibtischleuchte', '.onoff') }}
 ```
@@ -123,7 +160,7 @@ würde bei dem Aufruf von `item.expand_relativepathes('sv_widget', "'", "'")` ei
 
 Das **visu_smart_visu** Plugin unterstützt relative Item-Pfade in 4 Attributen. Die Methode **`parse_item`** des **visu_smart_visu** Plugins sieht folgendermaßen aus:
 
-```
+```python
     def parse_item(self, item):
         item.expand_relativepathes('sv_widget', "'", "'")	# ab Release 1.3
         item.expand_relativepathes('sv_widget2', "'", "'")	# ab Release 1.3
