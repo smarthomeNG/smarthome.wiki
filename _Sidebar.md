@@ -19,6 +19,7 @@
    * [[Logging|Logging]]
       * [[Best Practices|Logging----Best-Practices]]
 * [[Erweiterung: Reverse Proxy|NGINX-als-ReverseProxy]]
+* [[Startphase von SmartHomeNG|Startphase-von-SmartHomeNG]]
 * [[Fehlersuche|SolveProblems]]
 * [[FAQ|FAQ]]
 
