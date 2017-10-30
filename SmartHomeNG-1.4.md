@@ -93,3 +93,4 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * KNX Plugin: Typo Fix in enable_stats() / disable_stats()
 * DLMS Plugin: Pruefsummenbehandlung wieder eingefuehrt/aktiviert
 * visu_smartvisu Plugin: Verbesserte Anzeige der **Category** Seite auf mobilen Endgeräten
+* LIRCD Plugin: Neues Plugin um via lircd IR Kommandos zu verschicken
