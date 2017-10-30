@@ -72,6 +72,8 @@ In SmartHomeNG werden eine Reihe von Standard Attributen unterstützt. Diese sin
 |    [crontab](#attribut-crontab)| Die Evaluierung des Items findet zu angegebenen Zeitpunkten statt (siehe Beschreibung unten)
 |    [cycle](#attribut-cycle) | Definiert ein regelmäßiges Aufrufen des Items (und damit der verknüpften Logik oder Eval-Funktion). ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert (siehe [Beschreibung unten](#attribut-cycle)).
 |    [autotimer](#attribut-autotimer) | setzt den Wert des Items nach einer Zeitspanne auf einen bestimmten Wert. ***Ab SmartHomeNG v1.3*** werden die Konfigurationsmöglichkeiten erweitert (siehe [Beschreibung unten](#attribut-autotimer)).
+|    [on_update](#attribut-on_update) | Ermöglicht das setzen des Wertes anderer Items, wenn das aktuelle Item ein Update erhält (auch wenn sich der Wert des aktuellen Items dabei nicht ändert). ***Ab SmartHomeNG v1.4***
+|    [on_change](#attribut-on_change) | Ermöglicht das setzen des Wertes anderer Items, wenn der Wert des aktuellen Items verändert wird. ***Ab SmartHomeNG v1.4*** 
 
 ## Attribut `type`
 |type|Beschreibung|
@@ -467,6 +469,19 @@ item2:
 ```
 
 Nach auslösen der Autotimer wird `item` der String `'0'`zugewiesen und `item2` wird der boolsche Wert `True`zugewiesen.
+
+
+## Attribut `on_update`
+
+Ermöglicht das setzen des Wertes anderer Items, wenn das aktuelle Item ein Update erhält (auch wenn sich der Wert des aktuellen Items dabei nicht ändert). ***Ab SmartHomeNG v1.4***
+
+...
+
+## Attribut `on_change`
+
+Ermöglicht das setzen des Wertes anderer Items, wenn der Wert des aktuellen Items verändert wird. ***Ab SmartHomeNG v1.4*** 
+
+...
 
 
 ## env-Items
