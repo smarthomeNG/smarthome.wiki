@@ -33,6 +33,9 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Rudimentäres Module API implementiert
 * SmartPlugin Klasse erweitert
 * Warnung, falls LANG Environment Variable nicht sinnvoll gesetzt ist.
+* Items:
+  * Für die Vorbelegung des Wertes von Items in den Konfigurationsdateien kann nun `initial_value:` analog zu `value` verwendet werden.Zur Vermeidung von Verwechslungen zum namensgleichen `value` in Ausdrücken wie bei `eval`.
+  * Attribute `on_update` und `on_change` eingeführt. Mit Hilfe dieser Item Attribute können die Werte anderer Items gesetzt werden.
 * Plugins:
   * Plugins können ein Webinterface implementieren (durch Nutzung des http-Moduls)
   * Unterstützung mehrerer Versionen eines Plugins. Vorgänger-Versionen von Plugins können mit einem Plugin ausgeliefert werden und durch Angebe der Versionsnummer in /etc/plugin.yaml statt der aktuellen Version geladen werden.
