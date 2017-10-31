@@ -14,7 +14,7 @@ Natürlich lebt dieses Projekt wie alles an Open Source vom mitmachen und alle s
 
 # Wie alles zusammenhängt
 
-![Image](assets/SmarthomeNG_V5?raw=true)
+![Image](assets/SmarthomeNG_V5.png?raw=true)
 
 Die obere Grafik als [SVG zum Download](assets/SmarthomeNG_V5.svg). (Github Wiki erlaubt derzeit kein direktes Einbinden von SVG in Wiki)
 
