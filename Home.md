@@ -1,4 +1,3 @@
-[[assets/logo_lang.png]]
 ![Image](assets/logo_lang.png?raw=true)
 
 # Übersicht über SmartHomeNG
@@ -15,7 +14,7 @@ Natürlich lebt dieses Projekt wie alles an Open Source vom mitmachen und alle s
 
 # Wie alles zusammenhängt
 
-[[assets/SmarthomeNG_V5.png]]
+![Image](assets/SmarthomeNG_V5?raw=true)
 
 Die obere Grafik als [SVG zum Download](assets/SmarthomeNG_V5.svg). (Github Wiki erlaubt derzeit kein direktes Einbinden von SVG in Wiki)
 
