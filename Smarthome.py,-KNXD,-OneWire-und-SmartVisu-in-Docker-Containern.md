@@ -1,4 +1,6 @@
-# Einführung
+# Installation über Docker
+
+## Einführung
 Docker erlaubt das Verpacken von Applikationen inklusive aller Abhängigkeiten (z.B. python) in einem Container -vergleichbar vielleicht zu einer APK-Datei auf Android. Viele NAS Hersteller verwenden Docker genau für diesen Zweck, so dass smarthome-ng auf einem NAS sozusagen aus dem App-Store geladen werden kann.
 
 Dabei ist jeder Container für sich abgeschlossen und vom Host-System (das System auf dem Docker läuft) isoliert. Benötigt z.B. eine Applikation zwingend python 3.5.1 und die andere python 3.4.1, so ist dies in unterschiedlichen Containern ohne weiteres möglich. Dies ähnelt auf dem ersten Blick vielleicht einer Virtualisierung, doch ist ein wesentlicher Unterschied, dass die Applikation direkt auf der Hardware des Host-Systems läuft -nur isoliert.
@@ -21,7 +23,7 @@ Dies geschieht über die Parameter -p und -v
 Würde den Container starten und den Port 123 vom Host auf den Port 456 im Container mappen.
 Über den Parameter -p können auch Geräte (/dev/*) übergeben werden.
 
-# Docker-Compose
+## Docker-Compose
 Für unsere Belange werden mehrere Container verwendet: 
 * smarthome-ng
 * knxd
@@ -30,7 +32,7 @@ Für unsere Belange werden mehrere Container verwendet:
 
 Damit diese in der richtigen Reihenfolge gestartet werden, gibt es Docker-Compose. In der docker-compose.yml. Hier werden dann auch alle Mappings (Ports und Verzeichnisse) angegeben.
 
-# Anleitung 
+## Anleitung 
 Eine Anleitung für die Installation gibt es [hier](https://github.com/henfri/docker/tree/master/knx) (Englisch) und [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/974370-smarthome-ng-sv-installation-ratzfatz) (Deutsch)
 
 
