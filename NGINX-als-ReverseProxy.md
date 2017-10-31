@@ -1,7 +1,11 @@
-Um einen sicheren Zugriff auf SmartHomeNG und die smartVISU von außen (ohne VPN) zu ermöglichen, empfiehlt es sich einen ReverseProxy mit Basic Authentication oder Clientzertifikaten zu nutzen. Die folgende Dokumentation beschreibt eine Installation von NGINX als ReverseProxy auf eigenständiger Hardware unter Raspbian Stretch Lite.
+# NGINX als ReverseProxy
+
+Um einen sicheren Zugriff auf SmartHomeNG und die smartVISU von außen (ohne VPN) zu ermöglichen, empfiehlt es sich einen # NGINX als ReverseProxy
+
+ReverseProxy mit Basic Authentication oder Clientzertifikaten zu nutzen. Die folgende Dokumentation beschreibt eine Installation von NGINX als ReverseProxy auf eigenständiger Hardware unter Raspbian Stretch Lite.
 Dieser ist bspw. auch für das Alexa Plugin oder die Nutzung von SmartHomeNG mit "EgiGeoZone" / "Geofency" notwendig.
 
-# Annahmen
+## Annahmen
 Diese Anleitung hat folgende Annahmen
 * NGINX wird auf einem frisch aufgesetzten RaspberryPi mit "Raspbian Stretch Lite" installiert.
 * Der RaspberryPi dient ausschliesslich der Funktion als ReverseProxy
@@ -9,17 +13,17 @@ Diese Anleitung hat folgende Annahmen
 * Eine DynDNS (o.ä.) Domain ist vorhanden und leitet auf die aktuelle Internet IP
 * SmartHomeNG und SmartVISU sind auf einem separaten Rechner im gleichen LAN installiert.
 
-# Basiskonfiguration
+## Basiskonfiguration
 * Deutsches Keyboard festlegen: /etc/default/keyboard editieren und in der Zeile `XKBLAYOUT="..."` ein "de" eintragen. Danach `sudo reboot now` eingeben, um neu zu starten.
 * Aus Sicherheitsgründen das Standard-Passwort für "pi" ändern: Als User "pi" mit Standard-Passwort einloggen und mit `passwd` ein neues Passwort setzen.
 
-# NGINX installieren:
+## NGINX installieren:
 ```
 sudo apt-get update
 sudo apt-get install nginx-full
 ```
 
-# GeoIP installieren:
+## GeoIP installieren:
 Über GeoIP kann mittels der anfragenden IP herausgefunden werden, aus welchem Land eine Anfrage kommt. Darüber lassen sich bspw. Requests aus Risikoländern blockieren.
 ```
 sudo apt-get install geoip-database libgeoip1
@@ -28,7 +32,7 @@ sudo wget http://geolite.maxmind.com/download/geoip/database/GeoLiteCountry/GeoI
 sudo gunzip GeoIP.dat.gz
 ```
 
-# Let's Encrypt Server-Zertifikate 
+## Let's Encrypt Server-Zertifikate 
 (nach https://goneuland.de/debian-9-stretch-lets-encrypt-zertifikate-mit-certbot-erstellen/)
 
 Über Let's Encrypt lassen sich kostenlos SSL Zertifikate, bspw. für dyndns-Domains, ausstellen. 
@@ -80,7 +84,7 @@ enden.
 
 Port 80 im Browser wieder schließen, dafür Port 443 (https) entsprechend auf den ReverseProxy-RaspberryPi weiterleiten!
 
-# NGINX Konfiguration
+## NGINX Konfiguration
 /etc/nginx/nginx.conf bearbeiten und direkt im "http" Block die GeoIP Einstellungen hinzufügen. Unter der Konfiguration der "virtual hosts" noch einen Block als Schutz gegen Denial of Service Angriffe ergänzen:
 ```
 http {
@@ -127,7 +131,7 @@ http {
 ```
 NGINX mit `sudo service nginx restart` neu starten.
 
-## /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf erstellen
+### /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf erstellen
 ```
 server {
     server_tokens off;
@@ -255,12 +259,12 @@ server {
 }
 ```
 
-## NGINX reloaden:
+### NGINX reloaden:
 ```
 /etc/init.d/nginx reload
 ```
 
-## Passwort-Files für unterschiedliche User für smartVISU, Alexa, Network Plugin erstellen
+### Passwort-Files für unterschiedliche User für smartVISU, Alexa, Network Plugin erstellen
 ```
 sudo apt-get install apache2-utils
 
@@ -272,7 +276,7 @@ Dann ein Passwort vergeben.
 
 Der Zugriff auf https://<mydomain>.<myds>.<me>/smartVISU sollte nun klappen.
 
-## Nacharbeiten: Port 80 in NGINX deaktivieren
+### Nacharbeiten: Port 80 in NGINX deaktivieren
 Da NGINX im LAN aktuell noch auf Port 80 konfiguriert ist, sollte man in der /etc/nginx/sites-available/default noch ein `return 403` ergänzen und NGINX neu starten: 
 ```
 server {
@@ -287,8 +291,8 @@ server {
 /etc/init.d/nginx reload
 ```
 
-# Client Zertifikate erstellen (optional)
-## openssl.cnf editieren
+## Client Zertifikate erstellen (optional)
+### openssl.cnf editieren
 ```
 sudo nano /etc/ssl/openssl.cnf
 ```
@@ -346,7 +350,7 @@ sudo chown pi <USERNAME>.p12
 Bspw. nun via SFTP ziehen und aufs Datei aufs Android Handy übertragen und ausführen oder im Browser unter Zertifikate" importieren.
 Dabei muss es mit Export Passwort bestätigt werden.
 
-# Client Zertifikate in NGINX nutzen (optional)
+## Client Zertifikate in NGINX nutzen (optional)
 
 Anleitung nach https://arcweb.co/securing-websites-nginx-and-client-side-certificate-authentication-linux/
 
@@ -419,7 +423,7 @@ Wer es doppelt sicher haben möchte, kann die Basic Auth in den jew. Blöcken au
 
 Testbar ist das Ganze, wenn es im Browser ohne Zertifikat einen 403er Fehler gibt und mit Zertifikat die smartVISU aufbaut.
 
-# Erweiterung: Stärkere Diffie-Hellman-Parameter
+## Erweiterung: Stärkere Diffie-Hellman-Parameter
 Damit die Sicherheit "perfekt" wird, sollten stärkere Diffie-Hellman-Schlüssel verwendet werden. Dazu muss ein neues .pem File generiert werden. Es empfiehlt sich, die Erzeugung dieses Files nicht direkt auf den Raspi sondern auf einem PC mit stärker er CPU durchzuführen. Ein Test auf einem Raspi3 dauerte 24 Stunden (!). Ein Intel 4790k brauchte hingegen nur 30 Minuten. 
 
 Folgendes ist zu tun:
@@ -435,7 +439,7 @@ Danach ist in der SSL Konfiguration von NGINX folgende Zeile zu ergänzen und NG
 sudo nano /etc/nginx/conf.d/\<mydomain\>.\<myds\>.\<me\>.conf 
 ```
 ```
-# Dort folgende Zeile im Block SSL einfügen:
+## Dort folgende Zeile im Block SSL einfügen:
 
 ##
 # SSL
@@ -445,7 +449,7 @@ ssl_dhparam /etc/ssl/certs/dhparam.pem;
 [...]
 ```
 ```
-# NGINX neu starten
+## NGINX neu starten
 sudo service nginx restart
 ```
 
