@@ -39,7 +39,7 @@ Bei VirtualBox geht das z.B. über den Verbindungsmodus "bridged".
     - [SmartHomeNG als Dienst einrichten](#smarthomeng-als-dienst-einrichten)
 
 
-# Debian
+## Debian
 Die genaue Step-by-Step Installation des Betriebsystemes wird hier nicht beschrieben, das hier ist der falsche Ort dafür. 
 Jedoch werden als Referenz die Paketauswahlen während der Installation hier beschrieben. 
 Am kompaktesten ist die Netinstall ISO-Datei. Wenn ihr auf einem externen Rechner (z.B. NUC o.ä.) installiert, 
@@ -65,7 +65,7 @@ Jetzt erfolgt die Grundinstallation des Systems aus dem Netinst Basispaket. Ansc
 Nach der Festlegung konfiguriert das System apt und lädt Pakete aus dem Spiegelserver nach. Das ist die Gelegenheit sich ein Heiß- oder Kaltgetränk nach Wahl zu holen da der Vorgang je nach Hardware und Netzwerkgeschwindigkeit  zwischen 4 und 8 Minuten dauert.
 Die Rückmeldung des Systems an die Entwicklung darf abgelehnt werden.
 
-## Softwareauswahl
+### Softwareauswahl
 
 Wenn ihre keine grafische Benutzeroberfläche braucht, dann bitte **abwählen**:
 
@@ -84,7 +84,7 @@ Wenn ihre keine grafische Benutzeroberfläche braucht, dann bitte **abwählen**:
 Nun ist es Zeit für das nächste Getränk, das nachladen der zu installierenden Pakete dauert jetzt wiederum 5 bis 20 Minuten. 
 Die angebotene  Installation von GRUB wird akzeptiert und anschließend neu gestartet.
 
-## Einloggen via SSH  oder an der Konsole
+### Einloggen via SSH  oder an der Konsole
 
 Mit einem **SSH Client** jetzt auf den frisch installierten smarthome Server einloggen:
 Unter OSX dazu einfach eine Kommandozeile öffnen und folgendes eintippen: `ssh <ip_des_servers>`.  
@@ -106,7 +106,7 @@ sudo systemctl restart sshd
 Generell wird aber empfohlen, den SSH-Zugang mit Zertifikaten abzusichern und ein Einloggen mittels Username/Passwort zu unterbinden. Informationen zum [Erstellen von Zertifikaten](https://www.thomas-krenn.com/de/wiki/SSH_Key_Login) gibt es zB bei Thomas Krenn. 
 
 
-## Systemaktualisierung
+### Systemaktualisierung
 
 Nach der Anmeldung ist zunächst mit 
 
@@ -120,7 +120,7 @@ das frisch installierte System mit den neuesten Systemupdates zu versorgen. Eige
 Für den Fall einer virtuellen Maschine ist jetzt eine gute Gelegenheit einen Snapshot zu erstellen um einen definierten Punkt 
 zur Rückkehr zu haben falls im weiteren etwas schiefläuft. Alternativ kann der Snapshot auch nach Abschluß der Restarbeiten weiter unten ausgeführt werden.
 
-### Optional: Einstellen von Tastaturlayout, Sprache, etc.
+#### Optional: Einstellen von Tastaturlayout, Sprache, etc.
 
 Hat man das Image auf einem Raspberry Pi installiert, können nach dem ersten Start sämtliche Einstellungen über ein übersichtliches Menü getätigt werden. Es empfiehlt sich, die Sprache auf de_DE.UTF-8 und das Tastaturlayout auf Deutsch umzustellen. Außerdem können hier diverse Services aktiviert und das Filesystem auf die Größe der SD-Karte erweitert werden. 
 
@@ -128,16 +128,16 @@ Hat man das Image auf einem Raspberry Pi installiert, können nach dem ersten St
 sudo raspi-config
 ```
 
-### Optional: System herunterfahren für Snapshop
+#### Optional: System herunterfahren für Snapshop
 
 ```
 sudo poweroff
 ```
 
-### Optional: alternative Netzwerk Konfiguration für feste IP
+#### Optional: alternative Netzwerk Konfiguration für feste IP
 Hierfür sei [auf diese Seite verwiesen](https://wiki.debian.org/NetworkConfiguration)
 
-### Optional: Installation der Open VM Tools bei Verwendung als virtuelle Maschine unter VMWare Workstation oder ESXi
+#### Optional: Installation der Open VM Tools bei Verwendung als virtuelle Maschine unter VMWare Workstation oder ESXi
 
 Wenn die Installation virtuelle Maschine erfolgt ist, wird von [VMWare empfohlen](https://kb.vmware.com/kb/2073803) die Open VM Tools zu installieren:
 
@@ -156,7 +156,7 @@ sudo apt-get install open-vm-tools-desktop
 Die automatische Anpassung der Bildschirmgröße funktioniert erst nach einem Neustart.
 
 
-### Optional: Installation der Gästeerweiterungen bei Verwendung als virtuelle Maschine unter Oracle VM VirtualBox
+#### Optional: Installation der Gästeerweiterungen bei Verwendung als virtuelle Maschine unter Oracle VM VirtualBox
 
 Um die Gästeerweiterungen zu installieren zuerst unter **Geräte** -> **Gästeerweiterungen einlegen** anklicken. Diese nun via Terminal/Shell ausführen und den Anweisungen folgen: 
 
@@ -166,7 +166,7 @@ sudo sh /media/cdrom/VBoxLinuxAdditions.run
 
 Nach einem Neustart passt sich nun bspw. bei Verwendung einer GUI die Auflösung dynamisch an.
 
-## Restarbeiten am System
+### Restarbeiten am System
 
 Wenn kein Passwort für root vergeben wurde, dann wird der bei der Installation erstellte User (hier: smarthome) automatisch in die Gruppe für sudo aufgenommen.
 
@@ -193,7 +193,7 @@ sudo poweroff
 ```
 
 
-# knxd installieren
+## knxd installieren
 
 Der knxd implementiert Zugriffe auf verschiedenste Schnittstellen zum KNX Bus (z.B. IP-Router, IP-Schnittstelle, USB-Schnittstelle, etc.) und bietet dafür eine dokumentierte Softwareschnittstelle für Programme an.
 SmartHomeNG nutzt den knxd über seine tcp Schnittstelle um Daten auf den KNX Bus zu schreiben oder zu lesen.
@@ -213,7 +213,7 @@ Auf der Github Seite kann unter **Code** immer der Branch ausgewählt werden. Je
 
 Die folgenden Installationsschritte beziehen sich auf Version **0.14**.
 
-## zusätzliche Pakete installieren
+### zusätzliche Pakete installieren
 
 Zunächst müssen für den Bau einige grundlegende Tools installiert werden:
 
@@ -297,7 +297,7 @@ Und es wird noch das cmake tool benötigt
 sudo apt-get install cmake
 ```
 
-## Quellcode laden, compilieren und ein Paket schnüren
+### Quellcode laden, compilieren und ein Paket schnüren
 
 Zunächst den Quellcode für den knxd vom github laden und sicherstellen, das der 0.14 branch gewählt wird:
 
@@ -328,7 +328,7 @@ cd ..
 sudo dpkg -i knxd_*.deb knxd-tools_*.deb
 ```
 
-## knxd konfigurieren
+### knxd konfigurieren
 
 Als nächstes muß die Konfiguration des knxd für die zu verwendende Schnittstelle angepasst werden.
 Dazu muß bei Systemen mit systemd die Datei **/etc/knxd.conf** bearbeitet werden:
@@ -353,7 +353,7 @@ Die 30 bedeutet dabei eine zusätzliche Wartezeit von 30msec.
 Es wird damit zwischen den Paketen eine kleine Pause eingelegt um ein überfahren der Schnittstelle zu vermeiden.
 Der Parameter **--no-tunnel-client-queuing** ist obsolet und sollte nicht mehr eingesetzt werden.
 
-## knxd und systemd
+### knxd und systemd
 
 Um die Änderungen wirksam werden zu lassen, muß der knxd die neue Konfiguration noch berücksichtigen dazu muß er ggf. beendet und neu gestartet werden. Der knxd hat dazu zwei Einträge, zum einen ```knxd.socket``` der die normalerweise die Kommunikation über der Port 6720 übernimmt und der ```knxd.service``` der die restlichen Aufgaben übernimmt.
 
@@ -425,9 +425,9 @@ dann folgende Einträge anpassen:
 -->
 
 
-# SmartHomeNG installieren
+## SmartHomeNG installieren
 
-## zusätzliche Pakete installieren
+### zusätzliche Pakete installieren
 
 Zunächst müssen einige zusätzlichen Pakete erfüllt werden:
 <!---
@@ -462,7 +462,7 @@ sudo easy_install3 -U pip
 zum Ergebnis führen.
 --> 
 
-## Quellcode laden
+### Quellcode laden
 SmartHomeNG Dateien vom github holen:
 
 ```
@@ -473,9 +473,9 @@ cd /usr/local/smarthome/etc
 touch logic.yaml
 ```
 
-## Erstmalige Konfiguration erstellen
+### Erstmalige Konfiguration erstellen
 
-### smarthome.yaml
+#### smarthome.yaml
 
 In der **smarthome.yaml** stehen die Koordinaten des Standortes der Installation. Die Koordinaten werden benötigt um unter anderem Sonnenaufgang / -untergang zu berechnen. 
 Die Koordinaten für einen Standort kann man z.B. [hier](http://www.mapcoordinates.net/de) ermitteln.
@@ -496,7 +496,7 @@ EOL
 In beiden Fällen sollte der Inhalt von **smarthome.yaml** nun mit einem Editor (z.B. **nano**) angepasst werden.
 
 
-### plugin.yaml 
+#### plugin.yaml 
 
 Auch hier wird eine **plugin.yaml.default** mitgeliefert mit den meisten Voreinstellungen die per ``cp plugin.yaml.default plugin.yaml`` 
 kopiert werden kann, allerdings sind in dieser Datei alle Einstellungen zunächst auskommentiert **#**.
@@ -582,7 +582,7 @@ sql:
 EOL
 ```
 
-## Zusätzliche Python Module
+### Zusätzliche Python Module
 
 Wieder zurück nach **/usr/local/smarthome** mit ```cd ..``` oder ```cd /usr/local/smarthome```
 
@@ -605,7 +605,7 @@ sudo pip3 install -r requirements/all.txt
 ```
 
 
-## SmartHomeNG starten
+### SmartHomeNG starten
 Erstmalig bietet es sich an, SmartHomeNG im Debugmodus zu starten um zu sehen was passiert und ob Fehler auftauchen.
 Dafür ausführen:
 
@@ -626,7 +626,7 @@ Vorne steht Datum und Uhrzeit, dann der Loglevel (DEBUG, ERROR, WARNING, INFO), 
 Wir schauen nach ERROR und WARNING und versuchen diese zu vermeiden.
 ToDo: Erweitern.
 
-## Backend Plugin nutzen
+### Backend Plugin nutzen
 Wenn jetzt erstmal SmartHomeNG am Laufen ist, sollte auch das Backend funktionieren. Dazu prüfen wir im Browser unter der Adresse **http:\\<IP vom SmartHomeNG>:8383** den Zugriff.
 Bei der Frage nach Benutzer und Passwort geben wir **admin** und **xxxx** ein. Jetzt ist erstmal die Spielwiese eröffnet. Der Backendserver ist unabhängig von der SmartVISU und funktioniert auch dann, wenn ihr kein visu Plugin geladen habt. Ein paar Bilder vom Backendserver:
 
@@ -636,14 +636,14 @@ Bei der Frage nach Benutzer und Passwort geben wir **admin** und **xxxx** ein. J
 
 ![Backend Logiken](assets/Backend_Logiken.png)
 
-# SmartVISU installieren
+## SmartVISU installieren
 
 Die SmartVISU ist eine Sammlung von HTML-Dateien und PHP Scripten die es ermöglicht 
 Items vom SmartHomeNG anzuzeigen. Im wesentlichen wird dazu ein Webserver benötigt,
 hier der Apache2 und für die Variablen Daten des SmartHomeNG braucht die SmartVisu 
 noch eine Websocket-Verbindung zum SmartHomeNG.
 
-## zusätzliche Pakete installieren
+### zusätzliche Pakete installieren
 
 Der Apache2 braucht noch ein paar Pakete wie PHP um die Webseiten der SmartVISU
 liefern zu können:
@@ -656,7 +656,7 @@ Oder ab Debian 9.x (Stretch) mit folgendem Befehl:
 sudo apt-get install libawl-php php-curl php php-json php-xml
 ```
 
-## SmartVISU Quellcode laden 
+### SmartVISU Quellcode laden 
 Stand 3. Oktober 2016 ist SmartVISU 2.8 die letzte verfügbare Master-Version.
 Da das Projekt fortgeführt wird, 
 sollte vor dem Installieren [auf der Projektseite](http://www.smartvisu.de/) nachschaut und der Pfad gegebenfalls angepasst werden.
@@ -697,9 +697,9 @@ Hier NICHT localhost oder 127.0.0.1 eingeben, denn diese Adresse wird vom Client
 Wenn du mit dem Autogenerator arbeiten willst, dann stelle noch im Tab "Interfaces" die Auswahl "Pages" auf "Smarthome".
 Dann ganz unten auf "Save" drücken.  
 
-#  Onewire installieren
+##  Onewire installieren
 
-## zusätzliche Pakete installieren
+### zusätzliche Pakete installieren
 
 Für den Zugriff von SmartHomeNG auf einen OneWire Bus kann das owserver Paket genutzt werden.
 Die dazu benötigten Komponenten werden installier mit:
@@ -707,7 +707,7 @@ Die dazu benötigten Komponenten werden installier mit:
 sudo apt-get -y install owhttpd owserver
 ```
 
-## owfs konfigurieren
+### owfs konfigurieren
 Die owfs Konfigurationsdatei noch auf den verwendeten Adapter angepasst werden:
 
 ```
@@ -765,7 +765,7 @@ müssen beim **[ow]**-Teil und den direkt nachfolgenden Zeilen die führenden Ko
 entfernt werden.
 
 
-# Samba installieren
+## Samba installieren
 Wer mit einem Windows-Rechner auf die Dateien von SmartHomeNG und SmartVISU zugreifen möchte,
 _kann_ dazu **Samba** installieren:
 
@@ -845,17 +845,17 @@ Im Windows Explorer sollten nun via **\\<IP des Rechners oder hostname>** zwei F
 
 Da bei Samba immer wieder Sicherheitslöcher aufgedeckt werden, empfiehlt sich ein Ausschluß des SMB1 Protocols. Näheres dazu [hier](https://www.samba.org/samba/docs/man/manpages-3/smb.conf.5.html)
 
-# Abschlussarbeiten
+## Abschlussarbeiten
 
 Jetzt müsste alles installiert sein und alles funktionieren. Wenn nicht, dann bitte prüfen,
 ob wirklich alles so durchgeführt wurde wie beschrieben. 
 Ansonsten siehe [Fehlersuche](https://github.com/smarthomeNG/smarthome/wiki/SolveProblems).
 
-## Weitere Konfiguration
+### Weitere Konfiguration
 
 Wer noch keine Erfahrung mit dem Erstellen von Items und der Konfiguration hat, kann als weiteren Einstieg [[hier|Initiale_Item-Konfiguration]] weiterlesen.
 
-## Mehr Komfort via SSH Zugriff
+### Mehr Komfort via SSH Zugriff
 
 Manche Kommandos auf der Shell gehen einfacher von der Hand, wenn man Abkürzungen nutzen kann. 
 Folgende Kommandos bieten sich an:
