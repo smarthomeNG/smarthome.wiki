@@ -1,3 +1,5 @@
+# FAQ - Häufig gestellte Fragen
+
 ## Welche RRD Typen sind derzeit in sh.py unterstützt?   
 Antwort: ?
 
