@@ -1,4 +1,5 @@
 [[assets/logo_lang.png]]
+![Image](assets/logo_lang.png?raw=true)
 
 # Übersicht über SmartHomeNG
 
