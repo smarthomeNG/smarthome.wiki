@@ -1,6 +1,8 @@
 ![Image](assets/logo_lang.png?raw=true)
 
-# Übersicht über SmartHomeNG
+# Einleitung
+
+## Übersicht über SmartHomeNG
 
 SmartHomeNG ist ein System das als Metagateway zwischen verschiedenen "Dingen" fungiert und dient der Verbindung unterschiedlicher Geräte-Schnittstellen. Die Standard-Schnittstelle eines Gerätes wird durch das Metagateway so um viele zusätzliche Schnittstellen erweitert. So ist es möglich dass die Klingel mit der Musikanlage und TV spricht, und dessen Wiedergabe unterbricht oder bei Abwesenheit eine Nachricht per Email verschickt. 
 
@@ -12,13 +14,13 @@ Eine umfassende Entwickler-Dokumentation in englischer Sprache gibt es unter [ww
 
 Natürlich lebt dieses Projekt wie alles an Open Source vom mitmachen und alle sind eingeladen, das im Rahmen ihrer Möglichkeiten zu tun. Das z.B. kann gerne die Erweiterung eines How-To, die Kommentierung bestehenden Codes oder auch Beispiele sein.
 
-# Wie alles zusammenhängt
+## Wie alles zusammenhängt
 
 ![Image](assets/SmarthomeNG_V5.png?raw=true)
 
 Die obere Grafik als [SVG zum Download](assets/SmarthomeNG_V5.svg). (Github Wiki erlaubt derzeit kein direktes Einbinden von SVG in Wiki)
 
-# Overview of smarthomeNG
+## Overview of smarthomeNG
 
 SmartHomeNG is a system that works as a meta gateway between many different things and is used for connecting many different devices via their interfaces. The number of possible methods to access a devices standard interface will be increased by large. This way it is e.g. possible that the door bell communicates with the sound and TV set and ordern them to be quiet or while being absent send an email to anounce a visitor. 
 
