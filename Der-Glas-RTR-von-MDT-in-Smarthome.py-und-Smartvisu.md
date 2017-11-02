@@ -143,7 +143,14 @@ Mit dem Release von 2.9 wird der Standard `device.rtr` um die notwendigen Funkti
 
 Dazu muss device.rtr entsprechend folgendem Beispiel aufgerufen werden:
 ```
-{{ device.rtr('', '', 'OG.Tobias.Heizung.ist', 'OG.Tobias.Heizung.soll', 'OG.Tobias.Heizung.status', 'OG.Tobias.Heizung.status', 'OG.Tobias.Heizung.status', '', 0.2, 'OG.Tobias.Heizung.sollwertverschiebung', [ device.uzsuicon('','OG.Tobias.Heizung.status.uzsu','Anwesend','','','list',['Da:1','Weg:2','Nacht:3']), icon.heating('','','OG.Tobias.Heizung.stellwert',0,90) ]) }}
+{{ device.rtr('', '', 'OG.Tobias.Heizung.ist', 'OG.Tobias.Heizung.soll', 
+  'OG.Tobias.Heizung.status', 'OG.Tobias.Heizung.status', 'OG.Tobias.Heizung.status', 
+  '', '', 0.2, 'OG.Tobias.Heizung.sollwertverschiebung', 
+  [ 
+    device.uzsuicon('','OG.Tobias.Heizung.status.uzsu','Anwesend','','','list',['Da:1','Weg:2','Nacht:3']), 
+    icon.heating('','','OG.Tobias.Heizung.stellwert',0,90) 
+  ]
+) }}
 ```
 
 ### bis und mit Version 2.8
