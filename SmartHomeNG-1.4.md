@@ -64,7 +64,9 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
     * Das Backend Plugin nutzt/benötigt nun das http-Modul
     * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der 
     * Integration des Blockly Plugins um Logiken über Webinterface visuell zu konfigurieren (über Logik-Liste oder Plugin-Liste)
-    * Pluginliste: Erweiterte Anzeige
+    * Dienste:
+        * YAML Syntax Checker hinzugefügt
+        * Eval Syntax Checker hinzugefügt
     * Logiken:
         * Erstellen neuer Logiken
         * Konfiguration der Logiken (etc/logic.yaml) ist zur Laufzeit änderbar
@@ -77,6 +79,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
                 * Optionale Zeilenumbrüche
         * Löschen von Logiken
     * Scheduler: Anzeige der Item-Schedules, Logik-Schedules, Plugin-Schedules und sonstiger Schedules erfolgt auf eigenen Reitern
+    * Pluginliste: Erweiterte Anzeige
     * Threads: Verbesserte Anzeige der aktiven Threads
 
 * CLI:
