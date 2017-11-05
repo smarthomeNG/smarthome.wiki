@@ -47,6 +47,12 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Neues Parameter Interface für Plugins: Bei existierenden Parameter Definitionen in den Plugin-Metadaten werden die geprüften Werte im Ziel-Datentyp in einem Dict an das gestartete Plugin übergeben.
   * Angabe des `classname` in den Metadaten ermöglicht einfachere Konfiguration: Nur `plugin_name:` muss in /etc/plugin.yaml angegeben werden, statt `class_path:` und `class_name:` (`classname` ist zu den Metadaten aller Plugins hinzugefügt worden)
   * Klassifizierung der Plugins in den Metadaten zur bessern Übersicht. Die Klassifizierung wird zur Erstellung der Doku herangezogen.
+* Szenen:
+  * Einführung eines API für Szenen
+  * Unterstützung des YAML Formates für Szenen
+  * Szenen können statt absolute Werte für Items zu definieren, auch Eval-Ausdrücke definieren. In den Eval-Ausdrücken ist die Referenzierung von Items sowohl absolut, als auch relativ zum Szenen-Item möglich
+* Scheduler:
+  * Implementierung eigener Nammensräume für Scheduler von Items, Logiken und Plugins
 * Logics API:
   * Implementierung eines APIs für Logiken
   * Das enable/disable von Logiken über das API wird persistiert (bleibt also auch über einen Neustart von shNG erhalten)
@@ -62,11 +68,14 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * Nokia Health Plugin
 * Backend:
     * Das Backend Plugin nutzt/benötigt nun das http-Modul
-    * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der 
     * Integration des Blockly Plugins um Logiken über Webinterface visuell zu konfigurieren (über Logik-Liste oder Plugin-Liste)
+    * Systeminfo:
+        * Aufteilung in zwei Reiter (Systemeigenschaften und PyPI Check)
+        * PyPi Check prüft nun gegen die Requirements von SmartHomeNG
     * Dienste:
         * YAML Syntax Checker hinzugefügt
         * Eval Syntax Checker hinzugefügt
+        * Syntax Highlighting im CONF-YAML Konverter
     * Logiken:
         * Erstellen neuer Logiken
         * Konfiguration der Logiken (etc/logic.yaml) ist zur Laufzeit änderbar
@@ -78,9 +87,17 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
                 * Autocomplete für Python Befehle und Item-Pfade 
                 * Optionale Zeilenumbrüche
         * Löschen von Logiken
-    * Scheduler: Anzeige der Item-Schedules, Logik-Schedules, Plugin-Schedules und sonstiger Schedules erfolgt auf eigenen Reitern
-    * Pluginliste: Erweiterte Anzeige
-    * Threads: Verbesserte Anzeige der aktiven Threads
+        * Integration für das Blockly Pluging
+    * Scheduler:
+        * Anzeige der Item-Schedules, Logik-Schedules, Plugin-Schedules und sonstiger Schedules erfolgt auf eigenen Reitern
+    * Plugins:
+        * Erweiterte Anzeige der Pluginliste
+        * Anzeige der Konfigurationseinstellungen aus der plugin.yaml/.conf durch Klick auf das jeweilige Plugin in der Liste
+        * Verlinkung auf Webinterfaces von Plugins (falls diese implementiert sind)
+    * Szenen:
+        * Neue Seite zur Anzeige der definierten Szenen hinzugefügt
+    * Threads:
+        *Verbesserte Anzeige der aktiven Threads
 
 * CLI:
     * Umstellung auf das Logics-API
