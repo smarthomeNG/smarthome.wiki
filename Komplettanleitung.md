@@ -672,6 +672,10 @@ sudo rm smartVISU_2.8.zip
 ```
 -->
 
+#### Variante 1
+
+Alle Dateien erhalten als Besitzer und Gruppe www-data. Das versetzt den Webserver Apache2 in die Lage auf die 
+Dateien zuzugreifen.
 
 ```
 cd /var/www/html
@@ -686,13 +690,34 @@ sudo chown -R www-data:www-data smartVISU
 sudo chmod -R 775 smartVISU
 ```
 
+#### Variante 2
 
-Dann versuchen, mit einem Browser von einem anderen Rechner aus auf SmartVISU zuzugreifen.
-<ip-des-servers> natürlich mit der IP oder dem Name deines SmartVISU Servers ersetzen: 
-`http://<ip-des-servers>/smartVISU`
+Es scheint mit der obigen Variante Probleme zu geben, wenn mit ``git pull`` Aktualisierungen geholt werden. Da man nicht als **www-data** angemeldet ist gibt es Zugriffprobleme mit git. 
+Als Alternative hier die im Forum diskutierte Variante:
+
+```
+cd /var/www/html
+sudo rm index.html
+sudo mkdir SmartVISU
+sudo chown smarthome:www-data SmartVISU
+# guid setzen
+chmod g+rws SmartVISU/
+cd SmartVISU
+git clone git://github.com/Martin-Gleiss/smartvisu.git .
+# Apache2 Zugriff erlauben
+sudo find . -type d -exec chmod g+rwsx {} +
+sudo find . -type f -exec chmod g+r {} +
+```
+
+### Zugriff auf die SmartVISU testen
+
+Mit einem Browser kann nun erstmals auf die SmartVISU zugegriffen werden:
+Hierbei ist ``<ip-des-servers>`` natürlich mit der IP oder dem Name deines SmartVISU Servers ersetzen: 
+``http://<ip-des-servers>/smartVISU``
 Bei "Checking your configuration" sollte alles mit einem grünen Häckchen versehen sein.
 Jetzt auf den "Config" Knopf drücken. Damit müsstest du in das SmartVISU Interface gelangen, direkt auf die Config Seite.
-Bei I/O Connection "Smarthome.py" auswählen. ACHTUNG: Bei Adresse (URL / IP) die Interface Adresse des Servers eingeben oder den DNS Namen.
+Bei I/O Connection "Smarthome.py" auswählen. 
+**ACHTUNG**: Bei Adresse (URL / IP) die Interface Adresse des Servers eingeben oder den DNS Namen.
 Hier NICHT localhost oder 127.0.0.1 eingeben, denn diese Adresse wird vom Client Browser benutzt (Javascripts). Somit muss die Verbindung nicht nur vom SmartVISU Server funktionieren, sondern auch von all deinen Geräten, von denen aus du SmartVISU benutzen willst.
 Wenn du mit dem Autogenerator arbeiten willst, dann stelle noch im Tab "Interfaces" die Auswahl "Pages" auf "Smarthome".
 Dann ganz unten auf "Save" drücken.  
