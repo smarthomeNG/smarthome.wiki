@@ -39,6 +39,9 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * Plugins:
   * Plugins können ein Webinterface implementieren (durch Nutzung des http-Moduls)
   * Unterstützung mehrerer Versionen eines Plugins. Vorgänger-Versionen von Plugins können mit einem Plugin ausgeliefert werden und durch Angebe der Versionsnummer in /etc/plugin.yaml statt der aktuellen Version geladen werden.
+* Scheduler:
+  * Namensräume eingeführt um mögliche Kollisionen durch Namensgleichheiten zu vermeiden.
+    (ist besonders zu beachten, fall man `sh.scheduler.change()` für Scheduler von Logiken nutzt. Dort muss dem Scheduler Namen ein `logic.` vorangestellt werden)
 * Einführung von Plugin Metadaten:
   * Erweiterung der Plugins um eine Metadaten-Datei.
   * Metadaten zu Plugins werden in einer plugin.yaml im Plugin Verzeichnis abgelegt.
