@@ -698,11 +698,11 @@ Als Alternative hier die im Forum diskutierte Variante:
 ```
 cd /var/www/html
 sudo rm index.html
-sudo mkdir SmartVISU
-sudo chown smarthome:www-data SmartVISU
+sudo mkdir smartVISU
+sudo chown smarthome:www-data smartVISU
 # guid setzen
-chmod g+rws SmartVISU/
-cd SmartVISU
+chmod g+rws smartVISU/
+cd smartVISU
 git clone git://github.com/Martin-Gleiss/smartvisu.git .
 # Apache2 Zugriff erlauben
 sudo find . -type d -exec chmod g+rwsx {} +
@@ -712,22 +712,28 @@ sudo find . -type f -exec chmod g+r {} +
 ### Zugriff auf die SmartVISU testen
 
 Mit einem Browser kann nun erstmals auf die SmartVISU zugegriffen werden:
-Hierbei ist ``<ip-des-servers>`` natürlich mit der IP oder dem Name deines SmartVISU Servers ersetzen: 
+Hierbei ist ``<ip-des-servers>`` natürlich mit der IP oder dem Hostnamen deines SmartVISU Servers ersetzen: 
 ``http://<ip-des-servers>/smartVISU``
-Bei "Checking your configuration" sollte alles mit einem grünen Häckchen versehen sein.
-Jetzt auf den "Config" Knopf drücken. Damit müsstest du in das SmartVISU Interface gelangen, direkt auf die Config Seite.
-Bei I/O Connection "Smarthome.py" auswählen. 
-**ACHTUNG**: Bei Adresse (URL / IP) die Interface Adresse des Servers eingeben oder den DNS Namen.
-Hier NICHT localhost oder 127.0.0.1 eingeben, denn diese Adresse wird vom Client Browser benutzt (Javascripts). Somit muss die Verbindung nicht nur vom SmartVISU Server funktionieren, sondern auch von all deinen Geräten, von denen aus du SmartVISU benutzen willst.
-Wenn du mit dem Autogenerator arbeiten willst, dann stelle noch im Tab "Interfaces" die Auswahl "Pages" auf "Smarthome".
-Dann ganz unten auf "Save" drücken.  
+Bei **Checking your configuration** sollte alles mit einem grünen Häckchen versehen sein.
+Über den Knopf **Config** kommt man ins SmartVISU Interface direkt auf die Config Seite.
+
+Bei I/O Connection **Smarthome.py** auswählen.
+Bei Adresse (URL / IP) die IP Adresse des Servers oder den DNS Namen eingeben auf dem SmartHomeNG installiert ist. 
+Bei Port ist standardmäßig ``2424`` einzugeben. 
+
+**ACHTUNG**: Hier **NICHT** ``localhost`` oder ``127.0.0.1`` eingeben, denn diese Adresse wird vom Client Browser benutzt (Javascripts) um aktuelle Daten über einen Websocket direkt von SmartHomeNG abzufragen. 
+Im Tab ``Interfaces``muß noch die anzuzeigende Visuseite eingestellt werden. Dort kann unter anderem gewählt werden zwischen verschiedenen Demoseiten.
+Um mit der SmartVISU eine eigene Visu anzulegen, muß innerhalt des pages Ordners der Visu ein neues Verzeichnis angelegt werden, in dem dann die eigenen Seiten z.B. für Räume abgelegt werden. Es existiert dort ein Ordner ``_template``. Wenn man diesen kopiert und umbenennt, kan man recht schnell damit eigene Schritte zur Visu machen.
+Alternativ bietet SmartHomeNG mit dem Plugin ``visu_smartvisu`` eine automatische Erstellung der Visuseiten an. Dazu bitte beim entsprechenden Plugin die Doku lesen.
+Um die Einstellungen zu sichern bitte Save auswählen. [In älteren Visuversionen mußte zweimal auf Save gedrückt werden, das sollte mit SV 2.9 behoben sein.]
 
 ##  Onewire installieren
 
 ### zusätzliche Pakete installieren
 
 Für den Zugriff von SmartHomeNG auf einen OneWire Bus kann das owserver Paket genutzt werden.
-Die dazu benötigten Komponenten werden installier mit:
+Die dazu benötigten Komponenten werden installiert mit:
+
 ```
 sudo apt-get -y install owhttpd owserver
 ```
@@ -738,7 +744,9 @@ Die owfs Konfigurationsdatei noch auf den verwendeten Adapter angepasst werden:
 ```
 sudo nano /etc/owfs.conf
 ```
+
 Eine Beispieldatei für einen USB-Adapter wie den weit verbreiteten DS9490R kann z.B. so aussehen:
+
 ```
 ######################## SOURCES ########################
 #
@@ -774,8 +782,9 @@ ftp: port = 2120
 ####################### OWSERVER ########################
 server: port = 127.0.0.1:4304
 ```
-Wichtig dabei ist vor allem das in der Config nicht localhost steht sondern 127.0.0.1 explizit angegeben wird. 
-Dadurch wird eine Bindung des Ports 4304 an eine normale IP erreicht und nicht an tcp6 wie es sonst der Fall wäre. 
+
+Wichtig dabei ist vor allem das in der Config nicht ``localhost`` steht sondern ``127.0.0.1`` explizit angegeben wird. 
+Dadurch wird eine Bindung des Ports **4304** an eine normale IP erreicht und nicht an tcp6 wie es sonst der Fall wäre. 
 Mit tcp6 wiederum könnte das Smarthome.py derzeit nichts anfangen.
 
 Bei der Installation werden owserver und owhttp automatisch gestartet.
@@ -785,8 +794,7 @@ Nach der Konfigurationsänderung muß der owserver neu gestartet werden:
 sudo systemctl restart owserver
 ```
 
-Damit das Onewire-Plugin von smartHomeNG genutzt werden kann, muß in der **/etc/plugin.conf**
-müssen beim **[ow]**-Teil und den direkt nachfolgenden Zeilen die führenden Kommentarzeichen **#**
+Damit das Onewire-Plugin von SmartHomeNG genutzt werden kann, muß in der **/etc/plugin.yaml** bzw. **/etc/plugin.conf** müssen beim **ow:**-Abschnitt bzw. **[ow]**-Abschnitt und den direkt nachfolgenden Zeilen die führenden Kommentarzeichen **#**
 entfernt werden.
 
 
@@ -799,12 +807,15 @@ sudo apt-get install samba
 ```
 
 Dann die smb.conf sichern und editieren:
+
 ```
 sudo mv /etc/samba/smb.conf /etc/samba/smb.conf.bak
 sudo nano /etc/samba/smb.conf
 ```
+
 In die Datei folgendes einfügen:
-```
+
+```ini
 [global]
     workgroup = WORKGROUP
     server string = SmartHome
@@ -864,7 +875,7 @@ In die Datei folgendes einfügen:
     directory mask = 0775
 ```
 
-Nun muß der User smarthome noch bekannt gemacht werden mit ```sudo smbpasswd -a smarthome```.
+Nun muß der User smarthome noch bekannt gemacht werden mit ``sudo smbpasswd -a smarthome``.
 
 Im Windows Explorer sollten nun via **\\<IP des Rechners oder hostname>** zwei Freigaben angezeigt werden.
 
