@@ -1,8 +1,3 @@
-# Achtung: Die Tabelle Interface Plugins ist durch eine Änderung von github unlesbar geworden. 
-
-Die Tabelle wird in den nächsten Tagen auf den alternativen Markdown Syntax angepasst...
-
-
 # Liste der Plugins
 
 In den folgenden Listen verlinkt der Plugin Name auf die entsprechende README Datei des Plugins (English). Soweit vorhanden, verlinkt die Beschreibung des Plugins auf eine entsprechende Wiki Seite (vorwiegend Deutsch).
