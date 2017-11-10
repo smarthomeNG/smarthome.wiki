@@ -6,7 +6,7 @@ zeitberechnung:
       - init
       - '* * * *'
 ```
-Item-Definition
+Item-Definition: zeit.yaml
 ```
 %YAML 1.1
 ---
