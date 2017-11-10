@@ -82,46 +82,46 @@ Ein Interface Plugin stellt je Instanz die Kommunikation zu einem Gerät her, in
 
 | Plugin Name<sup>1, 2, 3</sup>    | Beschreibung / Funktion<sup>4</sup>      | Maintainer (orig. Autor)<sup>5, 6</sup>  |  Tester |
 |  ------------- |-----------------------------	| :-------------------------: |  :-------------------------: |  
-| [[apcups|https://github.com/smarthomeNG/plugins/blob/master/apcups/README.md]]  | Unterstützung für smartUPS Geräte der Firma APC   | cmalo           | Sandman60  |  
-| [[asterisk|https://github.com/smarthomeNG/plugins/blob/master/asterisk]]  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |   |  
-| [[avdevice|https://github.com/smarthomeNG/plugins/blob/develop/avdevice/README.md]] ```SP``` ```MI``` | Steuerung diversen AV Geräten über RS232 Schnittstelle, ***seit SmartHomeNG v1.3***    | onkelandy   |   |  
-| [[avm|https://github.com/smarthomeNG/plugins/blob/master/avm]] ```SP``` ```MI``` | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc.  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/934835-avm-plugin]]           | Sandman60, cmalo  |  
-| [[buderus|https://github.com/smarthomeNG/plugins/blob/develop/buderus/README.md]]  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung), ***seit SmartHomeNG v1.3***    | rthill   |   |  
-| [[comfoair|https://github.com/smarthomeNG/plugins/blob/master/comfoair]]  | [Unterstützung für Zehnder ComfoAir 350 & 500 KWL](https://github.com/smarthomeNG/smarthome/wiki/Comfoair-Plugin)  | [[? (SvStefan)|https://knx-user-forum.de/forum/supportforen/smarthome-py/31291-neues-plugin-comfoair-kwl-wohnraumlüftung-zehnder-paul-wernig]] | ohinckel |  
-| [[dlms|https://github.com/smarthomeNG/plugins/blob/master/dlms/README.md]]  | Unterstützung für Smartmeters, welche die DLMS (Device Language Message Specification, IEC 62056-21) nutzen    | (JuMi2006)           |   |  
-| [[drexelundweiss|https://github.com/smarthomeNG/plugins/blob/master/drexelundweiss/README.md]] ```SP```  | Unterstützt Drexel & Weiss USB Devices        | [[?|https://knx-user-forum.de/forum/supportforen/smarthome-py/34582-drexel-weiss-plugin]]           | onkelandy, brandst |  
-| [[easymeter|https://github.com/smarthomeNG/plugins/blob/master/easymeter/README.md]]  | Easymeter Q3D Unterstützung   | ?           |   |  
-| [[ebus|https://github.com/smarthomeNG/plugins/blob/master/ebus/README.md]]  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           | Sandman60  |  
-| [[enigma2|https://github.com/smarthomeNG/plugins/blob/master/enigma2]] ```SP``` ```MI``` | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/943871-enigma2-plugin]]  |  Sandman60, cmalo |  
-| [[eta_pu|https://github.com/smarthomeNG/plugins/blob/master/eta_pu]] ```SP``` | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   | psilo909, ? |  
-| [[gpio |https://github.com/smarthomeNG/plugins/blob/develop/gpio/README.md]] ```SP```  | GPIO Unterstützung für Rasberry Pi, ***seit SmartHomeNG v1.3***    | onkelandy   | cmalo, ohinckel |  
-| [[harmony|https://github.com/smarthomeNG/plugins/blob/develop/harmony/README.md]] ```SP``` | Harmony Hub plugin, ***seit SmartHomeNG v1.3***    | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1046500-harmony-hub-plugin]] |   |
-| [[homematic|https://github.com/smarthomeNG/plugins/blob/master/buderus/README.md]]  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung)    | rthill    |  
-| [[helios|https://github.com/Tom-Bom-badil/helios/blob/master/README.md]] ```SP``` | [[Helios EC x00 Pro / Vallox SE KWL Plugin (Modellserien bis 2014)|https://github.com/Tom-Bom-badil/helios/wiki]]    | [[mtiews / Tom-Bom-badil|https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin]] |      |  
-| [[intercom_2n|https://github.com/smarthomeNG/plugins/tree/develop/intercom_2n]] | Integration von 2N SIP-Türsprechanlagen | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1030539-plugin-2n-intercom]] |
-| [[jointspace|https://github.com/smarthomeNG/plugins/blob/master/jointspace/README.md]]  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | Foxi352  |  
-| [[kathrein|https://github.com/smarthomeNG/plugins/blob/master/kathrein/README.md]]  | Kathrein Receiver  | ? (Johannes Mayr)  |   |  
-| [[kostal|https://github.com/smarthomeNG/plugins/blob/master/kostal/README.md]] ```SP``` ```MI``` | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  ohinckel, datenschuft  |  
-| [[logo|https://github.com/smarthomeNG/plugins/blob/master/logo/README.md]]  | Ansteuerung einer Siemens LOGO PLC  | ?           |   |  
-| [[luxtronic2|https://github.com/smarthomeNG/plugins/blob/master/luxtronic2/README.md]]  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? (2ndsky) | ohinckel  |  
-| [[netio230b|https://github.com/smarthomeNG/plugins/blob/master/netio230b/README.md]]  | Unterstützt KOUKAAM NETIO230B Hardware, eine über Ethernet schaltbare 4-fach-Steckdose | ?           |   |  
-| [[nuki|https://github.com/smarthomeNG/plugins/blob/develop/nuki/README.md]] ```SP``` | Unterstützung für ein Nuki Smart-Lock | [[fuppy, pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/1052437-nuki-smartlock-plugin-support-thread]] |    |
-| [[nut|https://github.com/smarthomeNG/plugins/blob/develop/nuki/README.md]] ```SP``` ```MI``` | Anbindung an eine UPS über den NUT deamon | 4d4mu |    |
-| [[plex|https://github.com/smarthomeNG/plugins/blob/develop/plex/README.md]] ```SP``` | Erlaubt das Senden von Notifications an Plex Clients (wie RasPlex), ***seit SmartHomeNG v1.3***     | rthill  |   |  
-| [[pluggit|https://github.com/smarthomeNG/plugins/blob/master/pluggit/README.md]]  | Anbindung einer KWL Pluggit AP310 über das Modbus Protokoll | ? (Henning Behrend / ratzi82)  |   |  
-| [[roomba|https://github.com/smarthomeNG/plugins/blob/master/roomba/README.md]]  | Anbindung von iRobot Roomba Staubsaugern   | ? (Mirko Hirsch)  | Sandman60  |  
-| [[russound|https://github.com/smarthomeNG/plugins/blob/master/russound/README.md]]  | Anbindung von Russound Audio Geräten | ?           |   |  
-| [[sma|https://github.com/smarthomeNG/plugins/blob/master/sma/README.md]]  | Unterstützung für SMA Inverter SunnyBoy 5000TL-21, Sunny Tripower 8000TL-10, Sunny Tripower 12000TL-10   | ? (Robert Budde)  | psilo909  |  
-| [[sma_em|https://github.com/smarthomeNG/plugins/tree/develop/sma_em]] ```SP```| Plugin zum Auslesen der SMA Energy Meter Netzwerk Multicasts, ***seit SmartHome v1.3***  | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/1030610-sma_em-plugin]]  |   |  
-| [[smarttv|https://github.com/smarthomeNG/plugins/blob/master/smarttv]] ```SP``` (```MI```) | Anbdindung (Remote Control) von SmartTV Geräten    | ?           |  psilo909 |  
-| [[sml|https://github.com/smarthomeNG/plugins/blob/master/sml/README.md]]  | Auslesen von Stromzählern via SML-Protokoll | ohinckel   |   |  
-| [[solarlog|https://github.com/smarthomeNG/plugins/blob/master/solarlog/README.md]]  | Auslesen der Web-Seite eines SolarLog  | ?           |   |  
-| [[systemair|https://github.com/smarthomeNG/plugins/blob/master/systemair/README.md]] ```SP``` | Unterstützung für Systemair residential air units über Modbus    | [[pfischi|https://knx-user-forum.de/forum/supportforen/smarthome-py/939623-systemair-modbus-plugin-zentrale-l%C3%BCftungsanlage]]  |  |  
-| [[volkszähler|https://github.com/smarthomeNG/plugins/blob/master/volkszaehler/README.md]]  | Auslesen von Energiemessern und Sensoren, die das S0 Protokoll unterstützen  | ? (st0ne)   | brandst |  
-| [[vr100|https://github.com/smarthomeNG/plugins/blob/master/vr100/README.md]]  | Anbindung eines Vorwerk Kobold VR100 Staubsaugers. Der Kobold muss mit einem Bluetooth Modul ausgerüstet sein | ? (Robert Budde)  |   |  
-| [[xbmc|https://github.com/smarthomeNG/plugins/blob/master/xbmc/README.md]]  | Anbindung von XBMC v12 (Frodo) oder neuer  | ggf. cmalo (mknx) |  onkelandy |
-| [[xiaomi |https://github.com/smarthomeNG/plugins/blob/develop/xiaomi/README.md]] ```SP``` ```MI```  | Auslesen von Xiaomi Mi Flora Pflanzensensoren, ***seit SmartHomeNG v1.3***    | [[psilo909|https://knx-user-forum.de/forum/supportforen/smarthome-py/1027133-plugin-xiaomi-mi-plant-flowers-tester-light-monitor]]  |  Sandman60 |  
-| [[yamaha |https://github.com/smarthomeNG/plugins/blob/develop/yamaha/README.md]] ```SP```  | Plugin um Yamaha RX-V und RX-S Receiver zu kontrollieren, ***seit SmartHomeNG v1.3***    | rthill   |  Sandman60 |  
+| [apcups](https://github.com/smarthomeNG/plugins/blob/master/apcups/README.md)  | Unterstützung für smartUPS Geräte der Firma APC   | cmalo           | Sandman60  |  
+| [asterisk](https://github.com/smarthomeNG/plugins/blob/master/asterisk)  | Ansteuerung einer Asterisk Telefonanlage  | ? (mknx)   |   |  
+| [avdevice](https://github.com/smarthomeNG/plugins/blob/develop/avdevice/README.md) ```SP``` ```MI``` | Steuerung diversen AV Geräten über RS232 Schnittstelle, ***seit SmartHomeNG v1.3***    | onkelandy   |   |  
+| [avm](https://github.com/smarthomeNG/plugins/blob/master/avm) ```SP``` ```MI``` | Ansteuerung von AVM FRITZ!Boxen, WLAN-Repeatern, DECT Steckdosen, etc.  | [psilo909](https://knx-user-forum.de/forum/supportforen/smarthome-py/934835-avm-plugin)           | Sandman60, cmalo  |  
+| [buderus](https://github.com/smarthomeNG/plugins/blob/develop/buderus/README.md)  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung), ***seit SmartHomeNG v1.3***    | rthill   |   |  
+| [comfoair](https://github.com/smarthomeNG/plugins/blob/master/comfoair)  | [Unterstützung für Zehnder ComfoAir 350 & 500 KWL](https://github.com/smarthomeNG/smarthome/wiki/Comfoair-Plugin)  | [? (SvStefan)](https://knx-user-forum.de/forum/supportforen/smarthome-py/31291-neues-plugin-comfoair-kwl-wohnraumlüftung-zehnder-paul-wernig) | ohinckel |  
+| [dlms](https://github.com/smarthomeNG/plugins/blob/master/dlms/README.md)  | Unterstützung für Smartmeters, welche die DLMS (Device Language Message Specification, IEC 62056-21) nutzen    | (JuMi2006)           |   |  
+| [drexelundweiss](https://github.com/smarthomeNG/plugins/blob/master/drexelundweiss/README.md) ```SP```  | Unterstützt Drexel & Weiss USB Devices        | [[?](https://knx-user-forum.de/forum/supportforen/smarthome-py/34582-drexel-weiss-plugin)           | onkelandy, brandst |  
+| [easymeter](https://github.com/smarthomeNG/plugins/blob/master/easymeter/README.md)  | Easymeter Q3D Unterstützung   | ?           |   |  
+| [ebus](https://github.com/smarthomeNG/plugins/blob/master/ebus/README.md)  | Unterstützt eBus Heizungen (Vailant, Wolf, Kromschroeder)   | ?           | Sandman60  |  
+| [enigma2](https://github.com/smarthomeNG/plugins/blob/master/enigma2) ```SP``` ```MI``` | Plugin zur Einbindung von Enigma2 kompatiblen Sat-Receivern mit openwebif  | [psilo909](https://knx-user-forum.de/forum/supportforen/smarthome-py/943871-enigma2-plugin)  |  Sandman60, cmalo |  
+| [eta_pu](https://github.com/smarthomeNG/plugins/blob/master/eta_pu) ```SP``` | Anbindung der REST-Schnittstelle von ETA Heizungen   | ? (Brootux)   | psilo909, ? |  
+| [gpio](https://github.com/smarthomeNG/plugins/blob/develop/gpio/README.md) ```SP```  | GPIO Unterstützung für Rasberry Pi, ***seit SmartHomeNG v1.3***    | onkelandy   | cmalo, ohinckel |  
+| [harmony](https://github.com/smarthomeNG/plugins/blob/develop/harmony/README.md) ```SP``` | Harmony Hub plugin, ***seit SmartHomeNG v1.3***    | [pfischi](https://knx-user-forum.de/forum/supportforen/smarthome-py/1046500-harmony-hub-plugin) |   |
+| [homematic](https://github.com/smarthomeNG/plugins/blob/master/buderus/README.md)  | Steuerung von Buderus Heizkesseln über ein Logamatic web KM200 Modul (noch in der Entwicklung)    | rthill    |  
+| [helios](https://github.com/Tom-Bom-badil/helios/blob/master/README.md) ```SP``` | [Helios EC x00 Pro / Vallox SE KWL Plugin (Modellserien bis 2014)](https://github.com/Tom-Bom-badil/helios/wiki)    | [mtiews / Tom-Bom-badil](https://knx-user-forum.de/forum/supportforen/smarthome-py/40092-erweiterung-helios-vallox-plugin) |      |  
+| [intercom_2n](https://github.com/smarthomeNG/plugins/tree/develop/intercom_2n) | Integration von 2N SIP-Türsprechanlagen | [pfischi](https://knx-user-forum.de/forum/supportforen/smarthome-py/1030539-plugin-2n-intercom) |
+| [jointspace](https://github.com/smarthomeNG/plugins/blob/master/jointspace/README.md)  | Unterstützung für Philips 37PFL9604H/12 TV. Sollte mit allen Philips TVs ab 2010 funktionieren  | Foxi352  |  
+| [kathrein](https://github.com/smarthomeNG/plugins/blob/master/kathrein/README.md)  | Kathrein Receiver  | ? (Johannes Mayr)  |   |  
+| [kostal](https://github.com/smarthomeNG/plugins/blob/master/kostal/README.md) ```SP``` ```MI``` | Anbindung eines KOSTAL-Wechselrichters | ohinckel     |  ohinckel, datenschuft  |  
+| [logo](https://github.com/smarthomeNG/plugins/blob/master/logo/README.md)  | Ansteuerung einer Siemens LOGO PLC  | ?           |   |  
+| [luxtronic2](https://github.com/smarthomeNG/plugins/blob/master/luxtronic2/README.md)  | Integration von Systemen die eine Luxtronic-Steuerung haben (z.B Heizungen)  | ? (2ndsky) | ohinckel  |  
+| [netio230b](https://github.com/smarthomeNG/plugins/blob/master/netio230b/README.md)  | Unterstützt KOUKAAM NETIO230B Hardware, eine über Ethernet schaltbare 4-fach-Steckdose | ?           |   |  
+| [nuki](https://github.com/smarthomeNG/plugins/blob/develop/nuki/README.md) ```SP``` | Unterstützung für ein Nuki Smart-Lock | [fuppy, pfischi](https://knx-user-forum.de/forum/supportforen/smarthome-py/1052437-nuki-smartlock-plugin-support-thread) |    |
+| [nut](https://github.com/smarthomeNG/plugins/blob/develop/nuki/README.md) ```SP``` ```MI``` | Anbindung an eine UPS über den NUT deamon | 4d4mu |    |
+| [plex](https://github.com/smarthomeNG/plugins/blob/develop/plex/README.md) ```SP``` | Erlaubt das Senden von Notifications an Plex Clients (wie RasPlex), ***seit SmartHomeNG v1.3***     | rthill  |   |  
+| [pluggit](https://github.com/smarthomeNG/plugins/blob/master/pluggit/README.md)  | Anbindung einer KWL Pluggit AP310 über das Modbus Protokoll | ? (Henning Behrend / ratzi82)  |   |  
+| [roomba](https://github.com/smarthomeNG/plugins/blob/master/roomba/README.md)  | Anbindung von iRobot Roomba Staubsaugern   | ? (Mirko Hirsch)  | Sandman60  |  
+| [russound](https://github.com/smarthomeNG/plugins/blob/master/russound/README.md)  | Anbindung von Russound Audio Geräten | ?           |   |  
+| [sma](https://github.com/smarthomeNG/plugins/blob/master/sma/README.md)  | Unterstützung für SMA Inverter SunnyBoy 5000TL-21, Sunny Tripower 8000TL-10, Sunny Tripower 12000TL-10   | ? (Robert Budde)  | psilo909  |  
+| [sma_em](https://github.com/smarthomeNG/plugins/tree/develop/sma_em) ```SP```| Plugin zum Auslesen der SMA Energy Meter Netzwerk Multicasts, ***seit SmartHome v1.3***  | [psilo909](https://knx-user-forum.de/forum/supportforen/smarthome-py/1030610-sma_em-plugin)  |   |  
+| [smarttv](https://github.com/smarthomeNG/plugins/blob/master/smarttv) ```SP``` (```MI```) | Anbindung (Remote Control) von SmartTV Geräten    | ?           |  psilo909 |  
+| [sml](https://github.com/smarthomeNG/plugins/blob/master/sml/README.md)  | Auslesen von Stromzählern via SML-Protokoll | ohinckel   |   |  
+| [solarlog](https://github.com/smarthomeNG/plugins/blob/master/solarlog/README.md)  | Auslesen der Web-Seite eines SolarLog  | ?           |   |  
+| [systemair](https://github.com/smarthomeNG/plugins/blob/master/systemair/README.md) ```SP``` | Unterstützung für Systemair residential air units über Modbus    | [pfischi](https://knx-user-forum.de/forum/supportforen/smarthome-py/939623-systemair-modbus-plugin-zentrale-l%C3%BCftungsanlage)  |  |  
+| [volkszähler](https://github.com/smarthomeNG/plugins/blob/master/volkszaehler/README.md)  | Auslesen von Energiemessern und Sensoren, die das S0 Protokoll unterstützen  | ? (st0ne)   | brandst |  
+| [vr100](https://github.com/smarthomeNG/plugins/blob/master/vr100/README.md)  | Anbindung eines Vorwerk Kobold VR100 Staubsaugers. Der Kobold muss mit einem Bluetooth Modul ausgerüstet sein | ? (Robert Budde)  |   |  
+| [xbmc](https://github.com/smarthomeNG/plugins/blob/master/xbmc/README.md)  | Anbindung von XBMC v12 (Frodo) oder neuer  | ggf. cmalo (mknx) |  onkelandy |
+| [xiaomi](https://github.com/smarthomeNG/plugins/blob/develop/xiaomi/README.md) ```SP``` ```MI```  | Auslesen von Xiaomi Mi Flora Pflanzensensoren, ***seit SmartHomeNG v1.3***    | [psilo909](https://knx-user-forum.de/forum/supportforen/smarthome-py/1027133-plugin-xiaomi-mi-plant-flowers-tester-light-monitor)  |  Sandman60 |  
+| [yamaha](https://github.com/smarthomeNG/plugins/blob/develop/yamaha/README.md) ```SP```  | Plugin um Yamaha RX-V und RX-S Receiver zu kontrollieren, ***seit SmartHomeNG v1.3***    | rthill   |  Sandman60 |  
 
 .
 
