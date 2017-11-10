@@ -255,3 +255,36 @@ second:
         year:
 type: num
 ```
+
+Logik: /logics/zeit.py
+```
+#/logics/zeit.py
+#!/usr/bin/env python3
+
+sh_now = sh.now()
+debug = False
+
+# Funktionen                    
+
+#def leap_year(year):
+#    if (year % 400 == 0) or ((year % 4 == 0) and not (year % 100 == 0)):
+#        return True
+#    else:
+#        return False
+
+def days_of_month(month, year):
+    if month in [1, 3, 5, 7, 8, 10, 12]:
+        days = 31
+    elif month in [4, 6, 9, 11]:
+        days = 30
+    elif (year % 400 == 0) or ((year % 4 == 0) and not (year % 100 == 0)):  #Schaltjahr
+        days = 29
+    else:
+        days = 28
+    return days
+
+def days_of_year(year):
+    period_end = datetime.datetime(year,12,31)
+    days_of_year = (period_end - datetime.datetime(period_end.year, 1, 1)).days + 1
+    return(days_of_year)
+```
