@@ -1,3 +1,4 @@
+### [[Dokumentation von SmartHomeNG|Dokumentation-von-SmartHomeNG]]
 ### [[Übersicht|Home]]
 * Installation
    * [[Hard- u. Software Anforderungen|Hard--und-Software]]
