@@ -69,7 +69,11 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * Blockly: Graphischer Logik Editor mit Integration in das Backend Plugin
 * WebServices Plugin, dass das neue Web-Interface nutzt
 * Nokia Health Plugin
-* AV Device: Changes to .txt File Structure and Items
+* AV Device: 
+    * Unterstützt nun neben Pioneer AV Receivern auch die wichtigsten Funktionen von Denon AV-Geräten
+    * Optimierte Konfiguration von zusätzlichen Funktionen und Geräten
+    * Unterstützung der Konfigurationsüberprüfung mittels avdevice/plugin.yaml
+    * Optimierung vieler Funktionen wie erneutes Senden eines Befehl, wenn die erwartete Antwort nicht empfangen werden kann, Reset auf letzten bekannten Wert, Abfrage der aktuellen Einstellungen für sämtliche Zonen, etc.
 * Backend:
     * Das Backend Plugin nutzt/benötigt nun das http-Modul
     * Integration des Blockly Plugins um Logiken über Webinterface visuell zu konfigurieren (über Logik-Liste oder Plugin-Liste)
