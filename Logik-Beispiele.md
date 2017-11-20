@@ -11,16 +11,16 @@
 * [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU) ?
 * [Weather-Underground (wunderground)](Weather-Underground-(wunderground)) -
 
-X = Wird in Anwenderdokumentation übernommen
-- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
+&nbsp;X = Wird in Anwenderdokumentation übernommen<br>
+&nbsp;- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
 
 ## Komplexere Beispiele
 * [Auswertung des DWD Plugins](DWD) -<br>
-* [Flexible Automatik für Raffstores](Logik-RaffstoreAutomatik)
-* [Zirkulationspumpe](Logik-Zirkulation-Anwesend-Warmwasser-Pulsweite)
-* [433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern](433Mhz-Steckdosen-mit-Smarthome-und-Raspberry-Pi-steuern)
+* [Flexible Automatik für Raffstores](Logik-RaffstoreAutomatik) -
+* [Zirkulationspumpe](Logik-Zirkulation-Anwesend-Warmwasser-Pulsweite) ?
+* [433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern](433Mhz-Steckdosen-mit-Smarthome-und-Raspberry-Pi-steuern) ?
 * [Erzeugung eines Benzinpreise-CSV mit dem Tankerkönig Plugin und SmartVISU Integration](https://github.com/smarthomeNG/smarthome/wiki/tankerkoenig)
 * [Berechnung von Zeitdaten](Berechnung-von-Zeitdaten)
 
-X = Wird in Anwenderdokumentation übernommen
-- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
+&nbsp;X = Wird in Anwenderdokumentation übernommen<br>
+&nbsp;- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
