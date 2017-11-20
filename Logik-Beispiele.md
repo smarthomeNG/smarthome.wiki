@@ -1,7 +1,7 @@
 ## Simple Beispiele
-* [Beaufort Berechnung aus Windgeschwindigkeit](beaufort)<br>
+* [Beaufort Berechnung aus Windgeschwindigkeit](beaufort) X<br>
 * [Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM)<br>
-* [Berechnung der Daten für das SmartVisu icon.zenith](icon.zenith)<br>
+* [Berechnung der Daten für das SmartVisu icon.zenith](icon.zenith) X<br>
 * [Triggern von KNX DPT 2 Werten, Zwangswert/Priorität](logik.dpt2)<br>
 * [Anzahl-eingeschaltete-Lampen-ermitteln](Anzahl-eingeschaltete-Lampen-ermitteln)
 * [Gleichzeitiges Ein- oder Ausschalten](Gleichzeitiges-Ein--oder-Ausschalten)
@@ -11,6 +11,8 @@
 * [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU)
 * [Weather-Underground (wunderground)](Weather-Underground-(wunderground))
 
+X = Wird in Anwender Dokumentation übernommen
+
 ## Komplexere Beispiele
 * [Auswertung des DWD Plugins](DWD)<br>
 * [Flexible Automatik für Raffstores](Logik-RaffstoreAutomatik)
@@ -18,3 +20,5 @@
 * [433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern](433Mhz-Steckdosen-mit-Smarthome-und-Raspberry-Pi-steuern)
 * [Erzeugung eines Benzinpreise-CSV mit dem Tankerkönig Plugin und SmartVISU Integration](https://github.com/smarthomeNG/smarthome/wiki/tankerkoenig)
 * [Berechnung von Zeitdaten](Berechnung-von-Zeitdaten)
+
+X = Wird in Anwender Dokumentation übernommen
