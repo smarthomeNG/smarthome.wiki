@@ -19,8 +19,10 @@
 * [Flexible Automatik für Raffstores](Logik-RaffstoreAutomatik) -
 * [Zirkulationspumpe](Logik-Zirkulation-Anwesend-Warmwasser-Pulsweite) ?
 * [433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern](433Mhz-Steckdosen-mit-Smarthome-und-Raspberry-Pi-steuern) ?
-* [Erzeugung eines Benzinpreise-CSV mit dem Tankerkönig Plugin und SmartVISU Integration](https://github.com/smarthomeNG/smarthome/wiki/tankerkoenig)
-* [Berechnung von Zeitdaten](Berechnung-von-Zeitdaten)
+* [Erzeugung eines Benzinpreise-CSV mit dem Tankerkönig Plugin und SmartVISU Integration](https://github.com/smarthomeNG/smarthome/wiki/tankerkoenig) -
+* [Berechnung von Zeitdaten](Berechnung-von-Zeitdaten) ?
 
 &nbsp;X = Wird in Anwenderdokumentation übernommen<br>
 &nbsp;- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
+
+In die Anwenderdokumentation werden Beispiele übernommen, die der Erläuterung der Logik Erstellung dienen. Beispiele mit höherem Javascript oder PHP Anteil verbleiben auf dieser Wiki Seite.
