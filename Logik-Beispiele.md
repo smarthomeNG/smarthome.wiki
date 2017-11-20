@@ -3,8 +3,8 @@
 * [Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM) -<br>
 * [Berechnung der Daten für das SmartVisu icon.zenith](icon.zenith) X<br>
 * [Triggern von KNX DPT 2 Werten, Zwangswert/Priorität](logik.dpt2) X<br>
-* [Anzahl-eingeschaltete-Lampen-ermitteln](Anzahl-eingeschaltete-Lampen-ermitteln)
-* [Gleichzeitiges Ein- oder Ausschalten](Gleichzeitiges-Ein--oder-Ausschalten)
+* [Anzahl-eingeschaltete-Lampen-ermitteln](Anzahl-eingeschaltete-Lampen-ermitteln) ?
+* [Gleichzeitiges Ein- oder Ausschalten](Gleichzeitiges-Ein--oder-Ausschalten) ?
 * [Warmwasserbereitung bei Ab-/Anwesenheit auf Aus/Automatik stellen](Logik-Warmwasser-An--Abwesenheit)
 * [Nachdimmen von Licht ab einer bestimmten Uhrzeit](Nachdimmen)
 * [Add Phonebook Entry (Asterisk/Snom)](Phonebook)
