@@ -1,17 +1,18 @@
 ## Simple Beispiele
 * [Beaufort Berechnung aus Windgeschwindigkeit](beaufort) X<br>
-* [Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM)<br>
+* [Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM) -<br>
 * [Berechnung der Daten für das SmartVisu icon.zenith](icon.zenith) X<br>
-* [Triggern von KNX DPT 2 Werten, Zwangswert/Priorität](logik.dpt2)<br>
+* [Triggern von KNX DPT 2 Werten, Zwangswert/Priorität](logik.dpt2) X<br>
 * [Anzahl-eingeschaltete-Lampen-ermitteln](Anzahl-eingeschaltete-Lampen-ermitteln)
 * [Gleichzeitiges Ein- oder Ausschalten](Gleichzeitiges-Ein--oder-Ausschalten)
 * [Warmwasserbereitung bei Ab-/Anwesenheit auf Aus/Automatik stellen](Logik-Warmwasser-An--Abwesenheit)
 * [Nachdimmen von Licht ab einer bestimmten Uhrzeit](Nachdimmen)
 * [Add Phonebook Entry (Asterisk/Snom)](Phonebook)
 * [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU)
-* [Weather-Underground (wunderground)](Weather-Underground-(wunderground))
+* [Weather-Underground (wunderground)](Weather-Underground-(wunderground)) -
 
-X = Wird in Anwender Dokumentation übernommen
+X = Wird in Anwenderdokumentation übernommen
+- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
 
 ## Komplexere Beispiele
 * [Auswertung des DWD Plugins](DWD)<br>
@@ -21,4 +22,5 @@ X = Wird in Anwender Dokumentation übernommen
 * [Erzeugung eines Benzinpreise-CSV mit dem Tankerkönig Plugin und SmartVISU Integration](https://github.com/smarthomeNG/smarthome/wiki/tankerkoenig)
 * [Berechnung von Zeitdaten](Berechnung-von-Zeitdaten)
 
-X = Wird in Anwender Dokumentation übernommen
+X = Wird in Anwenderdokumentation übernommen
+- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
