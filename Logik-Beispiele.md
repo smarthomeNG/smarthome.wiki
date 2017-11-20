@@ -8,14 +8,14 @@
 * [Warmwasserbereitung bei Ab-/Anwesenheit auf Aus/Automatik stellen](Logik-Warmwasser-An--Abwesenheit) ?
 * [Nachdimmen von Licht ab einer bestimmten Uhrzeit](Nachdimmen) X
 * [Add Phonebook Entry (Asterisk/Snom)](Phonebook) ?
-* [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU)
+* [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU) ?
 * [Weather-Underground (wunderground)](Weather-Underground-(wunderground)) -
 
 X = Wird in Anwenderdokumentation übernommen
 - = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
 
 ## Komplexere Beispiele
-* [Auswertung des DWD Plugins](DWD)<br>
+* [Auswertung des DWD Plugins](DWD) -<br>
 * [Flexible Automatik für Raffstores](Logik-RaffstoreAutomatik)
 * [Zirkulationspumpe](Logik-Zirkulation-Anwesend-Warmwasser-Pulsweite)
 * [433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern](433Mhz-Steckdosen-mit-Smarthome-und-Raspberry-Pi-steuern)
