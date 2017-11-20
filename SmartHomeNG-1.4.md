@@ -70,6 +70,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * WebServices Plugin, dass das neue Web-Interface nutzt
 * Nokia Health Plugin
 * AV Device: 
+    * Änderung der txt Konfigurationsdatei (Achtung! Bestehende Dateien müssen aktualisiert werden!)
     * Unterstützt nun neben Pioneer AV Receivern auch die wichtigsten Funktionen von Denon AV-Geräten
     * Optimierte Konfiguration von zusätzlichen Funktionen und Geräten
     * Unterstützung der Konfigurationsüberprüfung mittels avdevice/plugin.yaml
