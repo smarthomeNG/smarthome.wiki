@@ -1,5 +1,9 @@
 # Ideen für neue Features für das Release 1.5
 
+## Core
+
+Nothing yet
+
 ## Plugins
 
 ### Backend Plugin
