@@ -33,4 +33,8 @@
 
 * [[Steckbrief Version 1.2|SmarthomeNG 1.2]]
 * [[Steckbrief Version 1.3|SmartHomeNG 1.3]]
+
+#### Work in Progress und Planungen
+
 * [[Planung Version 1.4|SmartHomeNG-1.4]]
+* [[Ideen für Version 1.5|SmartHomeNG-1.5]]
