@@ -3,8 +3,9 @@
 ## Core
 
 * Prüfung der Python Requirements vor dem Systemstart
-* Reload-Fähigkeit für Plugins
+* Reload-Möglichkeit für Plugins zur Laufzeit
 * Neue Netzwerk Library
+* Reload Möglichkeit der Logging Konfiguration zur Laufzeit
 
 
 ## Module
@@ -19,6 +20,6 @@
 * Reload Möglichkeit für Szenen
 * Editor für Szenen Konfiguration
 * Anlegen und Löschen von Szenen
+* Konfiguration des Loggings
 * Konfiguration von Plugins
-
 
