@@ -27,4 +27,4 @@ Am Beispiel des Trenners **``Tests``** zeigt die folgende Konfiguration, wie Tre
 
 - [Zurück zur Seite **smartVISU Autogeneration in Release v1.2**](https://github.com/smarthomeNG/smarthome/wiki/Visu_smartvisu_autogen_in_v1.2)
 
-- [Zurück zur Hauptseite **Visu Unterstützung in Release 1.2**](https://github.com/smarthomeNG/smarthome/wiki/Visu_Unterstützung_in_v1.2)
+- [Zurück zur Hauptseite **Visu Unterstützung**](https://github.com/smarthomeNG/smarthome/wiki/Visu_Unterstuetzung)
