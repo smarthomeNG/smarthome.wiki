@@ -11,6 +11,7 @@
 ## Module
 
 * http: Zentale Basic Auth Konfiguration für alle Webinterfaces von Plugins
+* mqtt: Neues Modul, um die Kernfunktionalität von MQTT für mehrere Plugins zugänglich zu machen
 
 
 ## Plugins
