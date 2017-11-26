@@ -53,4 +53,4 @@ Die Details sind auf der Seite [Unterschiedliche Blocktypen](https://github.com/
 
 ### Weitere Seiten
 
-[Zurück zur Hauptseite **Visu Unterstützung**](https://github.com/smarthomeNG/smarthome/wiki/Visu_Unterstützung)
+[Zurück zur Hauptseite **Visu Unterstützung**](https://github.com/smarthomeNG/smarthome/wiki/Visu_Unterstuetzung)
