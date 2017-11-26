@@ -1,4 +1,4 @@
-The following example calculates several time-related information. The item values can be used e.g. to in combination with the database plugin ("minutes/seconds since midnight/start of the year" etc. Therefore each time-related item contains a dbstr subitem, which directly provides a database usable format.
+The following example calculates several time-related information. The item values can be used e.g. in combination with the database plugin and eval expressions ("minutes/seconds since midnight/start of the year" etc. Therefore each time-related item contains a dbstr subitem, which directly provides a database usable format.
 
 In the following example, a query counts all "1" values for the item knx.cellar.utility_room.water_meter in the timerange since midnight to now. A 1 hereby is equivalent to 1 liter of water. This way the consumption since midnight can be calculated:
 ```
