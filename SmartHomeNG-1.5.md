@@ -2,7 +2,8 @@
 
 ## Core
 
-Nothing yet
+* Prüfung der Python Requirements vor dem Systemstart
+
 
 ## Plugins
 
