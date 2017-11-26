@@ -3,6 +3,13 @@
 ## Core
 
 * Prüfung der Python Requirements vor dem Systemstart
+* Reload-Fähigkeit für Plugins
+* Neue Netzwerk Library
+
+
+## Module
+
+* http: Zentale Basic Auth Konfiguration für alle Webinterfaces von Plugins
 
 
 ## Plugins
@@ -12,4 +19,6 @@
 * Reload Möglichkeit für Szenen
 * Editor für Szenen Konfiguration
 * Anlegen und Löschen von Szenen
+* Konfiguration von Plugins
+
 
