@@ -134,7 +134,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
     * `count` - Liefert summierte Anzahl über den abgefragen Zeitraum zurück (kann mit einer Bedingung kombiniert werden z.B. `count>10`)
     * `diff` - Liefert die jeweiligen Differenzen der Werte über den abgefragten Zeitraum zurück
     * `raw` - Liefert alle Werte für den abgefragten Zeitraum zurück ohne eine Aggregation durchzuführen
-* XMBC: Neues Kommando `shutdown` wurde implementiert
+* XBMC: Neues Kommando `shutdown` wurde implementiert
 
 
 ### Dokumentation
