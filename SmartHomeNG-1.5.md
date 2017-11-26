@@ -6,7 +6,7 @@
 * Reload-Möglichkeit für Plugins zur Laufzeit
 * Neue Netzwerk Library
 * Reload Möglichkeit der Logging Konfiguration zur Laufzeit
-
+* Items zur Laufzeit erstellbar, umbenennbar und löschbar machen
 
 ## Module
 
@@ -23,4 +23,4 @@
 * Anlegen und Löschen von Szenen
 * Konfiguration des Loggings
 * Konfiguration von Plugins
-
+* Items zur Laufzeit erstellen, umbenennen und löschen
