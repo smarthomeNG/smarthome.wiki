@@ -9,11 +9,13 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 * Neue Netzwerk Library
 * Reload Möglichkeit der Logging Konfiguration zur Laufzeit
 * Items zur Laufzeit erstellbar, umbenennbar und löschbar machen
+* Konfigurationen im `conf`-Format werden nicht mehr unterstützt, `yaml`-Format wird zwingend
 
 ## Module
 
 * http: Zentale Basic Auth Konfiguration für alle Webinterfaces von Plugins
 * mqtt: Neues Modul, um die Kernfunktionalität von MQTT für mehrere Plugins zugänglich zu machen
+* database: Neues Modul, um Funktionen für den Zugriff auf Datenbanken bereitzustellen (`lib/db.py` wird zum Modul, das `database`-Plugin wird es dann nutzen)
 
 
 ## Plugins
