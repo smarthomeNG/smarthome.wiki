@@ -3,7 +3,7 @@
 Auf diesen Seiten sammeln wir Dinge, die in der 1.3 nicht mehr realisiert werden konnten oder sollten.
 Ist also derzeit alles Zukunftsmusik
 
-## Anpassungen des aktuell in DEV befindlichen (Pre-)Release Stands
+## Anpassungen des aktuell in DEV befindlichen (Pre-)Release Stands 
 
 ### Unterstützte Python Versionen
 
@@ -16,9 +16,7 @@ Das bedeutet nicht unbedingt, dass SmartHomeNG ab Release 1.4 nicht mehr unter �
 Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgrund der größeren Änderungen zwischen Python 3.2 und 3.3 war es schon bisher problematisch SmartHomeNG mit Plugins in eine Python 3.2 zum Laufen zu bringen.
 
 
-### Steckbrief (was steckt bereits im DEV der 1.4)
-
-#### Core:
+### Core:
 * Ladbare Core Module:
   * Module-Loader: Ermöglicht ladbare Module zur Erweiterung der Core Funktionalität. 
   * Der Module-Loader unterstützt die Prüfung der Parameter gegen Metadaten (analog zu den Plugins).
@@ -60,7 +58,8 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Zugriff auf das Logics-API aus Logiken heraus
   * Möglichkeit persistenter Variablen für Logiken dokumentiert
 * Neue Kommandozeilen Option um den Ort der Verzeichnisse mit den Konfigurationsdateien (/etc, /items und /logics) ändern zu können.
-#### neue Plugins / Pluginerweiterungen: 
+
+### Plugins (neue Plugins und Pluginerweiterungen): 
 * Allgemein:
   * sample_plugin basierend auf erweiterter SmartPlugin Klasse (unter /dev)
   * sample_plugin mit Web-Interface (unter /dev)
@@ -94,7 +93,8 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
                 * Autocomplete für Python Befehle und Item-Pfade 
                 * Optionale Zeilenumbrüche
         * Löschen von Logiken
-        * Integration für das Blockly Pluging
+        * Integration für das Blockly Plugin
+        * Anzeige des Zeitpunkts des letzten Laufs auf der Logik-Detail Seite
     * Scheduler:
         * Anzeige der Item-Schedules, Logik-Schedules, Plugin-Schedules und sonstiger Schedules erfolgt auf eigenen Reitern
     * Plugins:
