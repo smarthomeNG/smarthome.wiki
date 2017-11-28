@@ -16,13 +16,6 @@ Das bedeutet nicht unbedingt, dass SmartHomeNG ab Release 1.4 nicht mehr unter �
 Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgrund der größeren Änderungen zwischen Python 3.2 und 3.3 war es schon bisher problematisch SmartHomeNG mit Plugins in eine Python 3.2 zum Laufen zu bringen.
 
 
-### Ein Blick in die weitere Zukunft (noch offen?).
-
-### Steckbrief (was noch nicht im DEV der 1.4 steckt)
-
-#### Core:
-* Schreibender Zugriff auf Konfigurationsdateien (yaml) - Bisher ist ein schreibender Zugriff nur für /etc/logic.yaml über das neue Logics-API implementiert.
-
 ### Steckbrief (was steckt bereits im DEV der 1.4)
 
 #### Core:
@@ -56,11 +49,15 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Szenen können statt absolute Werte für Items zu definieren, auch Eval-Ausdrücke definieren. In den Eval-Ausdrücken ist die Referenzierung von Items sowohl absolut, als auch relativ zum Szenen-Item möglich
 * Scheduler:
   * Implementierung eigener Nammensräume für Scheduler von Items, Logiken und Plugins
-* Logics API:
-  * Implementierung eines APIs für Logiken
-  * Das enable/disable von Logiken über das API wird persistiert (bleibt also auch über einen Neustart von shNG erhalten)
-  * Das ermöglicht den Plugins Backend, Blockly und CLI ein erweitertes Handling von Logiken (z.B. Update der Logik-Konfiguration) falls das neue Konfigurationsformat (yaml) verwendet wird.
-  * Details sind der Entwickler Dokumentation zu entnehmen
+* Logiken:
+  * Methode last_run() hinzugefügt
+  * Logics API:
+    * Implementierung eines APIs für Logiken
+    * Das enable/disable von Logiken über das API wird persistiert (bleibt also auch über einen Neustart von shNG erhalten)
+    * Das ermöglicht den Plugins Backend, Blockly und CLI ein erweitertes Handling von Logiken (z.B. Update der Logik-Konfiguration) falls das neue Konfigurationsformat (yaml) verwendet wird.
+    * Details sind der Entwickler Dokumentation zu entnehmen
+  * Zugriff auf das Logics-API aus Logiken heraus
+  * Möglichkeit persistenter Variablen für Logiken dokumentiert
 * Neue Kommandozeilen Option um den Ort der Verzeichnisse mit den Konfigurationsdateien (/etc, /items und /logics) ändern zu können.
 #### neue Plugins / Pluginerweiterungen: 
 * Allgemein:
