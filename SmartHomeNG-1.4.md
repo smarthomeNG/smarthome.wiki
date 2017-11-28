@@ -82,6 +82,8 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
         * YAML Syntax Checker hinzugefügt
         * Eval Syntax Checker hinzugefügt
         * Syntax Highlighting im CONF-YAML Konverter
+    * Items:
+      * Anzeige von update_age "Alter (Update)" hinzugefügt
     * Logiken:
         * Erstellen neuer Logiken
         * Konfiguration der Logiken (etc/logic.yaml) ist zur Laufzeit änderbar
