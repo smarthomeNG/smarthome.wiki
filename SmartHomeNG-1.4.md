@@ -44,9 +44,10 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Angabe des `classname` in den Metadaten ermöglicht einfachere Konfiguration: Nur `plugin_name:` muss in /etc/plugin.yaml angegeben werden, statt `class_path:` und `class_name:` (`classname` ist zu den Metadaten aller Plugins hinzugefügt worden)
   * Klassifizierung der Plugins in den Metadaten zur bessern Übersicht. Die Klassifizierung wird zur Erstellung der Doku herangezogen.
 * Szenen:
-  * Einführung eines API für Szenen
   * Unterstützung des YAML Formates für Szenen
+  * Einführung eines API für Szenen
   * Szenen können statt absolute Werte für Items zu definieren, auch Eval-Ausdrücke definieren. In den Eval-Ausdrücken ist die Referenzierung von Items sowohl absolut, als auch relativ zum Szenen-Item möglich
+  * Im YAML Format können Namen für die Stati einer Szene vergeben werden
 * Scheduler:
   * Implementierung eigener Nammensräume für Scheduler von Items, Logiken und Plugins
 * Logiken:
