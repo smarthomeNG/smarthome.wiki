@@ -10,6 +10,7 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 * Reload Möglichkeit der Logging Konfiguration zur Laufzeit
 * Items zur Laufzeit erstellbar, umbenennbar und löschbar machen
 * Konfigurationen im `conf`-Format werden nicht mehr unterstützt, `yaml`-Format wird zwingend
+* Schreibender Zugriff auf Konfigurationsdateien (yaml) - Bisher ist ein schreibender Zugriff nur für /etc/logic.yaml über das neue Logics-API implementiert.
 
 ## Module
 
