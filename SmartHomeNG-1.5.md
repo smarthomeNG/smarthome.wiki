@@ -23,9 +23,15 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 ### Backend Plugin
 
-* Reload Möglichkeit für Szenen
-* Editor für Szenen Konfiguration
-* Anlegen und Löschen von Szenen
-* Konfiguration des Loggings
-* Konfiguration von Plugins
-* Items zur Laufzeit erstellen, umbenennen und löschen
+* Items:
+  * Items zur Laufzeit erstellen, umbenennen und löschen
+* Logiken:
+  * Anzeige- u. Editiermöglichkeit für User-Parameter
+* Szenen:
+  * Reload Möglichkeit für Szenen
+  * Editor für Szenen Konfiguration
+  * Anlegen und Löschen von Szenen
+* Plugins:
+  * Konfiguration von Plugins
+* Logging:
+  * Konfiguration des Loggings
