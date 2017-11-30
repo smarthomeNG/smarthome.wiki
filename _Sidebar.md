@@ -36,5 +36,5 @@
 
 #### Work in Progress und Planungen
 
-* [[Planung Version 1.4|SmartHomeNG-1.4-geplante-Features]]
+* [[Planung Version 1.4|SmartHomeNG-v1.4-geplante-Features]]
 * [[Ideen für Version 1.5|SmartHomeNG-1.5]]
