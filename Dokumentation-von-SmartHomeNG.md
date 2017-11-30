@@ -1,4 +1,4 @@
-Inzwischen gibt es eine Englisch sprachige Entwickler-Dokumentation im Web unter https://www.smarthomeNG.de und eine Deutsch sprachige Dokumentation ist im Entstehen.
+Inzwischen gibt es eine Englisch-sprachige Entwickler-Dokumentation im Web unter https://www.smarthomeNG.de/developer/ und eine Deutsch-sprachige Anwender Dokumentation unter https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user/.
 
 Im Zuge der Umstellung der Dokumentation in das Web, werden nach und nach eine Reihe von Inhalten aus dem Wiki verschwinden.
 
