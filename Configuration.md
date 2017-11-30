@@ -1,3 +1,11 @@
+# **Diese Wiki Seite ist veraltet** 
+
+### Diese Seite wird nicht mehr weiter gepflegt
+
+#### Die aktuellen Informationen sind in der SmartHomeNG Anwenderdokumentation unter
+#### https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
+#### &nbsp;
+
 # Konfiguration
 
 Die Codebasis von SmartHomeNG ist in der Programmiersprache Python geschrieben. Python ist 
