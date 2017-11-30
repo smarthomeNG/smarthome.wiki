@@ -32,7 +32,7 @@
 ### Release Notes
 
 * [[Steckbrief Version 1.2|SmarthomeNG 1.2]]
-* [[Steckbrief Version 1.3|SmartHomeNG 1.3]]
+* [[Steckbrief Version 1.3|SmartHomeNG v1.3]]
 
 #### Work in Progress und Planungen
 
