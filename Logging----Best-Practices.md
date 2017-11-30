@@ -1,3 +1,12 @@
+# **Diese Wiki Seite ist veraltet** 
+
+### Diese Seite wird nicht mehr weiter gepflegt
+
+#### Die aktuellen Informationen sind in der SmartHomeNG Anwenderdokumentation unter
+#### https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
+#### &nbsp;
+
+
 Die im folgenden beschriebene Logging Konfiguration erzeugt zwei Logfiles:
 
 * Ein Hauptlog (smarthome.log), welches alle WARNINGs, ERRORs und CRITICAL errors des Cores und aller Plugins empfängt
