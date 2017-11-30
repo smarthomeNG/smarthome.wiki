@@ -1,10 +1,10 @@
 
 # **Diese Wiki Seite ist veraltet** 
 
-#### Diese Seite wird nicht mehr weiter gepflegt
+### Diese Seite wird nicht mehr weiter gepflegt
 
-### Die aktuellen Informationen sind in der SmartHomeNG Anwenderdokumentation 
-### unter https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
+#### Die aktuellen Informationen sind in der SmartHomeNG Anwenderdokumentation unter
+#### https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
 
 
 # Komplettanleitung
