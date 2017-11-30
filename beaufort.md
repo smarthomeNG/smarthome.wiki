@@ -1,3 +1,11 @@
+# **Diese Wiki Seite ist veraltet** 
+
+### Diese Seite wird nicht mehr weiter gepflegt
+
+#### Die aktuellen Informationen sind in der SmartHomeNG Anwenderdokumentation unter
+#### https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
+#### &nbsp;
+
 Windangabe in m/s als num. Am Beispiel Wert der Wetterstation:
 
 ```python
