@@ -1,7 +1,8 @@
+Außer auf dieser Seite gibt es eine Reihe von Beispiellogiken in der [Anwender Dokumentation](https://www.smarthomeng.de/v1_3/user/logiken/beispiellogiken.html) von SmartHomeNG.
+
+
 ## Simple Beispiele
-* [Beaufort Berechnung aus Windgeschwindigkeit](beaufort) X<br>
 * [Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM) -<br>
-* [Berechnung der Daten für das SmartVisu icon.zenith](icon.zenith) X<br>
 * [Triggern von KNX DPT 2 Werten, Zwangswert/Priorität](logik.dpt2) X<br>
 * [Anzahl-eingeschaltete-Lampen-ermitteln](Anzahl-eingeschaltete-Lampen-ermitteln) ?
 * [Gleichzeitiges Ein- oder Ausschalten](Gleichzeitiges-Ein--oder-Ausschalten) ?
