@@ -1,3 +1,16 @@
+# **Diese Wiki Seite ist veraltet** 
+
+### Diese Seite wird nicht mehr weiter gepflegt
+
+#### Die aktuellen Informationen sind in der SmartHomeNG Anwenderdokumentation unter
+#### https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
+#### &nbsp;
+Die Dokumentation unter www.smarthomeNG.de enthält eine Liste mit den gleichen Informationen, die beim
+bau der Dokumentation automatisch aus den Metadaten der Plugins erzeugt wird. Dadurch wird die Liste bei 
+jedem Bau der Dokumentation automatisch aktualisiert.
+#### &nbsp;
+
+
 # Liste der Plugins
 
 In den folgenden Listen verlinkt der Plugin Name auf die entsprechende README Datei des Plugins (English). Soweit vorhanden, verlinkt die Beschreibung des Plugins auf eine entsprechende Wiki Seite (vorwiegend Deutsch).
