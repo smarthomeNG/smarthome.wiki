@@ -3,11 +3,9 @@ Außer auf dieser Seite gibt es eine Reihe von Beispiellogiken in der [Anwender 
 
 ## Simple Beispiele
 * [Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM) -<br>
-* [Triggern von KNX DPT 2 Werten, Zwangswert/Priorität](logik.dpt2) X<br>
 * [Anzahl-eingeschaltete-Lampen-ermitteln](Anzahl-eingeschaltete-Lampen-ermitteln) ?
 * [Gleichzeitiges Ein- oder Ausschalten](Gleichzeitiges-Ein--oder-Ausschalten) ?
 * [Warmwasserbereitung bei Ab-/Anwesenheit auf Aus/Automatik stellen](Logik-Warmwasser-An--Abwesenheit) ?
-* [Nachdimmen von Licht ab einer bestimmten Uhrzeit](Nachdimmen) X
 * [Add Phonebook Entry (Asterisk/Snom)](Phonebook) ?
 * [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU) ?
 * [Weather-Underground (wunderground)](Weather-Underground-(wunderground)) -
