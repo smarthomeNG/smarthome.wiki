@@ -1,5 +1,10 @@
 ![Image](assets/logo_lang.png?raw=true)
 
+# Neu: Dokumentationsseiten im Web
+
+Unter https://www.smarthomeNG.de/user steht die aktuelle Anwender Dokumentation zur Verfügung. Entwickler finden eine ausführliche Dokumentation zur Entwicklung von Plugins und zur Weiterentwicklung von SmartHomeNG unter https://www.smarthomeNG.de/developer
+
+
 # Einleitung
 
 ## Übersicht über SmartHomeNG
@@ -33,5 +38,4 @@ An extensive Developer documentation in English can be found on [www.smarthomeNG
 
 
 Feel free to contribute in any way you want and can.
-
 
