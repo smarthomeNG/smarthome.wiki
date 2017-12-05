@@ -79,8 +79,8 @@ day:
             type: num
             dbstr:
                 type: str
-                eval_trigger: day.since.week
-                eval: str(sh.day.since.week()) + 'd'
+                eval_trigger: day.until.week
+                eval: str(sh.day.until.week()) + 'd'
 
         month:
             type: num
@@ -338,6 +338,7 @@ sh.hour.until.week(sh.hour.until.midnight() + (24 * sh.day.until.week()))
 
 # Kalenderwoche/Jahr
 sh.week.since.year(sh.now().isocalendar()[1])
+sh.week.until.year(52-sh.now().isocalendar()[1])
 
 # Monat/Jahr
 sh.month.since.year(sh_now.month)
