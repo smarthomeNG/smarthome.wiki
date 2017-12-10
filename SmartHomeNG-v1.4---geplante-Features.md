@@ -27,6 +27,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * Items:
   * Für die Vorbelegung des Wertes von Items in den Konfigurationsdateien kann nun `initial_value:` analog zu `value` verwendet werden.Zur Vermeidung von Verwechslungen zum namensgleichen `value` in Ausdrücken wie bei `eval`.
   * Attribute `on_update` und `on_change` eingeführt. Mit Hilfe dieser Item Attribute können die Werte anderer Items gesetzt werden.
+  * Funktionen prev_update_age() und prev_update() hinzugefügt.
 * Plugins:
   * Plugins können ein Webinterface implementieren (durch Nutzung des http-Moduls)
   * Unterstützung mehrerer Versionen eines Plugins. Vorgänger-Versionen von Plugins können mit einem Plugin ausgeliefert werden und durch Angebe der Versionsnummer in /etc/plugin.yaml statt der aktuellen Version geladen werden.
@@ -135,6 +136,10 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
     * `diff` - Liefert die jeweiligen Differenzen der Werte über den abgefragten Zeitraum zurück
     * `raw` - Liefert alle Werte für den abgefragten Zeitraum zurück ohne eine Aggregation durchzuführen
 * XBMC: Neues Kommando `shutdown` wurde implementiert
+* visu_smartvisu: Initialer Support für smartVISU v2.9 hinzugefügt
+* visu_websocket: 
+    * Reagiert nun bei Logiken auf Änderungen an visu_acl ohne Neustart von SmartHomeNG
+    * Protokollerweiterung für spätere smartVISU Versionen
 
 
 ### Dokumentation
