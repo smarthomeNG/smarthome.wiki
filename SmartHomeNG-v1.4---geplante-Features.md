@@ -124,6 +124,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * SMA Plugin prueft auf Bluetooth Support in Python um den Nutzer auf fehlende Unterstuetzung hinzuweisen
 * Enocean:
     * Unterstützung für einfache Schalter (Protokoll D2-01-07), wie z.B. Peha d 451 fu-ebi pf o.t. nr. 00364476 
+    * Unterstützung für Eltako Heligkeitssensor (FAH60)
     * Lernmethoden restrukturiert und erweitert
 * KNX Plugin: Typo Fix in enable_stats() / disable_stats()
 * DLMS Plugin: Pruefsummenbehandlung wieder eingefuehrt/aktiviert
