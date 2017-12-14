@@ -11,10 +11,50 @@ geführt sind (bspw. "Autoblind") einen Link auf die jeweilige Seite hinterlegen
 **Konfiguration/Konfigurationsdateien**
 * Aus meiner Sicht würde generell die Beschreibung des neuen YAML-Formates vollkommen reichen. Die zusätzliche Beschreibung des alten CONF-Formates macht das Ganze eher unübersichtlich - Meine Meinung ;-) Danke und Gruß, Boomer55
 
+**spezieller Hinweis für YAML fehlt**
+* es war eine (Anfänger-) Hürde für mich, dass nicht explizit darauf hingewiesen worden ist, dass die Schachtelung in YAML- Dateien streng eingehalten werden muss. Zur Definition darf nicht:
+
+EG:
+   BAD:
+        Licht:
+            Decke:
+                schalten:
+                    foo1: 10
+                    foo2: 11
+EG:
+   BAD:
+        Licht:
+            Wand:
+                schalten:
+                    foo1: 10
+                    foo2: 11
+
+eingetragen werden, sondern muss wie folgt aussehen:
+
+EG:
+   BAD:
+        Licht:
+            Decke:
+                schalten:
+                    foo1: 10
+                    foo2: 11
+            Wand:
+                schalten:
+                    foo1: 10
+                    foo2: 11
+auch das an Anfang keine Kommentare mit /** bla bla bla */ oder mit #-anfangen
+Danke und Gruß, Johannes
+
 **Konfiguration/Module/Plugins**
 * Der Unterschied zwischen der Beschreibung unter dem anfangs angeführten Menüpunkt und der Beschreibung unter "Konfiguration/Konfigurationsdateien/plugin.yamp" erschließt sich mir als "DAU-Vertreter" leider nicht ;-) Eventuell beides zusammenlegen? Danke und Gruß, Boomer55
 
 **Konfiguration/Module/Logiken**
 * Eventuell könnten auch hier die unter anfangs angeführtem Menüpunkt und die Beschreibung unter Konfiguration/Konfigurationsdateien/logic.yaml" zusammengeführt werden? Möglicher Denk- oder Verständnisfehler meinerseits natürlich nicht ausgeschlossen ;-)  Danke und Gruß, Boomer55
  
+**fehlende "Seite vor" / "Seite zurück"**
+*am Ende des Kapitels: knxd installieren fehlen die weiterleitenden Pfeile. Danke und Gruß, Johannes
+
+
+
+
 
