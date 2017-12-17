@@ -44,7 +44,7 @@ Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig ei
 Im Core Repository: 
 
 * den Release Branch in den master Branch mergen
-* ein Version Tag setzen
+* ein Version Tag für die Release Nummer setzen
 * in den Release Notes im master Branch Verweise auf die deuchen/englischen Release Notes in der Webdoku schreiben.
 
 Im Core Repository: 
@@ -53,37 +53,27 @@ Im Core Repository:
 * ein Version Tag setzen
 
 
-
-
 Im Plugin Repository: 
-* [Release der Plugins](#release-einer-neuen-version-der-plugins) durchführen
 
-Im smarthome repository:
+* den Release Branch in den master Branch mergen
+* ein Version Tag setzen
+
+
+#### Im Nachgang:
+
+Im Core repository:
+
+* im master Branch das submodule Plugin auf den aktuellen commit des master-Zweiges im Plugin Repository setzen
 * den release Zweig in den develop Zweig mergen
-* den release Zweig in den master Zweig mergen
-* den master Zweig mit der Release Nummer taggen
-* im master Zweig das submodule plugin auf den aktuellen commit des master-Zweiges im plugin repository setzen
 
-Neue Version der Dokumentation bauen
-* master branch auschecken
-* Requirements in ../doc/requirements.txt beachten
-* cd ../doc
-* make clean
-* make html
+#### Neue Version der Dokumentation bauen
+
+* Das Skript `build_doc.sh` aus /doc aus dem master Branch in ein leeres Verzeichnis kopieren
+* Das Skript `build_doc.sh` mit der Option -m (Doku aus dem Master Branch bauen) starten
+* Die Anwender Doku und die Entwickler Doku auf den Webserver kopieren
 
 Nach einer Karenzzeit:
 * im smartome repository den release Zweig löschen
 
 
-### Release einer neuen Version der Plugins
 
-Liste der Schritte, die notwendig sind um einen neuen **master** Zweig des plugin-Repositories zu erzeugen (Plugin-Release):
-
-#### to be continued...
-
-
-### Release einer neuen Version **eines** Plugins
-
-Liste der Schritte, die notwendig sind um ein Plugin in den **master** Zweig des plugin-Repositories zu überführen (Einzel-Release):
-
-#### to be continued...
