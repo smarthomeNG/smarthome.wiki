@@ -8,17 +8,30 @@ Der Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-f�
 
 Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet.
 
-## Release einer neuen Version von SmartHomeNG
+## Release einer neuen Version von SmartHomeNG:
 
-Als erstes muss ein Release-Branch angelegt werden (siehe Git Workflow).
+**Vorbereitung**:
 
-### Anpassungen am Release Branch
+* Release Notes für die Anwender Dokumentation schreiben (Deutsch)
+* Release Notes für die Entwickler Dokumentation auf Englisch übersetzen
+* Kurzform der Release Notes für das knx-user-forum verfassen.
 
-Folgende Anpassungen müssen am Release Branch vorgenommen werden:
+**Release Branch erstellen und anpassen**:
 
-* Anpassung der Versionsnummer in /bin/smarthome.py
-* Anpassung der Versionsnummer in /doc/source/conf.py
-* ...
+* Release-Branch für den Core erzeugen (siehe Git Workflow)
+* Release-Branch für das Plugin Repository erzeugen (siehe Git Workflow)
+
+* Core: Anpassung der Versionsnummer in /bin/shngversion.py
+
+  Das passt die Versionsnummer für den Core und für die Dokumentation an
+
+* Core: Eventuell zu entfernende Dateien, die nicht mit in das Release kommen sollen sind nun zu entfernen.
+* Core: ...
+
+* Plugins: Plugins entfernen, die noch nicht "Production-Ready" sind
+* Plugins: ...
+
+
 
 ### Release the release branch to master
 
