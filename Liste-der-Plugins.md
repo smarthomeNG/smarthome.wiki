@@ -2,9 +2,6 @@
 
 ### Diese Seite wird nicht mehr weiter gepflegt
 
-#### Die aktuellen Informationen sind in der SmartHomeNG Anwenderdokumentation unter
-#### https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
-#### &nbsp;
 Die Dokumentation unter www.smarthomeNG.de enthält eine Liste mit den gleichen Informationen, die beim
 bau der Dokumentation automatisch aus den Metadaten der Plugins erzeugt wird. Dadurch wird die Liste bei 
 jedem Bau der Dokumentation automatisch aktualisiert.
@@ -12,8 +9,15 @@ jedem Bau der Dokumentation automatisch aktualisiert.
 Die Anwender Dokumentation unter https://www.smarthomeNG.de/user enthält eine Plugin Übersicht in deutscher Sprache, während die Entwickler Dokumentation unter https://www.smarthomeNG.de/developer die selbe Übersicht in englischer Sprache enthält.
 #### &nbsp;
 
+#### Die aktuellen Informationen zu den Plugins im Release, sind in der SmartHomeNG Anwenderdokumentation unter
+#### https://www.smarthomeNG.de bzw. http://smarthomeng.de/user/plugins_all.html zu finden.
+#### &nbsp;
 
-# Liste der Plugins
+##### Die Liste der Plugins, die sich aktuell im Develop Branch befinden, sind unter http://smarthomeng.de/dev/user/plugins_all.html zu finden.
+#### &nbsp;
+
+
+# Liste der Plugins (**veraltet**)
 
 In den folgenden Listen verlinkt der Plugin Name auf die entsprechende README Datei des Plugins (English). Soweit vorhanden, verlinkt die Beschreibung des Plugins auf eine entsprechende Wiki Seite (vorwiegend Deutsch).
 
