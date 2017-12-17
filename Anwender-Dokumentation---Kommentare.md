@@ -66,6 +66,5 @@ Danke und Gruß, Johannes
 **fehlende "Seite vor" / "Seite zurück"**
 *am Ende des Kapitels: knxd installieren fehlen die weiterleitenden Pfeile. Danke und Gruß, Johannes
 
-
-
+  -> **msinn**: Die "Seite vor" / "Seite zurück" Pfeile werden von der Software Sphinx automatisch generiert. Mir ist nicht klar, wieso die Software die Pfeile auf der Seite unterschlägt. (17.12.17)
 
