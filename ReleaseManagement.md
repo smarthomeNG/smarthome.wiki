@@ -21,12 +21,16 @@ Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem g
 * Release-Branch für den Core erzeugen (siehe Git Workflow)
 * Release-Branch für das Plugin Repository erzeugen (siehe Git Workflow)
 
+Im Core Repository: 
+
 * Core: Anpassung der Versionsnummer in /bin/shngversion.py
 
   Das passt die Versionsnummer für den Core und für die Dokumentation an
 
 * Core: Eventuell zu entfernende Dateien, die nicht mit in das Release kommen sollen sind nun zu entfernen.
 * Core: ...
+
+Im Plugin Repository: 
 
 * Plugins: Plugins entfernen, die noch nicht "Production-Ready" sind
 * Plugins: ...
@@ -37,7 +41,21 @@ Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem g
 
 Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig eine neue Version (master) zu Releasen:
 
-Im plugin repository: 
+Im Core Repository: 
+
+* den Release Branch in den master Branch mergen
+* ein Version Tag setzen
+* in den Release Notes im master Branch Verweise auf die deuchen/englischen Release Notes in der Webdoku schreiben.
+
+Im Core Repository: 
+
+* den Release Branch in den master Branch mergen
+* ein Version Tag setzen
+
+
+
+
+Im Plugin Repository: 
 * [Release der Plugins](#release-einer-neuen-version-der-plugins) durchführen
 
 Im smarthome repository:
