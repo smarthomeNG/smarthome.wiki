@@ -1,17 +1,17 @@
 ### Für die auf https://www.smarthomeNG.de/user veröffentlichte Anwender Dokumentation, bitte hier Kommentare Wünsche und gefundene Fehler zur Anwender Dokumentation eintragen (auf dieser Seite):
 
-**Plugins**
+_**Plugins**_
 * Könnte man eventuell für die Plugins welche im Wiki von GitHub unter "Plugins außerhalb des SmartHomeNG Repository" 
 geführt sind (bspw. "Autoblind") einen Link auf die jeweilige Seite hinterlegen oder (noch besser) die jeweiligen Beschreibungen (falls vorhanden) komplett in die neue Doku übernehmen? Danke und schönen Gruß, Boomer55
 
   -> **msinn**: Hinweis in der Doku ergänzt, dass diese Seiten automatisch generiert werden. Link auf entsprechende Wiki Seite aufgenommen. (17.12.17)
 
-**Plugins/System Plugins**
+_**Plugins/System Plugins**_
 * Deutsch und Englisch gemischt - Dürfte vermutlich ja eh bekannt sein ;-) Danke und Gruß, Boomer55
 
   -> **msinn**: Hinweis in der Doku ergänzt, dass diese Seiten automatisch generiert werden. Sprachmischung kann nur durch Plugin Autoren aufgelöst werden. (17.12.17)
 
-**Konfiguration/Konfigurationsdateien**
+_**Konfiguration/Konfigurationsdateien**_
 * Aus meiner Sicht würde generell die Beschreibung des neuen YAML-Formates vollkommen reichen. Die zusätzliche Beschreibung des alten CONF-Formates macht das Ganze eher unübersichtlich - Meine Meinung ;-) Danke und Gruß, Boomer55
 
   -> **msinn**: Da noch eine größere Anzahl Anwender nicht auf yaml umgestellt hat, sind noch beide Formate beschrieben. Das wird sich ändern, wenn wir das alte Konfigurationsformat retiren. Dann werden auch die .CONF Beispiele aus der Doku entfernt. (17.12.17)
@@ -55,7 +55,7 @@ EG:
 auch das an Anfang keine Kommentare mit /** bla bla bla */ oder mit #-anfangen
 Danke und Gruß, Johannes
 
-**Konfiguration/Module/Plugins**
+_**Konfiguration/Module/Plugins**_
 * Der Unterschied zwischen der Beschreibung unter dem anfangs angeführten Menüpunkt und der Beschreibung unter "Konfiguration/Konfigurationsdateien/plugin.yaml" erschließt sich mir als "DAU-Vertreter" leider nicht ;-) Eventuell beides zusammenlegen? Danke und Gruß, Boomer55
 
   -> **msinn**: Nein, nicht zusammenlegen. Module sind eine Erweiterung des Cores, die den Plugins zur Verfügung stehen. Bilden also eine erweiterte API für Plugin Entwickler. Erklärung auf den Modulseiten umformuliert, so dass die Funktion hoffentlich klarer wird. (17.12.17)
@@ -64,7 +64,7 @@ Danke und Gruß, Johannes
 * Eventuell könnten auch hier die unter anfangs angeführtem Menüpunkt und die Beschreibung unter Konfiguration/Konfigurationsdateien/logic.yaml" zusammengeführt werden? Möglicher Denk- oder Verständnisfehler meinerseits natürlich nicht ausgeschlossen ;-)  Danke und Gruß, Boomer55
  
 **fehlende "Seite vor" / "Seite zurück"**
-*am Ende des Kapitels: knxd installieren fehlen die weiterleitenden Pfeile. Danke und Gruß, Johannes
+* am Ende des Kapitels: knxd installieren fehlen die weiterleitenden Pfeile. Danke und Gruß, Johannes
 
   -> **msinn**: Die "Seite vor" / "Seite zurück" Pfeile werden von der Software Sphinx automatisch generiert. Mir ist nicht klar, wieso die Software die Pfeile auf der Seite unterschlägt. (17.12.17)
 
