@@ -10,13 +10,13 @@ Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem g
 
 ## Release einer neuen Version von SmartHomeNG:
 
-**Vorbereitung**:
+### Vorbereitung:
 
 * Release Notes für die Anwender Dokumentation schreiben (Deutsch)
 * Release Notes für die Entwickler Dokumentation auf Englisch übersetzen
 * Kurzform der Release Notes für das knx-user-forum verfassen.
 
-**Release Branch erstellen und anpassen**:
+### Release Branch erstellen und anpassen:
 
 * Release-Branch für den Core erzeugen (siehe Git Workflow)
 * Release-Branch für das Plugin Repository erzeugen (siehe Git Workflow)
