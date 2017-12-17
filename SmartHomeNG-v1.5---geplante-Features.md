@@ -1,0 +1,29 @@
+# Für Release 1.5 geplante Features
+
+Auf diesen Seiten sammeln wir Dinge, die in der 1.4 nicht mehr realisiert werden konnten oder sollten.
+Ist also derzeit alles Zukunftsmusik
+
+## Anpassungen des aktuell in DEV befindlichen (Pre-)Release Stands 
+
+### Unterstützte Python Versionen
+
+Bitte beachten: Ab SmartHomeNG Release 1.4 wollen wir die aktive Unterstützung älterer Python Versionen einstellen. Die älteste unterstützte Python Version wird dann Python 3.4 sein. (Siehe Wiki Seite zu unterstützen Python Versionen)
+
+Das bedeutet nicht unbedingt, dass SmartHomeNG ab Release 1.4 nicht mehr unter älteren Python Versionen läuft. Es bedeutet, dass SmartHomeNG nicht mehr mit älteren Python Versionen getestet wird und das gemeldete Fehler mit älteren Python Versionen nicht mehr zu Buxfixen führen.
+
+### Absolute minimum Python Versionen auf 3.3 angehoben
+
+Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgrund der größeren Änderungen zwischen Python 3.2 und 3.3 war es schon bisher problematisch SmartHomeNG mit Plugins in eine Python 3.2 zum Laufen zu bringen.
+
+
+### Core:
+* bisher nichts
+
+### Plugins (neue Plugins und Pluginerweiterungen): 
+* bisher nichts
+
+
+### Dokumentation
+
+* Erweiterte Entwickler Dokumentation (English) im Web
+* Initiale Version der Anwenderdokumentation (Deutsch) im Web
