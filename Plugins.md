@@ -6,6 +6,12 @@
 #### https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
 #### &nbsp;
 
+### Plugins außerhalb des SmartHomeNG Repository
+
+Hinweise auf weitere Plugins, die sich nicht im SmartHomeNG Repository befinden, sind auf der Seite [[Weitere Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]] zu finden.
+
+#### &nbsp;
+
 # Plugins
 Das Grundsystem von SmartHomeNG kann durch den Einsatz von Plugins erweitert werden. Ein Plugin ist ein Zusatzmodul in einem Unterverzeichnis unterhalb von **plugins**. Um ein Plugin in SmartHomeNG zu verwenden (eine Instanz des Plugins zu laden) muß eine Sektion für das gewünschte Plugin in der Datei **etc/plugin.conf** erstellt werden. 
 
@@ -48,5 +54,4 @@ Ein **#** wirkt wie auch bei den Konfigurationsdateien der Items als Beginn eine
 ## Liste der Plugins
 
 In der Liste auf der [folgenden Seite](https://github.com/smarthomeNG/smarthome/wiki/Liste-der-Plugins#Nicht-klassifizierte-plugins) verlinkt der Plugin Name auf die entsprechende README Datei des Plugins (English). Soweit vorhanden, verlinkt die Beschreibung des Plugins auf eine entsprechende Wiki Seite (vorwiegend Deutsch).
-
 
