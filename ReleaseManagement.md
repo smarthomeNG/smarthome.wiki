@@ -71,6 +71,8 @@ Im Core repository:
 * Das Skript `build_doc.sh` aus /doc aus dem master Branch in ein leeres Verzeichnis kopieren
 * Das Skript `build_doc.sh` mit der Option -m (Doku aus dem Master Branch bauen) starten
 * Die Anwender Doku und die Entwickler Doku auf den Webserver kopieren
+* Die vorbereiteten kurzen Release Notes im Forum veröffentlichen
+
 
 Nach einer Karenzzeit:
 * im smartome repository den release Zweig löschen
