@@ -176,11 +176,7 @@ Oder mit **SourceTree**:
 
     <img width="50%" alt="git-flow merge Feature-Branch" src="https://github.com/smarthomeNG/smarthome/wiki/assets/gitflow_soutcetree_push_release.jpg">
 
-Nach dem Erstellen eines neuen Branches und dem Umschalten darauf ändern (bumpen) wir die Versionsnummer. Dazu ist die Datei **bin/shngversion.py** anzupassen.
-
-Außerdem sind evtl. noch weitere Änderungen notwendig. Es kann sein, dass Dateien entfernt werden müssen, die nicht in das Release übernommen werden sollen.
-
-Anschließend werden diese Änderungen und die neue Versionsnummer committed.
+Nach dem Erstellen eines neuen Branches und dem Umschalten darauf ändern (bumpen) wir die Versionsnummer. Dazu ist die Datei **bin/shngversion.py** anzupassen. Außerdem sind evtl. noch weitere Änderungen notwendig. Es kann sein, dass Dateien entfernt werden müssen, die nicht in das Release übernommen werden sollen. Anschließend werden diese Änderungen und die neue Versionsnummer committed.
 
 Dieser neue Zweig kann für eine Weile existieren, bis das Release endgültig ausgerollt werden kann. Während dieser Zeit können Fehlerkorrekturen in diesem Zweig eingefügt werden (und nicht auf dem Entwicklungszweig). Das Hinzufügen großer neuer Features ist hier streng verboten. Sie müssen in **develop** gemerged werden und warten daher auf das nächste Release.
 
