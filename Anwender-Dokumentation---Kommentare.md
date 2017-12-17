@@ -55,16 +55,19 @@ EG:
 auch das an Anfang keine Kommentare mit /** bla bla bla */ oder mit #-anfangen
 Danke und Gruß, Johannes
 
+  -> **msinn**: In einer späteren Version der Doku werden wir vielleicht eine Einführung in das YAML Format aufnehmen. Das hatten wir weggelassen, da das Standardformat an anderen Stellen Beschrieben ist (Wikipedia, etc.). Den Hinweis bzgl. der Kommentare verstehe ich nicht. Kommentare fangen mit **#** an. (17.12.17)
+
 _**Konfiguration/Module/Plugins**_
 * Der Unterschied zwischen der Beschreibung unter dem anfangs angeführten Menüpunkt und der Beschreibung unter "Konfiguration/Konfigurationsdateien/plugin.yaml" erschließt sich mir als "DAU-Vertreter" leider nicht ;-) Eventuell beides zusammenlegen? Danke und Gruß, Boomer55
 
   -> **msinn**: Nein, nicht zusammenlegen. Module sind eine Erweiterung des Cores, die den Plugins zur Verfügung stehen. Bilden also eine erweiterte API für Plugin Entwickler. Erklärung auf den Modulseiten umformuliert, so dass die Funktion hoffentlich klarer wird. (17.12.17)
 
-**Konfiguration/Module/Logiken**
+_**Konfiguration/Module/Logiken**_
 * Eventuell könnten auch hier die unter anfangs angeführtem Menüpunkt und die Beschreibung unter Konfiguration/Konfigurationsdateien/logic.yaml" zusammengeführt werden? Möglicher Denk- oder Verständnisfehler meinerseits natürlich nicht ausgeschlossen ;-)  Danke und Gruß, Boomer55
  
+  -> **msinn**: Unter **Konfiguration/Konfigurationsdateien** wird ein Überblick beschrieben, welche Dateien es gibt und wie sie grob aufgebaut sind. Unter **Konfigurationdateien/<Items/Module/Plugins/Logiken/Logging/Szenen>** wird dagegen ausführlicher beschrieben, wie die entsprechenden Teile von SmartHomeNG zu konfigurieren sind. (17.12.17)
+
 **fehlende "Seite vor" / "Seite zurück"**
 * am Ende des Kapitels: knxd installieren fehlen die weiterleitenden Pfeile. Danke und Gruß, Johannes
 
   -> **msinn**: Die "Seite vor" / "Seite zurück" Pfeile werden von der Software Sphinx automatisch generiert. Mir ist nicht klar, wieso die Software die Pfeile auf der Seite unterschlägt. (17.12.17)
-
