@@ -67,6 +67,8 @@ _**Konfiguration/Module/Logiken**_
  
   -> **msinn**: Unter **Konfiguration/Konfigurationsdateien** wird ein Überblick beschrieben, welche Dateien es gibt und wie sie grob aufgebaut sind. Unter **Konfigurationdateien/<Items/Module/Plugins/Logiken/Logging/Szenen>** wird dagegen ausführlicher beschrieben, wie die entsprechenden Teile von SmartHomeNG zu konfigurieren sind. (17.12.17)
 
+* Scheduler Methoden, Anmerkung: Sollte logics. statt logic. heißen.
+
 **fehlende "Seite vor" / "Seite zurück"**
 * am Ende des Kapitels: knxd installieren fehlen die weiterleitenden Pfeile. Danke und Gruß, Johannes
 
