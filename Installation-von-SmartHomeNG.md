@@ -1,6 +1,6 @@
 # Installation von SmartHomeNG
 
-Die Installation von SmartHomeNG ist ausführlich in der Anwender Dokumentation unter https://www.smarthomeng.de/user/installation/installation.html beschrieben.
+Die Installation von SmartHomeNG ist ausführlich in der [Anwender Dokumentation](https://www.smarthomeng.de/user) unter https://www.smarthomeng.de/user/installation/installation.html beschrieben.
 
 Die Beschreibung umfasst dort folgende Punkte:
 * Hard- und Software Anforderungen
