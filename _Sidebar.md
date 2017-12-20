@@ -1,10 +1,10 @@
 ### [[Dokumentation von SmartHomeNG|Dokumentation-von-SmartHomeNG]]
 ### [[Übersicht|Home]]
-* Installation
-   * [[Hard- u. Software Anforderungen|Hard--und-Software]]
-   * [[Komplettanleitung|Komplettanleitung]]
-   * [[Installation über Docker|Smarthome.py,-KNXD,-OneWire-und-SmartVisu-in-Docker-Containern]]
-   * [[Update/Upgrade|Update]]
+* [[Installation-von-SmartHomeNG]]
+   * ([[Hard- u. Software Anforderungen|Hard--und-Software]])
+   * ([[Komplettanleitung|Komplettanleitung]])
+   * ([[Installation über Docker|Smarthome.py,-KNXD,-OneWire-und-SmartVisu-in-Docker-Containern]])
+   * ([[Update/Upgrade|Update]])
 * [[Konfiguration|Configuration]]
    * [[Konfigurationsdateien - *.conf / *.yaml|Configuration Files]]
    * [[Initiale Item-Konfiguration|Initiale_Item-Konfiguration]]
