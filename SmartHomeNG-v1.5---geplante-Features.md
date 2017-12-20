@@ -24,7 +24,9 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
-* bisher nichts
+* Backend:
+  * Grundsätzliche Editierbarkeit von Items der Typen **list** und **dict**
+  * Für Anwender-definierte Items: Anzeige des Dateinamens in dem das Item definiert wurde
 
 
 ### Dokumentation
