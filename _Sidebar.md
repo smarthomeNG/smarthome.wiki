@@ -1,6 +1,6 @@
 ### [[Dokumentation von SmartHomeNG|Dokumentation-von-SmartHomeNG]]
 ### [[Übersicht|Home]]
-* [[Installation-von-SmartHomeNG]]
+* [[Installation von SmartHomeNG]]
    * ([[Hard- u. Software Anforderungen|Hard--und-Software]])
    * ([[Komplettanleitung|Komplettanleitung]])
    * ([[Installation über Docker|Smarthome.py,-KNXD,-OneWire-und-SmartVisu-in-Docker-Containern]])
