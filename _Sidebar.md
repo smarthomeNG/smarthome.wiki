@@ -10,7 +10,7 @@
       * [[(Liste der Plugins)|Liste-der-Plugins]]
       * [[UZSU|UZSU-(Universelle-Zeitschaltuhr)]]
       * [[Liste weiterer Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]]
-   * [[Logiken|Logic]]
+   * Logiken
       * [[Beispiele|Logik-Beispiele]]
    * [[Logging|Logging]]
       * [[Best Practices|Logging----Best-Practices]]
