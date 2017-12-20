@@ -1,3 +1,14 @@
+
+# **Diese Wiki Seite ist veraltet** 
+
+### Diese Seite wird nicht mehr weiter gepflegt
+
+#### Die aktuellen Informationen sind in der SmartHomeNG Anwenderdokumentation unter
+#### https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
+#### &nbsp;
+
+
+
 # Hard- u. Software Anforderungen
 
 Um SmartHomeNG nutzen zu können, braucht es nicht viel. Für jemanden, der erstmalig SmartHomeNG installiert bietet es sich an zum Kennenlernen eine virtuelle Maschine zu erstellen und dort als Betriebssystem ein aktuelles Debian Jessie (>= 8.3) oder Ubuntu (>= 15.x) zu verwenden.
