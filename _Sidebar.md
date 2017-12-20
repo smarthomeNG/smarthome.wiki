@@ -6,7 +6,7 @@
       * [[Systemitems|env]]
       * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
       * [[Tipps und Tricks|Items---Tipps-und-Tricks]]
-   * [[Plugins|Plugins]]
+   * Plugins
       * [[(Liste der Plugins)|Liste-der-Plugins]]
       * [[UZSU|UZSU-(Universelle-Zeitschaltuhr)]]
       * [[Liste weiterer Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]]
