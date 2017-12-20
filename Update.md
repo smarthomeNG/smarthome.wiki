@@ -1,3 +1,14 @@
+
+# **Diese Wiki Seite ist veraltet** 
+
+### Diese Seite wird nicht mehr weiter gepflegt
+
+#### Die aktuellen Informationen sind in der SmartHomeNG Anwenderdokumentation unter
+#### https://www.smarthomeNG.de bzw. https://www.smarthomeNG.de/user zu finden.
+#### &nbsp;
+
+
+
 # Update von einer älteren Version
 
 Es kann verschiedene Szenarien geben von denen aus man ein Update machen möchte. Es gibt unterschiedliche Ansätze wenn es sich um eine Virtuelle Maschine handelt oder wenn ein Raspberry Pi upgedated werden soll. Es gibt hier leider nicht **die** Methode. Leider gibt es derzeit auch keine Systemübergreifende Backup Methode. Es ist also ein wenig ein Stückwerk.
