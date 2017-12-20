@@ -21,13 +21,17 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Bugfix: Exception abgefangen, falls **on_update** oder **on_change** zu einem nicht existierenden Item zuweisen wollen
   * Casting für **list**s und **dict**s so erweitert, dass Werte vom Type **str** entsprechend gecastet werden (über json.loads)
   * Beim Laden von Item Definitionen wird bei Anwender-Definierten Items der Quell-Dateiname im Item gespeichert (zur Anzeige im Backend und für zukünftige Features)
-  * Scheduler: Zeiten mit sunrise/sunset in crontab werden jetzt timezone aware wiedergegeben statt mit utc
+  
+* Scheduler: 
+  * Zeiten mit sunrise/sunset in crontab werden jetzt timezone aware wiedergegeben statt mit utc
 
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Backend:
   * Grundsätzliche Editierbarkeit von Items der Typen **list** und **dict**
   * Für Anwender-definierte Items: Anzeige des Dateinamens in dem das Item definiert wurde
+* CLI: 
+  * Durch das erweiterte Casting für **list**s und **dict**s ist es möglich mit dem CLI Plugin Listen und Dictionaries Werte zuzuweisen
 * UZSU:
   * Zeiten mit sunrise/sunset werden jetzt timezone aware wiedergegeben statt mit utc
 
