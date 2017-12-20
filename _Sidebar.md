@@ -2,9 +2,7 @@
 ### [[Übersicht|Home]]
 * [[Installation|Installation von SmartHomeNG]]
 * [[Konfiguration|Configuration]]
-   * [[Konfigurationsdateien - *.conf / *.yaml|Configuration Files]]
-   * [[Initiale Item-Konfiguration|Initiale_Item-Konfiguration]]
-   * [[Items|Items]]
+   * Items
       * [[Systemitems|env]]
       * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
       * [[Tipps und Tricks|Items---Tipps-und-Tricks]]
