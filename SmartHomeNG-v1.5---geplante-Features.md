@@ -31,6 +31,8 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * Backend:
   * Grundsätzliche Editierbarkeit von Items der Typen **list** und **dict**
   * Für Anwender-definierte Items: Anzeige des Dateinamens in dem das Item definiert wurde
+  * Anzeige der SmartHomeNG Version erweitert
+  * Aus der Logging-Liste werden Logger herausgefiltert, die nur einen NullHandler haben.
 * CLI: 
   * Durch das erweiterte Casting für **list**s und **dict**s ist es möglich mit dem CLI Plugin Listen und Dictionaries Werte zuzuweisen
 * UZSU:
