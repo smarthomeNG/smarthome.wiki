@@ -1,3 +1,15 @@
+# **Diese Wiki Seite ist veraltet** 
+
+### Diese Seite wird nicht mehr weiter gepflegt
+
+Die Dokumentation unter www.smarthomeNG.de enthält eine Liste mit den gleichen Informationen, die beim
+bau der Dokumentation automatisch aus den Metadaten der Plugins erzeugt wird. Dadurch wird die Liste bei 
+jedem Bau der Dokumentation automatisch aktualisiert.
+
+Die Anwender Dokumentation unter https://www.smarthomeNG.de/user enthält eine Plugin Übersicht in deutscher Sprache, während die Entwickler Dokumentation unter https://www.smarthomeNG.de/developer die selbe Übersicht in englischer Sprache enthält.
+#### &nbsp;
+
+
 ## Einleitung
 
 Ein Tag- oder Nachtobjekt kann zur Ansteuerung von Status-LEDs, Präsenzmeldern oder ähnlichem genutzt werden.
