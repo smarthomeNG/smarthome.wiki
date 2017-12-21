@@ -20,6 +20,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
 * Zusammensetzung des Versions-Strings aus GIT Informationen korrigiert
 * Items:
   * Bugfix: Exception abgefangen, falls **on_update** oder **on_change** zu einem nicht existierenden Item zuweisen wollen
+  * Bugfix: Expansion von relativen Item-Pfaden, wenn das Item Attribut kein String sondern eine Liste von Strings ist
   * Casting für **list**s und **dict**s so erweitert, dass Werte vom Type **str** entsprechend gecastet werden (über json.loads)
   * Beim Laden von Item Definitionen wird bei Anwender-Definierten Items der Quell-Dateiname im Item gespeichert (zur Anzeige im Backend und für zukünftige Features)
   
