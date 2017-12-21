@@ -36,6 +36,7 @@ Minimum Python Version in der SmartHomeNG startet von 3.2 auf 3.3 erhöht. Aufgr
   * Aus der Logging-Liste werden Logger herausgefiltert, die nur einen NullHandler haben.
 * CLI: 
   * Durch das erweiterte Casting für **list**s und **dict**s ist es möglich mit dem CLI Plugin Listen und Dictionaries Werte zuzuweisen
+* mail: Gmail Support hinzugefügt
 * UZSU:
   * Zeiten mit sunrise/sunset werden jetzt timezone aware wiedergegeben statt mit utc
 
