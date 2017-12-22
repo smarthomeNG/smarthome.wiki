@@ -1,4 +1,4 @@
-# Für Release 1.5 geplante Features
+# Für Release 1.4.1 geplante Features
 
 Auf diesen Seiten sammeln wir Dinge, die in der 1.4 nicht mehr realisiert werden konnten oder sollten.
 Ist also derzeit alles Zukunftsmusik
