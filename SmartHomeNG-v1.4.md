@@ -1,5 +1,7 @@
 # Features in SmartHomeNG v1.4
 
+Release: 17. Dezember 2017
+
 ### Unterstützte Python Versionen
 
 Bitte beachten: Ab SmartHomeNG Release 1.4 wollen wir die aktive Unterstützung älterer Python Versionen einstellen. Die älteste unterstützte Python Version wird dann Python 3.4 sein. (Siehe Wiki Seite zu unterstützen Python Versionen)
