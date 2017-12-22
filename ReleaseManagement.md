@@ -41,30 +41,31 @@ Im Plugin Repository:
 
 Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig eine neue Version (master) zu Releasen:
 
+Im Plugin Repository (bevor der Core released wird!): 
+
+* den Release Branch in den master Branch mergen
+* ein Version Tag setzen
+
+
 Im Core Repository: 
 
 * den Release Branch in den master Branch mergen
+* Mit `git submodule update --init` dafür sorgen, dass auf den aktuellen Plugin-Master verwiesen wird
 * ein Version Tag für die Release Nummer setzen
-* in den Release Notes im master Branch Verweise auf die deuchen/englischen Release Notes in der Webdoku schreiben.
-
-Im Core Repository: 
-
-* den Release Branch in den master Branch mergen
-* ein Version Tag setzen
-
-
-Im Plugin Repository: 
-
-* den Release Branch in den master Branch mergen
-* ein Version Tag setzen
+* in den github Release-Notes im master Branch Verweise auf die deuchen/englischen Release Notes in der Webdoku schreiben.
 
 
 #### Im Nachgang:
 
+Im Plugin repository:
+
+* den release Zweig in den develop Zweig mergen
+
+
 Im Core repository:
 
-* im master Branch das submodule Plugin auf den aktuellen commit des master-Zweiges im Plugin Repository setzen
 * den release Zweig in den develop Zweig mergen
+
 
 #### Neue Version der Dokumentation bauen
 
@@ -76,6 +77,6 @@ Im Core repository:
 
 Nach einer Karenzzeit:
 * im smartome repository den release Zweig löschen
-
+* im plugin repository den release Zweig löschen
 
 
