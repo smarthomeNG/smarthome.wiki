@@ -1,4 +1,10 @@
-# CLI Plugin (!Doku wird überarbeitet) 
+# **Diese Wiki Seite ist veraltet** 
+
+### Diese Seite wird nicht mehr weiter gepflegt
+
+Die Dokumentation unter www.smarthomeNG.de enthält die aktuellen Informationen. 
+
+# CLI Plugin
 
 Das CLI Plugin bietet einen Zugriff über Telnet auf SmartHomeNG.
 
