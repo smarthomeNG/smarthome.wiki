@@ -44,12 +44,18 @@ Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig ei
 Im **Plugin Repository** (bevor der Core released wird!): 
 
 * den Release Branch in den master Branch mergen
+  * den Master Branch auschecken
+  * den Release Branch mergen
+
 * ein Version Tag setzen
 
 
 Im **Core Repository**: 
 
 * den Release Branch in den master Branch mergen
+  * den Master Branch auschecken
+  * den Release Branch mergen
+
 * Mit `git submodule update --init` dafür sorgen, dass auf den aktuellen Plugin-Master verwiesen wird
 * ein Version Tag für die Release Nummer setzen
 * in den github Release-Notes im master Branch Verweise auf die deuchen/englischen Release Notes in der Webdoku schreiben.
