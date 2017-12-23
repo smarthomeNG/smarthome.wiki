@@ -21,7 +21,7 @@ Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem g
 * Release-Branch für den Core erzeugen (siehe Git Workflow)
 * Release-Branch für das Plugin Repository erzeugen (siehe Git Workflow)
 
-Im Core Repository: 
+Im **Core Repository**: 
 
 * Core: Anpassung der Versionsnummer in /bin/shngversion.py
 
@@ -30,24 +30,24 @@ Im Core Repository:
 * Core: Eventuell zu entfernende Dateien, die nicht mit in das Release kommen sollen sind nun zu entfernen.
 * Core: ...
 
-Im Plugin Repository: 
+Im **Plugin Repository**: 
 
 * Plugins: Plugins entfernen, die noch nicht "Production-Ready" sind
 * Plugins: ...
 
 
 
-### Release the release branch to master
+### Release the release branch**es** to master
 
 Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig eine neue Version (master) zu Releasen:
 
-Im Plugin Repository (bevor der Core released wird!): 
+Im **Plugin Repository** (bevor der Core released wird!): 
 
 * den Release Branch in den master Branch mergen
 * ein Version Tag setzen
 
 
-Im Core Repository: 
+Im **Core Repository**: 
 
 * den Release Branch in den master Branch mergen
 * Mit `git submodule update --init` dafür sorgen, dass auf den aktuellen Plugin-Master verwiesen wird
