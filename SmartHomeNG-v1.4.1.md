@@ -26,6 +26,8 @@ Minimum Python Version in der SmartHomeNG startet, wurde für SmartHomeNG v1.4 v
 
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
+* AVDevice:
+  * Anpassungen
 * Backend:
   * Grundsätzliche Editierbarkeit von Items der Typen **list** und **dict**
   * Für Anwender-definierte Items: Anzeige des Dateinamens in dem das Item definiert wurde
