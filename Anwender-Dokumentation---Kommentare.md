@@ -6,7 +6,7 @@ Bearbeitete Kommentare sind auf der Seite [[Anwender Dokumentation - Kommentare 
 
 **Beschreibung der Items**
 
-*In der Tabelle mit den Beschreibungen der einzelnen Attribute fehlen leider die Nötigsten wie "knx_listen", "knx_send", "knx_init", "knx_cache", "visu", "visu_acl" etc. inkl. der zugehörgen "Parameter" wie "on"/"off", "rw","r" oder "yes"/"no" und deren Funktion. Unter "Initiale Item-Konfiguration" sind zwar einfache Beispiele angeführt, eine detaillierte Beschreibung der Konfigurationsmöglchkeiten fehlt jedoch.
+In der Tabelle mit den Beschreibungen der einzelnen Attribute fehlen leider die Nötigsten wie "knx_listen", "knx_send", "knx_init", "knx_cache", "visu", "visu_acl" etc. inkl. der zugehörgen "Parameter" wie "on"/"off", "rw","r" oder "yes"/"no" und deren Funktion. Unter "Initiale Item-Konfiguration" sind zwar einfache Beispiele angeführt, eine detaillierte Beschreibung der Konfigurationsmöglchkeiten fehlt jedoch.(Boomer55, 2017-12-24)
 
 
 ## Kommentare
