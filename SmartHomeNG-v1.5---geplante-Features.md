@@ -10,6 +10,8 @@
   * Anzeige für Attribut **update_by** hinzugefügt
 * Enigma2:
   * Methode set_power_state hinzugefügt
+* LIRCD:
+  * Parameter `instance` ist nun optional und kann dann angegeben werden, wenn Mulit-Instance verwendet wird
 
 ### Dokumentation
 * bisher nichts
