@@ -8,6 +8,8 @@
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Backend:
   * Anzeige für Attribut **update_by** hinzugefügt
+* Enigma2:
+  * Methode set_power_state hinzugefügt
 
 ### Dokumentation
 * bisher nichts
