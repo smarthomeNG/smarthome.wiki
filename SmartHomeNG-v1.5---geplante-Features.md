@@ -12,6 +12,8 @@
   * Methode set_power_state hinzugefügt
 * LIRC:
   * Parameter `instance` ist nun optional und kann dann angegeben werden, wenn Mulit-Instance verwendet wird
+* RCSwitch-PI:
+  * Fehlender Import im Code, Troubleshooting-Section in der README erweitert
 
 ### Dokumentation
 * bisher nichts
