@@ -12,6 +12,7 @@ Bearbeitete Kommentare sind auf der Seite [[Anwender Dokumentation - Kommentare 
 
    > Zusätzlich können Plugins Attribute definieren. Die Bedeutung und Verwendung dieser zusätzlichen Attribute ist in der Dokumentation des jeweiligen Plugins nachzulesen.
 
+   (27.12.17)
 
 ## Kommentare
 
