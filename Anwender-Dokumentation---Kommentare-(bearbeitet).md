@@ -1,5 +1,11 @@
 # bearbeitete Kommentare zur Anwender Dokumentation
 
+_**Scheduler Methoden**_
+
+* Anmerkung: Sollte logics. statt logic. heißen.
+
+  -> **msinn**: Ist unter "Logiken/Verfügbare Objekte und Methoden/Scheduler Methoden" korrigiert. (30.12.17)
+
 _**Beschreibung der Items**_
 
 * In der Tabelle mit den Beschreibungen der einzelnen Attribute fehlen leider die Nötigsten wie "knx_listen", "knx_send", "knx_init", "knx_cache", "visu", "visu_acl" etc. inkl. der zugehörgen "Parameter" wie "on"/"off", "rw","r" oder "yes"/"no" und deren Funktion. Unter "Initiale Item-Konfiguration" sind zwar einfache Beispiele angeführt, eine detaillierte Beschreibung der Konfigurationsmöglchkeiten fehlt jedoch.(Boomer55, 2017-12-24)
