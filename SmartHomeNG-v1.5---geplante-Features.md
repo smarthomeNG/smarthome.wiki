@@ -14,6 +14,10 @@
   * Parameter `instance` ist nun optional und kann dann angegeben werden, wenn Mulit-Instance verwendet wird
 * RCSwitch-PI:
   * Fehlender Import im Code, Troubleshooting-Section in der README erweitert
+* CLI:
+  * In der Liste der Logiken wird nun wieder der Zeitpunkt des nächsten Laufs angezeigt
+* ComfoAir:
+  * Prüfung der `comfoair_trigger` Einstellung korrigiert
 
 ### Dokumentation
 * bisher nichts
