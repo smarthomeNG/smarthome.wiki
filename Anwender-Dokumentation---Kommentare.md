@@ -53,5 +53,3 @@ Danke und Gruß, Johannes
   -> **msinn**: Die "Seite vor" / "Seite zurück" Pfeile werden von der Software Sphinx automatisch generiert. Mir ist nicht klar, wieso die Software die Pfeile auf der Seite unterschlägt. (17.12.17)
 
 
-**Scheduler Methoden**
-* Anmerkung: Sollte logics. statt logic. heißen.
