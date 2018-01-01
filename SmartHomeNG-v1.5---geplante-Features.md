@@ -1,6 +1,8 @@
 # Planungen für SmartHomeNG v1.5
 
 ### Core:
+* Added specific error, if smarthome.py has no right to create configuration files in /etc
+
 * Items:
   * Attribut **update_by** hinzugefügt _*1_
   * Initialisierung von prev_update und prev_change für Items mit gecachtem Value korrigiert _*1_
