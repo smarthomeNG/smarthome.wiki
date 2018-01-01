@@ -11,7 +11,7 @@
 * conf to yaml converter:
   * Fixed bug if a block of comments got longer than 11 kBytes. Now up to 32 kBytes are allowed _*1_
 
-_*1_ = evtl. als Fix-Release (1.4.2) herausgeben
+_*1_ = evtl. als Fix-Release (v1.4.2) herausgeben
 
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
@@ -33,7 +33,7 @@ _*1_ = evtl. als Fix-Release (1.4.2) herausgeben
 * ComfoAir:
   * Prüfung der `comfoair_trigger` Einstellung korrigiert
 
-_*1_ = evtl. als Fix-Release (1.4.2) herausgeben
+_*1_ = evtl. als Fix-Release (v1.4.2) herausgeben
 
 
 ### Dokumentation
