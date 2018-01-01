@@ -2,14 +2,17 @@
 
 ### Core:
 * Items:
-  * Attribut **update_by** hinzugefügt
-  * Initialisierung von prev_update und prev_change für Items mit gecachtem Value korrigiert
+  * Attribut **update_by** hinzugefügt _*1_
+  * Initialisierung von prev_update und prev_change für Items mit gecachtem Value korrigiert _*1_
 
 * Scenes: 
-  * Bugfix if "learned" file is missing
+  * Bugfix if "learned" file is missing _*1_
 
 * conf to yaml converter:
-  * Fixed bug if a block of comments got longer than 11 kBytes. Now up to 32 kBytes are allowed
+  * Fixed bug if a block of comments got longer than 11 kBytes. Now up to 32 kBytes are allowed _*1_
+
+_*1_ = evtl. als Fix-Release (1.4.2) herausgeben
+
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Backend:
