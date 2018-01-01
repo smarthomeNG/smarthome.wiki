@@ -33,5 +33,8 @@ _*1_ = evtl. als Fix-Release (1.4.2) herausgeben
 * ComfoAir:
   * Prüfung der `comfoair_trigger` Einstellung korrigiert
 
+_*1_ = evtl. als Fix-Release (1.4.2) herausgeben
+
+
 ### Dokumentation
 * bisher nichts
