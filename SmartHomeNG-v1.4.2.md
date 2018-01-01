@@ -6,7 +6,7 @@
 
 * Items:
   * Attribut **update_by** hinzugefügt
-  * Initialisierung von prev_update und prev_change für Items mit gecachtem Value korrigiert
+  * Initialisierung von prev_update und prev_change für Items mit gecachetem Value korrigiert
 
 * Scenes: 
   * Bugfix: Fehler beim Start von SmartHomeNG abgefangen, wenn noch keine gelernten Werte gespeichert worden waren.
