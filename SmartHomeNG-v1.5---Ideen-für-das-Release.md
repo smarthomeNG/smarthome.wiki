@@ -4,6 +4,7 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 ## Core
 
+* Core rework: Move methods from bin/smarthome to lib.item, lib.plugin, ... 
 * Prüfung der Python Requirements vor dem Systemstart
 * Reload-Möglichkeit für Plugins zur Laufzeit
 * Neue Netzwerk Library
