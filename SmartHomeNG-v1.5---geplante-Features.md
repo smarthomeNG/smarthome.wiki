@@ -16,10 +16,10 @@ _*1_ = evtl. als Fix-Release (1.4.2) herausgeben
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Backend:
-  * Anzeige für Attribut **update_by** hinzugefügt
+  * Anzeige für Attribut **update_by** hinzugefügt _*1_
 
 * Enigma2:
-  * Methode set_power_state hinzugefügt
+  * Methode set_power_state hinzugefügt _*1_
 
 * LIRC:
   * Parameter `instance` ist nun optional und kann dann angegeben werden, wenn Mulit-Instance verwendet wird
@@ -28,7 +28,7 @@ _*1_ = evtl. als Fix-Release (1.4.2) herausgeben
   * Fehlender Import im Code, Troubleshooting-Section in der README erweitert
 
 * CLI:
-  * In der Liste der Logiken wird nun wieder der Zeitpunkt des nächsten Laufs angezeigt
+  * In der Liste der Logiken wird nun wieder der Zeitpunkt des nächsten Laufs angezeigt _*1_
 
 * ComfoAir:
   * Prüfung der `comfoair_trigger` Einstellung korrigiert
