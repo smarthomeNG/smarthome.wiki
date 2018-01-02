@@ -1,5 +1,3 @@
-## noch nicht released
-
 
 ### Core:
 * Spezifische Fehlermeldung hinzugefügt, falls SmartHomeNG keine Konfiguration in ../etc schreiben darf.
