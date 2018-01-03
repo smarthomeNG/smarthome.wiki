@@ -4,7 +4,8 @@
 * bisher nichts
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
-* bisher nichts
+* Nokia Health: neues Item - Textuelle Beschreibungen der BMI Werte in Deutsch
+*
 
 ### Dokumentation
 * bisher nichts
