@@ -49,3 +49,19 @@ ___________________________________ summary ____________________________________
   py33: commands succeeded
   congratulations :)
 ```
+
+## Tests für Core
+
+Die Tests für den SmartHomeNG Core liegen direkt im Hauptverzeichnis im Verzeichnis `tests`. Das Verzeichnis hat folgende Struktur:
+  * `mock` - Verzeichnis in dem Teile des Core als Mocks (keine reale Implementierung von Klassen, sondern nur leere Hülsen)
+  * `resources` - Verzeichnis in denen Dateien abgelegt werden die für die Ausfürhung von Tests notwendig sind (z.B. eigene `items.yaml`).
+  * `test_XXXX.py` - Dateien in denen Tests für XXX implementiert sind (z.B. `test_config.py`)
+
+Wenn Teile des Cores getestet werden sollen, empfiehlt es sich diese in einer entsprechenden Datei abzulegen. So sind Tests fuer das einlesen der Konfiguraton (Implementierung in `lib/config.py`) in einer Datei mit dem Namen `test_config.py` abgelegt. Oder Tests für Funktionen aus `lib/utils.py` liegen demnach in `test_util.py`.
+
+Bei der Ausfürhung der Tests werden dort alle Tests berücksichtig, die im `tests/` Verzeichnis liegen und dem Namensschema `test_XXX.py` entsprechen.
+
+## Tests für Plugins
+
+Sobald in dem jeweiligen Pluginverzeichnis sich ein Verzeichnis `tests/` befindet werden aus diesem alle Dateien mit dem Schema `test_*.py` in die Test-Suite eingebunden. Es wird das gleiche Verfahren angewendet, welches auch für die Core-Tests verwendet wird, die sich im Hauptverzeichnis im `tests/` Verzeichnis befinden.
+
