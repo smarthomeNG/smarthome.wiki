@@ -92,3 +92,10 @@ Damit die Tests automatisch bei jeder Änderung des Codes ausgeführt werden, oh
 ### Konfiguration
 
 Damit Travis-CI weiss, was zur Ausführung der Tests ausgeführt werden soll, gibt es in jedem Repository eine Konfigurationsdatei mit dem Namen `.travis.yml`. Dort ist beispielsweise hinterlegt, dass die Tests mit `tox` ausgeführt werden sollen, dass sie mit bestimmten Python Versionen ausgeführt werden sollen, oder dass es sich um ein Python-Projekt handelt (Travis-CI kann prinzipiell alle Arten von Projekten und Programmiersprachen unterstützen).
+
+Einstellungen in `.travis.yml` (und deren Wert):
+  * `language` - legt die Programmiersprache fest (`python`)
+  * `python` - enthät eine Liste von Python-Versionen die ausgeführt werden sollen (Liste mit `3.3` bis `3.5`)
+  * `before_install` - konfiguriert ein oder mehrere Befehle die vor `install` ausgeführt werden (`git` Kommando um Submodule zu initialisieren)
+  * `install` - konfiguriert ein oder mehrere Befehle die vor der eigentlichen Ausführung ausgeführt werden (`pip` Kommando um Requirements zu installieren, `tox-travis`, `virtualenv`)
+  * `script` - definiert das eigentlich auszuführende Skript (Ausführung von `tox)`  
