@@ -99,3 +99,5 @@ Einstellungen in `.travis.yml` (und deren Wert):
   * `before_install` - konfiguriert ein oder mehrere Befehle die vor `install` ausgeführt werden (`git` Kommando um Submodule zu initialisieren)
   * `install` - konfiguriert ein oder mehrere Befehle die vor der eigentlichen Ausführung ausgeführt werden (`pip` Kommando um Requirements zu installieren, `tox-travis`, `virtualenv`)
   * `script` - definiert das eigentlich auszuführende Skript (Ausführung von `tox)`  
+
+Travis-CI für damit die Tests für alle angegebenen Python-Versionen aus. Durch die Angabe von mehreren Python-Versionen wird eine Ausführungsmatrix bei Travis-CI erzeugt, die alle Versionen beinhalten. Eine solche Ausführungsmatrix kann auch durch andere Parameter (wie z.B. Definition von Umgebungsvariablen) erzeugt werden.
