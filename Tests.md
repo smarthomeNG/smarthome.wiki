@@ -5,7 +5,7 @@ Um sicherzustellen, dass Funktionen innerhalb von SmartHomeNG während der Weite
 Bei der Weiterentwicklung von SmartHomeNG sollten die Tests nach jeder Änderung ausgeführt. Damit kann sichergestellt werden, dass bestehende Funktionalität weiterhin fehlerfrei funktioniert und eventuelle Fehler schneller erkannt werden.
 
 
-## Ausfürhung
+## Ausführung
 
 Die Ausführung der Tests basiert auf zwei Teilen:
 * `pytest` - Framework für die Testausführung
@@ -13,7 +13,7 @@ Die Ausführung der Tests basiert auf zwei Teilen:
 
 ### pytests
 
-Die Tests werden mittels `pytest` (siehe [Doku](https://docs.pytest.org/en/latest/)) ausgeführt. Dies ist ein Framework mit dem Tests strukturiert abgelegt und in unterschiedliche Dateien verteilt werden koennen. Das Framework bietet weiterehin Funktionen an mit denen diverse Testszenarien geprüft werden können.
+Die Tests werden mittels `pytest` (siehe [Doku](https://docs.pytest.org/en/latest/)) ausgeführt. Dies ist ein Framework mit dem Tests strukturiert abgelegt und in unterschiedliche Dateien verteilt werden koennen. Das Framework bietet weiterehin Funktionen an mit denen diverse Testszenarien geprüft werden können (Assertions).
 
 ### tox
 
@@ -50,7 +50,11 @@ ___________________________________ summary ____________________________________
   congratulations :)
 ```
 
-## Tests für Core
+## Aufteilung der Tests
+
+SmartHomeNG besteht aus zwei Bereichen: Code und Plugins. Für beide Bereiche gibt es bzw. kann es Tests geben, die getrennt voneinander abgelegt werden. 
+
+### Tests für Core
 
 Die Tests für den SmartHomeNG Core liegen direkt im Hauptverzeichnis im Verzeichnis `tests`. Das Verzeichnis hat folgende Struktur:
   * `mock` - Verzeichnis in dem Teile des Core als Mocks (keine reale Implementierung von Klassen, sondern nur leere Hülsen)
@@ -59,9 +63,32 @@ Die Tests für den SmartHomeNG Core liegen direkt im Hauptverzeichnis im Verzeic
 
 Wenn Teile des Cores getestet werden sollen, empfiehlt es sich diese in einer entsprechenden Datei abzulegen. So sind Tests fuer das einlesen der Konfiguraton (Implementierung in `lib/config.py`) in einer Datei mit dem Namen `test_config.py` abgelegt. Oder Tests für Funktionen aus `lib/utils.py` liegen demnach in `test_util.py`.
 
-Bei der Ausfürhung der Tests werden dort alle Tests berücksichtig, die im `tests/` Verzeichnis liegen und dem Namensschema `test_XXX.py` entsprechen.
+Bei der Ausfürhung der Tests werden dort alle Tests berücksichtig, die im `tests/` Verzeichnis liegen und dem Namensschema `test_XXX.py` entsprechen. Die eigentlichen Testfunktionen muessen dem Schema `test_XXX()` entsprechen.
 
-## Tests für Plugins
+Beispiel:
+```python
+import unittest
 
-Sobald in dem jeweiligen Pluginverzeichnis sich ein Verzeichnis `tests/` befindet werden aus diesem alle Dateien mit dem Schema `test_*.py` in die Test-Suite eingebunden. Es wird das gleiche Verfahren angewendet, welches auch für die Core-Tests verwendet wird, die sich im Hauptverzeichnis im `tests/` Verzeichnis befinden.
+class ExampleTests:
 
+    def test_XXX(self):
+        # execute some code, an verify results
+        self.assertEqual(1, ...)
+        self.assertFalse('123' in ...)
+```
+
+### Tests für Plugins
+
+Genauso wie es sich auch für Core Tests verhält, verhält es sich auch bei den Plugin-Tests. Diese Tests werden in das Plugin-Verzeichnis in `tests` abgelegt. Sobald auch hier Tests vorhanden sind, werden diese automatisch ausgeführt. Auch die Namenskonvention ist identisch (Dateien nach dem Schema `test_XXX.py`, Funktionen nach dem Schnema `test_XXX()`) und die Verzeichnisstruktur sollte beibehalten werden (`mock`, `resources` - falls notwendig).
+
+Werden die Tests für Plugins umfangreicher, empfiehlt es sich diese in separate Dateien aufzuteilen um den Überblick zu vereinfachen. Gleicher Code kann auch in eine eigene Datei oder Module ausgelagert und in den jeweiligen Testdateien eingebunden werden.
+
+## Travis-CI
+
+Damit die Tests automatisch bei jeder Änderung des Codes ausgeführt werden, ohne dass dies manuell angestoßen werden muss, wird [Travis-CI](https://travis-ci.org/) verwendet. Dort sind beide Bereiche von SmartHomeNG eingebunden um die Tests automatisiert auszuführen:
+  * Core: https://travis-ci.org/smarthomeNG/smarthome/
+  * Plugins: https://travis-ci.org/smarthomeNG/plugins/
+
+### Konfiguration
+
+Damit Travis-CI weiss, was zur Ausführung der Tests ausgeführt werden soll, gibt es in jedem Repository eine Konfigurationsdatei mit dem Namen `.travis.yml`. Dort ist beispielsweise hinterlegt, dass die Tests mit `tox` ausgeführt werden sollen, dass sie mit bestimmten Python Versionen ausgeführt werden sollen, oder dass es sich um ein Python-Projekt handelt (Travis-CI kann prinzipiell alle Arten von Projekten und Programmiersprachen unterstützen).
