@@ -1,31 +1,31 @@
 # Tests
 
-Um sicherzustellen, dass Funktionen innerhalb von SmartHomeNG während der Weiterentwicklung und evtl. Umstrukturierungen weiterhin funnktionieren, werden sogenannte Unittests geschrieben. Diese sind, ebenfalls wie dalles andere in SmartHomeNG, programmiert und in Python geschrieben.
+Um sicherzustellen, dass Funktionen innerhalb von SmartHomeNG während der Weiterentwicklung und evtl. Umstrukturierungen weiterhin funnktionieren, werden sogenannte Unittests geschrieben. Diese sind, ebenfalls wie alles andere in SmartHomeNG, in Python programmiert.
 
-Bei der Weiterentwicklung von SmartHomeNG sollten die Tests nach jeder Änderung ausgeführt. Damit kann sichergestellt werden, dass bestehende Funktionalität weiterhin fehlerfrei funktioniert und eventuelle Fehler schneller erkannt werden.
+Bei der Weiterentwicklung von SmartHomeNG sollten die Tests nach jeder Änderung ausgeführt. Dadurch kann sichergestellt werden, dass bestehende Funktionalität weiterhin fehlerfrei funktioniert und eventuelle Fehler frühzeitig erkannt werden.
 
 
 ## Ausführung
 
-Die Ausführung der Tests basiert auf zwei Teilen:
+Die Ausführung der Tests basiert auf zwei Technologien:
 * `pytest` - Framework für die Testausführung
 * `tox` - Utility für unterschiedliche Testsläufe
 
-### pytests
+### pytest
 
-Die Tests werden mittels `pytest` (siehe [Doku](https://docs.pytest.org/en/latest/)) ausgeführt. Dies ist ein Framework mit dem Tests strukturiert abgelegt und in unterschiedliche Dateien verteilt werden koennen. Das Framework bietet weiterehin Funktionen an mit denen diverse Testszenarien geprüft werden können (Assertions).
+Die Tests werden mittels `pytest` (siehe [Doku](https://docs.pytest.org/en/latest/)) ausgeführt. Dies ist ein Framework mit dem Tests strukturiert abgelegt und in unterschiedliche Dateien verteilt werden koennen. Das Framework bietet weiterhin Funktionen an mit denen diverse Testszenarien geprüft werden können (Assertions).
 
 ### tox
 
-Das Utility `tox` wird verwendet um `pytest` auszuführen. Es unterstütz allerdings auch noch weitere Features: so kann z.B. ein sogenannter Build erzeigt werden in dem unterschiedliche "Environments" konfiguriert werden die unterschiedliche Aufgaben erledigen können. Ausserdem kann eingestellt werden, wie die Test-Discovery durchgeführt werden soll und für welche Python Versionen Tests ausgeführt werden sollen.
+Das Utility `tox` wird verwendet um `pytest` auszuführen. Es unterstützt allerdings auch noch weitere Features: so kann z.B. ein sogenannter Build erzeugt werden in dem unterschiedliche "Environments" konfiguriert werden die unterschiedliche Aufgaben erledigen können. Ausserdem kann eingestellt werden, wie die Test-Discovery durchgeführt werden soll und für welche Python Versionen Tests ausgeführt werden sollen.
 
-Damit ist es möglich die Ausfürhung so zu gestalten, dass einerseits eine Umgebung für die direkte Ausfürhung der Tests vorhanden ist, andererseits auch eine Umgebung für einen Syntax-Check (flake) oder sogar eine Umgebung um einen Dokumentationsbuild zu starten.
+Damit ist es möglich die Ausführung so zu gestalten, dass einerseits eine Umgebung für die direkte Ausführung der Tests vorhanden ist, andererseits auch eine Umgebung für einen Syntax-Check (flake) oder sogar eine Umgebung um einen Dokumentationsbuild zu starten.
 
-Bei SmartHomeNG wird allerdings nur die Ausführung der Tests sowie (bei bedar, und daher auskommentiert in der Konfiguration) des Syntax-Checks (flake).
+Bei SmartHomeNG wird allerdings nur die Ausführung der Tests sowie (bei bedarf, und daher auskommentiert in der Konfiguration) des Syntax-Checks (flake).
 
 ### Ausführung in der Konsole
 
-Möchte man die Tests nach einer weiterentwicklung ausführen, so muss der Befehl `tox` ausgeführt werden. Damit wird das Utility `tox` gestartet, welches standardmaessig `pytests` ausführt.
+Möchte man die Tests nach einer Weiterentwicklung ausführen, so muss der Befehl `tox` ausgeführt werden. Damit wird das Utility `tox` gestartet, welches standardmäßig `pytest` ausführt.
 
 Ein Testlauf sieht so aus:
 ```
@@ -51,6 +51,10 @@ ___________________________________ summary ____________________________________
 ```
 
 Diese Ausführung verwenden den aktuell ausgecheckten Quellcode und Branch. D.h. befindet man sich aktuell in `develop` Branch, so werden die Tests darin ausgeführt.
+
+Die Konfiguration wird in der Datei `tox.ini`:
+  * Sektion `pytest` legt allgemeine Einstellungen fuer `pytest` fest: Pfade oder Namenschema für Test-Dateien, Test-Funktionen und Test-Klassen
+  * Sektion `testenv` legt eine auszuführende Testumgebung fest: Umgebungsvariablen, `pytest`-Kommando, notwendige Dependencies
 
 ## Aufteilung der Tests
 
