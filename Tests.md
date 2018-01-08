@@ -50,6 +50,8 @@ ___________________________________ summary ____________________________________
   congratulations :)
 ```
 
+Diese Ausführung verwenden den aktuell ausgecheckten Quellcode und Branch. D.h. befindet man sich aktuell in `develop` Branch, so werden die Tests darin ausgeführt.
+
 ## Aufteilung der Tests
 
 SmartHomeNG besteht aus zwei Bereichen: Code und Plugins. Für beide Bereiche gibt es bzw. kann es Tests geben, die getrennt voneinander abgelegt werden. 
