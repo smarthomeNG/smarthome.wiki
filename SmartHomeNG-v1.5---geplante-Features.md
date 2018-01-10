@@ -10,4 +10,4 @@
 * Xiaomi: Update auf Version 0.2 des miflora Pypi Pakets (requirements.txt hat sich geändert!) - Auslesen von Werten sieht jetzt deutlich stabiler aus.
 
 ### Dokumentation
-* bisher nichts
+* Diverse URLs in Komplettanleitungen sowie in HW/SW Anforderungen korrigiert
