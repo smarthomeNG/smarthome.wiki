@@ -19,7 +19,13 @@ Diese Liste soll eine Sammlung von Beispielkonfigurationen verschiedenster Schni
 `KNXD_OPTS="-u /tmp/eib -i -b ipt:IP-Adresse"`
 
 **SCN-USBR.01**
+`KNXD_OPTS="--eibaddr=1.1.0 --client-addrs=1.1.245:4 --GroupCache --Discovery -Tunnelling --Routing --Server --layer2=usb"`
 
+oder kurz:
+
+`KNXD_OPTS="-e=1.1.0 -E=1.1.245:4 -c -DTRS -b usb"`
+
+Wobei `--eibaddr=1.1.0`... eine freie Busadresse für den knxd ist und `--client-addrs=1.1.245:4`... den Adressbereich darstellt, den der knx-Server an seine Clients vergibt. Hier von 1.1.245 bis 1.1.249. 
 
 ## Weinzierl
 
