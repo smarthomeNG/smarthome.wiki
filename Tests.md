@@ -108,16 +108,16 @@ Einstellungen in `.travis.yml` (und deren Wert):
 
 Travis-CI für damit die Tests für alle angegebenen Python-Versionen aus. Durch die Angabe von mehreren Python-Versionen wird eine Ausführungsmatrix bei Travis-CI erzeugt, die alle Versionen beinhalten. Eine solche Ausführungsmatrix kann auch durch andere Parameter (wie z.B. Definition von Umgebungsvariablen) erzeugt werden.
 
-### Aufrühung
+### Ausfrühung
 
-Die Ausführung der Tests läuft in alle Repositories gleich ab und verwendet die gleiche Konfiguration und das gleiche Skripte (jeweils dupliziert in den Repositories und sollten gleich gehalten werden). Der einzige Unterschied ist der Wert `REPOSITORY_ORIGIN` in der `.travis.yml`, wehcler den Name des Repositories behinhaltet für das die Konfiguration gilt.
+Die Ausführung der Tests läuft in alle Repositories gleich ab und verwendet die gleiche Konfiguration und das gleiche Skript (jeweils dupliziert in den Repositories und sollten gleich gehalten werden). Der einzige Unterschied ist der Wert `REPOSITORY_ORIGIN` in der `.travis.yml`, wechler den Name des Repositories behinhaltet für das die Konfiguration gilt.
 
 Werden nun Änderungen in die Repositories gepusht wird ein Build-Job in Travis-CI angestoßen (funktionert mit einem GitHub-Hook). Travis-CI führt den Build anhand der Konfiguration aus, in der letzendlich die Ausführung des Skriptes `.travis.sh` steht.
 
 Folgende Schritte werden ausgeführt (laut Konfiguration `.travis.yml`):
 1. Travis-CI checkt standardmäßig das Repository in der Revision des letzten Commits aus
 2. Anschließend werden die Requirements installieren (z.B. `tox`)
-3. Danach wird das Sk`ript .travis.sh`ausgeführt
+3. Danach wird das Skript `.travis.sh` ausgeführt
 
 Die Ausführung des Skriptes ist wie folgt (in `.travis.sh`):
 1. Ermitteln in welchem Branch die Repositories ausgecheckt werden solen (`master' vs. `develop`)
