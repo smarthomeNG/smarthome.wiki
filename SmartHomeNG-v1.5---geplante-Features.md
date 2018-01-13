@@ -5,7 +5,8 @@
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Backend: 
-  * Komplettüberarbeitung der GUI mit Bootstrap 4 Elementen, Abhängigkeiten (Google Prettify, etc.) beseitigt
+  * Komplettüberarbeitung der GUI auf Basis Bootstrap 4
+  * Beseitung überflüssiger Abhängigkeiten (Google Prettify, bootstrap-refresh, etc.) beseitigt
   * Usabilityverbesserungen: Querverlinkung "watch items" -> Itemtree und Itemtree -> Logik
 * EnOcean: Dokumentation und Plugin-Konfiguration vervollständigt
 * Nokia Health: neues Item - Textuelle Beschreibungen der BMI Werte in Deutsch
