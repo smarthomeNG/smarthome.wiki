@@ -6,7 +6,7 @@
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Backend: 
   * Komplettüberarbeitung der GUI auf Basis Bootstrap 4
-  * Beseitung überflüssiger Abhängigkeiten (Google Prettify, bootstrap-refresh, etc.) beseitigt
+  * Beseitung überflüssiger Abhängigkeiten (Google Prettify, bootstrap-refresh, etc.)
   * Usabilityverbesserungen: 
     * Querverlinkung "watch items" -> Item-Details und Item-Details -> Logik
     * Nutzung des gesamten Browserfensters für Item-Tree, Logfile-Viewer, etc.
