@@ -8,7 +8,7 @@
   * Komplettüberarbeitung der GUI auf Basis Bootstrap 4
   * Beseitung überflüssiger Abhängigkeiten (Google Prettify, bootstrap-refresh, etc.) beseitigt
   * Usabilityverbesserungen: 
-    * Querverlinkung "watch items" -> Itemtree und Itemtree -> Logik
+    * Querverlinkung "watch items" -> Item-Details und Item-Details -> Logik
     * Vollbildmodus für Item-Tree, Logfile-Viewer, etc.
 * EnOcean: Dokumentation und Plugin-Konfiguration vervollständigt
 * Nokia Health: neues Item - Textuelle Beschreibungen der BMI Werte in Deutsch
