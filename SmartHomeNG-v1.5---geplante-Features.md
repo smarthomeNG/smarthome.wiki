@@ -1,6 +1,7 @@
 # Planungen für SmartHomeNG v1.5
 
 ### Core:
+* Rework des Core: Diverse Methoden von bin/smarthome.py in die adäquaten libs verschoben
 * Module http:
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
 
