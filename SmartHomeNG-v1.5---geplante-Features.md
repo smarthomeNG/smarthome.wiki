@@ -1,7 +1,8 @@
 # Planungen für SmartHomeNG v1.5
 
 ### Core:
-* bisher nichts
+* Module http:
+  * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Backend: 
@@ -18,3 +19,4 @@
 
 ### Dokumentation
 * Diverse URLs in Komplettanleitungen sowie in HW/SW Anforderungen korrigiert
+* Dokumentation der Szenen erweitert
