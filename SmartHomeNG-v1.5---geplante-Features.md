@@ -3,6 +3,9 @@
 ### Core:
 * Rework des Core: Diverse Methoden von bin/smarthome.py in die adäquaten libs verschoben
 * lib.shtime eingefügt
+* Plugins:
+  * Bugfix für das Laden von vorangegangenen Versionen eines Plugins, falls'plugin_name' und nicht 'class_path' genutzt wurde.
+  * SmartPlugin: get_version() liefert als erweitertes Format die Version Nummer gefolgt von'(pv)' zurück, falls die geladene Version nicht die aktuellste Version ist. 
 * Module http:
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
 
