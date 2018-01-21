@@ -1,4 +1,3 @@
-# **Diese Wiki Seite ist veraltet** 
 
 ### Diese Seite ist für das Eintragen neuer Tipps & Tricks
 
