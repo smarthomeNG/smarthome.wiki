@@ -29,7 +29,7 @@ Das ist was für v2.0:
 ### Backend Plugin
 
 * Items:
-  * Items zur Laufzeit erstellen, umbenennen und löschen
+  * Items zur Laufzeit erstellen, umbenennen und löschen (vermutlich erst nach v1.5)
 * Logiken:
   * Anzeige- u. Editiermöglichkeit für User-Parameter
 * Szenen:
