@@ -6,9 +6,6 @@
 * Plugins:
   * Bugfix für das Laden von vorangegangenen Versionen eines Plugins, falls'plugin_name' und nicht 'class_path' genutzt wurde.
   * SmartPlugin: get_version() liefert als erweitertes Format die Version Nummer gefolgt von'(pv)' zurück, falls die geladene Version nicht die aktuellste Version ist. 
-  * AVM: 
-    * Web GUI
-    * kleinere Bugfixes
 * Module http:
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
 
@@ -24,6 +21,9 @@
 * SMA EM: Erweiterung auf folgende Werte - pregard, pregardcounter, psurplus, psurpluscounter, sregard, sregardcounter, ssurplus, ssurpluscounter, qregard, qregardcounter, qsurplus, qsurpluscounter, cosphi, p1regard, p1regardcounter, p1surplus, p1surpluscounter, s1regard, s1regardcounter, s1surplus, s1surpluscounter, q1regard, q1regardcounter, q1surplus, q1surpluscounter, v1, thd1, cosphi1, p2regard, p2regardcounter, p2surplus, p2surpluscounter, s2regard, s2regardcounter, s2surplus, s2surpluscounter, q2regard, q2regardcounter, q2surplus, q2surpluscounter, v2, thd2, cosphi2, p3regard, p3regardcounter, p3surplus, p3surpluscounter, s3regard, s3regardcounter, s3surplus, s3surpluscounter, q3regard, q3regardcounter, q3surplus, q3surpluscounter, v3, thd3, cosphi3
 * Tankerkönig: Fehlerbehebungen bei nicht vorhandenen IDs
 * Xiaomi: Update auf Version 0.2 des miflora Pypi Pakets (requirements.txt hat sich geändert!) - Auslesen von Werten ist jetzt deutlich stabiler.
+* AVM: 
+  * Web GUI
+  * kleinere Bugfixes
 
 ### Dokumentation
 * Diverse URLs in Komplettanleitungen sowie in HW/SW Anforderungen korrigiert
