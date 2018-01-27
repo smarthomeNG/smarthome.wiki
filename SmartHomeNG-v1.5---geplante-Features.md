@@ -8,6 +8,9 @@
   * SmartPlugin: get_version() liefert als erweitertes Format die Version Nummer gefolgt von'(pv)' zurück, falls die geladene Version nicht die aktuellste Version ist. 
 * Module http:
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
+  * AVM: 
+    * Web GUI
+    * kleinere Bugfixes
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Backend: 
