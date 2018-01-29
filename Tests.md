@@ -120,7 +120,22 @@ Folgende Schritte werden ausgeführt (laut Konfiguration `.travis.yml`):
 3. Danach wird das Skript `.travis.sh` ausgeführt
 
 Die Ausführung des Skriptes ist wie folgt (in `.travis.sh`):
-1. Ermitteln in welchem Branch die Repositories ausgecheckt werden solen (`master' vs. `develop`)
+1. Ermitteln in welchem Branch die Repositories ausgecheckt werden sollen (`master` vs. `develop`)
 2. Auschecken der Repositories, sofern sie noch nicht von Travis-CIS ausgecheckt wurden
 3. Einrichten der Umgebung, sodass die Checkouts verwendet werden (z.B. `plugins` Repo in `core` verlinken)
 4. Starten der Test-Suite mit `tox`
+
+Es wird die folgende Verzeichnisstruktur auf Travis-CI hergestellt:
+```
+  /home/travis/build/smarthomeNG    - Standardverzeichnis von Travis
+    /plugins                        - Checkout des plugins-Repo
+    /smarthome                      - Checkout des smarthome-Repo
+```
+
+Zu 1) Wird ein Build in einem Branch angestoßen so wird der entsprechende Name des Branch in der Umgebungsvariable `TRAVIS_BRANCH` gesetzt. Diese Variable wird verwendet um zu pruefen ob der `master` oder `develop` der fehlenden Repositories ausgecheckt werden soll.
+
+Zu 2) Travis-CI checkt standardmäßig das Repository aus, für den der Build angestoßen wurde. Ergaben sich Änderung im `core` Repository, wird dieses ausgecheckt, ergaben sich Änderungen im `plugins` Repository, wird das ausgecheckt. Je nach dem fehlt dann das `plugins` oder das `core` Repository, welches dann per Skript noch zusätzlich ausgecheckt im zuvor ermittelten Branch wird.
+
+Zu 3) Sind alle Repositories ausgecheckt, werden entsprechende Links gesetzt, damit das ausgecheckte `plugins` Repository unterhalb des ausgecheckten `core` Repository zu finden ist.
+
+Zu 4) Ist die Umgebung mit den jeweilgen Repositories eingerichtet, kann der Testlauf gestartet werden.
