@@ -29,6 +29,11 @@
 * AVM: 
   * Web GUI
   * kleinere Bugfixes
+* MDP
+  * weitere Kommandos implementiert (Pause, Play, Mute, etc.)
+  * Statusabfragen refaktoriert (z.B. Volume, Time, Song, etc.)
+  * Datenbankfunktionen implementiert (z.B. Update, Rescan)
+  * weitere Abfragemögichkeiten implementiert/refaktoriert  (z.B. File, Artist, Album, etc.)
 
 ### Dokumentation
 * Diverse URLs in Komplettanleitungen sowie in HW/SW Anforderungen korrigiert
