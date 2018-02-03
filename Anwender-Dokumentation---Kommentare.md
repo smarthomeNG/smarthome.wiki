@@ -53,3 +53,18 @@ Danke und Gruß, Johannes
   -> **msinn**: Die "Seite vor" / "Seite zurück" Pfeile werden von der Software Sphinx automatisch generiert. Mir ist nicht klar, wieso die Software die Pfeile auf der Seite unterschlägt. (17.12.17)
 
 
+**on_update / on_change**
+http://smarthomeng.de/user/konfiguration/items_standard_attribute_on_update.html?highlight=on_update
+Im Beispiel von on_update steht:
+# nur wenn sich der Wert von itemA ändert 
+Müsste es nicht on_change davor heißen?
+
+Was passiert eigentlich, wenn das Item mit enforce_updates belegt ist. Wird dann on_change auch immer ausgeführt? 
+Weiters wäre super, wenn noch ein Beispiel für das eval bzw. prev_value Platz fände. 
+Falls ich es richtig verstanden habe z.B.:
+itemA:
+   on_change: itemB = value                 # nur bei einer Änderung von itemA. value entspricht aktuellem Wert des Items 
+
+itemA:
+   on_update: itemB(value)  # bei jedem Update von itemA. value entspricht vorigem Wert des Items itemA
+   on_update: itemB = sh..prev_value()  # bei jedem Update von itemA. value entspricht vorigem Wert des Items itemA
