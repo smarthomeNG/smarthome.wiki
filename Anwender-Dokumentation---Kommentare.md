@@ -62,7 +62,8 @@ Müsste es nicht on_change davor heißen?
 Was passiert eigentlich, wenn das Item mit enforce_updates belegt ist. Wird dann on_change auch immer ausgeführt? 
 Weiters wäre super, wenn noch ein Beispiel für das eval bzw. prev_value Platz fände. 
 Falls ich es richtig verstanden habe z.B.:
-```itemA:
+```
+itemA:
    on_change: itemB = value                 # nur bei einer Änderung von itemA. value entspricht aktuellem Wert des Items 
 
 itemA:
