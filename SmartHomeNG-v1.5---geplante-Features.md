@@ -28,6 +28,7 @@
 * Xiaomi: Update auf Version 0.2 des miflora Pypi Pakets (requirements.txt hat sich geändert!) - Auslesen von Werten ist jetzt deutlich stabiler.
 * AVM: 
   * Web GUI
+  * Ausbau des Debug-Loggings für den MonitoringService - da dieser bei einigen Usern sich widersprüchlich verhält
   * kleinere Bugfixes
 * MDP
   * weitere Kommandos implementiert (Pause, Play, Mute, etc.)
