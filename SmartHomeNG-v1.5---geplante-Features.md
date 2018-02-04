@@ -13,29 +13,42 @@
   * Stellt ein gtemplates Verzeichnis zur Verfügung, dessen Inhalt in Webinterfaces von der Template Engine Jinja genutzt werden kann.
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
+* AVDevice:
+  * Kommando für "standby" korrigiert
+* AVM: 
+  * Web GUI
+  * Ausbau des Debug-Loggings für den MonitoringService - da dieser bei einigen Usern sich widersprüchlich verhält
+  * kleinere Bugfixes
 * Backend: 
   * Komplettüberarbeitung der GUI auf Basis Bootstrap 4
   * Beseitung überflüssiger Abhängigkeiten (Google Prettify, bootstrap-refresh, etc.)
   * Usabilityverbesserungen: 
     * Querverlinkung "watch items" -> Item-Details und Item-Details -> Logik
     * Nutzung des gesamten Browserfensters für Item-Tree, Logfile-Viewer, etc.
-* EnOcean: Dokumentation und Plugin-Konfiguration vervollständigt
-* Nokia Health: neues Item - Textuelle Beschreibungen der BMI Werte in Deutsch
-* SMA EM: 
-  * Web GUI
-  * Erweiterung auf folgende Werte - pregard, pregardcounter, psurplus, psurpluscounter, sregard, sregardcounter, ssurplus, ssurpluscounter, qregard, qregardcounter, qsurplus, qsurpluscounter, cosphi, p1regard, p1regardcounter, p1surplus, p1surpluscounter, s1regard, s1regardcounter, s1surplus, s1surpluscounter, q1regard, q1regardcounter, q1surplus, q1surpluscounter, v1, thd1, cosphi1, p2regard, p2regardcounter, p2surplus, p2surpluscounter, s2regard, s2regardcounter, s2surplus, s2surpluscounter, q2regard, q2regardcounter, q2surplus, q2surpluscounter, v2, thd2, cosphi2, p3regard, p3regardcounter, p3surplus, p3surpluscounter, s3regard, s3regardcounter, s3surplus, s3surpluscounter, q3regard, q3regardcounter, q3surplus, q3surpluscounter, v3, thd3, cosphi3
-* Tankerkönig: Fehlerbehebungen bei nicht vorhandenen IDs
-* Xiaomi: Update auf Version 0.2 des miflora Pypi Pakets (requirements.txt hat sich geändert!) - Auslesen von Werten ist jetzt deutlich stabiler.
-* AVM: 
-  * Web GUI
-  * Ausbau des Debug-Loggings für den MonitoringService - da dieser bei einigen Usern sich widersprüchlich verhält
-  * kleinere Bugfixes
-* MDP
+* EnOcean: 
+  * Dokumentation und Plugin-Konfiguration vervollständigt
+* HomeMatic:
+  * Vollständig neu geschriebenes Plugin für HomeMatic CCU2
+  * Multi-Instance fähig
+  * Unterstützt alle bekannten HomeMatic Devices (durch pyhomematic)
+  * Sofortige Auswertung von HomeMatic Ereignissen (ohne zyklisches Pollen durch SamrtHomeNG)
+  * Umfangreiche Web GUI
+  * Anlernen neuer HomeMatic Devices an der CCU2 durch die Web GUI möglich
+  * Detaillierte Anzeige der Parameter der HomeMatic Devices, die zur Item Konfiguration genutzt werden können
+* MPD:
   * weitere Kommandos implementiert (Pause, Play, Mute, etc.)
   * Statusabfragen refaktoriert (z.B. Volume, Time, Song, etc.)
   * Datenbankfunktionen implementiert (z.B. Update, Rescan)
   * weitere Abfragemögichkeiten implementiert/refaktoriert  (z.B. File, Artist, Album, etc.)
-* AVDevice: Kommando für "standby" korrigiert
+* Nokia Health
+  * neues Item - Textuelle Beschreibungen der BMI Werte in Deutsch
+* SMA EM: 
+  * Web GUI
+  * Erweiterung auf folgende Werte - pregard, pregardcounter, psurplus, psurpluscounter, sregard, sregardcounter, ssurplus, ssurpluscounter, qregard, qregardcounter, qsurplus, qsurpluscounter, cosphi, p1regard, p1regardcounter, p1surplus, p1surpluscounter, s1regard, s1regardcounter, s1surplus, s1surpluscounter, q1regard, q1regardcounter, q1surplus, q1surpluscounter, v1, thd1, cosphi1, p2regard, p2regardcounter, p2surplus, p2surpluscounter, s2regard, s2regardcounter, s2surplus, s2surpluscounter, q2regard, q2regardcounter, q2surplus, q2surpluscounter, v2, thd2, cosphi2, p3regard, p3regardcounter, p3surplus, p3surpluscounter, s3regard, s3regardcounter, s3surplus, s3surpluscounter, q3regard, q3regardcounter, q3surplus, q3surpluscounter, v3, thd3, cosphi3
+* Tankerkönig
+  * Fehlerbehebungen bei nicht vorhandenen IDs
+* Xiaomi
+  * Update auf Version 0.2 des miflora Pypi Pakets (requirements.txt hat sich geändert!) - Auslesen von Werten ist jetzt deutlich stabiler.
 
 ### Dokumentation
 * Diverse URLs in Komplettanleitungen sowie in HW/SW Anforderungen korrigiert
