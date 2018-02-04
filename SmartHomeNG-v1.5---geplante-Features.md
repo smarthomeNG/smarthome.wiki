@@ -35,6 +35,7 @@
   * Statusabfragen refaktoriert (z.B. Volume, Time, Song, etc.)
   * Datenbankfunktionen implementiert (z.B. Update, Rescan)
   * weitere Abfragemögichkeiten implementiert/refaktoriert  (z.B. File, Artist, Album, etc.)
+* AVDevice: Kommando für "standby" korrigiert
 
 ### Dokumentation
 * Diverse URLs in Komplettanleitungen sowie in HW/SW Anforderungen korrigiert
