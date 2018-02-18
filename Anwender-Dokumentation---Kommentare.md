@@ -5,6 +5,11 @@ Bearbeitete Kommentare sind auf der Seite [[Anwender Dokumentation - Kommentare 
 ## Kommentare
 
 
+**Hinweis von heckmanju:**
+
+In der Komplettanleitung fehlt ein Hinweis, dass bei PHP7 ml_string extra installiert werden muss.
+
+
 **spezieller Hinweis für YAML fehlt**
 * es war eine (Anfänger-) Hürde für mich, dass nicht explizit darauf hingewiesen worden ist, dass die Schachtelung in YAML- Dateien streng eingehalten werden muss. Zur Definition darf nicht:
 
