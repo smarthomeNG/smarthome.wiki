@@ -8,6 +8,7 @@
 * Plugins:
   * Bugfix für das Laden von vorangegangenen Versionen eines Plugins, falls'plugin_name' und nicht 'class_path' genutzt wurde.
   * SmartPlugin: get_version() liefert als erweitertes Format die Version Nummer gefolgt von'(pv)' zurück, falls die geladene Version nicht die aktuellste Version ist. 
+  * Einführung eines Standards für Web GUIs von Plugins
 * Module http:
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
   * Stellt ein gtemplates Verzeichnis zur Verfügung, dessen Inhalt in Webinterfaces von der Template Engine Jinja genutzt werden kann.
@@ -25,6 +26,9 @@
   * Usabilityverbesserungen: 
     * Querverlinkung "watch items" -> Item-Details und Item-Details -> Logik
     * Nutzung des gesamten Browserfensters für Item-Tree, Logfile-Viewer, etc.
+  * Seite 'visu' entfernt. Funktionalität i die Web GUI des Plugins überführt 
+* Database
+  * Web GUI
 * EnOcean: 
   * Dokumentation und Plugin-Konfiguration vervollständigt
 * HomeMatic:
@@ -35,11 +39,15 @@
   * Umfangreiche Web GUI
   * Anlernen neuer HomeMatic Devices an der CCU2 durch die Web GUI möglich
   * Detaillierte Anzeige der Parameter der HomeMatic Devices, die zur Item Konfiguration genutzt werden können
+* KNX
+  * Web GUI
 * MPD:
   * weitere Kommandos implementiert (Pause, Play, Mute, etc.)
   * Statusabfragen refaktoriert (z.B. Volume, Time, Song, etc.)
   * Datenbankfunktionen implementiert (z.B. Update, Rescan)
   * weitere Abfragemögichkeiten implementiert/refaktoriert  (z.B. File, Artist, Album, etc.)
+* MQTT
+  * Web GUI
 * Nokia Health
   * neues Item - Textuelle Beschreibungen der BMI Werte in Deutsch
 * SMA EM: 
@@ -52,6 +60,10 @@
   * Unterstützung für den Versand von Bildern
   * Neues Konfigurationsattribut: `telegram_info`
   * Neue Kommandos um Logiken zu listen (`/lo`) und anzustoßen (`/tr`)
+* visu_websocket
+  * Web GUI (Ersatz für die Seite im Backend)
+* Wunderground
+  * Web GUI
 * Xiaomi
   * Update auf Version 0.2 des miflora Pypi Pakets (requirements.txt hat sich geändert!) - Auslesen von Werten ist jetzt deutlich stabiler.
 
