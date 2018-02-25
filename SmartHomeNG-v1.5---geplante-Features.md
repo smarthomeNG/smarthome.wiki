@@ -9,6 +9,10 @@
   * Bugfix für das Laden von vorangegangenen Versionen eines Plugins, falls'plugin_name' und nicht 'class_path' genutzt wurde.
   * SmartPlugin: get_version() liefert als erweitertes Format die Version Nummer gefolgt von'(pv)' zurück, falls die geladene Version nicht die aktuellste Version ist. 
   * Einführung eines Standards für Web GUIs von Plugins
+  * Metadaten:
+    * Datentypen ipv6 und knx_ga hinzugefügt
+    * Komplexe Listendefinitionen für Parameter/Attribute von Typ **list** implementiert
+    * Lesen der Item Attribut Definitionen aus der plugin.yaml des Plugins implementiert
 * Module http:
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
   * Stellt ein gtemplates Verzeichnis zur Verfügung, dessen Inhalt in Webinterfaces von der Template Engine Jinja genutzt werden kann.
