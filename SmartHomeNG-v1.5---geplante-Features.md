@@ -44,6 +44,7 @@
   * Umfangreiche Web GUI
   * Anlernen neuer HomeMatic Devices an der CCU2 durch die Web GUI möglich
   * Detaillierte Anzeige der Parameter der HomeMatic Devices, die zur Item Konfiguration genutzt werden können
+* JVC D-ILA Control Plugin (neu)
 * KNX
   * Web GUI
 * MPD:
