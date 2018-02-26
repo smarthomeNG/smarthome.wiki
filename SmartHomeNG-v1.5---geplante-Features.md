@@ -35,6 +35,7 @@
   * Web GUI
 * EnOcean: 
   * Dokumentation und Plugin-Konfiguration vervollständigt
+  * Verbesserungen, Bugfixes, neue Funktionen (z.B. für Rolläden)
 * HomeMatic:
   * Vollständig neu geschriebenes Plugin für HomeMatic CCU2
   * Multi-Instance fähig
