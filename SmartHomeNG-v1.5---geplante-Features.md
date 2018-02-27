@@ -16,12 +16,14 @@
 * Module http:
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
   * Stellt ein gtemplates Verzeichnis zur Verfügung, dessen Inhalt in Webinterfaces von der Template Engine Jinja genutzt werden kann.
+    * Stellt Bootstrap 4 für die Webinterfaces zur Verfügung
+    * Stellt aktuelle codemirror version für die Webinterfaces zur Verfügung
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * AVDevice:
   * Kommando für "standby" korrigiert
 * AVM: 
-  * Web GUI
+  * Web GUI incl. Multi-Language Unterstützung
   * Ausbau des Debug-Loggings für den MonitoringService - da dieser bei einigen Usern sich widersprüchlich verhält
   * kleinere Bugfixes
 * Backend: 
@@ -32,13 +34,14 @@
     * Nutzung des gesamten Browserfensters für Item-Tree, Logfile-Viewer, etc.
   * Seite 'visu' entfernt. Funktionalität i die Web GUI des Plugins überführt 
 * Database
-  * Web GUI
+  * Web GUI incl. Multi-Language Unterstützung
 * EnOcean: 
   * Dokumentation und Plugin-Konfiguration vervollständigt
   * Verbesserungen, Bugfixes, neue Funktionen (z.B. für Rolläden)
 * HomeMatic:
   * Vollständig neu geschriebenes Plugin für HomeMatic CCU2
   * Multi-Instance fähig
+    * Web GUI incl. Multi-Language Unterstützung
   * Unterstützt alle bekannten HomeMatic Devices (durch pyhomematic)
   * Sofortige Auswertung von HomeMatic Ereignissen (ohne zyklisches Pollen durch SamrtHomeNG)
   * Umfangreiche Web GUI
@@ -46,14 +49,14 @@
   * Detaillierte Anzeige der Parameter der HomeMatic Devices, die zur Item Konfiguration genutzt werden können
 * JVC D-ILA Control Plugin (neu)
 * KNX
-  * Web GUI
+  * Web GUI incl. Multi-Language Unterstützung
 * MPD:
   * weitere Kommandos implementiert (Pause, Play, Mute, etc.)
   * Statusabfragen refaktoriert (z.B. Volume, Time, Song, etc.)
   * Datenbankfunktionen implementiert (z.B. Update, Rescan)
   * weitere Abfragemögichkeiten implementiert/refaktoriert  (z.B. File, Artist, Album, etc.)
 * MQTT
-  * Web GUI
+  * Web GUI incl. Multi-Language Unterstützung
 * Nokia Health
   * neues Item - Textuelle Beschreibungen der BMI Werte in Deutsch
 * SMA EM: 
@@ -69,12 +72,19 @@
   * Neues Konfigurationsattribut: `telegram_info`
   * Neue Kommandos um Logiken zu listen (`/lo`) und anzustoßen (`/tr`)
 * visu_websocket
-  * Web GUI (Ersatz für die Seite im Backend)
+  * Web GUI incl. Multi-Language Unterstützung 
+  * Web GUI ersetzt auch die bisherige Seite im Backend
 * Wunderground
-  * Web GUI
+  * Web GUI incl. Multi-Language Unterstützung
 * Xiaomi
   * Update auf Version 0.2 des miflora Pypi Pakets (requirements.txt hat sich geändert!) - Auslesen von Werten ist jetzt deutlich stabiler.
 
 ### Dokumentation
-* Diverse URLs in Komplettanleitungen sowie in HW/SW Anforderungen korrigiert
-* Dokumentation der Szenen erweitert
+
+* Anwender Dokumentation
+  * Diverse URLs in Komplettanleitungen sowie in HW/SW Anforderungen korrigiert
+  * Dokumentation der Szenen erweitert
+
+* Entwickler Dokumentation
+  * Web GUI Implementierung hinzugefügt
+  * Multi-Language Unterstützung dokumentiert
