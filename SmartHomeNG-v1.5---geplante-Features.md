@@ -32,6 +32,8 @@
   * Usabilityverbesserungen: 
     * Querverlinkung "watch items" -> Item-Details und Item-Details -> Logik
     * Nutzung des gesamten Browserfensters für Item-Tree, Logfile-Viewer, etc.
+  * Seite Plugins:
+    * Beim Aufklappen der Listeinträge werden die Attribut-Definition der Items zu dem Plugin angezeigt. (Aus den Metadaten)
   * Seite 'visu' entfernt. Funktionalität i die Web GUI des Plugins überführt 
 * Database
   * Web GUI incl. Multi-Language Unterstützung
