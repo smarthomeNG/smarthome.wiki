@@ -9,6 +9,7 @@ Bearbeitete Kommentare sind auf der Seite [[Anwender Dokumentation - Kommentare 
 
 In der Komplettanleitung fehlt ein Hinweis, dass bei PHP7 ml_string extra installiert werden muss.
 
+  -> **msinn**: Ist in der Anwender-Doku in develop nachgepflegt. (10.03.18)
 
 **spezieller Hinweis für YAML fehlt**
 * es war eine (Anfänger-) Hürde für mich, dass nicht explizit darauf hingewiesen worden ist, dass die Schachtelung in YAML- Dateien streng eingehalten werden muss. Zur Definition darf nicht:
@@ -51,6 +52,7 @@ Danke und Gruß, Johannes
 
   -> **msinn**: In einer späteren Version der Doku werden wir vielleicht eine Einführung in das YAML Format aufnehmen. Das hatten wir weggelassen, da das Standardformat an anderen Stellen Beschrieben ist (Wikipedia, etc.). Den Hinweis bzgl. der Kommentare verstehe ich nicht. Kommentare fangen mit **#** an. (17.12.17)
 
+  -> **msinn**: Ein Kurzüberblick über YAML ist in die Anwender-Doku develop nachgepflegt. (10.03.18)
 
 **fehlende "Seite vor" / "Seite zurück"**
 * am Ende des Kapitels: knxd installieren fehlen die weiterleitenden Pfeile. Danke und Gruß, Johannes
