@@ -77,3 +77,5 @@ itemA:
    on_update: itemB(value)  # bei jedem Update von itemA. value entspricht vorigem Wert des Items itemA
    on_update: itemB = sh..prev_value()  # bei jedem Update von itemA. value entspricht vorigem Wert des Items itemA
 ```
+
+  -> **msinn**: Ist in der Anwender-Doku in develop korrigiert. (10.03.18)
