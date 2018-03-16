@@ -4,8 +4,21 @@ Bearbeitete Kommentare sind auf der Seite [[Anwender Dokumentation - Kommentare 
 
 ## Kommentare
 
+**Hinweis von heckmannju:**
 
-**Hinweis von heckmanju:**
+Hi,
+kannst du in die Installationsanleitung noch folgendes aufnehmen
+
+sudo gpasswd --add smarthome dialout
+
+oder das bestehende umd die Gruppe dailout erweitern.
+
+sudo usermod -aG www-data,sudo,dailout smarthome Das braucht man damit der user auf tty geräte zugreifen kann. Wird von sehr vielen plugins benötigt die HW wie rs232 oder rs485 benötigen.
+
+
+
+
+**Hinweis von heckmannju:**
 
 In der Komplettanleitung fehlt ein Hinweis, dass bei PHP7 ml_string extra installiert werden muss.
 
