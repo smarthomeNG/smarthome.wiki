@@ -2,6 +2,9 @@
 
 Bearbeitete Kommentare sind auf der Seite [[Anwender Dokumentation - Kommentare (bearbeitet)]] zu finden.
 
+Ein Update der Doku unter https://www.smarthomeNG.de (welches die Hinweise einschließt) wird voraussichtlich Ende März erfolgen.
+
+
 ## Kommentare
 
 **Hinweis von heckmannju:**
@@ -16,6 +19,7 @@ oder das bestehende umd die Gruppe dailout erweitern.
 sudo usermod -aG www-data,sudo,dailout smarthome Das braucht man damit der user auf tty geräte zugreifen kann. Wird von sehr vielen plugins benötigt die HW wie rs232 oder rs485 benötigen.
 
 
+---
 
 
 **Hinweis von heckmannju:**
@@ -23,6 +27,10 @@ sudo usermod -aG www-data,sudo,dailout smarthome Das braucht man damit der user 
 In der Komplettanleitung fehlt ein Hinweis, dass bei PHP7 ml_string extra installiert werden muss.
 
   -> **msinn**: Ist in der Anwender-Doku in develop nachgepflegt. (10.03.18)
+
+
+---
+
 
 **spezieller Hinweis für YAML fehlt**
 * es war eine (Anfänger-) Hürde für mich, dass nicht explizit darauf hingewiesen worden ist, dass die Schachtelung in YAML- Dateien streng eingehalten werden muss. Zur Definition darf nicht:
@@ -71,6 +79,9 @@ Danke und Gruß, Johannes
 * am Ende des Kapitels: knxd installieren fehlen die weiterleitenden Pfeile. Danke und Gruß, Johannes
 
   -> **msinn**: Die "Seite vor" / "Seite zurück" Pfeile werden von der Software Sphinx automatisch generiert. Mir ist nicht klar, wieso die Software die Pfeile auf der Seite unterschlägt. (17.12.17)
+
+
+---
 
 
 **on_update / on_change**
