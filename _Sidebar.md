@@ -7,7 +7,7 @@
       * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
       * [[Tipps und Tricks|Items---Tipps-und-Tricks]]
    * Plugins
-      * [[(Liste der Plugins)|Liste-der-Plugins]]
+      * [[Liste der Plugins|https://www.smarthomeng.de/user/plugins_all.html]]
       * [[UZSU|UZSU-(Universelle-Zeitschaltuhr)]]
       * [[Liste weiterer Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]]
    * Logiken
