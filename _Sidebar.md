@@ -14,7 +14,7 @@
       * [[Beispiele|Logik-Beispiele]]
    * [[Logging|Logging]]
       * [[Best Practices|Logging----Best-Practices]]
-* [[Startphase von SmartHomeNG|Startphase-von-SmartHomeNG]]
+* [[Startphase von SmartHomeNG|https://www.smarthomeng.de/startphase-von-smarthomeng]]
 * [[Fehlersuche|SolveProblems]]
 
 ***
