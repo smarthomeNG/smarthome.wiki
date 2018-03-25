@@ -3,7 +3,7 @@
 * [[Installation|Installation von SmartHomeNG]]
 * [[Konfiguration|Configuration]]
    * Items
-      * [[Systemitems|env]]
+      * [[Systemitems|https://www.smarthomeng.de/user/konfiguration/items_systemitems.html]]
       * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
       * [[Tipps und Tricks|Items---Tipps-und-Tricks]]
    * Plugins
