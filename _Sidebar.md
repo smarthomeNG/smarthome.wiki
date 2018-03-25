@@ -15,7 +15,7 @@
    * [[Logging|Logging]]
       * [[Best Practices|Logging----Best-Practices]]
 * [[Startphase von SmartHomeNG|https://www.smarthomeng.de/startphase-von-smarthomeng]]
-* [[Fehlersuche|SolveProblems]]
+* [[Fehlersuche|https://www.smarthomeng.de/wie-gehe-ich-vor-wenn-die-installation-nicht-funktioniert-wie-sie-soll]]
 
 ***
 
