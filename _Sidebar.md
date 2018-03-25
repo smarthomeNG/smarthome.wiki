@@ -1,7 +1,7 @@
 ### [[Dokumentation von SmartHomeNG|Dokumentation-von-SmartHomeNG]]
 ### [[Übersicht|Home]]
 * [[Installation|Installation von SmartHomeNG]]
-* [[Konfiguration|Configuration]]
+* [[Konfiguration|https://www.smarthomeng.de/user/konfiguration/konfiguration.html]]
    * Items
       * [[Systemitems|https://www.smarthomeng.de/user/konfiguration/items_systemitems.html]]
       * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
