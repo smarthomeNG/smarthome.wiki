@@ -28,7 +28,7 @@
 
 * [[Steckbrief Version 1.2|SmarthomeNG 1.2]]
 * [[Steckbrief Version 1.3|SmartHomeNG v1.3]]
-* [[Steckbrief Version 1.4|SmartHomeNG v1.4]]
+* [[Steckbrief Version 1.4|https://www.smarthomeng.de/smarthomeng-v1-4-release-notes]]
 * [[Steckbrief Version 1.4.1|SmartHomeNG v1.4.1]]
 * [[Steckbrief Version 1.4.2|SmartHomeNG v1.4.2]]
 
