@@ -22,7 +22,7 @@
 * [[Entwicklung|Development]]
 * [[Wunschliste|Wunschliste]]
 
-### Release Notes
+### [[Release Notes|https://www.smarthomeng.de/user/release.html]]
 
 * [[Steckbrief Version 1.2|https://www.smarthomeng.de/user/release/1_2.html]]
 * [[Steckbrief Version 1.3|https://www.smarthomeng.de/user/release/1_3.html]]
