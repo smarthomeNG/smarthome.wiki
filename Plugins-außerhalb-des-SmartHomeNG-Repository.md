@@ -1,4 +1,3 @@
-## Plugins außerhalb des SmartHomeNG Repository ##
 
 Die folgenden Plugins sind in den Repositories der jeweiligen Autoren zu finden.
 
