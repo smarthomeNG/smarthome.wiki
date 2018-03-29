@@ -52,6 +52,8 @@
 * JVC D-ILA Control Plugin (neu)
 * KNX
   * Web GUI incl. Multi-Language Unterstützung
+* Mail
+  * Neue Funktion "extended": Multipart Nachrichten können versenden werden (bspw. um Bilder mitzuschicken)
 * MPD:
   * weitere Kommandos implementiert (Pause, Play, Mute, etc.)
   * Statusabfragen refaktoriert (z.B. Volume, Time, Song, etc.)
