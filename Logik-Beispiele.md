@@ -1,4 +1,4 @@
-Außer auf dieser Seite gibt es eine Reihe von Beispiellogiken in der [Anwender Dokumentation](https://www.smarthomeng.de/v1_3/user/logiken/beispiellogiken.html) von SmartHomeNG.
+Außer auf dieser Seite gibt es eine Reihe von Beispiellogiken in der [Anwender Dokumentation](https://www.smarthomeng.de/v1_3/user/logiken/beispiellogiken.html) ind im [Blog](https://www.smarthomeng.de/blog) von SmartHomeNG.
 
 
 ## Simple Beispiele
