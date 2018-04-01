@@ -19,7 +19,7 @@ Außer auf dieser Seite gibt es eine Reihe von Beispiellogiken in der [Anwender 
 * [Zirkulationspumpe](Logik-Zirkulation-Anwesend-Warmwasser-Pulsweite) ?
 * [433Mhz Steckdosen mit Smarthome und Raspberry Pi steuern](433Mhz-Steckdosen-mit-Smarthome-und-Raspberry-Pi-steuern) ?
 * [Erzeugung eines Benzinpreise-CSV mit dem Tankerkönig Plugin und SmartVISU Integration](https://github.com/smarthomeNG/smarthome/wiki/tankerkoenig) -
-* [Berechnung von Zeitdaten](Berechnung-von-Zeitdaten) X
+* [Berechnung von Zeitdaten](https://www.smarthomeng.de/user/logiken/beispiel_berechnung_zeitdaten.html)
 
 &nbsp;X = Wird in Anwenderdokumentation übernommen<br>
 &nbsp;- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
