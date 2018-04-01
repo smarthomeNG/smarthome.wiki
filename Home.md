@@ -1,6 +1,12 @@
 ![Image](assets/logo_lang.png?raw=true)
 
-# Neu: Dokumentationsseiten im Web
+
+# Neu: Umzug von Wiki Inhalten in das neue Blog
+
+Auf der SmartHomeNG Website [www.smarthomeNG.de](https://www.smarthomeng.de) haben wir ein Blog eingerichtet. Die Artikel hier aus dem Wiki ziehen nach und nach in den Blog um und werden dabei aktualisiert. Im Bog sind die Themen deutlich leichter Auffindbar als hier im Wiki.
+
+
+# Dokumentationsseiten im Web
 
 Unter https://www.smarthomeNG.de/user steht die aktuelle Anwender Dokumentation zur Verfügung. Entwickler finden eine ausführliche Dokumentation zur Entwicklung von Plugins und zur Weiterentwicklung von SmartHomeNG unter https://www.smarthomeNG.de/developer
 
@@ -38,4 +44,3 @@ An extensive Developer documentation in English can be found on [www.smarthomeNG
 
 
 Feel free to contribute in any way you want and can.
-
