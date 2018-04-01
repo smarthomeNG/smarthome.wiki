@@ -8,7 +8,7 @@ Außer auf dieser Seite gibt es eine Reihe von Beispiellogiken in der [Anwender 
 * [Warmwasserbereitung bei Ab-/Anwesenheit auf Aus/Automatik stellen](Logik-Warmwasser-An--Abwesenheit) ?
 * [Add Phonebook Entry (Asterisk/Snom)](Phonebook) ?
 * [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU) ?
-* [Weather-Underground (wunderground)](Weather-Underground-(wunderground)) -
+* [Weather-Underground (wunderground)](https://www.smarthomeng.de/user/plugins_doc/config/wunderground.html) ist jetzt ein Plugin
 
 &nbsp;X = Wird in Anwenderdokumentation übernommen<br>
 &nbsp;- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
