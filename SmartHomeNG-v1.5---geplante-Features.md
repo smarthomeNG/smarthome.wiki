@@ -100,3 +100,5 @@
 * Entwickler Dokumentation
   * Web GUI Implementierung hinzugefügt
   * Multi-Language Unterstützung dokumentiert
+
+* SmartHomeNG Blog
