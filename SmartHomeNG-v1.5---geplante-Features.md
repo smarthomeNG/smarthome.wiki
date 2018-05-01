@@ -66,7 +66,7 @@
   * Überarbeitung des Plugins für "nokia" PyPi Paket und Access Token (OAuth sollte nun wieder funktionieren)
   * Web GUI
 * Simulation
-  * Web GUI
+  * Web GUI incl. Multi-Language Unterstützung
   * Beispiel für SV2.9 Widget in README
 * SMA EM: 
   * Web GUI
