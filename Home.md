@@ -17,3 +17,4 @@ Unter https://www.smarthomeNG.de/user steht die aktuelle Anwender Dokumentation 
 
 Die Übersicht über SmartHomeNG findet sich jetzt auf der [SmartHomeNG Website](https://www.smarthomeng.de/uebersicht)
 
+Es sei zudem auf das [SmartHomeNG Blog](https://www.smarthomeng.de/blog) verwiesen.
