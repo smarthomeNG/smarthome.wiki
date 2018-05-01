@@ -1,4 +1,4 @@
-# Planungen für SmartHomeNG v1.5
+# Release-Steckbrief für SmartHomeNG v1.5
 
 ### Core:
 * Rework des Core: Diverse Methoden von bin/smarthome.py in die adäquaten libs verschoben
