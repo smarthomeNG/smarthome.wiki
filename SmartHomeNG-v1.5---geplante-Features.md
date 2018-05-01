@@ -63,6 +63,8 @@
   * Web GUI incl. Multi-Language Unterstützung
 * Nokia Health
   * neues Item - Textuelle Beschreibungen der BMI Werte in Deutsch
+  * Überarbeitung des Plugins für "nokia" PyPi Paket und Access Token (OAuth sollte nun wieder funktionieren)
+  * Web GUI
 * Simulation
   * Web GUI
   * Beispiel für SV2.9 Widget in README
