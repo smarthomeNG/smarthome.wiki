@@ -88,7 +88,7 @@
 * Wunderground
   * Web GUI incl. Multi-Language Unterstützung
 * Xiaomi
-  * Update-Anpassungen für Version 0.2 bzw. 0.3 des miflora Pypi Pakets (requirements.txt hat sich geändert!) - Auslesen von Werten ist jetzt deutlich stabiler.
+  * Update-Anpassungen für Version 0.4 des miflora Pypi Pakets (requirements.txt hat sich geändert!) - Auslesen von Werten ist jetzt deutlich stabiler.
 
 ### Dokumentation
 
