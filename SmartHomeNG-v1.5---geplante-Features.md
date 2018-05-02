@@ -68,7 +68,7 @@
 * Simulation
   * Web GUI incl. Multi-Language Unterstützung
   * Beispiel für SV2.9 Widget in README
-  * Löschen der Inhalte der Datendatei über WebGUI möglich
+  * Löschen und Anzeigen der Inhalte der Datendatei über WebGUI möglich
 * SMA EM: 
   * Web GUI
   * Erweiterung auf folgende Werte - pregard, pregardcounter, psurplus, psurpluscounter, sregard, sregardcounter, ssurplus, ssurpluscounter, qregard, qregardcounter, qsurplus, qsurpluscounter, cosphi, p1regard, p1regardcounter, p1surplus, p1surpluscounter, s1regard, s1regardcounter, s1surplus, s1surpluscounter, q1regard, q1regardcounter, q1surplus, q1surpluscounter, v1, thd1, cosphi1, p2regard, p2regardcounter, p2surplus, p2surpluscounter, s2regard, s2regardcounter, s2surplus, s2surpluscounter, q2regard, q2regardcounter, q2surplus, q2surpluscounter, v2, thd2, cosphi2, p3regard, p3regardcounter, p3surplus, p3surpluscounter, s3regard, s3regardcounter, s3surplus, s3surpluscounter, q3regard, q3regardcounter, q3surplus, q3surpluscounter, v3, thd3, cosphi3
