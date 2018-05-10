@@ -45,11 +45,12 @@
 * HomeMatic:
   * Vollständig neu geschriebenes Plugin für HomeMatic CCU2
   * Multi-Instance fähig
-    * Web GUI incl. Multi-Language Unterstützung
+  * Web GUI incl. Multi-Language Unterstützung
   * Unterstützt alle bekannten HomeMatic Devices (durch pyhomematic)
   * Sofortige Auswertung von HomeMatic Ereignissen (ohne zyklisches Pollen durch SamrtHomeNG)
   * Umfangreiche Web GUI
   * Anlernen neuer HomeMatic Devices an der CCU2 durch die Web GUI möglich
+  * HomeMaticIP Devices werden unterstützt (Anlernen nur über die CCU2)
   * Detaillierte Anzeige der Parameter der HomeMatic Devices, die zur Item Konfiguration genutzt werden können
 * JVC D-ILA Control Plugin (neu)
 * KNX
