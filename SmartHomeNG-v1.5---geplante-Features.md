@@ -2,7 +2,7 @@
 
 ### Core:
 * Rework des Core: Diverse Methoden von bin/smarthome.py in die adäquaten libs verschoben
-* lib.shtime eingefügt
+* lib.shtime eingefügt und das Zeit- u. Zeitzonen Handling in der lib konzentriert
 * Logiken:
   * Bugfix für das Triggern von Methoden, die via `add_method_trigger()` hinterlegt wurden, bei deaktivierten Logiken
 * Plugins:
@@ -19,6 +19,10 @@
     * Stellt Bootstrap 4 für die Webinterfaces zur Verfügung
     * Stellt aktuelle codemirror version für die Webinterfaces zur Verfügung
   * Die IP Adresse auf der das http Modul "lauscht" kann jetzt in module.yaml konfiguriert werden, für den Fall dass die automatische Erkennung nicht zum gewünschten Ergebnis führt.
+  * JQuery aktualisiert auf v3...
+  * Font Awesome aktualisiert auf v5...
+  * Bootstrap aktualisiert auf v4...
+  * CodeMirror aktualisiert auf v5....
 * Neue Default Konfiguration für das Logging
 * Submodule Konfiguration auf github entfernt. Das plugins Repository ist nun unabhängig und kann/muss separat von github installiert werden (siehe Komplettanleitung)
 
