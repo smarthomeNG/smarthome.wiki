@@ -19,6 +19,7 @@
     * Stellt Bootstrap 4 für die Webinterfaces zur Verfügung
     * Stellt aktuelle codemirror version für die Webinterfaces zur Verfügung
   * Die IP Adresse auf der das http Modul "lauscht" kann jetzt in module.yaml konfiguriert werden, für den Fall dass die automatische Erkennung nicht zum gewünschten Ergebnis führt.
+* Neue Default Konfiguration für das Logging
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * AVDevice:
