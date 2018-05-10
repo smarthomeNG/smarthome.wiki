@@ -20,6 +20,7 @@
     * Stellt aktuelle codemirror version für die Webinterfaces zur Verfügung
   * Die IP Adresse auf der das http Modul "lauscht" kann jetzt in module.yaml konfiguriert werden, für den Fall dass die automatische Erkennung nicht zum gewünschten Ergebnis führt.
 * Neue Default Konfiguration für das Logging
+* Submodule Konfiguration auf github entfernt. Das plugins Repository ist nun unabhängig und kann/muss separat von github installiert werden (siehe Komplettanleitung)
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * AVDevice:
