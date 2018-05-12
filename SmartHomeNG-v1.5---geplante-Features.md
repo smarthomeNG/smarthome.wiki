@@ -69,6 +69,9 @@
   * weitere Abfragemögichkeiten implementiert/refaktoriert  (z.B. File, Artist, Album, etc.)
 * MQTT
   * Web GUI incl. Multi-Language Unterstützung
+  * Re-subscribe zu den Topics nach einem Broker-Restart
+  * Topics mit Init-Option: Re-publish Topics nach einem Broker-Restart
+  * Handling nach fehlgeschlagener Anmeldung am Broker verbessert
 * Nokia Health
   * neues Item - Textuelle Beschreibungen der BMI Werte in Deutsch
   * Überarbeitung des Plugins für "nokia" PyPi Paket und Access Token (OAuth sollte nun wieder funktionieren)
