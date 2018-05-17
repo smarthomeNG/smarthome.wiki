@@ -26,6 +26,7 @@
 * Neue Default Konfiguration für das Logging
 * Submodule Konfiguration auf github entfernt. Das plugins Repository ist nun unabhängig und kann/muss separat von github installiert werden (siehe Komplettanleitung)
 * Überprüfung ob SmartHomeNG läuft verbessert, indem zusätzlich ein File-Locking verwendet wird
+* Neue Option -r (--restart) für smarthome.py 
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * AVDevice:
