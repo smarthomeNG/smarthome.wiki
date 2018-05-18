@@ -45,7 +45,7 @@
     * Beim Aufklappen der Listeinträge werden die Attribut-Definition der Items zu dem Plugin angezeigt. (Aus den Metadaten)
   * Seite 'visu' entfernt. Funktionalität i die Web GUI des Plugins überführt 
 * Database
-  * Web GUI incl. Multi-Language Unterstützung
+  * Web GUI incl. Multi-Language Unterstützung und der Möglichkeit, einzelne historische Werte oder die gesamte Wertehistorie eines Items zu löschen
 * EnOcean: 
   * Dokumentation und Plugin-Konfiguration vervollständigt
   * Verbesserungen, Bugfixes, neue Funktionen (z.B. für Rolläden)
