@@ -33,4 +33,4 @@
 #### Work in Progress und Planungen
 
 * [[Release Steckbrief Version 1.5|SmartHomeNG-v1.5---geplante-Features]]
-* [[Ideen für Version 1.5|SmartHomeNG-v1.5---Ideen-für-das-Release]]
+* [[Ideen für v1.5 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
