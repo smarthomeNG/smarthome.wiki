@@ -3,6 +3,8 @@
 ### Core:
 * Rework des Core: Diverse Methoden von bin/smarthome.py in die adäquaten libs verschoben
 * lib.shtime eingefügt und das Zeit- u. Zeitzonen Handling in der lib konzentriert
+* Items:
+  * Added option to copy attribute values from parent or grandparent item. For plugin specific attributes only! Configure the child's attribute to '..' to copy from the parent's attribute (with the same name). Use '...' to copy from grandparent.
 * Logiken:
   * Bugfix für das Triggern von Methoden, die via `add_method_trigger()` hinterlegt wurden, bei deaktivierten Logiken
 * Plugins:
