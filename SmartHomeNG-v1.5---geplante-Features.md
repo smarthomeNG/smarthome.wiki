@@ -16,6 +16,7 @@
     * Komplexe Listendefinitionen für Parameter/Attribute von Typ **list** implementiert
     * Lesen der Item Attribut Definitionen aus der plugin.yaml des Plugins implementiert
 * Module http:
+  * Zentale Basic Auth Konfiguration für alle Webinterfaces von Plugins
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
   * Stellt ein gtemplates Verzeichnis zur Verfügung, dessen Inhalt in Webinterfaces von der Template Engine Jinja genutzt werden kann.
     * Stellt Bootstrap 4 für die Webinterfaces zur Verfügung
