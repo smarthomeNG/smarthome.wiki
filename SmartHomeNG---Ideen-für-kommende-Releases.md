@@ -16,10 +16,7 @@ keine weiteren Planungen für v1.5
 
 ### Backend Plugin
 
-* Szenen:
-  * Reload Möglichkeit für Szenen
-  * Editor für Szenen Konfiguration
-  * Anlegen und Löschen von Szenen
+keine weiteren Planungen für v1.5
 
 
 &nbsp;
@@ -55,6 +52,10 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
   * Anzeige- u. Editiermöglichkeit für User-Parameter
 * Plugins:
   * Konfiguration von Plugins
+* Szenen:
+  * Reload Möglichkeit für Szenen
+  * Editor für Szenen Konfiguration
+  * Anlegen und Löschen von Szenen
 * Logging:
   * Konfiguration des Loggings
 
