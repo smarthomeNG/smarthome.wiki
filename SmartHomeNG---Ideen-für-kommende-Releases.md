@@ -4,8 +4,7 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 ## Core
 
-* Core rework: Move methods from bin/smarthome to lib.item, lib.plugin, ... 
-* Reload Möglichkeit der Logging Konfiguration zur Laufzeit
+keine weiteren Planungen für v1.5
 
 
 ## Module
@@ -21,8 +20,6 @@ keine weiteren Planungen für v1.5
   * Reload Möglichkeit für Szenen
   * Editor für Szenen Konfiguration
   * Anlegen und Löschen von Szenen
-* Logging:
-  * Konfiguration des Loggings
 
 
 &nbsp;
@@ -33,11 +30,13 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 ## Core
 
+* Core rework: Weitere Methoden von bin/smarthome in die entsprechenden libs (lib.item, lib.plugin, ...) verschieben
 * Prüfung der Python Requirements vor dem Systemstart
 * Neue Netzwerk Library
 * Items zur Laufzeit erstellbar, umbenennbar und löschbar machen
 * Schreibender Zugriff auf Konfigurationsdateien (yaml) - Bisher ist ein schreibender Zugriff nur für /etc/logic.yaml über das neue Logics-API implementiert.
 * Mac OS Kompatibilität für SmartHomeNG
+* Reload Möglichkeit der Logging Konfiguration zur Laufzeit
 
 
 ## Module
@@ -56,6 +55,8 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
   * Anzeige- u. Editiermöglichkeit für User-Parameter
 * Plugins:
   * Konfiguration von Plugins
+* Logging:
+  * Konfiguration des Loggings
 
 
 &nbsp;
