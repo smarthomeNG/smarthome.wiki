@@ -13,8 +13,7 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 ## Module
 
-* http: Zentale Basic Auth Konfiguration für alle Webinterfaces von Plugins
-* database: Neues Modul, um Funktionen für den Zugriff auf Datenbanken bereitzustellen (`lib/db.py` wird zum Modul, das `database`-Plugin wird es dann nutzen)
+keine weiteren Planungen für v1.5
 
 
 ## Plugins
@@ -44,6 +43,7 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 ## Module
 
 * mqtt: Neues Modul, um die Kernfunktionalität von MQTT für mehrere Plugins zugänglich zu machen; MQTT v5 Kompatibilität
+* database: Neues Modul, um Funktionen für den Zugriff auf Datenbanken bereitzustellen (`lib/db.py` wird zum Modul, das `database`-Plugin wird es dann nutzen)
 
 
 ## Plugins
