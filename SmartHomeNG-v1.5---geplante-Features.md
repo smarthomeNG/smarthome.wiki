@@ -17,7 +17,7 @@
     * Lesen der Item Attribut Definitionen aus der plugin.yaml des Plugins implementiert
 * Module http:
   * Zentale Basic Auth Konfiguration für alle Webinterfaces von Plugins (incl. Backend)
-  * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt.
+  * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt. -> Default dabei und für Plugins nutzbar: Bootstrap 4 inkl. Datepicker, JQuery 3.3.1, Codemirror 5.39.0, Font Awesome 5.1.0
   * Stellt ein gtemplates Verzeichnis zur Verfügung, dessen Inhalt in Webinterfaces von der Template Engine Jinja genutzt werden kann.
     * Stellt Bootstrap 4 für die Webinterfaces zur Verfügung
     * Stellt aktuelle codemirror version für die Webinterfaces zur Verfügung
