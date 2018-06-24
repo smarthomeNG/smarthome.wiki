@@ -49,7 +49,8 @@
     * Beim Aufklappen der Listeinträge werden die Attribut-Definition der Items zu dem Plugin angezeigt. (Aus den Metadaten)
   * Seite 'visu' entfernt. Funktionalität i die Web GUI des Plugins überführt 
 * Database
-  * Web GUI incl. Multi-Language Unterstützung, CSV Export, Werte-Anzeige und der Möglichkeit, einzelne historische Werte oder die gesamte Wertehistorie eines Items zu löschen
+  * Web GUI incl. Multi-Language Unterstützung, CSV Export, Werte-Anzeige und der Möglichkeit, einzelne historische Wert oder die gesamte Wertehistorie eines Items zu löschen
+  * Prüfung auf laufende Datenband und, falls keine läuft, verspäteter Verbindungaufbau
 * EnOcean: 
   * Dokumentation und Plugin-Konfiguration vervollständigt
   * Verbesserungen, Bugfixes, neue Funktionen (z.B. für Rolläden)
