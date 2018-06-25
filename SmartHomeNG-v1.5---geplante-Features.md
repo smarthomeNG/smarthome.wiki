@@ -50,7 +50,7 @@
   * Seite 'visu' entfernt. Funktionalität i die Web GUI des Plugins überführt 
 * Database
   * Web GUI incl. Multi-Language Unterstützung, CSV Export, Werte-Anzeige und der Möglichkeit, einzelne historische Wert oder die gesamte Wertehistorie eines Items zu löschen
-  * Prüfung auf laufende Datenband und, falls keine läuft, verspäteter Verbindungaufbau
+  * Prüfung auf laufende Datenbank und, falls keine läuft, verspäteter Verbindungsaufbau
 * EnOcean: 
   * Dokumentation und Plugin-Konfiguration vervollständigt
   * Verbesserungen, Bugfixes, neue Funktionen (z.B. für Rolläden)
