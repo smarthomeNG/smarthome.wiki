@@ -1,3 +1,6 @@
+## Achtung: 
+Nur gültig für SmartVISU 2.8. Die Version 2.9 bringt die uzsu mit, der Code zum Einbinden ist leicht abgeändert in der Version 2.9 der SmartVISU.
+
 # Was benötigt man
 
 *     PLUGIN
@@ -5,7 +8,6 @@
 *     VISU 
 *     widget_uzsu.html, visu.js
  
-
 
 ## Das Plugin einbinden
 
