@@ -10,17 +10,18 @@
 * Plugins:
   * Bugfix für das Laden von vorangegangenen Versionen eines Plugins, falls'plugin_name' und nicht 'class_path' genutzt wurde.
   * SmartPlugin: get_version() liefert als erweitertes Format die Version Nummer gefolgt von'(pv)' zurück, falls die geladene Version nicht die aktuellste Version ist. 
-  * Einführung eines Standards für Web GUIs von Plugins
+  * Einführung eines Standards für Web GUIs von Plugins, siehe auch https://www.smarthomeng.de/jetzt-wird-es-bunt-wie-man-ein-plugin-webinterface-schreibt
   * Metadaten:
     * Datentypen ipv6 und knx_ga hinzugefügt
     * Komplexe Listendefinitionen für Parameter/Attribute von Typ **list** implementiert
     * Lesen der Item Attribut Definitionen aus der plugin.yaml des Plugins implementiert
 * Module http:
-  * Zentale Basic Auth Konfiguration für alle Webinterfaces von Plugins (incl. Backend)
+  * Zentrale Basic Auth Konfiguration für alle Webinterfaces von Plugins (incl. Backend)
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt. -> Default dabei und für Plugins nutzbar: Bootstrap 4 inkl. Datepicker, JQuery 3.3.1, Codemirror 5.39.0, Font Awesome 5.1.0
   * Stellt ein gtemplates Verzeichnis zur Verfügung, dessen Inhalt in Webinterfaces von der Template Engine Jinja genutzt werden kann.
     * Stellt Bootstrap 4 für die Webinterfaces zur Verfügung
-    * Stellt aktuelle codemirror version für die Webinterfaces zur Verfügung
+    * Stellt JQuery 3.3.1 für die Webinterfaces zur Verfügung
+    * Stellt aktuelle Codemirror Version für die Webinterfaces zur Verfügung
   * Die IP Adresse auf der das http Modul "lauscht" kann jetzt in module.yaml konfiguriert werden, für den Fall dass die automatische Erkennung nicht zum gewünschten Ergebnis führt.
   * JQuery aktualisiert auf v3...
   * Font Awesome aktualisiert auf v5...
