@@ -19,9 +19,10 @@
   * Zentrale Basic Auth Konfiguration für alle Webinterfaces von Plugins (incl. Backend)
   * exportiert ein gstatic Verzeichnis, welches zentral Images und Bibliotheken (z.B. bootstrap und jquery) zur Verfügung stellt. -> Default dabei und für Plugins nutzbar: Bootstrap 4 inkl. Datepicker, JQuery 3.3.1, Codemirror 5.39.0, Font Awesome 5.1.0
   * Stellt ein gtemplates Verzeichnis zur Verfügung, dessen Inhalt in Webinterfaces von der Template Engine Jinja genutzt werden kann.
-    * Stellt Bootstrap 4 für die Webinterfaces zur Verfügung
+    * Stellt Bootstrap 4 für die Webinterfaces zur Verfügung (inkl. Treeview und Datepicker Erweiterung)
     * Stellt JQuery 3.3.1 für die Webinterfaces zur Verfügung
     * Stellt aktuelle Codemirror Version für die Webinterfaces zur Verfügung
+    * Stellt aktuelle Font Awesome Version für die Webinterfaces zur Verfügung
   * Die IP Adresse auf der das http Modul "lauscht" kann jetzt in module.yaml konfiguriert werden, für den Fall dass die automatische Erkennung nicht zum gewünschten Ergebnis führt.
   * JQuery aktualisiert auf v3...
   * Font Awesome aktualisiert auf v5...
