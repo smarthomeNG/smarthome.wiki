@@ -1,5 +1,13 @@
 # Release-Steckbrief für SmartHomeNG v1.5
 
+## Ergänzungen bitte hier oben eintragen:
+
+...
+
+-------------------------------------------------
+## Die folgenden Informationen sind bereits in die Release Notes übernommen worden:
+
+
 ### Core:
 * Rework des Core: Diverse Methoden von bin/smarthome.py in die adäquaten libs verschoben
 * lib.shtime eingefügt und das Zeit- u. Zeitzonen Handling in der lib konzentriert
