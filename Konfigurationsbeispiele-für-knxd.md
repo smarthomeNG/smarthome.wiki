@@ -38,6 +38,9 @@ Wobei `--eibaddr=1.1.0`... eine freie Busadresse für den knxd ist und `--client
 **KNX IP Interface 730**
 `KNXD_OPTS="-e 0.0.0 -c --no-tunnel-client-queuing -b ipt:IP-Adresse -D -R -T -S"`
 
+Ab KNXD Version 0.14 arbeitet der knxd Prozess mit einer INI Datei. Die Kommandozeilenparameter kann mit einem Tool in das INI Datei Format umwandeln lassen.
+Beispiel: `/usr/lib/knxd_args -e 0.0.1 -E 0.0.2:8 -DTRS --error=3 -t 1023 -i --send-delay=30  ipt:IP-Adresse`
+
 **KNX IP Interface 731**
 
 **KNX IP Interface 732**
