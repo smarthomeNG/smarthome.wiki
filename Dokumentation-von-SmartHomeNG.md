@@ -6,7 +6,7 @@ Da die Dokumentation auf www.smarthomeNG.de nicht für jedermann editierbar ist,
 
 ### [Anmerkungen zur Entwickler Dokumentation](https://github.com/smarthomeNG/smarthome/wiki/Developer-Documentation---Comments) 
 
-für die auf https://www.smarthomeNG.de/developer veröffentlichte Entwickler Dokumentation
+Für die auf https://www.smarthomeNG.de/developer veröffentlichte Entwickler Dokumentation bitte Feedback auf [dieser Seite](https://www.smarthomeng.de/feedback-zur-dokumentation) hinterlassen
 
 ### [Anmerkungen zur Anwender Dokumentation](https://github.com/smarthomeNG/smarthome/wiki/Anwender-Dokumentation---Kommentare) 
 
