@@ -25,7 +25,6 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - wetter.at
 
 ## Änderungen im Kern
-- Datenbankschnittstelle optional mit MySQL/MariaSQL oder SQLite (in Entwicklung) -> ist in v1.3 enthalten
 - Log-level während der Laufzeit änderbar (--> Backend-Plugin)
 - Items während der Laufzeit ändern, neu erstellen oder löschen
 
