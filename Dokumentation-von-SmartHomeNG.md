@@ -8,6 +8,6 @@ Da die Dokumentation auf www.smarthomeNG.de nicht für jedermann editierbar ist,
 
 Für die auf https://www.smarthomeNG.de/developer veröffentlichte Entwickler Dokumentation bitte Feedback unter [https://www.smarthomeng.de/feedback-zur-dokumentation](https://www.smarthomeng.de/feedback-zur-dokumentation) hinterlassen.
 
-### [Anmerkungen zur Anwender Dokumentation](https://github.com/smarthomeNG/smarthome/wiki/Anwender-Dokumentation---Kommentare) 
+### Anmerkungen zur Anwender Dokumentation
 
-für die auf https://www.smarthomeNG.de/user veröffentlichte Anwender Dokumentation
+Für die auf https://www.smarthomeNG.de/user veröffentlichte Anwender Dokumentation bitte Feedback unter [https://www.smarthomeng.de/feedback-zur-dokumentation](https://www.smarthomeng.de/feedback-zur-dokumentation) hinterlassen.
