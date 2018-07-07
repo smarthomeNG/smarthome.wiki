@@ -33,3 +33,4 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - Aktualisierung des Plugins für Autogenerierung der smartVISU Seiten auf 2.9 der SmartVISU (hat sich die SST auf smartVISU Seite geändert? msinn)
 
 ## Documentation
+- ...
