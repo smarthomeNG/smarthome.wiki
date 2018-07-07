@@ -19,9 +19,6 @@
 
 ***
 
-* [[Entwicklung|Development]]
-* [[Wunschliste|Wunschliste]]
-
 ### [[Release Notes|https://www.smarthomeng.de/user/release.html]]
 
 * [[Steckbrief Version 1.2|https://www.smarthomeng.de/user/release/1_2.html]]
@@ -34,3 +31,7 @@
 
 * [[Release Steckbrief für v1.5|SmartHomeNG-v1.5---geplante-Features]]
 * [[Ideen für v1.5 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
+
+* [[Wunschliste|Wunschliste]]
+
+[[Entwicklung|Development]]
