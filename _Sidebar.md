@@ -26,10 +26,11 @@
 * [[Steckbrief Version 1.4|https://www.smarthomeng.de/smarthomeng-v1-4-release-notes]]
 * [[Steckbrief Version 1.4.1|https://www.smarthomeng.de/smarthomeng-v1-4-1-release-notes]]
 * [[Steckbrief Version 1.4.2|https://www.smarthomeng.de/smarthomeng-v1-4-2-release-notes]]
+* [[Steckbrief Version 1.5|https://www.smarthomeng.de/smarthomeng-v1-5-release-notes]]
 
 #### Work in Progress und Planungen
 
-* [[Release Steckbrief für v1.5|SmartHomeNG-v1.6---geplante-Features]]
+* [[Release Steckbrief v1.6|SmartHomeNG-v1.6---geplante-Features]]
 * [[Ideen für v1.6 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
 
 * [[Wunschliste|Wunschliste]]
