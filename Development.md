@@ -2,8 +2,6 @@
 
 [[Entwicklungs-Richtlinien]]
 
-[[Frameworks]]
-
 [[Git-Workflow(s)-für-SmartHomeNG]]
 
 [[ReleaseManagement]]
