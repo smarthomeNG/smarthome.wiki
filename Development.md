@@ -26,8 +26,6 @@ Seit Release v1.3 steht eine englischsprachige Entwickler-Dokumentation unter [w
 
 [Das "SmartPlugin" (ab SmartHomeNG Release 1.2)](SmartPlugin)
 
-[[Plugin-Tests|Plugin-Tests]]
-
 
 ## Git Workflow und Release-Management
 
