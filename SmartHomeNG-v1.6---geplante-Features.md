@@ -1,7 +1,5 @@
 # Release-Steckbrief für SmartHomeNG v1.6
 
-## Die folgenden Informationen sind bereits in die Release Notes übernommen worden:
-
 
 ### Core:
 * ...
