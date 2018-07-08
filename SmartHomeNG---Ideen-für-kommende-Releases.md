@@ -1,26 +1,3 @@
-# Ideen für neue Features für das Release 1.5
-
-Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features ihren Weg in die SmartHomeNG Version 1.5 finden. Einige Features schaffen es vielleicht erst in spätere Releases oder stellen sich als nicht umsetzbar heraus.
-
-## Core
-
-keine weiteren Planungen für v1.5
-
-
-## Module
-
-keine weiteren Planungen für v1.5
-
-
-## Plugins
-
-### Backend Plugin
-
-keine weiteren Planungen für v1.5
-
-
-&nbsp;
-
 # Ideen für neue Features für das Release 1.6
 
 Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features ihren Weg in diese SmartHomeNG Version finden. Einige Features schaffen es vielleicht erst in spätere Releases oder stellen sich als nicht umsetzbar heraus.
