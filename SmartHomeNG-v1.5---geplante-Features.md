@@ -1,6 +1,8 @@
 # Release-Steckbrief für SmartHomeNG v1.5
 
-## Ergänzungen bitte hier oben eintragen:
+# Feature Freeze!!!
+
+## Korrekturen für die Release Notes bitte hier oben eintragen:
 
 ...
 
@@ -58,6 +60,8 @@
   * Seite Plugins:
     * Beim Aufklappen der Listeinträge werden die Attribut-Definition der Items zu dem Plugin angezeigt. (Aus den Metadaten)
   * Seite 'visu' entfernt. Funktionalität i die Web GUI des Plugins überführt 
+* DarkSky:
+  * Neues Wetter Plugin mit Web GUI
 * Database
   * Web GUI incl. Multi-Language Unterstützung, CSV Export, Werte-Anzeige und der Möglichkeit, einzelne historische Wert oder die gesamte Wertehistorie eines Items zu löschen
   * Prüfung auf laufende Datenbank und, falls keine läuft, verspäteter Verbindungsaufbau
