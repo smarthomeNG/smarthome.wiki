@@ -28,6 +28,7 @@ Im **Core Repository**:
   Das passt die Versionsnummer für den Core und für die Dokumentation an
 
 * Core: Eventuell zu entfernende Dateien, die nicht mit in das Release kommen sollen sind nun zu entfernen.
+* Core: Datum in den Release Notes in der User- und Developer-Dokumentation setzen.
 * Core: ...
 
 Im **Plugin Repository**: 
@@ -35,6 +36,11 @@ Im **Plugin Repository**:
 * Plugins: Plugins entfernen, die noch nicht "Production-Ready" sind
 * Plugins: ...
 
+
+
+### Release Notes
+
+* Die Release Notes auf der Website freischalten
 
 
 ### Release the release branch**es** to master
@@ -56,8 +62,8 @@ Im **Core Repository**:
   * den Master Branch auschecken
   * den Release Branch mergen
 
-* Mit `git submodule update --init` dafür sorgen, dass auf den aktuellen Plugin-Master verwiesen wird
-* ein Version Tag für die Release Nummer setzen
+* ein Version Tag für die Release Nummer setzen (in SourceTree)
+* Ein github Release draften, dabei einen Link auf die Release Notes in den Kommentar schreiben
 * in den github Release-Notes im master Branch Verweise auf die deuchen/englischen Release Notes in der Webdoku schreiben.
 
 
@@ -66,11 +72,13 @@ Im **Core Repository**:
 Im Plugin repository:
 
 * den release Zweig in den develop Zweig mergen
+* ein Version Tag für die Release Nummer setzen
+* Ein github Release draften, dabei einen Link auf die Release Notes in den Kommentar schreiben
 
 
 Im Core repository:
 
-* den release Zweig in den develop Zweig mergen
+* den release Zweig zurück in den develop Zweig mergen
 
 
 #### Neue Version der Dokumentation bauen
