@@ -10,6 +10,7 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - Gesundheitsprüfung mit Benutzerhinweis
 - Fehlertoleranz (was meint das? msinn)
 - Informationen über Updates von SmarthomeNG über das Backend und optional direktes Upgrade
+- Item Attribut **autotimer**: eval Ausdrücker ermöglichen - Beispiel: autotimer: 5m = True if not sh.Zentral.Praesenz.age() > 299 else False
 
 # Plugins
 - Rechteverwaltung auf User und Gruppenbasis für externen Zugriff (siehe Kern)
