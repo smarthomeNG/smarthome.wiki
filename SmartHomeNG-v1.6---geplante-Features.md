@@ -8,7 +8,9 @@
 * Logiken:
   * ...
 * Plugins:
-  * Xiaomi: renaming of Plugin to "miflora" and of "xiaomi_data_type" to "miflora_data_type"
+  * Xiaomi: Umbenennung des Plugins von "xiaomi" nach "miflora" und der Itemattribute von "xiaomi_data_type" zu "miflora_data_type"
+  * AVM: CURL zum Test von AHA Devices als Codekommentar hinzugefügt
+  * OpenWeatherMap Plugin
   * Metadaten:
     * ...
 * Module:
