@@ -17,7 +17,8 @@
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Xiaomi: 
-  * Umbenennung des Plugins von "xiaomi" nach "miflora" und der Itemattribute von "xiaomi_data_type" zu "miflora_data_type"
+  * Umbenennung des Plugins von "xiaomi" nach "miflora" 
+  * Umbenennung der Itemattribute von "xiaomi_data_type" zu "miflora_data_type"
 * AVM: 
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
 * OpenWeatherMap Plugin
