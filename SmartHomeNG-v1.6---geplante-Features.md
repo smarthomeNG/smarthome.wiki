@@ -22,6 +22,8 @@
 * AVM: 
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
 * OpenWeatherMap Plugin
+* Backend:
+  * Autocomplete für sinnvolle Pluginmethoden
 
 ### Dokumentation
 
