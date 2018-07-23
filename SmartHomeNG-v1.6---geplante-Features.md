@@ -27,6 +27,7 @@
   * Info beim Autocomplete, ob man ein Plugin oder Item auswählt
   * Neue Sortierfunktion
   * Klammern beim Autocomplete von Items
+  * Autocomplete für watch_items
 
 ### Dokumentation
 
