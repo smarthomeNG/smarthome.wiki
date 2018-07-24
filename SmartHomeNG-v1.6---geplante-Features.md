@@ -28,7 +28,8 @@
   * Neue Sortierfunktion
   * Klammern beim Autocomplete von Items
   * Autocomplete für watch_items
-
+* Database
+  * Anzeige der Anzahl der Datensätze pro Tag
 ### Dokumentation
 
 * Anwender Dokumentation
