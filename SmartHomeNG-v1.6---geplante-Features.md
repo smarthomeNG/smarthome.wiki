@@ -23,7 +23,7 @@
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
 * OpenWeatherMap Plugin
 * Nokia Health Plugin
-  * Neuimplementierung für OAuth2, und Version 1.0.0 des Nokia Pypi Pakets. Achtung: es müssen 4 neue Items erstellt werden. nh_type: access_token, token_expiry, token_type, refresh_token. Diese müssen mit dem Attribut cache als File, oder in einer Datenbank (sqlite, database plugin) zwischengespeichert werden, da sonst das Plugin nach SHNG Neustart erneut OAuth2 durchlaufen muss!
+  * Neuimplementierung für OAuth2, und Version 1.0.0 des Nokia Pypi Pakets. **Achtung:** es müssen 4 neue Items erstellt werden. nh_type: access_token, token_expiry, token_type, refresh_token. Diese müssen mit dem Attribut cache als File, oder in einer Datenbank (sqlite, database plugin) zwischengespeichert werden, da sonst das Plugin nach SHNG Neustart erneut OAuth2 durchlaufen muss!
 * Backend:
   * Autocomplete für sinnvolle Pluginmethoden
   * Info beim Autocomplete, ob man ein Plugin oder Item auswählt
