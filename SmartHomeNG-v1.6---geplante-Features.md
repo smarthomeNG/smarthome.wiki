@@ -14,6 +14,7 @@
 * Module:
   * http:
     * Wechsel auf WebFonts von Font Awesome, wegen Problemen in der Darstellung mit Bootstrap 4.1.2
+    * Updates der 3rd Party Komponenten
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Xiaomi: 
