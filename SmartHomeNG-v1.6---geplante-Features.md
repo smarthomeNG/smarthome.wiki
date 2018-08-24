@@ -35,7 +35,7 @@
 * Database
   * Anzeige der Anzahl der Datensätze pro Tag
 * Webservices
-  * neuer Paramter für items und itemsets der mit "?mode=..." (val oder full) angehängt werden muss. Der Parameter sorgt dafür, dass die in dem Items konfigurierten Werte für webservices_data ignoriert werden und das zurückgeliefert wird, was in mode steht
+  * neuer Parameter für items und itemsets der mit "?mode=..." (val oder full) angehängt werden muss. Der Parameter sorgt dafür, dass die in dem Items konfigurierten Werte für webservices_data ignoriert werden und das zurückgeliefert wird, was in mode steht
 ### Dokumentation
 
 * Anwender Dokumentation
