@@ -9,12 +9,14 @@
   * ...
 * Plugins:
   * Fehlgeschlagener Import von Modulen in Plugins wird mit einer sinnvollen Fehlermeldung abgefangen und das Plugin wird nicht geladen
+  * Bei Multi-Instanz Plugins wird der Name der Plugin-Instanz automatisch zum Logtext hinzugefügt
   * Metadaten:
-    * ...
+    * Tool zum Prüfen der Vollständigkeit der Metadaten von Plugins
 * Module:
   * http:
     * Wechsel auf WebFonts von Font Awesome, wegen Problemen in der Darstellung mit Bootstrap 4.1.2
     * Updates der 3rd Party Komponenten
+  * Experimentelle Version eines Admin Moduls hinzugefügt
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Xiaomi: 
