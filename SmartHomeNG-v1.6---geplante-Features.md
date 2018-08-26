@@ -13,6 +13,7 @@
   * Metadaten:
     * Tool zum Prüfen der Vollständigkeit der Metadaten von Plugins
     * Attribut für den Status des Plgins hinzugefügt ['develop', 'ready', 'qa-passed'] (Hintergrund: Plugins im Status 'develop' sollen nicht in den Releases in den Master übernommen werden.)
+    * Attribut **restartable** hinzugefügt (Hintergrund: Kennzeichnung der Plugins für die geplante Funktionalität zum Entladen und neu Laden von Plugins)
     * Abschnitt zur Definition der Funktionen hinzugefügt, die ein Plugin implementiert.
 * Module:
   * http:
