@@ -12,6 +12,8 @@
   * Bei Multi-Instanz Plugins wird der Name der Plugin-Instanz automatisch zum Logtext hinzugefügt
   * Metadaten:
     * Tool zum Prüfen der Vollständigkeit der Metadaten von Plugins
+    * Attribut für den Status des Plgins hinzugefügt ['develop', 'ready', 'qa-passed'] (Hintergrund: Plugins im Status 'develop' sollen nicht in den Releases in den Master übernommen werden.)
+    * Abschnitt zur Definition der Funktionen hinzugefügt, die ein Plugin implementiert.
 * Module:
   * http:
     * Wechsel auf WebFonts von Font Awesome, wegen Problemen in der Darstellung mit Bootstrap 4.1.2
