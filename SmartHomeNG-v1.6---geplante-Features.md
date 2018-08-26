@@ -4,7 +4,7 @@
 ### Core:
 * ...
 * Items:
-  * ...
+  * Funktionen des Python time-Packages können nun in eval genutzt werden.
 * Logiken:
   * ...
 * Plugins:
@@ -49,4 +49,3 @@
 
 * Entwickler Dokumentation
   * ...
-
