@@ -5,6 +5,9 @@
 * ...
 * Items:
   * Funktionen des Python time-Packages können nun in eval genutzt werden.
+  * Werte der Items (z.B. ```var = item1()```) werden als Deep-Copy ausgeliefert, um bei dicts und lists bei Änderungen an ```var``` ungewünschte Änderungen innerhalb des Items zu verhindern. 
+  * Wenn dict-Items ihren Wert als String zugewiesen bekommen (z.B. ```item1("{'k1': 'v1', 'k2: 'v2}")```) werden jetzt auch numerische Keys (z.B. ```item2("{1: 'v1', 2: 'v2}")```) richtig verarbeitet.
+
 * Logiken:
   * ...
 * Plugins:
@@ -12,14 +15,15 @@
   * Bei Multi-Instanz Plugins wird der Name der Plugin-Instanz automatisch zum Logtext hinzugefügt
   * Metadaten:
     * Tool zum Prüfen der Vollständigkeit der Metadaten von Plugins
-    * Attribut für den Status des Plgins hinzugefügt ['develop', 'ready', 'qa-passed'] (Hintergrund: Plugins im Status 'develop' sollen nicht in den Releases in den Master übernommen werden.)
+    * Attribut **state** für den Status des Plugins hinzugefügt ['develop', 'ready', 'qa-passed'] (Hintergrund: Plugins im Status 'develop' sollen nicht in den Releases in den Master übernommen werden.)
     * Attribut **restartable** hinzugefügt (Hintergrund: Kennzeichnung der Plugins für die geplante Funktionalität zum Entladen und neu Laden von Plugins)
     * Abschnitt zur Definition der Funktionen hinzugefügt, die ein Plugin implementiert.
 * Module:
   * http:
     * Wechsel auf WebFonts von Font Awesome, wegen Problemen in der Darstellung mit Bootstrap 4.1.2
     * Updates der 3rd Party Komponenten
-  * Experimentelle Version eines Admin Moduls hinzugefügt
+  * admin:
+    * Experimentelle Version eines Admin Moduls hinzugefügt
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Xiaomi: 
@@ -40,8 +44,11 @@
   * Autocomplete für watch_items
 * Database
   * Anzeige der Anzahl der Datensätze pro Tag
+* ebus
+  * Plugin auf SmartPlugin umgestellt
 * Webservices
   * neuer Parameter für items und itemsets der mit "?mode=..." (val oder full) angehängt werden muss. Der Parameter sorgt dafür, dass die in dem Items konfigurierten Werte für webservices_data ignoriert werden und das zurückgeliefert wird, was in mode steht
+
 ### Dokumentation
 
 * Anwender Dokumentation
