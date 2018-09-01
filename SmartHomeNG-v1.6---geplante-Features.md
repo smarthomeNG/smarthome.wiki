@@ -26,27 +26,27 @@
     * Experimentelle Version eines Admin Moduls hinzugefügt
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
-* Xiaomi: 
+* xiaomi: 
   * Umbenennung des Plugins von "xiaomi" nach "miflora" 
   * Umbenennung der Itemattribute von "xiaomi_data_type" zu "miflora_data_type"
-* AVM: 
+* avm: 
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
-* OpenWeatherMap Plugin
-* Nokia Health Plugin
+* openweathermap
+* nokia_health
   * Neuimplementierung für OAuth2, und Version 1.0.0 des Nokia Pypi Pakets. **Achtung:** es müssen 4 neue Items erstellt werden. nh_type: access_token, token_expiry, token_type, refresh_token. Diese müssen mit dem Attribut cache als File, oder in einer Datenbank (sqlite, database plugin) zwischengespeichert werden, da sonst das Plugin nach SHNG Neustart erneut OAuth2 durchlaufen muss!
   * Durchlauf des OAuth2 Prozesses von der WebGUI gegen (lokale) Callback-URL (ebenfalls via WebGUI)
   * Englische Version der WebGUI
-* Backend:
+* backend:
   * Autocomplete für sinnvolle Pluginmethoden
   * Info beim Autocomplete, ob man ein Plugin oder Item auswählt
   * Neue Sortierfunktion
   * Klammern beim Autocomplete von Items
   * Autocomplete für watch_items
-* Database
+* database
   * Anzeige der Anzahl der Datensätze pro Tag
 * ebus
   * Plugin auf SmartPlugin umgestellt
-* Webservices
+* webservices
   * neuer Parameter für items und itemsets der mit "?mode=..." (val oder full) angehängt werden muss. Der Parameter sorgt dafür, dass die in dem Items konfigurierten Werte für webservices_data ignoriert werden und das zurückgeliefert wird, was in mode steht
 
 ### Dokumentation
