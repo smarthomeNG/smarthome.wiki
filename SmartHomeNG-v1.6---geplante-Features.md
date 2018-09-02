@@ -39,6 +39,7 @@
     * In den Plugin Details werden die durch das Plugin definierten öffentlichen Methoden angezeigt
 * database
   * Anzeige der Anzahl der Datensätze pro Tag
+  * Neue Einstellung `precision`: Gibt an wie viele Nachkommastellen bei Abfragen zurückgeliefert werden sollen
 * ebus
   * Plugin auf SmartPlugin umgestellt
 * nokia_health
