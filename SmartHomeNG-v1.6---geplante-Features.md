@@ -40,6 +40,7 @@
 * database
   * Anzeige der Anzahl der Datensätze pro Tag
   * Neue Einstellung `precision`: Gibt an wie viele Nachkommastellen bei Abfragen zurückgeliefert werden sollen
+  * Fix: Datenbankeinträge erhalten beim Starten von SHNG nun den aktuellen Zeitstempel anstatt den letzten aus der Datenbank (Wert wirkt sonst so, als wäre er während SHNG nicht lief gleich geblieben)
 * ebus
   * Plugin auf SmartPlugin umgestellt
 * nokia_health
