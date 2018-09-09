@@ -47,6 +47,9 @@
   * Neuimplementierung für OAuth2, und Version 1.0.0 des Nokia Pypi Pakets. **Achtung:** es müssen 4 neue Items erstellt werden. nh_type: access_token, token_expiry, token_type, refresh_token. Diese müssen mit dem Attribut cache als File, oder in einer Datenbank (sqlite, database plugin) zwischengespeichert werden, da sonst das Plugin nach SHNG Neustart erneut OAuth2 durchlaufen muss!
   * Durchlauf des OAuth2 Prozesses von der WebGUI gegen (lokale) Callback-URL (ebenfalls via WebGUI)
   * Englische Version der WebGUI
+* operationlog
+  * Metadatan des Plugins angelegt
+  * Einstellung `logger` hinzugefügt um in einen konfigurierten Standard-Logger zusätzlich zu loggen
 * openweathermap
   * Neues Plugin
 * webservices
