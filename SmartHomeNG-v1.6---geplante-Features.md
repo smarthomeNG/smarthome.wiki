@@ -48,7 +48,7 @@
   * Durchlauf des OAuth2 Prozesses von der WebGUI gegen (lokale) Callback-URL (ebenfalls via WebGUI)
   * Englische Version der WebGUI
 * operationlog
-  * Metadatan des Plugins angelegt
+  * Metadaten des Plugins angelegt
   * Einstellung `logger` hinzugefügt um in einen konfigurierten Standard-Logger zusätzlich zu loggen
 * openweathermap
   * Neues Plugin
