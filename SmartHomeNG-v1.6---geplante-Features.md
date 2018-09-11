@@ -61,6 +61,7 @@
   * Einstellung `use_ipv6` hinzugefügt über die IPv6 deaktiviert werden kann (Default ist IPv6 aktiv)
   * Einstellung `plugins` hinzugefügt über die zusätzliche Plugins geladen werden können (z.B. Multi User Chat XEP-45)
   * Einstellung `join` hinzugefügt über die eingestellt werden kann in welche Gruppen-Chats automatisch beigetreten wird
+  * Implementierung eines Standard-Log-Handlers um Logs via XMPP an einen XMPP-Server zu schicken
 
 ### Dokumentation
 
