@@ -12,7 +12,7 @@
   * ...
 * Plugins:
   * Fehlgeschlagener Import von Modulen in Plugins wird mit einer sinnvollen Fehlermeldung abgefangen und das Plugin wird nicht geladen
-  * Bei Multi-Instanz Plugins wird der Name der Plugin-Instanz automatisch zum Logtext hinzugefügt
+  * Bei Multi-Instanz Plugins wird der Name der Plugin-Instanz automatisch zum Logtext hinzugefügt (Voraussetzung: Im Smartplugin wird die Anweisung ```self.logger = logging.getLogger(__name__)``` weggelassen.
   * Metadaten:
     * Tool zum Prüfen der Vollständigkeit der Metadaten von Plugins
     * Attribut **state** für den Status des Plugins hinzugefügt ['develop', 'ready', 'qa-passed'] (Hintergrund: Plugins im Status 'develop' sollen nicht in den Releases in den Master übernommen werden.)
