@@ -18,6 +18,7 @@
     * Attribut **state** für den Status des Plugins hinzugefügt ['develop', 'ready', 'qa-passed'] (Hintergrund: Plugins im Status 'develop' sollen nicht in den Releases in den Master übernommen werden.)
     * Attribut **restartable** hinzugefügt (Hintergrund: Kennzeichnung der Plugins für die geplante Funktionalität zum Entladen und neu Laden von Plugins)
     * Abschnitt zur Definition der Funktionen hinzugefügt, die ein Plugin implementiert.
+  * Allgemeiner Parameter **plugin_enabled** hinzugefügt, um das Laden von Plugins zu kontrollieren/verhindern
 * Module:
   * http:
     * Wechsel auf WebFonts von Font Awesome, wegen Problemen in der Darstellung mit Bootstrap 4.1.2
