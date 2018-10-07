@@ -29,6 +29,8 @@
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * avm: 
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
+* autoblind:
+  * Das Plugin wurde zu StateEngine umbenannt (siehe unten)
 * backend:
   * Logik-Seite:
     * Autocomplete für sinnvolle Pluginmethoden
@@ -53,6 +55,8 @@
   * Einstellung `logger` hinzugefügt um in einen konfigurierten Standard-Logger zusätzlich zu loggen
 * openweathermap
   * Neues Plugin
+* stateengine:
+  * Neues Plugin, das dem ehemeligen AutoBlind Plugin entspricht (siehe oben) welches einen besseren Namen bekommen hat
 * webservices
   * neuer Parameter für items und itemsets der mit "?mode=..." (val oder full) angehängt werden muss. Der Parameter sorgt dafür, dass die in dem Items konfigurierten Werte für webservices_data ignoriert werden und das zurückgeliefert wird, was in mode steht
 * xiaomi: 
