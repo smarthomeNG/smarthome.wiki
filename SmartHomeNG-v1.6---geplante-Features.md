@@ -2,7 +2,7 @@
 
 
 ### Core:
-* ...
+* Bugfix für die Initialisierung von env.system.start
 * Items:
   * Funktionen des Python time-Packages können nun in eval genutzt werden.
   * Werte der Items (z.B. ```var = item1()```) werden als Deep-Copy ausgeliefert, um bei dicts und lists bei Änderungen an ```var``` ungewünschte Änderungen innerhalb des Items zu verhindern. 
