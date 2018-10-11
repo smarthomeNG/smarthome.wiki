@@ -40,6 +40,9 @@
     * Autocomplete für watch_items
   * Plugin Seite:
     * In den Plugin Details werden die durch das Plugin definierten öffentlichen Methoden angezeigt
+* gpio:
+  * Bereitstellung eines Webinterface im Backend
+  * Logging verbessert
 * database
   * Anzeige der Anzahl der Datensätze pro Tag
   * Neue Einstellung `precision`: Gibt an wie viele Nachkommastellen bei Abfragen zurückgeliefert werden sollen
