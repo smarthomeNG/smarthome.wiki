@@ -61,6 +61,11 @@
   * Einstellung `logger` hinzugefügt um in einen konfigurierten Standard-Logger zusätzlich zu loggen
 * openweathermap
   * Neues Plugin
+* slack:
+  * neues Benachrichtigungs-Plugin hinzugefügt
+  * Slack steht für „Searchable Log of All Conversation and Knowledge“ (dt. durchsuchbares Protokoll aller Konversationen und des Wissens)
+  * Sofort-Nachrichten mit programmierbarem Text an die Slack Arbeitsgruppen senden
+  * Unterstützt bei der Überwachung definierter Ereignisse
 * stateengine:
   * Neues Plugin, das dem ehemeligen AutoBlind Plugin entspricht (siehe oben) welches einen besseren Namen bekommen hat
 * webservices
