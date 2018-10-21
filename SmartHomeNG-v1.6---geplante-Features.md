@@ -20,6 +20,8 @@
     * Attribut **restartable** hinzugefügt (Hintergrund: Kennzeichnung der Plugins für die geplante Funktionalität zum Entladen und neu Laden von Plugins)
     * Abschnitt zur Definition der Funktionen hinzugefügt, die ein Plugin implementiert.
   * Allgemeiner Parameter **plugin_enabled** hinzugefügt, um das Laden von Plugins zu kontrollieren/verhindern
+  * Beispiel Plugin unter dev/sample_plugin aktualisiert
+
 * Module:
   * Fehlgeschlagener Import von Python Packages in Modulen wird mit einer sinnvollen Fehlermeldung abgefangen und das Plugin wird nicht geladen
   * http:
