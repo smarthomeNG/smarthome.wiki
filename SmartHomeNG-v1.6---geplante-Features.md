@@ -2,6 +2,7 @@
 
 
 ### Core:
+* Vor der Initialisierung prüft SmartHomeNG ob die in requirements/base.txt beschriebenen Python Packages installiert sind und bricht ab, falls nicht.
 * Bugfix für die Initialisierung von env.system.start
 * Items:
   * Funktionen des Python time-Packages können nun in eval genutzt werden.
@@ -11,7 +12,7 @@
 * Logiken:
   * ...
 * Plugins:
-  * Fehlgeschlagener Import von Modulen in Plugins wird mit einer sinnvollen Fehlermeldung abgefangen und das Plugin wird nicht geladen
+  * Fehlgeschlagener Import von Python Packages in Plugins wird mit einer sinnvollen Fehlermeldung abgefangen und das Plugin wird nicht geladen
   * Bei Multi-Instanz Plugins wird der Name der Plugin-Instanz automatisch zum Logtext hinzugefügt (Voraussetzung: Im Smartplugin wird die Anweisung ```self.logger = logging.getLogger(__name__)``` weggelassen.
   * Metadaten:
     * Tool zum Prüfen der Vollständigkeit der Metadaten von Plugins
@@ -20,6 +21,7 @@
     * Abschnitt zur Definition der Funktionen hinzugefügt, die ein Plugin implementiert.
   * Allgemeiner Parameter **plugin_enabled** hinzugefügt, um das Laden von Plugins zu kontrollieren/verhindern
 * Module:
+  * Fehlgeschlagener Import von Python Packages in Modulen wird mit einer sinnvollen Fehlermeldung abgefangen und das Plugin wird nicht geladen
   * http:
     * Wechsel auf WebFonts von Font Awesome, wegen Problemen in der Darstellung mit Bootstrap 4.1.2
     * Updates der 3rd Party Komponenten
