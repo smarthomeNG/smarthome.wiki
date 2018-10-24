@@ -44,6 +44,8 @@
     * Autocomplete für watch_items
   * Plugin Seite:
     * In den Plugin Details werden die durch das Plugin definierten öffentlichen Methoden angezeigt
+* dashbutton:
+  * Nutzt jetzt das pypi "kamene" Paket, das scapy-python3 "beerbt". Vermeidet so eine Warnung beim Start!
 * database
   * Anzeige der Anzahl der Datensätze pro Tag
   * Neue Einstellung `precision`: Gibt an wie viele Nachkommastellen bei Abfragen zurückgeliefert werden sollen
