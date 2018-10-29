@@ -8,6 +8,7 @@
   * Funktionen des Python time-Packages können nun in eval genutzt werden.
   * Werte der Items (z.B. ```var = item1()```) werden als Deep-Copy ausgeliefert, um bei dicts und lists bei Änderungen an ```var``` ungewünschte Änderungen innerhalb des Items zu verhindern. 
   * Wenn dict-Items ihren Wert als String zugewiesen bekommen (z.B. ```item1("{'k1': 'v1', 'k2: 'v2}")```) werden jetzt auch numerische Keys (z.B. ```item2("{1: 'v1', 2: 'v2}")```) richtig verarbeitet.
+  * Zusätzliche Methoden **item.path()** und **item.name()** eingeführt, die verständlicher sind und längerfristig **item.id()** und **item** ersetzen sollen.
 
 * Logiken:
   * ...
