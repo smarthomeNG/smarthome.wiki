@@ -1,3 +1,5 @@
+## **ATTENTION**: This documentation is superseeded and describes the installation smarthome.py, '''NOT''' the instalation of SmarthomeNG
+
 # Installation and FAQ for Smartvisu/Smarthome on Raspberry PI
 ## The Test Case (or for whom this manual is for)
 I do now that there are many different hardware setups around. In order that you don’t waste your time reading this document here the setup which is the basis for this manual:
