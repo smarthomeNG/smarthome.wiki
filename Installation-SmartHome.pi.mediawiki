@@ -1,3 +1,9 @@
+
+
+'''ACHTUNG''': Diese Doku ist veraltet und beschreibt die Installation von smarthome.py, '''nicht''' die Installation von SmarthomeNG
+
+='''ACHTUNG''': Diese Doku ist veraltet und beschreibt die Installation von smarthome.py, '''nicht''' die Installation von SmarthomeNG=
+
 =Überblick=
 
 ==Umfang <nowiki>smarthome.py</nowiki>==
