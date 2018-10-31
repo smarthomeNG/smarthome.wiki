@@ -3,6 +3,7 @@
 
 ### Core:
 * Vor der Initialisierung prüft SmartHomeNG ob die in requirements/base.txt beschriebenen Python Packages installiert sind und bricht ab, falls nicht.
+* Requirement für das requests package auf >=2.20.0 heraufgesetzt (wg. CVE-2018-18074)
 * Bugfix für die Initialisierung von env.system.start
 * Items:
   * Funktionen des Python time-Packages können nun in eval genutzt werden.
