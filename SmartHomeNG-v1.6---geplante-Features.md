@@ -11,6 +11,7 @@
   * Wenn dict-Items ihren Wert als String zugewiesen bekommen (z.B. ```item1("{'k1': 'v1', 'k2: 'v2}")```) werden jetzt auch numerische Keys (z.B. ```item2("{1: 'v1', 2: 'v2}")```) richtig verarbeitet.
   * Properties **enforce_updates** (r/w), **trigger** (r/w) und **eval** (r/w) implementiert (die ersten drei primär um dem Plugin stateengine (ehemals autoblind) den Verzicht des Zugriffs auf private Variablen zu ermöglichen)
   * Properties **name** (r/w) und **path** (r/o) implementiert, die verständlicher sind und längerfristig **item** und **item.id()** in der Nutzung ersetzen sollen.
+  * env.system Items: Itemname von env.system.**name** auf env.system.**hostname** geändert.
 
 * Logiken:
   * ...
