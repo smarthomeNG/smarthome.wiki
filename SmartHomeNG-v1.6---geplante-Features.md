@@ -63,11 +63,6 @@
 * nuki
   * Anpassungen des Loggings (Text)
   * Web Interface
-* withings_health (ehemals nokia_health)
-  * Umbenennung des Plugins und der Parameter wegen Rückübernahme durch Withings
-  * Neuimplementierung für OAuth2, und Version 1.0.0-1.1.0 des Nokia Pypi Pakets. **Achtung:** es müssen 4 neue Items erstellt werden. withings_type: access_token, token_expiry, token_type, refresh_token. Diese müssen mit dem Attribut cache als File, oder in einer Datenbank (sqlite, database plugin) zwischengespeichert werden, da sonst das Plugin nach SHNG Neustart erneut OAuth2 durchlaufen muss!
-  * Durchlauf des OAuth2 Prozesses von der WebGUI gegen (lokale) Callback-URL (ebenfalls via WebGUI)
-  * Englische Version der WebGUI
 * operationlog
   * Metadaten des Plugins angelegt
   * Einstellung `logger` hinzugefügt um in einen konfigurierten Standard-Logger zusätzlich zu loggen
@@ -82,6 +77,11 @@
   * Neues Plugin, das dem ehemeligen AutoBlind Plugin entspricht (siehe oben) welches einen besseren Namen bekommen hat
 * webservices
   * neuer Parameter für items und itemsets der mit "?mode=..." (val oder full) angehängt werden muss. Der Parameter sorgt dafür, dass die in dem Items konfigurierten Werte für webservices_data ignoriert werden und das zurückgeliefert wird, was in mode steht
+* withings_health (ehemals nokia_health)
+  * Umbenennung des Plugins und der Parameter wegen Rückübernahme durch Withings
+  * Neuimplementierung für OAuth2, und Version 1.0.0-1.1.0 des Nokia Pypi Pakets. **Achtung:** es müssen 4 neue Items erstellt werden. withings_type: access_token, token_expiry, token_type, refresh_token. Diese müssen mit dem Attribut cache als File, oder in einer Datenbank (sqlite, database plugin) zwischengespeichert werden, da sonst das Plugin nach SHNG Neustart erneut OAuth2 durchlaufen muss!
+  * Durchlauf des OAuth2 Prozesses von der WebGUI gegen (lokale) Callback-URL (ebenfalls via WebGUI)
+  * Englische Version der WebGUI
 * xiaomi: 
   * Umbenennung des Plugins von "xiaomi" nach "miflora" 
   * Umbenennung der Itemattribute von "xiaomi_data_type" zu "miflora_data_type"
