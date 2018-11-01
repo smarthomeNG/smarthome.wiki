@@ -24,6 +24,8 @@
     * Abschnitt zur Definition der Funktionen hinzugefügt, die ein Plugin implementiert.
   * Allgemeiner Parameter **plugin_enabled** hinzugefügt, um das Laden von Plugins zu kontrollieren/verhindern
   * Beispiel Plugin unter dev/sample_plugin aktualisiert
+  * Exception Handling für run() und stop() Methode. Bisher wurden Exceptions, die nicht innerhalb der Methoden gehandled wurden ignoriert (unterdrückt).
+
 * lib.shtime erweitert
 * lib.shpypi hinzugefügt (zur Prüfung von Requirements und der Abfrage von Informationen von pypi.org)
 * Bugfix für den Interactive Mode
