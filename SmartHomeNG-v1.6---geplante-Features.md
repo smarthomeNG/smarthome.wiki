@@ -61,6 +61,7 @@
   * Bereitstellung eines Webinterface im Backend
   * Logging verbessert
 * nuki
+  * noWait Flag ist jetzt konfigurierbar
   * Anpassungen des Loggings (Text)
   * Web Interface
 * operationlog
