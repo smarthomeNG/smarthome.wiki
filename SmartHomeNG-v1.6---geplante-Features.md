@@ -106,4 +106,5 @@
   * ...
 
 * Entwickler Dokumentation
-  * ...
+  * Plugin-API Dokumentation erweitert
+  * Item-API Dokumentation erweitert
