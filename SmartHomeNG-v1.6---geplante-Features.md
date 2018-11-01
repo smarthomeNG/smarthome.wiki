@@ -63,7 +63,8 @@
 * nuki
   * noWait Flag ist jetzt konfigurierbar
   * Anpassungen des Loggings (Text)
-  * Web Interface
+  * Web Interface mit Schaltfunktion
+  * Kleiner Fix für Exceptions bei 503er Fehlern von der Nuki Bridge
 * operationlog
   * Metadaten des Plugins angelegt
   * Einstellung `logger` hinzugefügt um in einen konfigurierten Standard-Logger zusätzlich zu loggen
