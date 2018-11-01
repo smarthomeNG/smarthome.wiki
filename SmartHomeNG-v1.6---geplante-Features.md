@@ -35,6 +35,7 @@
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * avm: 
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
+  * Plugin API in plugin.yaml beschrieben
 * autoblind:
   * Das Plugin wurde zu StateEngine umbenannt (siehe unten)
 * backend:
