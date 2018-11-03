@@ -10,8 +10,15 @@
   * Werte der Items (z.B. ```var = item1()```) werden als Deep-Copy ausgeliefert, um bei dicts und lists bei Änderungen an ```var``` ungewünschte Änderungen innerhalb des Items zu verhindern. 
   * Wenn dict-Items ihren Wert als String zugewiesen bekommen (z.B. ```item1("{'k1': 'v1', 'k2: 'v2}")```) werden jetzt auch numerische Keys (z.B. ```item2("{1: 'v1', 2: 'v2}")```) richtig verarbeitet.
   * Properties **enforce_updates** (r/w), **trigger** (r/w) und **eval** (r/w) implementiert (die ersten drei primär um dem Plugin stateengine (ehemals autoblind) den Verzicht des Zugriffs auf private Variablen zu ermöglichen)
-  * Properties **name** (r/w) und **path** (r/o) implementiert, die verständlicher sind und längerfristig **item** und **item.id()** in der Nutzung ersetzen sollen.
-  * env.system Items: Itemname von env.system.**name** auf env.system.**hostname** geändert.
+  * Public Properties für items implementiert. Sie sind über ```sh.<Item-Pfad>.property.<Property-Name>``` zugänglich. Folgende Properties sind bisher implementiert:
+    * enforce_updates (bool, r/w)
+    * eval (str, r/w)
+    * name (str, r/w)
+    * path (str, r/o)
+    * trigger (list of str, r/w)
+    * type (str, r/o)
+  * Die public Properties **name** und **path** sollen längerfristig die Nutzung von **item** (zum Zugriff auf den Item-Namen) und **item.id()** sowie **item.path()** (zum Zugriff auf den Item--Pfad) in der Nutzung ersetzen.
+
 
 * Logiken:
   * ...
