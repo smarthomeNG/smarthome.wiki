@@ -79,6 +79,8 @@
   * Einstellung `logger` hinzugefügt um in einen konfigurierten Standard-Logger zusätzlich zu loggen
 * openweathermap
   * Neues Plugin
+* pushbullet
+  * API Beschreibung in plugin.yaml ergänzt
 * slack:
   * neues Benachrichtigungs-Plugin hinzugefügt
   * Slack steht für „Searchable Log of All Conversation and Knowledge“ (dt. durchsuchbares Protokoll aller Konversationen und des Wissens)
