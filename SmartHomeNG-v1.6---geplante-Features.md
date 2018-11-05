@@ -76,6 +76,10 @@
 * gpio:
   * Bereitstellung eines Webinterface im Backend
   * Logging verbessert
+* homematic
+  * Source Angaben um Device Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
+* knx
+  * Source Angaben um Gruppen-Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
 * nuki
   * noWait Flag ist jetzt konfigurierbar
   * Anpassungen des Loggings (Text)
