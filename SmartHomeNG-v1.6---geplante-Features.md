@@ -17,7 +17,9 @@
     * path (str, r/o)
     * trigger (list of str, r/w)
     * type (str, r/o)
+    * weitere Properties -> siehe Doku
   * Die public Properties **name** und **path** sollen längerfristig die Nutzung von **item** (zum Zugriff auf den Item-Namen) und **item.id()** sowie **item.path()** (zum Zugriff auf den Item--Pfad) in der Nutzung ersetzen.
+  * Logiken erhalten in trigger['source_details'] Informationen über den Ursprung (z.B. Device ID), falls sie von Items getriggert werden.
 
 
 * Logiken:
