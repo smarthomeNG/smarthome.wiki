@@ -53,6 +53,8 @@
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
   * Plugin API in plugin.yaml beschrieben
   * item mit name monitor.trigger aus dem README muss in monitor.trigger1 umbenannt werden, da es auf dem ITEM im 1.6er Core die Funktion "trigger()" gibt!
+  * Englische Übersetzung via locale.yaml für das WebIf
+  * Plugin API wird via WebIf ausgegeben
 * autoblind:
   * Das Plugin wurde zu StateEngine umbenannt (siehe unten)
 * backend:
