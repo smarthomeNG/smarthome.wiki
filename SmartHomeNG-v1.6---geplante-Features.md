@@ -23,7 +23,7 @@
 
 
 * Logiken:
-  * ...
+  * Handling korrigiert, wenn Items nicht existieren, die in Szenendefinitionen verwendet werden
 * Plugins:
   * Fehlgeschlagener Import von Python Packages in Plugins wird mit einer sinnvollen Fehlermeldung abgefangen und das Plugin wird nicht geladen
   * Bei Multi-Instanz Plugins wird der Name der Plugin-Instanz automatisch zum Logtext hinzugefügt (Voraussetzung: Im Smartplugin wird die Anweisung ```self.logger = logging.getLogger(__name__)``` weggelassen.
