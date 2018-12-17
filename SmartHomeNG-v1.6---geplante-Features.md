@@ -55,6 +55,8 @@
   * item mit name monitor.trigger aus dem README muss in monitor.trigger1 umbenannt werden, da es auf dem ITEM im 1.6er Core die Funktion "trigger()" gibt!
   * Englische Übersetzung via locale.yaml für das WebIf
   * Plugin API wird via WebIf ausgegeben
+  * Reconnect-Handling für den Callmonitor, Vermeidung von "Log-Error-Spam" im Fall, dass das AVM-Device nicht erreichbar ist.
+  * Plugin "restartable" in plugin.yaml hinzugefügt
 * autoblind:
   * Das Plugin wurde zu StateEngine umbenannt (siehe unten)
 * backend:
