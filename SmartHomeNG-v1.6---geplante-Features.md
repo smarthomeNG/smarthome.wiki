@@ -49,6 +49,8 @@
     * Experimentelle Version eines Admin Moduls hinzugefügt
 
 ### Plugins (neue Plugins und Pluginerweiterungen): 
+* Alexa4p3:
+  * Neues Plugin, dass das alte Alexa Plugin in Release 1.6 ablösen wird. Das Plugin kommt mit V3 der Payload Daten klar und sollte zu V2 rückwärtskompatibel sein!
 * avm: 
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
   * Plugin API in plugin.yaml beschrieben
