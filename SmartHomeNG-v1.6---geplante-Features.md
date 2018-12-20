@@ -91,6 +91,7 @@
   * Source Angaben um Device Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
 * knx
   * Source Angaben um Gruppen-Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
+  * dpt 17.001 hinzugefügt (Szenennummer 1-64)
 * nuki
   * noWait Flag ist jetzt konfigurierbar
   * Anpassungen des Loggings (Text)
