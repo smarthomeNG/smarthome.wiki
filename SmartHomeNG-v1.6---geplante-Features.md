@@ -71,6 +71,9 @@
     * Autocomplete für watch_items
   * Plugin Seite:
     * In den Plugin Details werden die durch das Plugin definierten öffentlichen Methoden angezeigt
+* darksky:
+  * Erweiterung um eine Methode map_icon, mit der die zurückgelieferten Icons auf SmartVisu Icons gemapped werden können (inkl. Beispiel im README)
+  * Erweiterung der Beispiele im README, um die Wettervorhersage für die nächsten 3 Tage auszulesen.
 * dashbutton:
   * Nutzt jetzt das pypi "kamene" Paket, das scapy-python3 "beerbt". Vermeidet so eine Warnung beim Start!
 * database
