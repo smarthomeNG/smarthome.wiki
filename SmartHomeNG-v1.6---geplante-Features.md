@@ -82,6 +82,13 @@
   * Neue Einstellung `precision`: Gibt an wie viele Nachkommastellen bei Abfragen zurückgeliefert werden sollen
   * Fix: Datenbankeinträge erhalten beim Starten von SHNG nun den aktuellen Zeitstempel anstatt den letzten aus der Datenbank (Wert wirkt sonst so, als wäre er während SHNG nicht lief gleich geblieben)
   * Button für den Start eines Datenbank-Cleanups (löscht alle Einträge, für die es kein Item mehr gibt) in Web-GUI integriert
+* dlms
+  * logging aktualisiert
+  * Konvertierungsfunktionen bug bereinigt
+  * Prüfung auf fehlende Python library (REQUIRED_PACKAGE_IMPORTED) eingebaut
+  * plugin.yaml erweitert
+  * erstmalige Abfrage des Smartmeters erfolgt nun direkt nach Plugin-Start
+  * Berücksichtigung von lib.shtime
 * drexelundweiss:
   * Beim Updaten eines Readonly-Items wird dessen Wert abgefragt
   * interne Anpassungen im Plugin (Metadaten, Logging, Initialisierung)
