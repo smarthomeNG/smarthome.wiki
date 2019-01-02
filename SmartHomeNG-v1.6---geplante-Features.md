@@ -78,7 +78,7 @@
   * Nutzt jetzt das pypi "kamene" Paket, das scapy-python3 "beerbt". Vermeidet so eine Warnung beim Start!
 * database
   * Anzeige der Anzahl der Datensätze pro Tag
-  * neue Funktion countall für item.db, die die Anzahl aller Datensätze zählt
+  * neue Funktion countall für item.db, die die Anzahl aller Datensätze zählt. Integration dieser in das WebInterface über neuen Button
   * Plugin API wird via WebIf ausgegeben
   * Neue Einstellung `precision`: Gibt an wie viele Nachkommastellen bei Abfragen zurückgeliefert werden sollen
   * Fix: Datenbankeinträge erhalten beim Starten von SHNG nun den aktuellen Zeitstempel anstatt den letzten aus der Datenbank (Wert wirkt sonst so, als wäre er während SHNG nicht lief gleich geblieben)
