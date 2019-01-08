@@ -60,6 +60,7 @@
   * Reconnect-Handling für den Callmonitor, Vermeidung von "Log-Error-Spam" im Fall, dass das AVM-Device nicht erreichbar ist.
   * Plugin "restartable" in plugin.yaml hinzugefügt
   * Reconnect (Internet) und Reboot (AVM Device) Buttons in WebIF hinzugefügt
+  * Unterstützung für HKR Module (FritzDECT301)
 * autoblind:
   * Das Plugin wurde zu StateEngine umbenannt (siehe unten)
 * backend:
