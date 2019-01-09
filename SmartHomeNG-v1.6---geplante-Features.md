@@ -84,7 +84,8 @@
   * Neue Einstellung `precision`: Gibt an wie viele Nachkommastellen bei Abfragen zurückgeliefert werden sollen
   * Fix: Datenbankeinträge erhalten beim Starten von SHNG nun den aktuellen Zeitstempel anstatt den letzten aus der Datenbank (Wert wirkt sonst so, als wäre er während SHNG nicht lief gleich geblieben)
   * Button für den Start eines Datenbank-Cleanups (löscht alle Einträge, für die es kein Item mehr gibt) in Web-GUI integriert
-  * Neue integrate Funktion
+  * Neue `countall` Funktion (gibt die Gesamtanzahl der Logeinträge für ein Item zurück)
+  * Neue `integrate` Funktion
 * dlms
   * logging aktualisiert
   * Konvertierungsfunktionen bug bereinigt
