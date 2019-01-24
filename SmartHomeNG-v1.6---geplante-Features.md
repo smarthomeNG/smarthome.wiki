@@ -55,6 +55,7 @@
 ### Plugins (neue Plugins und Pluginerweiterungen): 
 * Alexa4p3:
   * Neues Plugin, dass das alte Alexa Plugin in Release 1.6 ablösen wird. Das Plugin kommt mit V3 der Payload Daten klar und sollte zu V2 rückwärtskompatibel sein!
+
 * avm: 
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
   * Plugin API in plugin.yaml beschrieben
@@ -65,8 +66,10 @@
   * Plugin "restartable" in plugin.yaml hinzugefügt
   * Reconnect (Internet) und Reboot (AVM Device) Buttons in WebIF hinzugefügt
   * Unterstützung für HKR Module (FritzDECT301)
+
 * autoblind:
   * Das Plugin wurde zu StateEngine umbenannt (siehe unten)
+
 * backend:
   * Logik-Seite:
     * Autocomplete für sinnvolle Pluginmethoden
@@ -76,11 +79,15 @@
     * Autocomplete für watch_items
   * Plugin Seite:
     * In den Plugin Details werden die durch das Plugin definierten öffentlichen Methoden angezeigt
+
 * darksky:
   * Erweiterung um eine Methode map_icon, mit der die zurückgelieferten Icons auf SmartVisu Icons gemapped werden können (inkl. Beispiel im README)
   * Erweiterung der Beispiele im README, um die Wettervorhersage für die nächsten 3 Tage auszulesen.
+  * Bietet Templates für Item-Strukturen
+
 * dashbutton:
   * Nutzt jetzt das pypi "kamene" Paket, das scapy-python3 "beerbt". Vermeidet so eine Warnung beim Start!
+
 * database
   * Anzeige der Anzahl der Datensätze pro Tag
   * neue Funktion countall für item.db, die die Anzahl aller Datensätze zählt. Integration dieser in das WebInterface über neuen Button
@@ -90,6 +97,7 @@
   * Button für den Start eines Datenbank-Cleanups (löscht alle Einträge, für die es kein Item mehr gibt) in Web-GUI integriert
   * Neue `countall` Funktion (gibt die Gesamtanzahl der Logeinträge für ein Item zurück)
   * Neue `integrate` Funktion
+
 * dlms
   * logging aktualisiert
   * Konvertierungsfunktionen bug bereinigt
@@ -97,48 +105,64 @@
   * plugin.yaml erweitert
   * erstmalige Abfrage des Smartmeters erfolgt nun direkt nach Plugin-Start
   * Berücksichtigung von lib.shtime
+
 * drexelundweiss:
   * Beim Updaten eines Readonly-Items wird dessen Wert abgefragt
   * interne Anpassungen im Plugin (Metadaten, Logging, Initialisierung)
+
 * ebus
   * Plugin auf SmartPlugin umgestellt
+
 * gpio:
   * Bereitstellung eines Webinterface im Backend
   * Logging verbessert
+
 * homematic
   * Source Angaben um Device Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
+
 * knx
   * Source Angaben um Gruppen-Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
   * dpt 17.001 hinzugefügt (Szenennummer 1-64)
+
 * nuki
   * noWait Flag ist jetzt konfigurierbar
   * Anpassungen des Loggings (Text)
   * Web Interface mit Schaltfunktion
   * Kleiner Fix für Exceptions bei 503er Fehlern von der Nuki Bridge
+
 * operationlog
   * Metadaten des Plugins angelegt
   * Einstellung `logger` hinzugefügt um in einen konfigurierten Standard-Logger zusätzlich zu loggen
+
 * openweathermap
   * Neues Plugin
+
 * pushbullet
   * API Beschreibung in plugin.yaml ergänzt
+
 * slack:
   * neues Benachrichtigungs-Plugin hinzugefügt
   * Slack steht für „Searchable Log of All Conversation and Knowledge“ (dt. durchsuchbares Protokoll aller Konversationen und des Wissens)
   * Sofort-Nachrichten mit programmierbarem Text an die Slack Arbeitsgruppen senden
   * Unterstützt bei der Überwachung definierter Ereignisse
+
 * stateengine:
   * Neues Plugin, das dem ehemeligen AutoBlind Plugin entspricht (siehe oben) welches einen besseren Namen bekommen hat
+  * Bietet Templates für Item-Strukturen
+
 * webservices
   * neuer Parameter für items und itemsets der mit "?mode=..." (val oder full) angehängt werden muss. Der Parameter sorgt dafür, dass die in dem Items konfigurierten Werte für webservices_data ignoriert werden und das zurückgeliefert wird, was in mode steht
+
 * withings_health (ehemals nokia_health)
   * Umbenennung des Plugins und der Parameter wegen Rückübernahme durch Withings
   * Neuimplementierung für OAuth2, und Version 1.0.0-1.1.0 des Nokia Pypi Pakets. **Achtung:** es müssen 4 neue Items erstellt werden. withings_type: access_token, token_expiry, token_type, refresh_token. Diese müssen mit dem Attribut cache als File, oder in einer Datenbank (sqlite, database plugin) zwischengespeichert werden, da sonst das Plugin nach SHNG Neustart erneut OAuth2 durchlaufen muss!
   * Durchlauf des OAuth2 Prozesses von der WebGUI gegen (lokale) Callback-URL (ebenfalls via WebGUI)
   * Englische Version der WebGUI
+
 * xiaomi: 
   * Umbenennung des Plugins von "xiaomi" nach "miflora" 
   * Umbenennung der Itemattribute von "xiaomi_data_type" zu "miflora_data_type"
+
 * xmpp:
   * Einstellung `use_ipv6` hinzugefügt über die IPv6 deaktiviert werden kann (Default ist IPv6 aktiv)
   * Einstellung `plugins` hinzugefügt über die zusätzliche Plugins geladen werden können (z.B. Multi User Chat XEP-45)
