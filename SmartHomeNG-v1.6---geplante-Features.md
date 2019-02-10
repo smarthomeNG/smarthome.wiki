@@ -124,6 +124,16 @@
   * Source Angaben um Gruppen-Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
   * dpt 17.001 hinzugefügt (Szenennummer 1-64)
 
+* mail
+  * Plugin aufgeteilt um dem SmartHomeNG Standard zu entsprechen (1 Plugin Klasse je Plugin). 
+  * Neue Plugins sind **mailrcv** und **mailsend**
+
+* mailrcv
+  * Neues Plugin zum empfangen von Mails. Ist Multi-Instance fähig
+
+* mailsend
+  * Neues Plugin zum senden von Mails. Ist Multi-Instance fähig
+
 * nuki
   * noWait Flag ist jetzt konfigurierbar
   * Anpassungen des Loggings (Text)
