@@ -160,6 +160,10 @@
   * Neues Plugin, das dem ehemeligen AutoBlind Plugin entspricht (siehe oben) welches einen besseren Namen bekommen hat
   * Bietet Templates für Item-Strukturen
 
+* visu_websocket:
+  * Erweitert um ``.property.<attributname>`` Damit ist es möglich Attribute direkt in der SmartVISU anzuzeigen, 
+    also z.B. ``Schlafzimmer.Fernseher.property.last_change``
+
 * webservices
   * neuer Parameter für items und itemsets der mit "?mode=..." (val oder full) angehängt werden muss. Der Parameter sorgt dafür, dass die in dem Items konfigurierten Werte für webservices_data ignoriert werden und das zurückgeliefert wird, was in mode steht
 
