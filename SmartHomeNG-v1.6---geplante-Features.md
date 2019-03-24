@@ -123,6 +123,7 @@
 * knx
   * Source Angaben um Gruppen-Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
   * dpt 17.001 hinzugefügt (Szenennummer 1-64)
+  * dpt 18.001 hinzugefügt (Szenen-Kontrolle 1-64=abrufen, 129-192=speichern)
 
 * mail
   * Plugin aufgeteilt um dem SmartHomeNG Standard zu entsprechen (1 Plugin Klasse je Plugin). 
