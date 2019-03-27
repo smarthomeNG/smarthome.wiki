@@ -52,9 +52,35 @@
   * admin:
     * Experimentelle Version eines Admin Moduls hinzugefügt
 
-### Plugins (neue Plugins und Pluginerweiterungen): 
+
+### Plugins - neue Plugins: 
+
 * Alexa4p3:
   * Neues Plugin, dass das alte Alexa Plugin in Release 1.6 ablösen wird. Das Plugin kommt mit V3 der Payload Daten klar und sollte zu V2 rückwärtskompatibel sein!
+
+* jsonread
+  * Neues Plugin: json parser plugin basierend auf jq
+    This is a generic JSON to smarthome plugin. Fetch any JSON encoded data via http(s) or from a file, 
+    extract the interesting data and feed the values to smarthome items.
+
+* mailrcv
+  * Neues Plugin zum empfangen von Mails. Ist Multi-Instance fähig
+
+* mailsend
+  * Neues Plugin zum senden von Mails. Ist Multi-Instance fähig
+
+* slack:
+  * neues Benachrichtigungs-Plugin hinzugefügt
+  * Slack steht für „Searchable Log of All Conversation and Knowledge“ (dt. durchsuchbares Protokoll aller Konversationen und des Wissens)
+  * Sofort-Nachrichten mit programmierbarem Text an die Slack Arbeitsgruppen senden
+  * Unterstützt bei der Überwachung definierter Ereignisse
+
+* stateengine:
+  * Neues Plugin, das dem ehemeligen **autoblind** Plugin entspricht (siehe oben) welches einen besseren Namen bekommen hat
+  * Bietet Templates für Item-Strukturen
+
+
+### Plugins - Plugin Erweiterungen: 
 
 * avm: 
   * CURL zum Test von AHA Devices als Codekommentar hinzugefügt
@@ -66,9 +92,6 @@
   * Plugin "restartable" in plugin.yaml hinzugefügt
   * Reconnect (Internet) und Reboot (AVM Device) Buttons in WebIF hinzugefügt
   * Unterstützung für HKR Module (FritzDECT301)
-
-* autoblind:
-  * Das Plugin wurde zu StateEngine umbenannt (siehe unten)
 
 * backend:
   * Logik-Seite:
@@ -120,11 +143,6 @@
 * homematic
   * Source Angaben um Device Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
 
-* jsonread
-  * Neues Plugin: json parser plugin basierend auf jq
-    This is a generic JSON to smarthome plugin. Fetch any JSON encoded data via http(s) or from a file, 
-    extract the interesting data and feed the values to smarthome items.
-
 * knx
   * Source Angaben um Gruppen-Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
   * dpt 17.001 hinzugefügt (Szenennummer 1-64)
@@ -133,12 +151,6 @@
 * mail
   * Plugin aufgeteilt um dem SmartHomeNG Standard zu entsprechen (1 Plugin Klasse je Plugin). 
   * Neue Plugins sind **mailrcv** und **mailsend**
-
-* mailrcv
-  * Neues Plugin zum empfangen von Mails. Ist Multi-Instance fähig
-
-* mailsend
-  * Neues Plugin zum senden von Mails. Ist Multi-Instance fähig
 
 * nuki
   * noWait Flag ist jetzt konfigurierbar
@@ -155,16 +167,6 @@
 
 * pushbullet
   * API Beschreibung in plugin.yaml ergänzt
-
-* slack:
-  * neues Benachrichtigungs-Plugin hinzugefügt
-  * Slack steht für „Searchable Log of All Conversation and Knowledge“ (dt. durchsuchbares Protokoll aller Konversationen und des Wissens)
-  * Sofort-Nachrichten mit programmierbarem Text an die Slack Arbeitsgruppen senden
-  * Unterstützt bei der Überwachung definierter Ereignisse
-
-* stateengine:
-  * Neues Plugin, das dem ehemeligen AutoBlind Plugin entspricht (siehe oben) welches einen besseren Namen bekommen hat
-  * Bietet Templates für Item-Strukturen
 
 * visu_websocket:
   * Erweitert um ``.property.<attributname>`` Damit ist es möglich Attribute direkt in der SmartVISU anzuzeigen, 
@@ -188,6 +190,7 @@
   * Einstellung `plugins` hinzugefügt über die zusätzliche Plugins geladen werden können (z.B. Multi User Chat XEP-45)
   * Einstellung `join` hinzugefügt über die eingestellt werden kann in welche Gruppen-Chats automatisch beigetreten wird
   * Implementierung eines Standard-Log-Handlers um Logs via XMPP an einen XMPP-Server zu schicken
+
 
 ### Dokumentation
 
