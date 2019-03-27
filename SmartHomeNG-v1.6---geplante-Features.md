@@ -120,6 +120,11 @@
 * homematic
   * Source Angaben um Device Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
 
+* jsonread
+  * Neues Plugin: json parser plugin basierend auf jq
+    This is a generic JSON to smarthome plugin. Fetch any JSON encoded data via http(s) or from a file, 
+    extract the interesting data and feed the values to smarthome items.
+
 * knx
   * Source Angaben um Gruppen-Adressen erweitert (zur Anzeige im Backend und Nutzung in Logiken)
   * dpt 17.001 hinzugefügt (Szenennummer 1-64)
