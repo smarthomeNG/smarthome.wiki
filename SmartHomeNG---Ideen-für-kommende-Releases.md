@@ -1,4 +1,4 @@
-# Ideen für neue Features für das Release 1.6
+# Ideen für neue Features für das Release 1.7 (und danach)
 
 Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features ihren Weg in diese SmartHomeNG Version finden. Einige Features schaffen es vielleicht erst in spätere Releases oder stellen sich als nicht umsetzbar heraus.
 
@@ -15,29 +15,38 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 ## Module
 
-* mqtt: Neues Modul, um die Kernfunktionalität von MQTT für mehrere Plugins zugänglich zu machen; MQTT v5 Kompatibilität
-* database: Neues Modul, um Funktionen für den Zugriff auf Datenbanken bereitzustellen (`lib/db.py` wird zum Modul, das `database`-Plugin wird es dann nutzen)
+### mqtt
+
+* Neues Modul, um die Kernfunktionalität von MQTT für mehrere Plugins zugänglich zu machen; MQTT v5 Kompatibilität
 
 
-## Plugins
+### database
 
-### Backend Plugin
+* Neues Modul, um Funktionen für den Zugriff auf Datenbanken bereitzustellen (`lib/db.py` wird zum Modul, das `database`-Plugin wird es dann nutzen)
+
+
+### Admin Interface
 
 * Items:
   * Items zur Laufzeit erstellen, umbenennen und löschen
 * Logiken:
   * Anzeige- u. Editiermöglichkeit für User-Parameter
 * Plugins:
-  * Konfiguration von Plugins
+  * Neues Websocket Plugin, welches nicht nur 1 Anfrage zur Zeit bearbeiten kann
 * Szenen:
   * Reload Möglichkeit für Szenen
   * Editor für Szenen Konfiguration
   * Anlegen und Löschen von Szenen
 * Logging:
-  * Konfiguration des Loggings
+  * Weitere Konfiguration des Loggings
 
 
 &nbsp;
+
+## Plugins
+
+Yet to come
+
 
 # Ideen für neue Features für das Release 1.x
 
