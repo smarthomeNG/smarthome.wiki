@@ -125,6 +125,10 @@
   * Neue `countall` Funktion (gibt die Gesamtanzahl der Logeinträge für ein Item zurück)
   * Neue `integrate` Funktion
 
+* datalog:
+  * Initialisierung auf aktuelle API umgestellt (kwargs, args)
+  * Konfiguration der Dateien (`filepatterns`) und Patterns (`logpatterns`) nur noch via YAML-Format möglich (default funktioniert weiterhin)
+
 * dlms
   * logging aktualisiert
   * Konvertierungsfunktionen bug bereinigt
