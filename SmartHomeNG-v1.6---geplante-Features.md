@@ -23,8 +23,8 @@
   * Templates für Item-Strukturen implementiert
     * können in Plugins definiert werden (Metadaten in plugin.yaml)
     * können individuell definiert werden (../etc/struct.yaml)
-
-
+  * sh.find_items(confattribute) und sh.find_children(parent, confattribute) erweitert 
+    auf Berücksichtigung der eventuell vorhandenen Instanz Kennung.
 
 * Logiken:
   * Handling korrigiert, wenn Items nicht existieren, die in Szenendefinitionen verwendet werden
