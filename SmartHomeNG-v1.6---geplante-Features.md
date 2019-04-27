@@ -8,14 +8,7 @@ eingesehen werden.
 
 
 ### Core:
-* Vor der Initialisierung prüft SmartHomeNG ob die in requirements/base.txt beschriebenen Python Packages installiert sind und bricht ab, falls nicht.
-* Requirement für das requests package auf >=2.20.0 heraufgesetzt (wg. CVE-2018-18074)
-* Bugfix für die Initialisierung von env.system.start
 * Items:
-  * Funktionen des Python time-Packages können nun in eval genutzt werden.
-  * Werte der Items (z.B. ```var = item1()```) werden als Deep-Copy ausgeliefert, um bei dicts und lists bei Änderungen an ```var``` ungewünschte Änderungen innerhalb des Items zu verhindern. 
-  * Wenn dict-Items ihren Wert als String zugewiesen bekommen (z.B. ```item1("{'k1': 'v1', 'k2: 'v2}")```) werden jetzt auch numerische Keys (z.B. ```item2("{1: 'v1', 2: 'v2}")```) richtig verarbeitet.
-  * Properties **enforce_updates** (r/w), **trigger** (r/w) und **eval** (r/w) implementiert (die ersten drei primär um dem Plugin stateengine (ehemals autoblind) den Verzicht des Zugriffs auf private Variablen zu ermöglichen)
   * Public Properties für items implementiert. Sie sind über ```sh.<Item-Pfad>.property.<Property-Name>``` zugänglich. Folgende Properties sind bisher implementiert:
     * enforce_updates (bool, r/w)
     * eval (str, r/w)
@@ -33,7 +26,8 @@ eingesehen werden.
     auf Berücksichtigung der eventuell vorhandenen Instanz Kennung.
 
 * Logiken:
-  * Handling korrigiert, wenn Items nicht existieren, die in Szenendefinitionen verwendet werden
+  * ...
+
 * Plugins:
   * Fehlgeschlagener Import von Python Packages in Plugins wird mit einer sinnvollen Fehlermeldung abgefangen und das Plugin wird nicht geladen
   * Bei Multi-Instanz Plugins wird der Name der Plugin-Instanz automatisch zum Logtext hinzugefügt (Voraussetzung: Im Smartplugin wird die Anweisung ```self.logger = logging.getLogger(__name__)``` weggelassen.
@@ -50,17 +44,9 @@ eingesehen werden.
   * Beispiel Plugin unter dev/sample_plugin aktualisiert
   * Exception Handling für run() und stop() Methode. Bisher wurden Exceptions, die nicht innerhalb der Methoden gehandled wurden ignoriert (unterdrückt).
 
-* lib.shtime erweitert
-* lib.shpypi hinzugefügt (zur Prüfung von Requirements und der Abfrage von Informationen von pypi.org)
-* Bugfix für den Interactive Mode
 
 * Module:
-  * Fehlgeschlagener Import von Python Packages in Modulen wird mit einer sinnvollen Fehlermeldung abgefangen und das Plugin wird nicht geladen
-  * http:
-    * Wechsel auf WebFonts von Font Awesome, wegen Problemen in der Darstellung mit Bootstrap 4.1.2
-    * Updates der 3rd Party Komponenten
-  * admin:
-    * Experimentelle Version eines Admin Moduls hinzugefügt
+  * ...
 
 
 ### Plugins - neue Plugins: 
