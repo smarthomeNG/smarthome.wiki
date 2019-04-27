@@ -1,3 +1,9 @@
+# Release Notes für SmartHomeNG v1.6
+
+Die Version 1.6 ist noch nicht released. Teile des Release-Steckbriefs sind jedoch bereits in die Release
+Notes in der User Dokumentation überführt. Dieser Teil der Release Notes kann [in den Sources der User-Doku](https://raw.githubusercontent.com/smarthomeNG/smarthome/develop/doc/user/source/release/1_6.rst) 
+eingesehen werden.
+
 # Release-Steckbrief für SmartHomeNG v1.6
 
 
