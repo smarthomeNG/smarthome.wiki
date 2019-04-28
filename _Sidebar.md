@@ -31,7 +31,7 @@
 #### Work in Progress und Planungen
 
 * [[Steckbrief für v1.6|SmartHomeNG-v1.6---geplante-Features]]
-* [[Release Notes für v1.6 (Anwender-Doku, work in progress) |https://raw.githubusercontent.com/smarthomeNG/smarthome/develop/doc/user/source/release/1_6.rst]]
+* [[Release Notes (Anwender-Doku) |https://raw.githubusercontent.com/smarthomeNG/smarthome/develop/doc/user/source/release/1_6.rst]]
 * [[Ideen für v1.6 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
 
 #### Wünsche von Anwendern
