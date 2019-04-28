@@ -41,5 +41,4 @@ Weitere Ergänzungen bitte unten auf dieser Wiki Seite eintragen.
   * ...
 
 * Entwickler Dokumentation
-  * Plugin-API Dokumentation erweitert
-  * Item-API Dokumentation erweitert
+  * ...
