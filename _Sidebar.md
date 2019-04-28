@@ -32,7 +32,7 @@
 
 * [[Steckbrief für v1.6|SmartHomeNG-v1.6---geplante-Features]]
 * [[Release Notes (Anwender-Doku) |https://raw.githubusercontent.com/smarthomeNG/smarthome/develop/doc/user/source/release/1_6.rst]]
-* [[Ideen für v1.6 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
+* [[Ideen für v1.7 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
 
 #### Wünsche von Anwendern
 
