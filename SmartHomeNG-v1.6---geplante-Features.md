@@ -6,7 +6,7 @@
 - Evtl: Absicherung der Webinterfaces der Plugins um JWT Token erweitern (damit man da nicht per Basic Auth nochmal anmelden muss) Kann aber auch in die v1.7
 - ~~Websockets schließen, wenn man die Seite mit den Grafen verlässt~~
 - ~~Plugin-spezifische Logik Parameter~~
-- Developer Doku: Nachschauen, warum in usrlocal\smarthome\doc\developer\source\core_modules.rst Zeile 38 xxxxxx steht
+- ~~Developer Doku: Nachschauen, warum in usrlocal\smarthome\doc\developer\source\core_modules.rst Zeile 38 xxxxxx steht~~
 - ~~Developer Doku: Modul "Dummy" entsorgen~~
 - Developer Doku: Restliche Meldungen beim Bau der Doku prüfen
 
