@@ -7,7 +7,7 @@
 - ~~Websockets schließen, wenn man die Seite mit den Grafen verlässt~~
 - ~~Plugin-spezifische Logik Parameter~~
 - Developer Doku: Nachschauen, warum in usrlocal\smarthome\doc\developer\source\core_modules.rst Zeile 38 xxxxxx steht
-- Developer Doku: Modul "Dummy" entsorgen
+- ~~Developer Doku: Modul "Dummy" entsorgen~~
 - Developer Doku: Restliche Meldungen beim Bau der Doku prüfen
 
 # Release Notes für SmartHomeNG v1.6
