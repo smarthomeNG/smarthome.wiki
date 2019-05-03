@@ -1,6 +1,6 @@
 ## Restarbeiten zum Release
 
-- Ursache für dunkle Linien in p-table Elementen finden 
+- ~~Ursache für dunkle Linien in p-table Elementen finden~~
 - ~~Spaltenbreiten anpassen, bspw läuft ein Plugin mit Namen wlan_repeater_1750_garage in die nächste Spalte und überlagert dort den Text!~~
 - ~~JWT Renewal implementieren (würde ich noch gerne): Wenn die Hälfte der Lebensdauer des Token um ist, fordert die GUI ein neues Token an. Damit würde bei richtiger Konfiguration der Dauer das Login nicht mehr unerwartet ablaufen~~
 - Evtl: Absicherung der Webinterfaces der Plugins um JWT Token erweitern (damit man da nicht per Basic Auth nochmal anmelden muss) Kann aber auch in die v1.7
@@ -8,7 +8,9 @@
 - ~~Plugin-spezifische Logik Parameter~~
 - ~~Developer Doku: Nachschauen, warum in usrlocal\smarthome\doc\developer\source\core_modules.rst Zeile 38 xxxxxx steht~~
 - ~~Developer Doku: Modul "Dummy" entsorgen~~
-- Developer Doku: Restliche Meldungen beim Bau der Doku prüfen
+- ~~Developer Doku: Restliche Meldungen beim Bau der Doku prüfen~~
+- Letzte französische Übersetzungen von Foxy einarbeiten
+- Komponenten Update für shngadmin (speziell jquery & tar)
 
 # Release Notes für SmartHomeNG v1.6
 
