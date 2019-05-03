@@ -11,7 +11,7 @@
 - ~~Developer Doku: Restliche Meldungen beim Bau der Doku prüfen~~
 - Letzte französische Übersetzungen von Foxy einarbeiten
 - Komponenten Update für shngadmin (speziell jquery & tar)
-- Screenshots der Admin-Interface Doku aktualisieren
+- ~~Screenshots der Admin-Interface Doku aktualisieren~~
 
 # Release Notes für SmartHomeNG v1.6
 
