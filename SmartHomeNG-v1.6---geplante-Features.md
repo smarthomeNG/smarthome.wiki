@@ -10,7 +10,7 @@
 - ~~Developer Doku: Restliche Meldungen beim Bau der Doku prüfen~~
 - ~~Screenshots der Admin-Interface Doku aktualisieren~~
 - ~~Komponenten Update für shngadmin (speziell jquery & tar)~~
-- Letzte französische Übersetzungen von Foxy einarbeiten
+- ~~Letzte französische Übersetzungen von Foxi einarbeiten~~
 - Evtl: Absicherung der Webinterfaces der Plugins um JWT Token erweitern (damit man da nicht per Basic Auth nochmal anmelden muss) Kann aber auch in die v1.7
 
 # Release Notes für SmartHomeNG v1.6
