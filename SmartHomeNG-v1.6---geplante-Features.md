@@ -36,6 +36,7 @@ Catch an error in ``lib.daemon`` where PID read yields a malformed process id an
   * ...
 
 * Plugins:
+
   * Telegram: Added a plugin parameter ``pretty_thread_names`` that defaults to True for a clearer naming of the sub Threads.
     * updater --> Telegram Updater
     * dispatcher --> Telegram Dispatcher
@@ -43,6 +44,10 @@ Catch an error in ``lib.daemon`` where PID read yields a malformed process id an
     * cryptic-id_1 --> Telegram Worker 1
     * cryptic-id_2 --> Telegram Worker 2
     * cryptic-id_3 --> Telegram Worker 3
+
+  * mqtt: Bugfix
+
+  * knx: Bugfix for knx_cache and knx_init with mutlitple GAs
 
 * Module:
   * ...
