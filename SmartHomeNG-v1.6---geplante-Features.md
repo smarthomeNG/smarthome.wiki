@@ -26,6 +26,9 @@ Weitere Ergänzungen bitte unten auf dieser Wiki Seite eintragen.
 
 
 ### Core:
+
+Catch an error in ``lib.daemon`` where PID read yields a malformed process id and warn about a possible file system problem (especially with Raspberry Pi and SD cards)
+
 * Items:
   * ...
 
@@ -33,7 +36,13 @@ Weitere Ergänzungen bitte unten auf dieser Wiki Seite eintragen.
   * ...
 
 * Plugins:
-  * ...
+  * Telegram: Added a plugin parameter ``pretty_thread_names`` that defaults to True for a clearer naming of the sub Threads.
+    * updater --> Telegram Updater
+    * dispatcher --> Telegram Dispatcher
+    * cryptic-id_0 --> Telegram Worker 0
+    * cryptic-id_1 --> Telegram Worker 1
+    * cryptic-id_2 --> Telegram Worker 2
+    * cryptic-id_3 --> Telegram Worker 3
 
 * Module:
   * ...
