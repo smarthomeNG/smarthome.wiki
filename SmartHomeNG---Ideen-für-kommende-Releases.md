@@ -6,10 +6,11 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 * Core rework: Weitere Methoden von bin/smarthome in die entsprechenden libs (lib.item, lib.plugin, ...) verschieben
 * Prüfung der Python Requirements vor dem Systemstart
-* Neue Netzwerk Library
+* Neue Netzwerk Library (lib.network), API festlegen und Umstellen von Plugins
 * Items zur Laufzeit erstellbar, umbenennbar und löschbar machen
 * Schreibender Zugriff auf Konfigurationsdateien (yaml) - Bisher ist ein schreibender Zugriff nur für /etc/logic.yaml über das neue Logics-API implementiert.
 * Mac OS Kompatibilität für SmartHomeNG
+* Windows Kompatibilität für SmartHomeNG
 * Reload Möglichkeit der Logging Konfiguration zur Laufzeit
 
 
@@ -39,7 +40,8 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
   * Anlegen und Löschen von Szenen
 * Logging:
   * Weitere Konfiguration des Loggings
-
+* Python eval Ausdrücke live testen
+* Python Logik code live testen
 
 &nbsp;
 
