@@ -47,7 +47,9 @@ Catch an error in ``lib.daemon`` where PID read yields a malformed process id an
 
   * mqtt: Bugfix
 
-  * knx: Bugfix for knx_cache and knx_init with mutlitple GAs
+  * knx: (Bugfix) for knx_cache and knx_init with mutlitple GAs
+    Changed definitions to allow lists of GAs for knx_cache and knx_init too 
+    (to allow knx_listen with multiple GAs and initialisation of value
 
 * Module:
   * ...
