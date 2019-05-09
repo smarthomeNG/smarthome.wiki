@@ -9,8 +9,9 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 * Neue Netzwerk Library (lib.network), API festlegen und Umstellen von Plugins
 * Items zur Laufzeit erstellbar, umbenennbar und löschbar machen
 * Schreibender Zugriff auf Konfigurationsdateien (yaml) - Bisher ist ein schreibender Zugriff nur für /etc/logic.yaml über das neue Logics-API implementiert.
-* Mac OS Kompatibilität für SmartHomeNG
-* Windows Kompatibilität für SmartHomeNG
+* Mac OS + Windows Kompatibilität für SmartHomeNG
+  Dazu Erweiterung der plugin.yaml um bestimmte Plattformen auszuschliessen. 
+  Beispiel: Ein Plugin das GPIO des Raspi nutzt, wird nicht auf einem normalen Linux, Mac oder Windows ohne GPIO laufen.
 * Reload Möglichkeit der Logging Konfiguration zur Laufzeit
 
 
