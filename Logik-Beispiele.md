@@ -3,8 +3,6 @@ Außer auf dieser Seite gibt es eine Reihe von Beispiellogiken in der [Anwender 
 
 ## Simple Beispiele
 * [Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM) -<br>
-* [Anzahl-eingeschaltete-Lampen-ermitteln](Anzahl-eingeschaltete-Lampen-ermitteln) ?
-* [Gleichzeitiges Ein- oder Ausschalten](https://www.smarthomeng.de/gleichzeitiges-ein-oder-ausschalten)
 * [Add Phonebook Entry (Asterisk/Snom)](Phonebook) ?
 * [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU) ?
 * [Weather-Underground (wunderground)](https://www.smarthomeng.de/user/plugins_doc/config/wunderground.html) ist jetzt ein Plugin
