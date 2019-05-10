@@ -5,7 +5,6 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - Rechteverwaltung auf User und Gruppenbasis für externen Zugriff
 - Generisches REST API um andere Visu oder zusätzliche Programme einbinden zu können
 - Mehrere Instanzen
-- Item Schablonen (Templates) für Plugins (was ist dafür im Core zu tun? msinn)
 - Multihost Modus (was auch immer das genau heißt?)
 - Gesundheitsprüfung mit Benutzerhinweis
 - Fehlertoleranz (was meint das? msinn)
@@ -26,7 +25,6 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - wetter.at
 
 ## Änderungen im Kern
-- Log-level während der Laufzeit änderbar (--> Backend-Plugin)
 - Items während der Laufzeit ändern, neu erstellen oder löschen
 
 ## Änderungen in Plugins
