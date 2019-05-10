@@ -11,7 +11,7 @@
 
 # Entwicklerdokumentation
 
-Seit Release v1.3 steht eine englischsprachige Entwickler-Dokumentation unter [www.smarthomeNG.de](http://www.smarthomeNG.de) zur Verfügung.
+Seit Release v1.3 steht eine englischsprachige Entwickler-Dokumentation unter [www.smarthomeNG.de](http://www.smarthomeNG.de/developer) zur Verfügung.
 
 
 ***
