@@ -12,8 +12,6 @@
       * [[Liste weiterer Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]]
    * Logiken
       * [[Beispiele|Logik-Beispiele]]
-   * [[Logging|https://www.smarthomeng.de/user/konfiguration/logging.html]]
-      * [[Best Practices|https://www.smarthomeng.de/user/konfiguration/logging_best_practices.html]]
 * [[Startphase von SmartHomeNG|https://www.smarthomeng.de/startphase-von-smarthomeng]]
 * [[Fehlersuche|https://www.smarthomeng.de/wie-gehe-ich-vor-wenn-die-installation-nicht-funktioniert-wie-sie-soll]]
 
