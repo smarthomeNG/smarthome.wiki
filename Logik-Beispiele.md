@@ -5,7 +5,6 @@ Außer auf dieser Seite gibt es eine Reihe von Beispiellogiken in der [Anwender 
 * [Schreiben der Fritzbox Anruferliste in eine CSV Datei](AVM) -<br>
 * [Add Phonebook Entry (Asterisk/Snom)](Phonebook) ?
 * [Szenen](Einfache-Szenensteuerung-für-SmartHome.py-mit-smartVISU) ?
-* [Weather-Underground (wunderground)](https://www.smarthomeng.de/user/plugins_doc/config/wunderground.html) ist jetzt ein Plugin
 
 &nbsp;X = Wird in Anwenderdokumentation übernommen<br>
 &nbsp;- = Wird nicht in Anwenderdokumentation übernommen (bleibt auf dieser Wiki Seite)
