@@ -24,8 +24,6 @@ Seit Release v1.3 steht eine englischsprachige Entwickler-Dokumentation unter [w
 
 [[Write a Plugin in 5 minutes|Write-a-plugin-5-minutes]]
 
-[Das "SmartPlugin" (ab SmartHomeNG Release 1.2)](SmartPlugin)
-
 
 ## Git Workflow und Release-Management
 
