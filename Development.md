@@ -22,8 +22,6 @@ Seit Release v1.3 steht eine englischsprachige Entwickler-Dokumentation unter [w
 
 [[Eclipse zum Debuggen von Logiken und Plugins|Logik-Programmierung-mit-Eclipse-und-Remote-Debug-auf-SmartHomeNG]]
 
-[[Write a Plugin in 5 minutes|Write-a-plugin-5-minutes]]
-
 
 ## Git Workflow und Release-Management
 
