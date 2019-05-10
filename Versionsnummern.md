@@ -11,29 +11,50 @@ Die Patch-Versionen werden nur bei Bugfixes nach einem Release verwendet. (siehe
 ## Versionsnummern in Plugins
 
 Innerhalb der Plugins wird das gleiche Schema für die Versionsnummern verwendet wie im Kern("x.y.z").
-Allerding ist hier die Bedeutung der einzelnen Zahlen eine andere: 
-X und y stehen für die Version des SmartHomeNG mit der das Plugin getestet wurde. z ist die fortlaufende Versionsnummer des Plugins. 
-X und y werden beim Release von SmartHomeNG auf die Version erhöht wenn das Plugin mit der neuen Version des Kerns getestet und lauffähig ist. 
 
-Beispiel:
-- Kern 1.1.
-- Plugin 1.1.42
+Der in der Vergangenheit genutzte Zusammenhang, dass X und Y der Version von SmartHomeNG entsprechen ist nicht mehr notwendig. Dieser Zusammenhang wird über zwei Angaben in den Metadaten (plugin.yaml) hergestellt.
 
-wird nach einem Kern update zu 
-- Kern 1.2. 
-- Plugin 1.2.42 
+Neben der Versionsnummer, können in den Metadaten die minimale und die maximale SmartHomeNG Core Version angegeben werden, zu denen das Plugin kompatibel ist:
 
-wird dann an dem Plugin weitergearbeitet, so erhöht sich die letzte Stelle der Versionsnummer.
-- Kern 1.2. 
-- Plugin 1.2.43 
+```
+plugin:
+    version: 1.5.6                 # Plugin version
+    sh_minversion: 1.5             # minimum shNG version to use this plugin
+#   sh_maxversion:                 # maximum shNG version to use this plugin (leave empty if latest)
+```
 
-Damit die Versionsnummer auslesbar ist, muss diese in einer Variable `PLUGIN_VERSION` der Klasse gespeichert werden:
+Damit die Versionsnummer aus dem Source Code auslesbar ist, muss diese in einer Variable `PLUGIN_VERSION` der Klasse gespeichert werden:
 ```
 from lib.model.smartplugin import SmartPlugin
 
 class MyPlugin(SmartPlugin):
-   ALLOW_MULTIINSTANCE = False
    PLUGIN_VERSION="1.1.22"
 
 ```
-Diese Versionsnummer wird beim laden des Plugins automatisch ausgelesen, geprüft und in den Plugin-Items hinterlegt. 
+Diese Versionsnummer wird beim laden des Plugins automatisch ausgelesen und gegen die Versionsangabe in den Metadaten geprüft.
+
+
+## Versionen für Releases
+
+Versionen entsprechen grundsätzlich der Versionsnummer des Kerns (<major>.<minor>.<patch>). Das gilt auch für Releaeses des Plugin-Repositories.
+
+Wenn ein reines Release für das Plugin Repository erfolgt, erhält es die selbe Major- und Minor-Version wie das aktuelle Core-Release. Als Patch-Version wird die nächst höhere (bisher nicht vergebene) Patch-Nummer verwendet. Falls später ein Patch-Release des Core erfolgen soll, erhält es die nächst höhere bisher nicht vergebene Patch-Nummer.
+
+**Beispiel**:
+
+  Release:
+  - Core: 1.6
+  - Plugins: 1.6
+
+  Core Patch-Release:
+  - Core: 1.6.1
+  - Plugins: Bleiben bei 1.6, es sei denn, es erfolgt auch ein Release mit Veränderungen bei Plugins, dann 1.6.1
+
+  Plugin-Release:
+  - Core: Bleibt unverändert bei 1.6.1
+  - Plugins: 1.6.2
+
+  Weiteres Core Patch-Release:
+  - Core: 1.6.3
+  - Plugins: Bleiben bei 1.6.2, es sei denn, es erfolgt auch ein Release mit Veränderungen bei Plugins, dann 1.6.3
+
