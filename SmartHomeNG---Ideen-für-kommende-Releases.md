@@ -52,7 +52,7 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 ## Plugins
 
-Yet to come
+* SNMP Plugin
 
 
 # Ideen für neue Features für das Release 1.x
