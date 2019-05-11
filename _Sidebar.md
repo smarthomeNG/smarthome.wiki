@@ -2,7 +2,7 @@
 ### [[Anwender Doku|https://www.smarthomeng.de/user]]
 ### [[Entwickler Doku|https://www.smarthomeng.de/developer]]
 
-Ältere Artikel
+### Ältere Artikel
 
 Items
    * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
@@ -34,5 +34,7 @@ Logiken
 #### Wünsche von Anwendern
 
 * [[Wunschliste|Wunschliste]]
+
+***
 
 #### [[Entwicklung|Development]]
