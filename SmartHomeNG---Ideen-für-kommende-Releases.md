@@ -21,6 +21,7 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 * Items:
   * Items zur Laufzeit erstellen, umbenennen und löschen
+  * Items "abonnieren"
 * Logiken:
   * Anzeige- u. Editiermöglichkeit für User-Parameter
 * Plugins:
