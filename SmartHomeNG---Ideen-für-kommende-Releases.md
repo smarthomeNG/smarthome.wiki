@@ -17,16 +17,6 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 
 ## Module
 
-### mqtt
-
-* Neues Modul, um die Kernfunktionalität von MQTT für mehrere Plugins zugänglich zu machen; MQTT v5 Kompatibilität
-
-
-### database
-
-* Neues Modul, um Funktionen für den Zugriff auf Datenbanken bereitzustellen (`lib/db.py` wird zum Modul, das `database`-Plugin wird es dann nutzen)
-
-
 ### Admin Interface
 
 * Items:
@@ -45,6 +35,20 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 * Python Logik code live testen
 
 &nbsp;
+
+### http
+
+* Absicherung der Webinterfaces der Plugins um JWT Token erweitern (damit man da nicht per Basic Auth nochmal anmelden muss)
+
+### mqtt
+
+* Neues Modul, um die Kernfunktionalität von MQTT für mehrere Plugins zugänglich zu machen; MQTT v5 Kompatibilität
+
+
+### database
+
+* Neues Modul, um Funktionen für den Zugriff auf Datenbanken bereitzustellen (`lib/db.py` wird zum Modul, das `database`-Plugin wird es dann nutzen)
+
 
 ## Plugins
 
