@@ -13,9 +13,10 @@ Oft wird für die Visu oder andere Trigger ein regelmäßiges Aufrufen eines Ite
 Hierfür ist ein reines "cycle" nicht ausreichend, es wird noch eine eval-Konfiguration benötigt:
 
 ```
-cycle = 7200 = update
-enforce_updates = true
-eval = self() if value == "update" else value
+beispiel_item:
+    cycle: 7200 = update
+    enforce_updates: True
+    eval: self() if value == "update" else value
 ```
 
 Der Wert "update" kann natürlich beliebig geändert werden, muss aber konsistent mit der Angabe im eval-Abschnitt sein.
