@@ -29,6 +29,12 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 ### Plugins - Plugin Erweiterungen: 
 
+* helios:
+  * Remove startup error (cycle conversion from num to int fails)
+  * Make the data reading/writing 10 times faster (by error 70 instead of 7ms were used in the past)
+  * Changed logging of unknown received data (e.g. from noise on bus) to 'info' level
+  * Adjusted items.yaml to latest stand, some values are still under development
+
 * <Plugin Name>:
   * ...
 
