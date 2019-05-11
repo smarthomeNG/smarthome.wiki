@@ -1,7 +1,7 @@
 ![Image](assets/logo_lang.png?raw=true)
 
 
-# Neu: Umzug von Wiki Inhalten in das neue Blog
+# Umzug von Wiki Inhalten in das Blog
 
 Auf der SmartHomeNG Website [https://www.smarthomeNG.de](https://www.smarthomeng.de) haben wir ein Blog eingerichtet. Die Artikel hier aus dem Wiki ziehen nach und nach in den Blog um und werden dabei aktualisiert. Im Bog sind die Themen deutlich leichter Auffindbar als hier im Wiki.
 
