@@ -13,6 +13,7 @@ Logiken
    * [[Beispiele|Logik-Beispiele]]
 
 [[Startphase von SmartHomeNG|https://www.smarthomeng.de/startphase-von-smarthomeng]]
+
 [[Fehlersuche|https://www.smarthomeng.de/wie-gehe-ich-vor-wenn-die-installation-nicht-funktioniert-wie-sie-soll]]
 
 ***
