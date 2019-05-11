@@ -58,3 +58,9 @@ Wenn ein reines Release für das Plugin Repository erfolgt, erhält es die selbe
   - Core: 1.6.3
   - Plugins: Bleiben bei 1.6.2, es sei denn, es erfolgt auch ein Release mit Veränderungen bei Plugins, dann 1.6.3
 
+## Pflege der Versionsnummern
+
+Die Versionsnummern des Core bzw. des Plugin-Repos müssen im Rahmen eines Releases angepasst werden.
+
+- Die Versionsnummer und der Branch des Core werden in der Datei ``/bin/shngversion.py`` gepflegt
+- Die Versionsnummer und der Branch des Plugin-Repos werden in der Datei ``/__init__.py`` im Root des Plugin-Repos gepflegt.
