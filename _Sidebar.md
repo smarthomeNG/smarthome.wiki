@@ -21,14 +21,16 @@
 
 * [[Steckbrief Version 1.2|https://www.smarthomeng.de/user/release/1_2.html]]
 * [[Steckbrief Version 1.3|https://www.smarthomeng.de/user/release/1_3.html]]
-* [[Steckbrief Version 1.4|https://www.smarthomeng.de/smarthomeng-v1-4-release-notes]]
-* [[Steckbrief Version 1.4.1|https://www.smarthomeng.de/smarthomeng-v1-4-1-release-notes]]
-* [[Steckbrief Version 1.4.2|https://www.smarthomeng.de/smarthomeng-v1-4-2-release-notes]]
-* [[Steckbrief Version 1.5|https://www.smarthomeng.de/smarthomeng-v1-5-release-notes]]
+* [[Version 1.4|https://www.smarthomeng.de/smarthomeng-v1-4-release-notes]]
+* [[Version 1.4.1|https://www.smarthomeng.de/smarthomeng-v1-4-1-release-notes]]
+* [[Version 1.4.2|https://www.smarthomeng.de/smarthomeng-v1-4-2-release-notes]]
+* [[Version 1.5|https://www.smarthomeng.de/smarthomeng-v1-5-release-notes]]
+* [[Version 1.5.1|https://www.smarthomeng.de/smarthomeng-v1-5-1-release-notes]]
+* [[Version 1.6|https://www.smarthomeng.de/smarthomeng-v1-6-release-notes]]
 
 #### Work in Progress und Planungen
 
-* [[Steckbrief für v1.6|SmartHomeNG-v1.6---geplante-Features]]
+* [[Steckbrief für v1.6|SmartHomeNG-v1.7---geplante-Features]]
 * [[Release Notes (Anwender-Doku) |https://raw.githubusercontent.com/smarthomeNG/smarthome/develop/doc/user/source/release/1_6.rst]]
 * [[Ideen für v1.7 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
 
