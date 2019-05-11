@@ -29,7 +29,6 @@ Logiken
 #### Work in Progress und Planungen
 
 * [[Steckbrief für v1.7|SmartHomeNG-v1.7---geplante-Features]]
-* [[Release Notes (Anwender-Doku) |https://raw.githubusercontent.com/smarthomeNG/smarthome/develop/doc/user/source/release/1_6.rst]]
 * [[Ideen für v1.7 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
 
 #### Wünsche von Anwendern
