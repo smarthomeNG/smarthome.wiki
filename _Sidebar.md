@@ -1,14 +1,12 @@
 ### [[Übersicht|Home]]
-#### [[Anwender Doku|https://www.smarthomeng.de/user]]
-#### [[Entwickler Doku|https://www.smarthomeng.de/developer]]
+### [[Anwender Doku|https://www.smarthomeng.de/user]]
+### [[Entwickler Doku|https://www.smarthomeng.de/developer]]
 * [[Installation|https://www.smarthomeng.de/user/installation/installation.html]]
 * [[Konfiguration|https://www.smarthomeng.de/user/konfiguration/konfiguration.html]]
    * Items
       * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
       * [[Tipps und Tricks|Items---Tipps-und-Tricks]]
-   * Plugins
-      * [[UZSU|UZSU-(Universelle-Zeitschaltuhr)]]
-      * [[Liste weiterer Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]]
+   * [[Liste weiterer Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]]
    * Logiken
       * [[Beispiele|Logik-Beispiele]]
 * [[Startphase von SmartHomeNG|https://www.smarthomeng.de/startphase-von-smarthomeng]]
