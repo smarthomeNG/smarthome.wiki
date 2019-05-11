@@ -13,8 +13,9 @@ Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem g
 ### Vorbereitung:
 
 * Release Notes für die Anwender Dokumentation schreiben (Deutsch)
-* Release Notes für die Entwickler Dokumentation auf Englisch übersetzen
-* Kurzform der Release Notes für das knx-user-forum verfassen.
+* evtl. Release Notes für die Entwickler Dokumentation auf Englisch übersetzen
+* (Kurz-)form der Release Notes für smarthomeNG.de verfassen (Kopie aus der Anwenderdoku)
+* Kurzform für das knx-user-forum verfassen. (mit Link zu den Release Notes auf smarthomeng.de)
 
 ### Release Branch erstellen und anpassen:
 
