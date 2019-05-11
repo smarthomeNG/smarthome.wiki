@@ -3,15 +3,17 @@
 ### [[Entwickler Doku|https://www.smarthomeng.de/developer]]
 
 Ältere Artikel
-* Items
+
+Items
    * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
    * [[Tipps und Tricks|Items---Tipps-und-Tricks]]
 * [[Liste weiterer Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]]
-* Logiken
+
+Logiken
    * [[Beispiele|Logik-Beispiele]]
 
-* [[Startphase von SmartHomeNG|https://www.smarthomeng.de/startphase-von-smarthomeng]]
-* [[Fehlersuche|https://www.smarthomeng.de/wie-gehe-ich-vor-wenn-die-installation-nicht-funktioniert-wie-sie-soll]]
+[[Startphase von SmartHomeNG|https://www.smarthomeng.de/startphase-von-smarthomeng]]
+[[Fehlersuche|https://www.smarthomeng.de/wie-gehe-ich-vor-wenn-die-installation-nicht-funktioniert-wie-sie-soll]]
 
 ***
 
