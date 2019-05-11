@@ -16,14 +16,15 @@ Logiken
 
 ### [[Release Notes|https://www.smarthomeng.de/user/release.html]]
 
-* [[Steckbrief Version 1.2|https://www.smarthomeng.de/user/release/1_2.html]]
-* [[Steckbrief Version 1.3|https://www.smarthomeng.de/user/release/1_3.html]]
+* [[Version 1.2|https://www.smarthomeng.de/user/release/1_2.html]]
+* [[Version 1.3|https://www.smarthomeng.de/user/release/1_3.html]]
 * [[Version 1.4|https://www.smarthomeng.de/smarthomeng-v1-4-release-notes]]
 * [[Version 1.4.1|https://www.smarthomeng.de/smarthomeng-v1-4-1-release-notes]]
 * [[Version 1.4.2|https://www.smarthomeng.de/smarthomeng-v1-4-2-release-notes]]
 * [[Version 1.5|https://www.smarthomeng.de/smarthomeng-v1-5-release-notes]]
 * [[Version 1.5.1|https://www.smarthomeng.de/smarthomeng-v1-5-1-release-notes]]
 * [[Version 1.6|https://www.smarthomeng.de/smarthomeng-v1-6-release-notes]]
+
 
 #### Work in Progress und Planungen
 
