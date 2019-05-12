@@ -2,8 +2,6 @@
 ### [[Anwender Doku|https://www.smarthomeng.de/user]]
 ### [[Entwickler Doku|https://www.smarthomeng.de/developer]]
 
-### Ältere Artikel
-
 Ältere Artikel zu Items
    * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
    * [[Tipps und Tricks|Items---Tipps-und-Tricks]]
