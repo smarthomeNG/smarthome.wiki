@@ -4,6 +4,8 @@ Auf dieser Seite werden die notwendigen Schritte zur Erstellung eines neuen Rele
 
 Bei einem Release sind die folgenden Schritte durchzuführen. Es sind grundsätzlich 3 Releasetypen möglich (Komplett Release, CORE Release und Plugins Release). Abhängig davon ist einer der beiden ersten Schritte (oder beide) auszuführen, gefolgt von den 3 weiteren Schritten.
 
+Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
+
 - [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
 - [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
 - [Release Kommunikation](#Release-Kommunikation)
