@@ -5,7 +5,7 @@ Auf dieser Seite werden die notwendigen Schritte zur Erstellung eines neuen Rele
 Bei ein
 - [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
 - [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
-- Release Notes
+- [Release Kommunikation](#Release-Kommunikation)
 - Dokumentation nach einem Release neu bauen
 
 
@@ -64,7 +64,6 @@ Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig ei
 * Im Release-Branch: 
   * Anpassung der Versionsnummer und Branch Angabe in ``/__init__.py`` auf **1.6.1** und **master**
   * Plugins entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
-
 * Im develop Branch:
   * Anpassung der Versionsnummer in ``/__init__.py`` auf **1.6.1a** -> signalisiert einen Stand nach dem Release
 
@@ -83,9 +82,11 @@ Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig ei
   * Auf gitgub ein Release anlegen, dabei einen Link auf die Release Notes in den Kommentar schreiben und einen Version Tag (z.B.: v1.6.1) setzen
 
 
-## Release Notes
+## Release Kommunikation
 
 * Die Release Notes auf der Website freischalten
+* Artikel im Forum veröffentlichen (und "pinnen"), der auf die Releasenotes auf der Website verlinkt
+* Release Info auf gitter posten
 
 
 ## Neue Version der Dokumentation bauen
