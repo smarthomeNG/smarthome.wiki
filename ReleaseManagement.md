@@ -2,8 +2,8 @@
 
 Auf dieser Seite werden die notwendigen Schritte zur Erstellung eines neuen Releases von SmartHomeNG beschrieben. Diese Schritte setzen auf dem Git Workflow Git-flow auf.
 
-- [Release einer neuen Version CORE von SmartHomeNG](Release-einer-neuen-Version-CORE-von-SmartHomeNG)
-- [Plugins Release von SmartHomeNG erzeugen](Plugins-Release-von-SmartHomeNG-erzeugen)
+- [Release einer neuen Version CORE von SmartHomeNG](#Release-einer-neuen-Version-CORE-von-SmartHomeNG)
+- [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
 
 ## Git Workflow für das Release Management
 
@@ -11,7 +11,7 @@ Der Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-f�
 
 Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet.
 
-##Release einer neuen Version CORE von SmartHomeNG
+## Release einer neuen Version CORE von SmartHomeNG
 
 ### Vorbereitung:
 
