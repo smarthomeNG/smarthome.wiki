@@ -4,7 +4,7 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - dpt3 dimmen
 - Rechteverwaltung auf User und Gruppenbasis für externen Zugriff
 - Generisches REST API um andere Visu oder zusätzliche Programme einbinden zu können
-- Mehrere Instanzen
+- Mehrere Instanzen -> *Es sind mehrere Instanzen von shng auf einem Rechner startbar (auf unterschiedliche Portkonfiguration achten)*
 - Multihost Modus (was auch immer das genau heißt?)
 - Gesundheitsprüfung mit Benutzerhinweis
 - Fehlertoleranz (was meint das? msinn)
