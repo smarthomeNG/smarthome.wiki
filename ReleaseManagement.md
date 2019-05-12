@@ -84,7 +84,7 @@ Im Core repository:
 
 * den release Zweig zurück in den develop Zweig mergen
 
-##Plugins Release von SmartHomeNG erzeugen
+## Plugins Release von SmartHomeNG erzeugen
 
 
 #### Neue Version der Dokumentation bauen
