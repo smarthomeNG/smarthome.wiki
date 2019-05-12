@@ -9,8 +9,7 @@ Items
    * [[Tipps und Tricks|Items---Tipps-und-Tricks]]
 * [[Liste weiterer Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]]
 
-Logiken
-   * [[Beispiele|Logik-Beispiele]]
+[[Ältere Logik Beispiele|Logik-Beispiele]]
 
 ***
 
