@@ -61,6 +61,7 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 ## Core
 
 * Reload-Möglichkeit für Plugins zur Laufzeit
+* Nutzung der github Package Registry zur Vereinfachung der Installation / des Updates für Anwender
 
 
 &nbsp;
