@@ -4,7 +4,7 @@
 
 ### Ältere Artikel
 
-Items
+Ältere Artikel zu Items
    * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
    * [[Tipps und Tricks|Items---Tipps-und-Tricks]]
 * [[Liste weiterer Plugins|Plugins-außerhalb-des-SmartHomeNG-Repository]]
