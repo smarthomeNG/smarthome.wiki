@@ -11,7 +11,7 @@ Der Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-f�
 
 Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet.
 
-## Release einer neuen Version CORE von SmartHomeNG
+##Release einer neuen Version CORE von SmartHomeNG
 
 ### Vorbereitung:
 
@@ -84,7 +84,7 @@ Im Core repository:
 
 * den release Zweig zurück in den develop Zweig mergen
 
-## Plugins Release von SmartHomeNG erzeugen
+##Plugins Release von SmartHomeNG erzeugen
 
 
 #### Neue Version der Dokumentation bauen
