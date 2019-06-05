@@ -23,9 +23,12 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 ### Plugins - neue Plugins: 
 
-* <Plugin Name>:
-  * ...
-
+* Indego:
+  * Ansteuerung von Bosch Indego Rasenmähroboter
+  * Smartplugin
+* THZ:
+  * Ansteuerng von Stiebel Eltron und Tecalor Wärmepumpen LWZ/THZ 30x/40x.
+  * Smartplugin
 
 ### Plugins - Plugin Erweiterungen: 
 
