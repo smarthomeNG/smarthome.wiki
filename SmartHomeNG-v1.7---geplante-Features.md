@@ -38,6 +38,20 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * Changed logging of unknown received data (e.g. from noise on bus) to 'info' level
   * Adjusted items.yaml to latest stand, some values are still under development
 
+* Kodi:
+  * Weitere Kommandos hinzugefügt
+  * Verbessertes Threading und Abfragen von Playerinformationen
+  * Ermöglichen von Befehlsabfolgen (Makros; derzeit hardcoded)
+  * Warteschlange für Befehle, damit keine Kommandos verloren gehen
+  * Abwarten einer passenden Antwort und Neu-Senden des Befehls, falls nötig
+  * Abfangen von Problemen, wenn mehrere Antworten zeitgleich empfangen werden
+  * Ein- und Ausschalten von Kodigeräten und Mute-Befehlen funktioniert nun
+  * Besseres Verbindungshandling, Initialisierung beim (Wieder)aufbau der Verbindung, zusätzliche Parameter
+
+* ical:
+  * Heruntergeladene Dateien werden nun nach der Domäne benannt und nicht nach dem Online Filenamen
+  * Nutzen von Online- und Offline Kalendern funktioniert nun zuverlässig
+
 * stateengine:
   * Callername beinhaltet nun auch den Namen des SE Items, wodurch ein Auslösen von SE durch andere SE möglich wird
   * Bedingungen können nun auch Listen enthalten, wenn Variablen oder Evals enthalten sind
