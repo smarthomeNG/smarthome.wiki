@@ -59,6 +59,10 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * Es ist nun auch das Bedingungsset, das für einen Zustandswechsel verantwortlich war, in einem eigenen Item hinterlegt und mittels var:current.conditionset_id/name abfragbar
   * manual_exclude/include Vergleiche nutzen nun RegEx
   * se_eval ist nun auch zusätzlich zu stateengine_eval möglich
+
+* Pushbullet:
+  * Fix sending files (wasnt working on 1.6 release)
+
 * <Plugin Name>:
   * ...
 
