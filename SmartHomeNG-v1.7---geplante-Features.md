@@ -52,6 +52,9 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * Heruntergeladene Dateien werden nun nach der Domäne benannt und nicht nach dem Online Filenamen
   * Nutzen von Online- und Offline Kalendern funktioniert nun zuverlässig
 
+* squeezebox:
+  * Fixed big problem in struct items (they wouldn't load because of the name items)
+
 * stateengine:
   * Callername beinhaltet nun auch den Namen des SE Items, wodurch ein Auslösen von SE durch andere SE möglich wird
   * Bedingungen können nun auch Listen enthalten, wenn Variablen oder Evals enthalten sind
