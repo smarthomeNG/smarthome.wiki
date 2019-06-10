@@ -29,6 +29,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * THZ:
   * Ansteuerng von Stiebel Eltron und Tecalor Wärmepumpen LWZ/THZ 30x/40x.
   * Smartplugin
+* Unifi:
+  * Ansteuerung und Abfragen von Ubiquiti Netzwerkkomponenten (Switch, AP, verbundene Endgeräte, etc.)
 
 ### Plugins - Plugin Erweiterungen: 
 
@@ -57,11 +59,14 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 * stateengine:
   * Callername beinhaltet nun auch den Namen des SE Items, wodurch ein Auslösen von SE durch andere SE möglich wird
+  * Neue special Aktion zum Retriggern des SE Items 
   * Bedingungen können nun auch Listen enthalten, wenn Variablen oder Evals enthalten sind
   * Spezielle Bedingungen wie laststate, min(age) können ebenfalls mittels Listen definiert werden
   * Es ist nun auch das Bedingungsset, das für einen Zustandswechsel verantwortlich war, in einem eigenen Item hinterlegt und mittels var:current.conditionset_id/name abfragbar
+  * Weiters ist es möglich, Aktionen nur bei bestimmten Bedingungsgruppen auszuführen
   * manual_exclude/include Vergleiche nutzen nun RegEx
   * se_eval ist nun auch zusätzlich zu stateengine_eval möglich
+  * Neue Eval Funktionen: get_attributevalue, get_relative_item, get_relative_itemproperty
 
 * Pushbullet:
   * Fix sending files (wasnt working on 1.6 release)
