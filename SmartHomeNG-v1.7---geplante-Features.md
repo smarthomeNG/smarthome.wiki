@@ -67,6 +67,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * manual_exclude/include Vergleiche nutzen nun RegEx
   * se_eval ist nun auch zusätzlich zu stateengine_eval möglich
   * Neue Eval Funktionen: get_attributevalue, get_relative_item, get_relative_itemproperty
+  * Möglichkeit, Templates zu nutzen 
 
 * Pushbullet:
   * Fix sending files (wasnt working on 1.6 release)
