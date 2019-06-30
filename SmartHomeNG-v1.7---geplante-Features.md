@@ -33,7 +33,9 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * Ansteuerung und Abfragen von Ubiquiti Netzwerkkomponenten (Switch, AP, verbundene Endgeräte, etc.)
 
 ### Plugins - Plugin Erweiterungen: 
-
+* AVM:
+  * Bugfixes
+  * Multi phone book support for get_calllist, get_contact_name_by_phone_number, and get_phone_numbers_by_name
 * helios:
   * Remove startup error (cycle conversion from num to int fails)
   * Make the data reading/writing 10 times faster (by error 70 instead of 7ms were used in the past)
