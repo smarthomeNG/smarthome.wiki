@@ -30,5 +30,9 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 ## Änderungen in Plugins
 - Aktualisierung des Plugins für Autogenerierung der smartVISU Seiten auf 2.9 der SmartVISU (hat sich die SST auf smartVISU Seite geändert? msinn)
 
-## Documentation
-- ...
+## Dokumentation
+- Komplettanleitung ergänzen:
+  - Einrichtung einer SQLite Datenbank mit dem database Plugin, insbesondere Verhinderung des Fehlers das core series nicht im admin interface angezeigt werden
+
+## Vorinstallation / Defaults
+-  ggf. das database Plugin mit in die Grundkonfiguration einbauen, siehe Doku
