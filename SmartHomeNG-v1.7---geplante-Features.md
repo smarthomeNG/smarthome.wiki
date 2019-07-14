@@ -85,7 +85,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 ### Dokumentation
 
 * Anwender Dokumentation
-  * ...
+  * Detaillierte Infos und Best Practice zu Logging Filtern
 
 * Entwickler Dokumentation
   * ...
