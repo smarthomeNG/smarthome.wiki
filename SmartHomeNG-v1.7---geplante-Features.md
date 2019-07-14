@@ -76,6 +76,9 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * Pushbullet:
   * Fix sending files (wasnt working on 1.6 release)
 
+* Sonos:
+  * Unterstützung von Soundbars und neuen Softwareversionen (>=10.1)
+
 * <Plugin Name>:
   * ...
 
