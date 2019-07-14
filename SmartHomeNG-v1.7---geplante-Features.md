@@ -16,7 +16,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * Plugins:
   * expand_relativepathes: Wildcards und Listen für begin/endtag möglich
 * Module:
-  * ...
+  * Logging: Filter mit regular expressions möglich
 
 
 ## Plugins
@@ -60,7 +60,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * Fixed big problem in struct items (they wouldn't load because of the name items)
 
 * stateengine:
-  * Callername beinhaltet nun auch den Namen des SE Items, wodurch ein Auslösen von SE durch andere SE möglich wird
+  * Callersource beinhaltet nun den Namen des SE Items, wodurch ein Auslösen von SE durch andere SE möglich wird
   * Neue special Aktion zum Retriggern des SE Items 
   * Bedingungen können nun auch Listen enthalten, wenn Variablen oder Evals enthalten sind
   * Spezielle Bedingungen wie laststate, min(age) können ebenfalls mittels Listen definiert werden
@@ -69,7 +69,9 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * manual_exclude/include Vergleiche nutzen nun RegEx
   * se_eval ist nun auch zusätzlich zu stateengine_eval möglich
   * Neue Eval Funktionen: get_attributevalue, get_relative_item, get_relative_itemproperty
-  * Möglichkeit, Templates zu nutzen 
+  * Möglichkeit, Templates zu nutzen
+  * Neue Variable: current.action_name
+  * Durch se_eval deklarierte Items sind nun universell einsetzbar, auch für min/max/age
 
 * Pushbullet:
   * Fix sending files (wasnt working on 1.6 release)
