@@ -56,6 +56,9 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * Heruntergeladene Dateien werden nun nach der Domäne benannt und nicht nach dem Online Filenamen
   * Nutzen von Online- und Offline Kalendern funktioniert nun zuverlässig
 
+* simulation
+  * Bugfix für NextDay Einträge ohne "\n" beim Abspielen
+
 * squeezebox:
   * Fixed big problem in struct items (they wouldn't load because of the name items)
 
