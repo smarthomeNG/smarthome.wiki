@@ -79,8 +79,11 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * Pushbullet:
   * Fix sending files (wasnt working on 1.6 release)
 
-* Sonos:
+* Sonos: (not implemented yet?)
   * Unterstützung von Soundbars und neuen Softwareversionen (>=10.1)
+
+* UZSU:
+  * Korrekte Scheduler auch wenn mehrere uzsu items das gleiche name Attribut haben.
 
 * <Plugin Name>:
   * ...
