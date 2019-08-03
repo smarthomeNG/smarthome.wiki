@@ -8,19 +8,19 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
 
 ### Plugins - neue Plugins: 
 
-* Indego:
+* indego:
   * Ansteuerung von Bosch Indego Rasenmähroboter
   * Smartplugin
 
-* THZ:
+* thz:
   * Ansteuerng von Stiebel Eltron und Tecalor Wärmepumpen LWZ/THZ 30x/40x.
   * Smartplugin
 
-* Unifi:
+* unifi:
   * Ansteuerung und Abfragen von Ubiquiti Netzwerkkomponenten (Switch, AP, verbundene Endgeräte, etc.)
 
 ### Plugins - Plugin Erweiterungen: 
-* AVM:
+* avm:
   * Bugfixes
   * Multi phone book support for get_calllist, get_contact_name_by_phone_number, and get_phone_numbers_by_name
 
