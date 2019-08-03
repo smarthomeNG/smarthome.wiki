@@ -49,3 +49,10 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
 
 * squeezebox:
   * Fixed big problem in struct items (they wouldn't load because of the name items)
+
+* Pushbullet:
+  * Fix sending files (wasnt working on 1.6 release)
+
+* UZSU:
+  * Korrekte Scheduler auch wenn mehrere uzsu items das gleiche name Attribut haben.
+
