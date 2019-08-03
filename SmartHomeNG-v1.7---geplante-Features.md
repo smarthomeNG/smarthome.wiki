@@ -23,14 +23,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 ### Plugins - neue Plugins: 
 
-* Indego:
-  * Ansteuerung von Bosch Indego Rasenmähroboter
-  * Smartplugin
-* THZ:
-  * Ansteuerng von Stiebel Eltron und Tecalor Wärmepumpen LWZ/THZ 30x/40x.
-  * Smartplugin
-* Unifi:
-  * Ansteuerung und Abfragen von Ubiquiti Netzwerkkomponenten (Switch, AP, verbundene Endgeräte, etc.)
+* <plugin>:
+  * ..
 
 ### Plugins - Plugin Erweiterungen: 
 * AVM:
