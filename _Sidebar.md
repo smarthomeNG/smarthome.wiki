@@ -21,6 +21,7 @@
 
 #### Work in Progress und Planungen
 
+* [[Steckbrief für v1.6.1|SmartHomeNG-v1.6.1-(Plugin-Release)---geplante-Features]]
 * [[Steckbrief für v1.7|SmartHomeNG-v1.7---geplante-Features]]
 * [[Ideen für v1.7 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
 
