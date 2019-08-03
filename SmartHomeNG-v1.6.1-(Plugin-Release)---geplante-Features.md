@@ -30,7 +30,11 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
   * Changed logging of unknown received data (e.g. from noise on bus) to 'info' level
   * Adjusted items.yaml to latest stand, some values are still under development
 
-* Kodi:
+* ical:
+  * Heruntergeladene Dateien werden nun nach der Domäne benannt und nicht nach dem Online Filenamen
+  * Nutzen von Online- und Offline Kalendern funktioniert nun zuverlässig
+
+* kodi:
   * Weitere Kommandos hinzugefügt
   * Verbessertes Threading und Abfragen von Playerinformationen
   * Ermöglichen von Befehlsabfolgen (Makros; derzeit hardcoded)
@@ -40,9 +44,8 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
   * Ein- und Ausschalten von Kodigeräten und Mute-Befehlen funktioniert nun
   * Besseres Verbindungshandling, Initialisierung beim (Wieder)aufbau der Verbindung, zusätzliche Parameter
 
-* ical:
-  * Heruntergeladene Dateien werden nun nach der Domäne benannt und nicht nach dem Online Filenamen
-  * Nutzen von Online- und Offline Kalendern funktioniert nun zuverlässig
+* pushbullet:
+  * Fix sending files (wasnt working on 1.6 release)
 
 * simulation
   * Bugfix für NextDay Einträge ohne "\n" beim Abspielen
@@ -50,9 +53,20 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
 * squeezebox:
   * Fixed big problem in struct items (they wouldn't load because of the name items)
 
-* Pushbullet:
-  * Fix sending files (wasnt working on 1.6 release)
+* stateengine:
+  * Callersource beinhaltet nun den Namen des SE Items, wodurch ein Auslösen von SE durch andere SE möglich wird
+  * Neue special Aktion zum Retriggern des SE Items 
+  * Bedingungen können nun auch Listen enthalten, wenn Variablen oder Evals enthalten sind
+  * Spezielle Bedingungen wie laststate, min(age) können ebenfalls mittels Listen definiert werden
+  * Es ist nun auch das Bedingungsset, das für einen Zustandswechsel verantwortlich war, in einem eigenen Item hinterlegt und mittels var:current.conditionset_id/name abfragbar
+  * Weiters ist es möglich, Aktionen nur bei bestimmten Bedingungsgruppen auszuführen
+  * manual_exclude/include Vergleiche nutzen nun RegEx
+  * se_eval ist nun auch zusätzlich zu stateengine_eval möglich
+  * Neue Eval Funktionen: get_attributevalue, get_relative_item, get_relative_itemproperty
+  * Möglichkeit, Templates zu nutzen
+  * Neue Variable: current.action_name
+  * Durch se_eval deklarierte Items sind nun universell einsetzbar, auch für min/max/age
 
-* UZSU:
+* uzsu:
   * Korrekte Scheduler auch wenn mehrere uzsu items das gleiche name Attribut haben.
 
