@@ -40,3 +40,12 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
   * Ein- und Ausschalten von Kodigeräten und Mute-Befehlen funktioniert nun
   * Besseres Verbindungshandling, Initialisierung beim (Wieder)aufbau der Verbindung, zusätzliche Parameter
 
+* ical:
+  * Heruntergeladene Dateien werden nun nach der Domäne benannt und nicht nach dem Online Filenamen
+  * Nutzen von Online- und Offline Kalendern funktioniert nun zuverlässig
+
+* simulation
+  * Bugfix für NextDay Einträge ohne "\n" beim Abspielen
+
+* squeezebox:
+  * Fixed big problem in struct items (they wouldn't load because of the name items)
