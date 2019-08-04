@@ -30,7 +30,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * Sonos: (not implemented yet?)
   * Unterstützung von Soundbars und neuen Softwareversionen (>=10.1)
 
-* <Plugin Name>:
+* <plugin>:
   * ...
 
 ### Dokumentation
