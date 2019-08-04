@@ -73,3 +73,7 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
 * uzsu:
   * Korrekte Scheduler auch wenn mehrere uzsu items das gleiche name Attribut haben.
 
+* withings_health:
+  * Verbesserungen im Error Handling
+
+
