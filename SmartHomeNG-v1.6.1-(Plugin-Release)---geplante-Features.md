@@ -67,6 +67,9 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
   * Neue Variable: current.action_name
   * Durch se_eval deklarierte Items sind nun universell einsetzbar, auch für min/max/age
 
+* telegram:
+  * Log eines Fehlers, wenn das Plugin mit einem invaliden Token gestartet wird
+
 * uzsu:
   * Korrekte Scheduler auch wenn mehrere uzsu items das gleiche name Attribut haben.
 
