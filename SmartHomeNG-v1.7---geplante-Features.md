@@ -27,8 +27,6 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * ..
 
 ### Plugins - Plugin Erweiterungen: 
-* Sonos: (not implemented yet?)
-  * Unterstützung von Soundbars und neuen Softwareversionen (>=10.1)
 
 * <plugin>:
   * ...
