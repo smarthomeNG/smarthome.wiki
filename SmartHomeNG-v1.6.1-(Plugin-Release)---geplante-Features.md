@@ -47,8 +47,15 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
 * pushbullet:
   * Fix sending files (wasnt working on 1.6 release)
 
-* simulation
+* simulation:
   * Bugfix für NextDay Einträge ohne "\n" beim Abspielen
+
+* sonos:
+  * Es sind jetzt alle Boxen (mehrere) wieder erreichbar
+  * Die Transport Actions werden wieder korrekt befüllt
+  * Getestet mit dem aktuellen Sonos Rev 10.3
+  * Google TTS funktioniert 
+  * In der letzten SoCo Version gab es noch ein memory leak. Ob dieses noch vorhanden ist, muss beobachtet werden
 
 * squeezebox:
   * Fixed big problem in struct items (they wouldn't load because of the name items)
