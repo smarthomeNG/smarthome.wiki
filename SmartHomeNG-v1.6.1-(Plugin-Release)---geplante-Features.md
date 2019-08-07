@@ -20,6 +20,9 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
   * Ansteuerung und Abfragen von Ubiquiti Netzwerkkomponenten (Switch, AP, verbundene Endgeräte, etc.)
 
 ### Plugins - Plugin Erweiterungen: 
+* artnet:
+  * rework of plugin
+
 * avm:
   * Bugfixes
   * Multi phone book support for get_calllist, get_contact_name_by_phone_number, and get_phone_numbers_by_name
