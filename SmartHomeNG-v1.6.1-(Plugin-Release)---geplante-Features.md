@@ -12,9 +12,15 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
   * Ansteuerung von Bosch Indego Rasenmähroboter
   * Smartplugin
 
+* snap7_logo:
+  * Ansteuerung einer Siemens LOGO PLC
+
 * thz:
   * Ansteuerng von Stiebel Eltron und Tecalor Wärmepumpen LWZ/THZ 30x/40x.
   * Smartplugin
+
+* trovis557x:
+  * Plugin zum Auslesen von SAMSON TROVIS 557x Heizungsreglern
 
 * unifi:
   * Ansteuerung und Abfragen von Ubiquiti Netzwerkkomponenten (Switch, AP, verbundene Endgeräte, etc.)
@@ -86,5 +92,4 @@ Hier bitte in den Abschnitt**Plugins** die Veränderungen eintragen, die bereits
 
 * withings_health:
   * Verbesserungen im Error Handling
-
 
