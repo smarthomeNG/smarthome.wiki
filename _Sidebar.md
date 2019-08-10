@@ -13,6 +13,7 @@
 
 ### [[Release Notes|https://www.smarthomeng.de/user/release.html]]
 
+* [[Version 1.6.1|https://www.smarthomeng.de/smarthomeng-v1-6-plugin-release-notes]]
 * [[Version 1.6|https://www.smarthomeng.de/smarthomeng-v1-6-release-notes]]
 * [[Version 1.5.1|https://www.smarthomeng.de/smarthomeng-v1-5-1-release-notes]]
 * [[Version 1.5|https://www.smarthomeng.de/smarthomeng-v1-5-release-notes]]
