@@ -13,7 +13,7 @@
 
 ### [[Release Notes|https://www.smarthomeng.de/user/release.html]]
 
-* [[Version 1.6.1|https://www.smarthomeng.de/smarthomeng-v1-6-plugin-release-notes]]
+* [[Version 1.6.1|https://www.smarthomeng.de/smarthomeng-v1-6-1-plugin-release-notes]]
 * [[Version 1.6|https://www.smarthomeng.de/smarthomeng-v1-6-release-notes]]
 * [[Version 1.5.1|https://www.smarthomeng.de/smarthomeng-v1-5-1-release-notes]]
 * [[Version 1.5|https://www.smarthomeng.de/smarthomeng-v1-5-release-notes]]
@@ -22,7 +22,6 @@
 
 #### Work in Progress und Planungen
 
-* [[Steckbrief für v1.6.1|SmartHomeNG-v1.6.1-(Plugin-Release)---geplante-Features]]
 * [[Steckbrief für v1.7|SmartHomeNG-v1.7---geplante-Features]]
 * [[Ideen für v1.7 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
 
