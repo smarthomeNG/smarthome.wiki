@@ -28,6 +28,11 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 ### Plugins - Plugin Erweiterungen: 
 
+* <plugin>:
+  * ..
+
+### Plugins - Plugin Bugfixes: 
+
 * stateengine:
   * Bugfix: create webif folder if not existing 
 * uzsu:
