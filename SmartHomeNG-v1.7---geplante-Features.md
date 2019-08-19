@@ -35,6 +35,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 * stateengine:
   * Bugfix: create webif folder if not existing 
+  * Bugfix: Fixed potential Logger Error
+  + Bugfix: Reestablish lost code lines
 * uzsu:
   * Requirements fixed
 
