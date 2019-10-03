@@ -26,6 +26,7 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 
 ## Änderungen im Kern
 - Items während der Laufzeit ändern, neu erstellen oder löschen
+- Prioritäten im Scheduler ändern. Derzeit Standard Prio = 3, höchste Prio = 1. Besser wäre es den Standard zu verschieben auf eine höhere Zahl, so dass es feinere Abstufungen gibt. Dabei sollte sich höchsten Prio dem System selbst vorbehalten sein.
 
 ## Änderungen in Plugins
 - Aktualisierung des Plugins für Autogenerierung der smartVISU Seiten auf 2.9 der SmartVISU (hat sich die SST auf smartVISU Seite geändert? msinn)
