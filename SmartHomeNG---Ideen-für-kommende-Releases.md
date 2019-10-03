@@ -32,14 +32,19 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
   * Anlegen und Löschen von Szenen
 * Logging:
   * Weitere Konfiguration des Loggings
-* Python eval Ausdrücke live testen
-* Python Logik code live testen
 
-&nbsp;
+Ein Plugin mit dem Proof of concept existiert bereits für das Live Testen von 
+* Python eval Ausdrücken und 
+* Python Logik Code 
+
+Müsste nach Test nur in Admin Interface überführt werden.
+**Wichtig**: Sicherheitskritisch weil über einen einfachen Aufruf fast alles mit SmartHomeNG gemacht werden kann.
+
 
 ### http
 
-* Absicherung der Webinterfaces der Plugins um JWT Token erweitern (damit man da nicht per Basic Auth nochmal anmelden muss)
+* Absicherung der Webinterfaces der Plugins um [JSON Web Token](https://de.wikipedia.org/wiki/JSON_Web_Token)
+  erweitern (damit man da nicht per Basic Auth nochmal anmelden muss)
 
 ### mqtt
 
@@ -49,22 +54,23 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 ### database
 
 * Neues Modul, um Funktionen für den Zugriff auf Datenbanken bereitzustellen (`lib/db.py` wird zum Modul, das `database`-Plugin wird es dann nutzen)
-
+* Daten ausdünnen aus Datenbanken, automatisiert oder per Webinterface
 
 ## Plugins
 
-* SNMP Plugin
+* SNMP Plugin - Simple Network Management Protocol
 
+  Implementierung z.B. durch [pysnmp](https://github.com/etingof/pysnmp).
+  Soll das Plugin andere Geräte überwachen wie z.B. Router, Server, Drucker etc. oder selbst Informationen über SHNG bereitstellen?
 
 # Ideen für neue Features für das Release 1.x
 
 ## Core
 
 * Reload-Möglichkeit für Plugins zur Laufzeit
-* Nutzung der github Package Registry zur Vereinfachung der Installation / des Updates für Anwender
-
-
-&nbsp;
+* Nutzung der [github Package Registry](https://github.com/features/package-registry) siehe auch 
+  [Einführung](https://github.blog/2019-05-10-introducing-github-package-registry/) 
+  zur Vereinfachung der Installation / des Updates für Anwender
 
 # Ideen für neue Features für das Release 2.0
 
