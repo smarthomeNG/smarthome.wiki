@@ -33,6 +33,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 ### Plugins - Plugin Bugfixes: 
 
+* darksky:
+  * Bugfix: In case there exist multiple items for the same plugin instance of darksky, that access the same matchstring, these are now properly treated. Before, only one of those items was updated!
 * stateengine:
   * Bugfix: create webif folder if not existing 
   * Bugfix: Fixed potential Logger Error
