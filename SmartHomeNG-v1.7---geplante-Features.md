@@ -28,6 +28,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 ### Plugins - Plugin Erweiterungen: 
 
+* darksky:
+  * Moved info from data dict to daily and hourly, expand struct and docu
 * <plugin>:
   * ..
 
