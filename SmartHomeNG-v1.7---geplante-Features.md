@@ -35,6 +35,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 ### Plugins - Plugin Bugfixes: 
 
+* alexa4p3: fixed naming (classname: alexa4p3)
 * darksky:
   * Bugfix: In case there exist multiple items for the same plugin instance of darksky, that access the same matchstring, these are now properly treated. Before, only one of those items was updated!
 
