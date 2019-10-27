@@ -23,6 +23,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 ### Plugins - neue Plugins: 
 
+* Neato Vacuum Robot
 * <plugin>:
   * ..
 
