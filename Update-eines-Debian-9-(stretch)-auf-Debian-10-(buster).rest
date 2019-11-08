@@ -1,0 +1,55 @@
+Update eines Debian 9 (stretch) auf Debian 10 (buster)
+======================================================
+
+Das reine Update eines Debian 9 auf 10 geht in etwa 1-2 Stunden über die Bühne. Es müssen bei einer typischen Installation etwa 1,5 GB Installationsdateien geladen werden.
+Spannend ist die _Reparatur_ von SmartHomeNG danach wenn man nicht weiß, wo man anfangen soll.
+
+Das zunächst eine Sicherung der Daten von SmartHomeNG per Admin Interface oder alternativ per Filesystem erfolgen sollte nebst Sicherung der Daten für eine eventuelle SmartVISU Installation
+versteht sich eigentlich von sich, es sei hier aber nochmal ausdrücklich drauf hingewiesen: **Kein Backup - kein Mitleid!**
+
+.. warning:: **Onewire**
+
+    Derzeit gibt es Probleme mit der Verwendung von Onewire mit Debian Buster (Stand November 2019).
+    Es äußert sich so, das keine 1Wire Adapter gefunden werden und daher kein owfs-fuse läuft. 
+    Es gibt verschiedene Workarounds im Netz zu finden, bei den Tests ist jedoch keine allgemein gültige Lösung zu finden gewesen.
+    **Wer also Onewire benötigt, sollte nicht Upgraden!**
+
+Die Update Prozedur des Systems ist unter anderem recht gut auf 
+`How to upgrade Debian 9 Stretch to Debian 10 Buster <https://linuxconfig.org/how-to-upgrade-debian-9-stretch-to-debian-10-buster>`_
+beschrieben.
+
+Nachdem die Prozedur durch ist und keine weltbewegenden Fehler aufgetaucht sind,
+sind folgende Punkte zu erledigen:
+
+- Python Module von SmartHomeNG neu installieren
+- PHP aktivieren (Apache2 vorausgesetzt)
+
+
+Zunächst sollte man sich per SSH auf die Konsole des Linux begeben und dort ins Verzeichnis von SmartHomeNG wechseln.
+Dort kann man dann anhand des letzten Laufes die vorhandene ``conf_all.txt`` nutzen um sämtliche benötigte Bibliotheken zu laden:
+
+.. code-block:: bash
+
+    cd /usr/local/smarthome 
+    pip3 install -r requirements/conf_all.txt -user
+
+Das angehängte ``-user`` sorgt dafür, das der angemeldete Nutzer `smarthome` die benötigten Bibliotheken auch installieren kann.
+Die Alternative eines ``sudo pip3 install -r requirements/conf_all.txt`` funktioniert nicht immer zuverlässig.
+Wenn die Bibliotheken auf diese Weise installiert wurden, kann SmartHomeNG nun gestartet werden:
+
+.. code-block:: bash
+
+    python3 bin/smarthome.py
+
+Über das Admin Interface das man standardmäßig über ``http://<ip des SHNG Rechners:8383/>`` erreichen kann,
+läßt sich nun ein Überblick über die Installation gewinnen. Zumeist sollte alles reibungslos klappen.
+
+Ein schneller Blick auf ``http://<ip des SHNG Rechners/>`` wir nun einen PHP Quellcode im Browser anzeigen.
+Dem Apache2 muß erst das PHP7 Modul freigegeben werden. Das geschieht mit
+
+.. code-block:: bash
+
+    sudo a2enmod php7.3
+    sudo systemctl restart apache2
+
+Nun sollte auch der Zugriff auf die SmartVISU wieder funktionieren.
