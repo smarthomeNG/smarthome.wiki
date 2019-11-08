@@ -19,6 +19,8 @@
 * [[Version 1.5|https://www.smarthomeng.de/smarthomeng-v1-5-release-notes]]
 * [[Ältere Versionen|https://www.smarthomeng.de/user/release/release.html]]
 
+### Updates
+* [[Update Debian 9 auf 10|https://github.com/smarthomeNG/smarthome/wiki/Update-eines-Debian-9-(stretch)-auf-Debian-10-(buster)]]
 
 #### Work in Progress und Planungen
 
