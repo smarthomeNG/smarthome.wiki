@@ -33,9 +33,11 @@ Dort kann man dann anhand des letzten Laufes die vorhandene ``conf_all.txt`` nut
     cd /usr/local/smarthome 
     pip3 install -r requirements/conf_all.txt -user
 
-Das angehängte ``-user`` sorgt dafür, das der angemeldete Nutzer `smarthome` die benötigten Bibliotheken auch installieren kann.
-Die Alternative eines ``sudo pip3 install -r requirements/conf_all.txt`` funktioniert nicht immer zuverlässig.
-Wenn die Bibliotheken auf diese Weise installiert wurden, kann SmartHomeNG nun gestartet werden:
+Neu ist das angehängte ``-user`` und das fehlende ``sudo``. Auf diese Weise kann der angemeldete Nutzer `smarthome` die benötigten Bibliotheken auch ohne root Rechte installieren.
+
+**Achtung: Never use sudo with pip** gilt ab Debian Buster. Ein ``sudo pip3 install -r requirements/conf_all.txt`` sollte also **auf keinen Fall** genutzt werden
+
+Anschliessend SmartHomeNG starten:
 
 .. code-block:: bash
 
