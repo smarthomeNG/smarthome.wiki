@@ -42,6 +42,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 * dashbutton
   * Bugfix: using scapy instead of kamene package now. kamene seems to be unstable unmaintained fork of scapy, which originated from python3-scapy
+* nuki:
+  * Auto update (via Ajax) for Nuki event Item values in Plugin's web interface
 * sma_em:
   * Auto update (via Ajax) for Item values in Plugin's web interface
 * stateengine:
