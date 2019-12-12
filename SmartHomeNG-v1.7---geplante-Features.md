@@ -42,6 +42,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 * dashbutton
   * Bugfix: using scapy instead of kamene package now. kamene seems to be unstable unmaintained fork of scapy, which originated from python3-scapy
+* sma_em:
+  * Auto update (via Ajax) for Item values in Plugin's web interface
 * stateengine:
   * Bugfix: create webif folder if not existing 
   * Bugfix: Fixed potential Logger Error
