@@ -5,7 +5,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 ## Core:
 
-* ...
+* Scheduler:
+  * crontab: Bugfix: day-ranges erlaubt, mehrere Leerzeichen zwischen crontab Werten werden ignoriert
 
 * Items:
   * ...
