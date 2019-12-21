@@ -50,6 +50,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * Auto update (via Ajax) for Nuki event Item values in Plugin's web interface
 * sma_em:
   * Auto update (via Ajax) for Item values in Plugin's web interface
+  * Added some English translations
 * stateengine:
   * Bugfix: create webif folder if not existing 
   * Bugfix: Fixed potential Logger Error
