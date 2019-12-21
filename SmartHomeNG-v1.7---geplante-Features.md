@@ -31,7 +31,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 * darksky:
   * Moved info from data dict to daily and hourly, expanded struct and docu
-* Miflora:
+* miflora:
   * Added Web Interface with auto update
   * Added support for all three libraries used in Miflora pypi package: gatttool (deprecated), bluepy (recommended), pygatt
   * new default library: bluepy (which needs a new pip package to be installed), instead of gatttool, which is deprecated now
