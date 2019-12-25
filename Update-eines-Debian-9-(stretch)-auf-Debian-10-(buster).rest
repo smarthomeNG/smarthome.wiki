@@ -21,6 +21,7 @@ beschrieben.
 Nachdem die Prozedur durch ist und keine weltbewegenden Fehler aufgetaucht sind,
 sind folgende Punkte zu erledigen:
 
+- Python pip installieren
 - Python Module von SmartHomeNG neu installieren
 - PHP aktivieren (Apache2 vorausgesetzt)
 
@@ -31,9 +32,10 @@ Dort kann man dann anhand des letzten Laufes die vorhandene ``conf_all.txt`` nut
 .. code-block:: bash
 
     cd /usr/local/smarthome 
-    pip3 install -r requirements/conf_all.txt -user
+    sudo apt-get install python3-pip
+    pip3 install -r requirements/conf_all.txt --user
 
-Neu ist das angehängte ``-user`` und das fehlende ``sudo``. Auf diese Weise kann der angemeldete Nutzer `smarthome` die benötigten Bibliotheken auch ohne root Rechte installieren.
+Neu ist das angehängte ``--user`` und das fehlende ``sudo``. Auf diese Weise kann der angemeldete Nutzer `smarthome` die benötigten Bibliotheken auch ohne root Rechte installieren.
 
 **Achtung: Never use sudo with pip** gilt ab Debian Buster. Ein ``sudo pip3 install -r requirements/conf_all.txt`` sollte also **auf keinen Fall** genutzt werden
 
@@ -46,12 +48,18 @@ Anschliessend SmartHomeNG starten:
 Über das Admin Interface das man standardmäßig über ``http://<ip des SHNG Rechners:8383/>`` erreichen kann,
 läßt sich nun ein Überblick über die Installation gewinnen. Zumeist sollte alles reibungslos klappen.
 
-Ein schneller Blick auf ``http://<ip des SHNG Rechners/>`` wir nun einen PHP Quellcode im Browser anzeigen.
-Dem Apache2 muß erst das PHP7 Modul freigegeben werden. Das geschieht mit
+Für PHP muss zunächst php5 entfernt werden und PHP7 mit mbstring Modul nachinstalliert werden. Das geschieht mit
+
+.. code-block:: bash
+
+   sudo apt-get remove php5
+   sudo apt-get install php libawl-php php-curl php-json php-xml php-mbstring php-intl
+
+Danach muß Apache2 das PHP7 Modul freigegeben werden. Das geschieht mit
 
 .. code-block:: bash
 
     sudo a2enmod php7.3
     sudo systemctl restart apache2
 
-Nun sollte auch der Zugriff auf die SmartVISU wieder funktionieren.
+Nun sollte auch der Zugriff auf die SmartVISU mit ``http://<ip des SHNG Rechners/>`` im Browser gelingen.
