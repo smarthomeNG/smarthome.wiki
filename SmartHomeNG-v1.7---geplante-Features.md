@@ -25,6 +25,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 ### Plugins - neue Plugins: 
 
 * Neato Vacuum Robot
+* Vacations: German school vacation dates in SmartHomeNG
 * <plugin>:
   * ..
 
@@ -42,6 +43,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 ### Plugins - Plugin Bugfixes: 
 
 * alexa4p3: fixed naming (classname: alexa4p3)
+* avm:
+  * Layoutverbesserungen im web interface
 * darksky:
   * Bugfix: In case there exist multiple items for the same plugin instance of darksky, that access the same matchstring, these are now properly treated. Before, only one of those items was updated!
 
