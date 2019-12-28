@@ -45,6 +45,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * alexa4p3: fixed naming (classname: alexa4p3)
 * avm:
   * Layout optimisations in web interface
+  * Thread for moninitoring service renamed
 * darksky:
   * Bugfix: In case there exist multiple items for the same plugin instance of darksky, that access the same matchstring, these are now properly treated. Before, only one of those items was updated!
 
