@@ -46,16 +46,36 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * avm:
   * Layout optimisations in web interface
   * Thread for moninitoring service renamed
+* blockly
+  * removed unnessesary code 
+  * updates to latest blockly code
+  * still in early beta
 * darksky:
   * Bugfix: In case there exist multiple items for the same plugin instance of darksky, that access the same matchstring, these are now properly treated. Before, only one of those items was updated!
 
 * dashbutton
   * Bugfix: using scapy instead of kamene package now. kamene seems to be unstable unmaintained fork of scapy, which originated from python3-scapy
+* dmx
+  * is now a smart plugin
+* milight
+  * now is a smart plugin
+  * allows multiple instances
 * nuki:
   * Auto update (via Ajax) for Nuki event Item values in Plugin's web interface
+* onewire
+  * added webinterface
+  * attrib ow_addr now accepts alias 
+  * owbase extracted into own file
+  * internally reorganized
+* roomba
+  * is now a smart plugin
 * sma_em:
   * Auto update (via Ajax) for Item values in Plugin's web interface
   * Added some English translations
+* solarlog
+  * is now a smart plugin
+* speech
+  * is now a smart plugin
 * stateengine:
   * Bugfix: create webif folder if not existing 
   * Bugfix: Fixed potential Logger Error
