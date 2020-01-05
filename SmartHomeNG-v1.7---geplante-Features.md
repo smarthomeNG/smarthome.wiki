@@ -33,7 +33,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * darksky:
   * Moved info from data dict to daily and hourly, expanded struct and docu
 * database:
-  * old `connect` configuration is now deprecated - use YAML style to configure them now (mostly replace `- <key>:<value>` with `<key>: <value>` for all parameters, e.g. `- host:dbhost` with `host: dbhost`)
+  * old `connect` configuration is now deprecated - use YAML style parameter `database` to configure them now (mostly replace `- <key>:<value>` with `<key>: <value>` for all parameters, e.g. `- host:dbhost` with `host: dbhost`)
 * miflora:
   * Added Web Interface with auto update
   * Added support for all three libraries used in Miflora pypi package: gatttool (deprecated), bluepy (recommended), pygatt
