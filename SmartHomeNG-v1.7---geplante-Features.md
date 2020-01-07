@@ -47,6 +47,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * avm:
   * Layout optimisations in web interface
   * Thread for moninitoring service renamed
+  * Fixed Bug for multiinstance handling for network devices. Instance attribute now has to be set for each device child item in attribut "avm_data_type" - also refer to example in README
 * blockly
   * removed unnessesary code 
   * updates to latest blockly code
