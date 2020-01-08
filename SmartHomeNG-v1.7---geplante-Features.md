@@ -18,6 +18,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * expand_relativepathes: Wildcards und Listen für begin/endtag möglich
 * Module:
   * Logging: Filter mit regular expressions möglich
+  * HTTP: Neue 3rd Party Komponente ChartJS
 
 ## Plugins
 
