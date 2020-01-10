@@ -26,6 +26,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 
 * Neato Vacuum Robot
 * Vacations: German school vacation dates in SmartHomeNG
+* GarminConnect: Fetch personal sports data from Garmin Connect portal
 * <plugin>:
   * ..
 
