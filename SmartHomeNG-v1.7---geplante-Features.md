@@ -75,6 +75,9 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * sma_em:
   * Auto update (via Ajax) for Item values in Plugin's web interface
   * Added some English translations
+  * Complete redesign of the plugin to use the new way of parsing the datagram as proposed in http://www.eb-systeme.de/?page_id=3005 - compatibility with Homemanager 2.0, but BREAKING change
+    * Items are renamed (new STRUCT is now also available)
+    * cycle attribute in plugin.yaml instead of time_sleep
 * solarlog
   * is now a smart plugin
 * speech
