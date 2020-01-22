@@ -49,6 +49,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * Layout optimisations in web interface
   * Thread for monitoring service renamed
   * Fixed Bug for multiinstance handling for network devices. Instance attribute now has to be set for each device child item in attribut "avm_data_type" - also refer to example in README
+  * Fixed bug with wrong default value for SSL port (49433 instead if 49443)
 * blockly
   * removed unnessesary code 
   * updates to latest blockly code
