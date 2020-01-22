@@ -62,7 +62,7 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
 * dmx
   * is now a smart plugin
 * milight
-  * now is a smart plugin
+  * is now a smart plugin
   * allows multiple instances
 * nuki:
   * Auto update (via Ajax) for Nuki event Item values in Plugin's web interface
