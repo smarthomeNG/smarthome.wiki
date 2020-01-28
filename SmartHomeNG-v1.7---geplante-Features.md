@@ -73,6 +73,8 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * internally reorganized
 * roomba
   * is now a smart plugin
+* rrd
+  * is now a smart plugin
 * sma_em:
   * Auto update (via Ajax) for Item values in Plugin's web interface
   * Added some English translations
