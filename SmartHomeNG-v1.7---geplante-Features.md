@@ -86,10 +86,12 @@ Hier bitte in den Abschnitten **Core** und **Plugins** die Veränderungen eintra
   * is now a smart plugin
 * speech
   * is now a smart plugin
+* squeezebox
+  * Bugfix: pause, stop and play items and mode are now updated correctly
 * stateengine:
   * Bugfix: create webif folder if not existing 
   * Bugfix: Fixed potential Logger Error
-  + Bugfix: Reestablish lost code lines
+  * Bugfix: Reestablish lost code lines
 * uzsu:
   * Requirements fixed
 
