@@ -23,9 +23,6 @@
 #### Work in Progress und Planungen
 
 * [[Ideen für v1.8 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
-
-#### Wünsche von Anwendern
-
 * [[Wunschliste|Wunschliste]]
 
 ***
