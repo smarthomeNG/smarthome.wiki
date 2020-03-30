@@ -6,10 +6,15 @@ Bei einem Release sind die folgenden Schritte durchzuführen. Es sind grundsätz
 
 Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 
+- Release Datum in den Release Notes (User- und Developer-Doku) setzen
+- Core: Version in bin/shngversion.py setzen
+- Plugins: Version in __init__.py setzen
 - [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
 - [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
-- [Release Kommunikation](#Release-Kommunikation)
+- Core: Version in bin/shngversion.py auf "nach Release" setzen
+- Plugins: Version in __init__.py auf "nach Release" setzen
 - [Neue Version der Dokumentation bauen](#Neue-Version-der-Dokumentation-bauen)
+- [Release Kommunikation](#Release-Kommunikation)
 - [Nacharbeiten](#Nacharbeiten)
 
 
