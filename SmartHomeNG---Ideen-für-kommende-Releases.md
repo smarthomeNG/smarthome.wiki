@@ -1,19 +1,21 @@
-# Ideen für neue Features für das Release 1.7 (und danach)
+# Ideen für neue Features für das Release 1.8 (und danach)
 
 Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features ihren Weg in diese SmartHomeNG Version finden. Einige Features schaffen es vielleicht erst in spätere Releases oder stellen sich als nicht umsetzbar heraus.
 
 ## Core
 
 * Core rework: Weitere Methoden von bin/smarthome in die entsprechenden libs (lib.item, lib.plugin, ...) verschieben
-* Prüfung der Python Requirements vor dem Systemstart
 * Neue Netzwerk Library (lib.network), API festlegen und Umstellen von Plugins
 * Items zur Laufzeit erstellbar, umbenennbar und löschbar machen
 * Schreibender Zugriff auf Konfigurationsdateien (yaml) - Bisher ist ein schreibender Zugriff nur für /etc/logic.yaml über das neue Logics-API implementiert.
-* Mac OS + Windows Kompatibilität für SmartHomeNG
+* Windows Kompatibilität für SmartHomeNG
   Dazu Erweiterung der plugin.yaml um bestimmte Plattformen auszuschliessen. 
   Beispiel: Ein Plugin das GPIO des Raspi nutzt, wird nicht auf einem normalen Linux, Mac oder Windows ohne GPIO laufen.
 * Reload Möglichkeit der Logging Konfiguration zur Laufzeit
-
+* Reload-Möglichkeit für Plugins zur Laufzeit
+* Nutzung der [github Package Registry](https://github.com/features/package-registry) siehe auch 
+  [Einführung](https://github.blog/2019-05-10-introducing-github-package-registry/) 
+  zur Vereinfachung der Installation / des Updates für Anwender
 
 ## Module
 
@@ -48,7 +50,7 @@ Müsste nach Test nur in Admin Interface überführt werden.
 
 ### mqtt
 
-* Neues Modul, um die Kernfunktionalität von MQTT für mehrere Plugins zugänglich zu machen; MQTT v5 Kompatibilität
+* MQTT v5 Kompatibilität
 
 
 ### database
@@ -56,21 +58,6 @@ Müsste nach Test nur in Admin Interface überführt werden.
 * Neues Modul, um Funktionen für den Zugriff auf Datenbanken bereitzustellen (`lib/db.py` wird zum Modul, das `database`-Plugin wird es dann nutzen)
 * Daten ausdünnen aus Datenbanken, automatisiert oder per Webinterface
 
-## Plugins
-
-* SNMP Plugin - Simple Network Management Protocol
-
-  Implementierung z.B. durch [pysnmp](https://github.com/etingof/pysnmp).
-  Soll das Plugin andere Geräte überwachen wie z.B. Router, Server, Drucker etc. oder selbst Informationen über SHNG bereitstellen?
-
-# Ideen für neue Features für das Release 1.x
-
-## Core
-
-* Reload-Möglichkeit für Plugins zur Laufzeit
-* Nutzung der [github Package Registry](https://github.com/features/package-registry) siehe auch 
-  [Einführung](https://github.blog/2019-05-10-introducing-github-package-registry/) 
-  zur Vereinfachung der Installation / des Updates für Anwender
 
 # Ideen für neue Features für das Release 2.0
 
