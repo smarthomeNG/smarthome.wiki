@@ -30,7 +30,7 @@ Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem g
 * Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
 * Release Notes für die Entwickler Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
 * Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen
-  - Vorlezte Release Notes: "Wichtig" entfernen
+  - Vorletzte Release Notes: "Wichtig" entfernen
 * Kurzen Artikel für das Forum mit Hinweisen zum Update Prozess und Verweis auf die Release Notes erstellen
 * Release Datum in den Release Notes (User- und Developer-Doku) setzen
 
