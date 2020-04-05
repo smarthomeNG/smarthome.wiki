@@ -6,7 +6,7 @@ Bei einem Release sind die folgenden Schritte durchzuführen. Es sind grundsätz
 
 Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 
-- Release Dokumentation
+- Release Dokumentation vorbereiten
   - Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
   - Release Notes für die Entwickler Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
   - Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen
