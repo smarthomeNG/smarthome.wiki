@@ -7,13 +7,10 @@ Bei einem Release sind die folgenden Schritte durchzuführen. Es sind grundsätz
 Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 
 - [Release Dokumentation vorbereiten](#Release-Dokumentation-vorbereiten)
-- Core: Version in bin/shngversion.py setzen
-- [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
-- Plugins: Version in __init__.py setzen
 - [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
-- Core: Version in bin/shngversion.py auf "nach Release" setzen
-- Plugins: Version in __init__.py auf "nach Release" setzen
+- [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
 - [Neue Version der Dokumentation bauen](#Neue-Version-der-Dokumentation-bauen)
+
 - [Release Kommunikation](#Release-Kommunikation)
 - [Nacharbeiten](#Nacharbeiten)
 
@@ -39,6 +36,8 @@ Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem g
 
 ### Release Branch erstellen und anpassen:
 
+- Core: Version in bin/shngversion.py setzen
+
 * Release-Branch für den Core erzeugen, z.B. release-1.6 (siehe Git Workflow)
 * Im Release-Branch: 
   * Anpassung der Versionsnummer und Branch Angabe in **/bin/shngversion.py** auf **1.6** und **master**
@@ -47,6 +46,8 @@ Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem g
 * Im develop Branch:
   * Anpassung der Versionsnummer in **/bin/shngversion.py** auf **1.6a** -> signalisiert einen Stand nach dem Release
   * Datum in den Release Notes in der User- und Developer-Dokumentation setzen.
+
+- Core: Version in bin/shngversion.py auf "nach Release" setzen
 
 Anschließend kann im develop Branch bereits weiterentwickelt werden!
 
@@ -65,32 +66,15 @@ Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig ei
 
 ## Plugins Release von SmartHomeNG erzeugen
 
-### Vorbereitung:
-
-* Plugins repository: Version in __init__.py setzen
-* evtl. Release Notes für die Entwickler Dokumentation auf Englisch übersetzen
-* (Kurz-)form der Release Notes für smarthomeNG.de verfassen (Kopie aus der Anwenderdoku)
-* Kurzform für das knx-user-forum verfassen. (mit Link zu den Release Notes auf smarthomeng.de)
-* Release-Branch für das Plugin Repository erzeugen, z.B. release-plugins--1.6.1 (siehe Git Workflow)
-* Im Release-Branch: 
-  * Anpassung der Versionsnummer und Branch Angabe in ``/__init__.py`` auf **1.6.1** und **master**
+* Plugins repository (develop): In __init__.py Version auf Release Version & branch auf 'master' setzen
+* master branch auschecken
+* develop branch mergen & committen 
   * Plugins entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
-* Im develop Branch:
-  * Anpassung der Versionsnummer in ``/__init__.py`` auf **1.6.1a** -> signalisiert einen Stand nach dem Release
+* pushen
+* develop branch auschecken
+* Plugins repository (develop): In __init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen
 
 Anschließend kann im develop Branch bereits weiterentwickelt werden!
-
-
-### Release-Branch in den master Branch mergen
-
-Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig eine neue Version (master) zu Releasen:
-
-* den Release Branch in den master Branch mergen
-  * den Master Branch auschecken
-  * den Release Branch mergen
-  * Eventuell vorhandene Konflikte auflösen
-  * Commit und Push nicht vergessen!
-  * Auf gitgub ein Release anlegen, dabei einen Link auf die Release Notes in den Kommentar schreiben und einen Version Tag (z.B.: v1.6.1) setzen
 
 
 ## Release Kommunikation
