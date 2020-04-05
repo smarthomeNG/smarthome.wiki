@@ -67,8 +67,7 @@ Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig ei
 
 ### Vorbereitung:
 
-* Release Notes für die Anwender Dokumentation schreiben (Deutsch)
-  **Achtung**: Bei einem reinen Plugin Release, werden Änderungen an der Dokumentation aus dem Core beim Bau der Doku nicht berücksichtigt 
+* Plugins repository: Version in __init__.py setzen
 * evtl. Release Notes für die Entwickler Dokumentation auf Englisch übersetzen
 * (Kurz-)form der Release Notes für smarthomeNG.de verfassen (Kopie aus der Anwenderdoku)
 * Kurzform für das knx-user-forum verfassen. (mit Link zu den Release Notes auf smarthomeng.de)
