@@ -6,17 +6,10 @@ Bei einem Release sind die folgenden Schritte durchzuführen. Es sind grundsätz
 
 Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 
-- Release Dokumentation vorbereiten
-  - Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
-  - Release Notes für die Entwickler Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
-  - Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen
-    - Vorlezte Release Notes: "Wichtig" entfernen
-  - Kurzen Artikel für das Forum mit Hinweisen zum Update Prozess und Verweis auf die Release Notes erstellen
-  - Release Datum in den Release Notes (User- und Developer-Doku) setzen
-
+- [Release Dokumentation vorbereiten](#Release-Dokumentation-vorbereiten)
 - Core: Version in bin/shngversion.py setzen
-- Plugins: Version in __init__.py setzen
 - [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
+- Plugins: Version in __init__.py setzen
 - [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
 - Core: Version in bin/shngversion.py auf "nach Release" setzen
 - Plugins: Version in __init__.py auf "nach Release" setzen
@@ -32,14 +25,17 @@ Der Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-f�
 Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet.
 
 
+## Release Dokumentation vorbereiten
+
+* Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
+* Release Notes für die Entwickler Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
+* Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen
+  - Vorlezte Release Notes: "Wichtig" entfernen
+* Kurzen Artikel für das Forum mit Hinweisen zum Update Prozess und Verweis auf die Release Notes erstellen
+* Release Datum in den Release Notes (User- und Developer-Doku) setzen
+
+
 ## CORE Release von SmartHomeNG erzeugen
-
-### Vorbereitung:
-
-* Release Notes für die Anwender Dokumentation schreiben (Deutsch)
-* evtl. Release Notes für die Entwickler Dokumentation auf Englisch übersetzen
-* (Kurz-)form der Release Notes für smarthomeNG.de verfassen (Kopie aus der Anwenderdoku)
-* Kurzform für das knx-user-forum verfassen. (mit Link zu den Release Notes auf smarthomeng.de)
 
 ### Release Branch erstellen und anpassen:
 
