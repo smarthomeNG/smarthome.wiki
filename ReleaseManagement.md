@@ -15,21 +15,35 @@ Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 - [Nacharbeiten](#Nacharbeiten)
 
 
-## Git Workflow für das Release Management
+## _Git Workflow für das Release Management_
 
-Der Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-für-SmartHomeNG]] ausführlich beschrieben.
+_Der Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-für-SmartHomeNG]] ausführlich beschrieben._
 
-Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet.
+_Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet._
 
 
 ## Release Dokumentation vorbereiten
 
 * Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
+* Bemerkungs-Bock "Arbeitsstand" entfernen
 * Release Notes für die Entwickler Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
 * Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen
   - Vorletzte Release Notes: "Wichtig" entfernen
 * Kurzen Artikel für das Forum mit Hinweisen zum Update Prozess und Verweis auf die Release Notes erstellen
 * Release Datum in den Release Notes (User- und Developer-Doku) setzen
+
+
+## Plugins Release von SmartHomeNG erzeugen
+
+* Plugins repository (develop): In __init__.py Version auf Release Version & branch auf 'master' setzen
+* master branch auschecken
+* develop branch mergen & committen 
+  * Plugins entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
+* pushen
+* develop branch auschecken
+* Plugins repository (develop): In __init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen
+
+Anschließend kann im develop Branch bereits weiterentwickelt werden!
 
 
 ## CORE Release von SmartHomeNG erzeugen
@@ -62,19 +76,6 @@ Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig ei
   * Eventuell vorhandene Konflikte auflösen
   * Commit und Push nicht vergessen!
   * Auf gitgub ein Release anlegen, dabei einen Link auf die Release Notes in den Kommentar schreiben und einen Version Tag (z.B.: v1.6) setzen
-
-
-## Plugins Release von SmartHomeNG erzeugen
-
-* Plugins repository (develop): In __init__.py Version auf Release Version & branch auf 'master' setzen
-* master branch auschecken
-* develop branch mergen & committen 
-  * Plugins entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
-* pushen
-* develop branch auschecken
-* Plugins repository (develop): In __init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen
-
-Anschließend kann im develop Branch bereits weiterentwickelt werden!
 
 
 ## Release Kommunikation
