@@ -60,7 +60,7 @@ _Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem 
 * committen & pushen
 
 
-Anschließend kann im develop Branch bereits weiterentwickelt werden!
+Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch der Plugins bereits weiterentwickelt werden!
 
 
 ## CORE Release von SmartHomeNG erzeugen
