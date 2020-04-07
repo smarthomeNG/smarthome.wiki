@@ -26,11 +26,10 @@ _Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem 
 
 * Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
 * Bemerkungs-Bock "Arbeitsstand" entfernen
-* Release Notes für die Entwickler Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
+* Release Datum in den Release Notes (User- und Developer-Doku) setzen
+* Release Notes für die Developer Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
 * Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen
   - Vorletzte Release Notes: "Wichtig" entfernen
-* Kurzen Artikel für das Forum mit Hinweisen zum Update Prozess und Verweis auf die Release Notes erstellen
-* Release Datum in den Release Notes (User- und Developer-Doku) setzen
 
 
 ## Plugins Release von SmartHomeNG erzeugen
@@ -78,13 +77,6 @@ Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig ei
   * Auf gitgub ein Release anlegen, dabei einen Link auf die Release Notes in den Kommentar schreiben und einen Version Tag (z.B.: v1.6) setzen
 
 
-## Release Kommunikation
-
-* Die Release Notes auf der Website freischalten
-* Artikel im Forum veröffentlichen (und "pinnen"), der auf die Releasenotes auf der Website verlinkt
-* Release Info auf gitter posten
-
-
 ## Neue Version der Dokumentation bauen
 
 Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu bauen und zu veröffentlichen. Dabei wird zwar keine der Änderungen an den Dokuemntationsseiten aus dem Core übernommen, es werden jedoch Veränderungen an den Plugin Dokumentationen (und neue Plugins) in die Dokumentation aufgenommen,´.
@@ -93,6 +85,14 @@ Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu ba
 * Das Skript `build_doc.sh` mit der Option -m (Doku aus dem Master Branch bauen) starten
 * Die Anwender Doku (das Verzeichnis **html**) aus work/user/build auf den Webserver kopieren und in **user** umbenennen
 * bei Bedarf: Die Entwickler Doku (das Verzeichnis **html**) aus work/developer/build auf den Webserver kopieren und in **developer** umbenennen
+
+
+## Release Kommunikation
+
+* Blog Artikel veröffentlichen/freischalten
+* Kurzen Artikel für das Forum mit Hinweisen zum Update Prozess und Verweis auf die Release Notes erstellen
+  * Artikel im Forum veröffentlichen (und "pinnen")
+* Release Info auf gitter posten
 
 
 ## Nacharbeiten
