@@ -34,21 +34,39 @@ _Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem 
 
 ## Plugins Release von SmartHomeNG erzeugen
 
-* Plugins repository (develop): In __init__.py Version auf Release Version & branch auf 'master' setzen
+* Plugins repository (develop): In \_\_init__.py Version auf die Release-Version & branch auf 'master' setzen:
+  ```
+    def plugin_release():
+        return '1.7'
+
+    def plugin_branch():
+        return 'master'
+  ```
 * master branch auschecken
 * develop branch mergen & committen 
+* eventuell:
   * Plugins entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
+  * committen
 * pushen
 * develop branch auschecken
-* Plugins repository (develop): In __init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen
+* Plugins repository (develop): In \_\_init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen:
+  ```
+    def plugin_release():
+        return '1.7a'
+
+    def plugin_branch():
+        return 'develop'
+  ```
+
 
 Anschließend kann im develop Branch bereits weiterentwickelt werden!
 
 
 ## CORE Release von SmartHomeNG erzeugen
 
-### Release Branch erstellen und anpassen:
+### _Release Branch erstellen und anpassen:_
 
+_alt
 - Core: Version in bin/shngversion.py setzen
 
 * Release-Branch für den Core erzeugen, z.B. release-1.6 (siehe Git Workflow)
@@ -58,12 +76,12 @@ Anschließend kann im develop Branch bereits weiterentwickelt werden!
   * Datum in den Release Notes in der User- und Developer-Dokumentation setzen.
 * Im develop Branch:
   * Anpassung der Versionsnummer in **/bin/shngversion.py** auf **1.6a** -> signalisiert einen Stand nach dem Release
-  * Datum in den Release Notes in der User- und Developer-Dokumentation setzen.
+  * Datum in den Release Notes in der User- und Developer-Dokumentation setzen._
 
 - Core: Version in bin/shngversion.py auf "nach Release" setzen
 
 Anschließend kann im develop Branch bereits weiterentwickelt werden!
-
+alt_
 
 ### Release-Branch in den master Branch mergen
 
