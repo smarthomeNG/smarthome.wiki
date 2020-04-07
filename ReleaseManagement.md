@@ -57,6 +57,7 @@ _Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem 
     def plugin_branch():
         return 'develop'
   ```
+* committen & pushen
 
 
 Anschließend kann im develop Branch bereits weiterentwickelt werden!
