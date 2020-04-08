@@ -10,7 +10,7 @@ Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 - [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
 - [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
 - [Neue Version der Dokumentation bauen](#Neue-Version-der-Dokumentation-bauen)
-- [Github Release/Tag erzeugen] (#github-releasetag-erzeugen)
+- [Github Release/Tag erzeugen](#github-releasetag-erzeugen)
 - [Release Kommunikation](#Release-Kommunikation)
 
 
