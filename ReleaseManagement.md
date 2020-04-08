@@ -12,7 +12,6 @@ Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 - [Neue Version der Dokumentation bauen](#Neue-Version-der-Dokumentation-bauen)
 
 - [Release Kommunikation](#Release-Kommunikation)
-- [Nacharbeiten](#Nacharbeiten)
 
 
 ## Git Workflow für das Release Management
@@ -116,10 +115,5 @@ Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu ba
 * Kurzen Artikel für das Forum mit Hinweisen zum Update Prozess und Verweis auf die Release Notes erstellen
   * Artikel im Forum veröffentlichen (und "pinnen")
 * Release Info auf gitter posten
+* Im github Wiki in der Sidebar einen Link auf die Release Notes aus der Anwender Doku hinzufügen
 
-
-## Nacharbeiten
-
-Nach einer Karenzzeit:
-* im smartome repository den release Zweig löschen
-* im plugin repository den release Zweig löschen
