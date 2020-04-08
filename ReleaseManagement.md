@@ -10,7 +10,7 @@ Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 - [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
 - [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
 - [Neue Version der Dokumentation bauen](#Neue-Version-der-Dokumentation-bauen)
-
+- [Github Release/Tag erzeugen] (#github-releasetag-erzeugen)
 - [Release Kommunikation](#Release-Kommunikation)
 
 
@@ -107,6 +107,20 @@ Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu ba
 * Dokumentation veröffentlichen (wichtig vor der Release Kommunikation, damit die Links zu den Release Notes nicht ins Leere laufen):
   * Die Anwender Doku (das Verzeichnis **html**) aus work/user/build auf den Webserver kopieren und in **user** umbenennen
   * bei Bedarf: Die Entwickler Doku (das Verzeichnis **html**) aus work/developer/build auf den Webserver kopieren und in **developer** umbenennen
+
+
+## Github Release/Tag erzeugen
+
+* Release/Tag für den Core
+  * Auf https://github.com/smarthomeNG/smarthome auf 'releases' anschießend Button 'Draft a new Release' klicken 
+  * Als 'Tag version' die Version (z.B. **v1.7** @ Target: **master**) eintragen
+  * als 'Release title' **SmartHomeNG Release v1.7** eintragen
+  * als Beschreibung einen Hinweis auf die Release Notes eintragen: **Release notes are in the user documentation at https://www.smarthomeng.de/user/release/1_7.html**
+* Release/Tag für die Plugins
+  * Auf https://github.com/smarthomeNG/plugins auf 'releases' anschießend Button 'Draft a new Release' klicken 
+  * Als 'Tag version' die Version (z.B. **v1.7** @ Target: **master**) eintragen
+  * als 'Release title' **Plugin Release for SmartHomeNG v1.7** eintragen
+  * als Beschreibung einen Hinweis auf die Release Notes eintragen: **Release notes are in the user documentation at https://www.smarthomeng.de/user/release/1_7.html**
 
 
 ## Release Kommunikation
