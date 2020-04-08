@@ -21,7 +21,7 @@ Ein Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-f�
 
 Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet.
 
-Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgenden beschrieben ist. Dieser Workflow verzichtet auf einen extra anzulegenden Release Branch.
+Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgenden beschrieben ist. Dieser Workflow verzichtet auf einen extra anzulegenden Release Branch. Dieser Workflow ist im folgenden beschrieben.
 
 
 ## Release Dokumentation vorbereiten
@@ -67,35 +67,36 @@ Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch de
 
 ## CORE Release von SmartHomeNG erzeugen
 
-### _Release Branch erstellen und anpassen:_
+* Core repository (develop): In **bin/shngversion.py** Version auf die Release-Version & branch auf 'master' setzen:
+    ```
+    # Update auf 1.6B wg. ÄNnderung bei RelativsPath Auflösung & Doku Änderungen
 
-_alt
-- Core: Version in bin/shngversion.py setzen
+    # Update auf 1.7 wg. Release
 
-* Release-Branch für den Core erzeugen, z.B. release-1.6 (siehe Git Workflow)
-* Im Release-Branch: 
-  * Anpassung der Versionsnummer und Branch Angabe in **/bin/shngversion.py** auf **1.6** und **master**
-  * Eventuell zu entfernende Dateien, die nicht mit in das Release kommen sollen sind nun zu entfernen.
-  * Datum in den Release Notes in der User- und Developer-Dokumentation setzen.
-* Im develop Branch:
-  * Anpassung der Versionsnummer in **/bin/shngversion.py** auf **1.6a** -> signalisiert einen Stand nach dem Release
-  * Datum in den Release Notes in der User- und Developer-Dokumentation setzen._
+    shNG_version = '1.7'
+    shNG_branch = 'master'
+    ```
+* master branch auschecken
+* develop branch mergen & committen 
+* eventuell:
+  * Module und Libs entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
+  * committen
+* pushen
+* develop branch auschecken
+* Core repository (develop): In **bin/shngversion.py** Version auf 'nach Release' Version & branch auf 'develop' setzen:
+    ```
+    # Update auf 1.6B wg. ÄNnderung bei RelativsPath Auflösung & Doku Änderungen
 
-- Core: Version in bin/shngversion.py auf "nach Release" setzen
+    # Update auf 1.7 wg. Release
+    # Update auf 1.7a wg. Kennzeichnung des Stands als "nach dem v1.6 Release"
 
-Anschließend kann im develop Branch bereits weiterentwickelt werden!
-alt_
+    shNG_version = '1.7a'
+    shNG_branch = 'develop'
+    ```
+* committen & pushen
 
-### Release-Branch in den master Branch mergen
 
-Liste der Schritte, die notwendig sind um aus einem bestehenden Release Zweig eine neue Version (master) zu Releasen:
-
-* den Release Branch in den master Branch mergen
-  * den Master Branch auschecken
-  * den Release Branch mergen
-  * Eventuell vorhandene Konflikte auflösen
-  * Commit und Push nicht vergessen!
-  * Auf gitgub ein Release anlegen, dabei einen Link auf die Release Notes in den Kommentar schreiben und einen Version Tag (z.B.: v1.6) setzen
+Damit ist das Core Release erfolgt und anschließend kann im develop Branch des Core bereits weiterentwickelt werden!
 
 
 ## Neue Version der Dokumentation bauen
