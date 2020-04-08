@@ -15,11 +15,13 @@ Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 - [Nacharbeiten](#Nacharbeiten)
 
 
-## _Git Workflow für das Release Management_
+## Git Workflow für das Release Management
 
-_Der Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-für-SmartHomeNG]] ausführlich beschrieben._
+Ein Workflow zum erstellen eines Releases ist auf der Seite [[Git-workflow(s)-für-SmartHomeNG]] ausführlich beschrieben. Dieser Workflow wurde bis zum Release 1.6.1 genutzt.
 
-_Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet._
+Der Workflow kann sowohl mit dem Kommandozeilen Tool **git**, als auch mit dem graphischen Client **SoureTree** durchgeführt werden. Eventuell ich es auch möglich andere graphische Clients hierfür zu nutzen. Das wurde jedoch nicht getestet.
+
+Mit Release 1.7 kam ein vereinfachter Workflow zum Einsatz, der imp folgenden beschrieben ist. Dieser Workflow verzichtet auf einen extra anzulegenden Release Branch.
 
 
 ## Release Dokumentation vorbereiten
