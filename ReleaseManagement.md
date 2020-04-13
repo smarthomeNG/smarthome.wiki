@@ -46,8 +46,7 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 * master branch auschecken
 * develop branch mergen
 * eventuell Plugins entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
-* committen
-* pushen
+* committen & pushen
 * develop branch auschecken
 * Plugins repository (develop): In \_\_init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen:
   ```
@@ -77,8 +76,7 @@ Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch de
 * master branch auschecken
 * develop branch mergen
 * eventuell: Module und Libs entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
-* committen
-* pushen
+* committen & pushen
 * develop branch auschecken
 * Core repository (develop): In **bin/shngversion.py** Version auf 'nach Release' Version & branch auf 'develop' setzen:
     ```
