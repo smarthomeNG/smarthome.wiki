@@ -26,7 +26,7 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 ## Release Dokumentation vorbereiten
 
 * Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
-* Bemerkungs-Block "Arbeitsstand" und leere Blöcke entfernen
+* Bemerkungs-Block "Arbeitsstand" und Blöcke mit '...' entfernen
 * Release Notes für die Developer Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
 * Release Datum in den Release Notes (User- und Developer-Doku) setzen
 * Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen (Bild + Kategorien setzen)
@@ -43,11 +43,20 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
     def plugin_branch():
         return 'master'
   ```
+* Commiten (& pushen)
 * master branch auschecken
-* develop branch mergen
+  * PyCharm 
+    * master auschecken: VCS/Git/Branches -> (local) origin/master -> checkout
+    * pullen
 * eventuell Plugins entfernen, die noch nicht "Production- Ready" sind und nicht mit in das Release kommen sollen
 * committen & pushen
+* develop branch mergen
+  * PyCharm
+    * VCS/Git/Branches -> (local) origin/develop - > merge into current
+    * pushen
 * develop branch auschecken
+  * PyCharm
+    * develop auschecken: VCS/Git/Branches -> (local) origin/develop -> checkout
 * Plugins repository (develop): In \_\_init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen:
   ```
     def plugin_release():
