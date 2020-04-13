@@ -45,7 +45,7 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
   ```
 * master branch auschecken
 * develop branch mergen
-* eventuell Plugins entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
+* eventuell Plugins entfernen, die noch nicht "Production- Ready" sind und nicht mit in das Release kommen sollen
 * committen & pushen
 * develop branch auschecken
 * Plugins repository (develop): In \_\_init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen:
@@ -96,7 +96,7 @@ Damit ist das Core Release erfolgt und anschließend kann im develop Branch des 
 
 ## Neue Version der Dokumentation bauen
 
-Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu bauen und zu veröffentlichen. Dabei wird zwar keine der Änderungen an den Dokuemntationsseiten aus dem Core übernommen, es werden jedoch Veränderungen an den Plugin Dokumentationen (und neue Plugins) in die Dokumentation aufgenommen,´.
+Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu bauen und zu veröffentlichen. Dabei wird zwar keine der Änderungen an den Dokuemntationsseiten aus dem Core übernommen, es werden jedoch Veränderungen an den Plugin Dokumentationen (und neue Plugins) in die Dokumentation aufgenommen.
 
 * Das Skript `build_doc.sh` aus /doc aus dem master Branch in ein leeres Verzeichnis kopieren
 * Das Skript `build_doc.sh` mit der Option -m (Doku aus dem Master Branch bauen) starten
