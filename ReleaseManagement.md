@@ -108,7 +108,7 @@ Damit ist das Core Release erfolgt und anschließend kann im develop Branch des 
 Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu bauen und zu veröffentlichen. Dabei wird zwar keine der Änderungen an den Dokuemntationsseiten aus dem Core übernommen, es werden jedoch Veränderungen an den Plugin Dokumentationen (und neue Plugins) in die Dokumentation aufgenommen.
 
 * Das Skript `build_doc.sh` aus /doc aus dem master Branch in ein leeres Verzeichnis kopieren
-* Das Skript `build_doc.sh` mit der Option -m (Doku aus dem Master Branch bauen) starten
+* Das Skript `build_doc.sh` mit der Option -f -m (Doku aus dem Master Branch bauen, force checkout) starten
 * Dokumentation veröffentlichen (wichtig vor der Release Kommunikation, damit die Links zu den Release Notes nicht ins Leere laufen):
   * Die Anwender Doku (das Verzeichnis **html**) aus work/user/build auf den Webserver kopieren und in **user** umbenennen
   * bei Bedarf: Die Entwickler Doku (das Verzeichnis **html**) aus work/developer/build auf den Webserver kopieren und in **developer** umbenennen
