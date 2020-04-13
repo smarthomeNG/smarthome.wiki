@@ -27,9 +27,9 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 
 * Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
 * Bemerkungs-Block "Arbeitsstand" entfernen
-* Release Datum in den Release Notes (User- und Developer-Doku) setzen
 * Release Notes für die Developer Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
-* Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen
+* Release Datum in den Release Notes (User- und Developer-Doku) setzen
+* Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen (Bild + Kategorien setzen)
   - Vorletzte Release Notes: "Wichtig" entfernen
 
 
