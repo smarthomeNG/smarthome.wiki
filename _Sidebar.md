@@ -9,8 +9,9 @@
 
 ***
 
-### [[Release Notes|https://www.smarthomeng.de/user/release.html]]
+### Release Notes
 
+* [[Version 1.7.2|https://www.smarthomeng.de/user/release/1_7_2.html]]
 * [[Version 1.7.1|https://www.smarthomeng.de/user/release/1_7_1.html]]
 * [[Version 1.7|https://www.smarthomeng.de/user/release/1_7.html]]
 * [[Version 1.6.1|https://www.smarthomeng.de/smarthomeng-v1-6-1-plugin-release-notes]]
