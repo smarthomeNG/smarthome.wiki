@@ -6,7 +6,7 @@ Diskussionen verteilt und man muss sich alles mühsam zusammensuchen.
 Daher hier mal der Versuch einer kompletten Zusammenfassung des
 Themas. Das Ergebnis sieht in der Smartvisu am Ende so aus:
 
-![Screenshot](https://www.harz-ferienhaus-mohnblume.de/smarthome/screenshot.png)
+![Screenshot](https://www.harz-ferienhaus-mohnblume.de/smarthome/screenshot2.png)
 
 
 Alle Knöpfe liefern die entsprechende Funktion an den RTR 
