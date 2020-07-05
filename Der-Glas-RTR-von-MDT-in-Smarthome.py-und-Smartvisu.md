@@ -76,39 +76,39 @@ Zu den Gruppenadressen bauen wir uns jetzt die Items:
             knx_init : 0/4/1
             knx_listen : 0/4/1
             database : yes
-      sollwertverschiebung:
-        type : num
-        visu_acl : rw
-        knx_dpt : 9
-        knx_init : 0/4/2
-        knx_listen : 0/4/2
-        knx_send : 0/4/2
-      stellwert:
-        type : num
-        visu : true
-        knx_dpt : 5001
-        knx_init : 0/4/3
-        knx_listen : 0/4/3
-        database : yes
-      frost:
-        type : bool
-        knx_dpt : 1
-        visu_acl : rw
-        knx_init : 0/4/5
-        knx_listen : 0/4/5
-        knx_send : 0/4/5
-      status:
-        type : num
-        visu_acl : rw
-        knx_dpt : 20
-        knx_init : 0/4/4
-        knx_listen : 0/4/4
-        knx_send : 0/4/4
-        uzsu:
-          type : dict
-          uzsu_item : OG.Tobias.Heizung.status
-          visu_acl : rw
-          cache : True
+          sollwertverschiebung:
+            type : num
+            visu_acl : rw
+            knx_dpt : 9
+            knx_init : 0/4/2
+            knx_listen : 0/4/2
+            knx_send : 0/4/2
+          stellwert:
+            type : num
+            visu : true
+            knx_dpt : 5001
+            knx_init : 0/4/3
+            knx_listen : 0/4/3
+            database : yes
+          frost:
+            type : bool
+            knx_dpt : 1
+            visu_acl : rw
+            knx_init : 0/4/5
+            knx_listen : 0/4/5
+            knx_send : 0/4/5
+          status:
+            type : num
+            visu_acl : rw
+            knx_dpt : 20
+            knx_init : 0/4/4
+            knx_listen : 0/4/4
+            knx_send : 0/4/4
+            uzsu:
+              type : dict
+              uzsu_item : OG.Tobias.Heizung.status
+              visu_acl : rw
+              cache : True
 
     
 Hier ist jeder der oben genannten Gruppenadresse ein Item zugeordnet. Zusätzlich liegt
