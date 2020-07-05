@@ -6,7 +6,7 @@ Diskussionen verteilt und man muss sich alles mühsam zusammensuchen.
 Daher hier mal der Versuch einer kompletten Zusammenfassung des
 Themas. Das Ergebnis sieht in der Smartvisu am Ende so aus:
 
-![Screenshot](http://www.buchmann.ruhr/smarthome/screenshot.png)
+![Screenshot](https://www.buchmann.ruhr/smarthome/screenshot.png)
 
 
 Alle Knöpfe liefern die entsprechende Funktion an den RTR 
@@ -19,7 +19,7 @@ mit dem RTR an.
 ## Den RTR parametrieren:
 In der ETS vergibt man sechs Gruppenadressen wie in folgendem Bild:
 
-![Screenshot](http://www.buchmann.ruhr/smarthome/ets2.png)
+![Screenshot](https://www.buchmann.ruhr/smarthome/ets2.png)
 
 Temperaturmesswert ist die aktuell im Raume gemessene Temperatur. 
 Die Sollwertverschiebung bezeichnet die manuell (am RTR oder in der Visu)
