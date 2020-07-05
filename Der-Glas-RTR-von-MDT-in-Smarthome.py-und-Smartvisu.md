@@ -182,7 +182,7 @@ anzeigt. Somit wird das Icon abhängig vom Stellwert immer roter.
 
 Die png Dateien für orange gibt es hier:
 
-[PNG und SVG Dateien](http://www.buchmann.ruhr/smarthome/sani_heating_series.zip). 
+[PNG und SVG Dateien](https://www.harz-ferienhaus-mohnblume.de/smarthome/sani_heating_series.zip). 
 
 Dort findet sich auch die svg Datei womit ich sie
 erzeugt habe. Wer die Version 2.8 oder neuer der Visu verwendet muss trotzdem die 
