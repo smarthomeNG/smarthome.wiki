@@ -60,22 +60,22 @@ Form. Daher werden sie hier nicht verwendet.
 Zu den Gruppenadressen bauen wir uns jetzt die Items:
 
     OG:
-  Tobias:
-    Heizung:
-      ist:
-        type : num
-        visu_acl : rw
-        knx_dpt : 9
-        knx_init : 0/4/0
-        knx_listen : 0/4/0
-        database : yes
-      soll:
-        type : num
-        visu_acl : rw
-        knx_dpt : 9
-        knx_init : 0/4/1
-        knx_listen : 0/4/1
-        database : yes
+      Tobias:
+        Heizung:
+          ist:
+            type : num
+            visu_acl : rw
+            knx_dpt : 9
+            knx_init : 0/4/0
+            knx_listen : 0/4/0
+            database : yes
+          soll:
+            type : num
+            visu_acl : rw
+            knx_dpt : 9
+            knx_init : 0/4/1
+            knx_listen : 0/4/1
+            database : yes
       sollwertverschiebung:
         type : num
         visu_acl : rw
