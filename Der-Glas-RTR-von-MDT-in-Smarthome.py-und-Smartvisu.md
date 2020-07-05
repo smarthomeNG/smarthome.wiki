@@ -113,7 +113,7 @@ Zu den Gruppenadressen bauen wir uns jetzt die Items:
     
 Hier ist jeder der oben genannten Gruppenadresse ein Item zugeordnet. Zusätzlich liegt
 auf dem Status eine Uhr damit z.B. Nachtmodus zeitgesteuert erfolgen kann. 
-Die beiden Items für die beiden Fenster steuern über eine Logik das Item frost:
+Das Item frost wir hier über eine Logik von zwei Fenstern gesteuert:
 
     !/usr/bin/env python
     
