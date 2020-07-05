@@ -6,7 +6,7 @@ Diskussionen verteilt und man muss sich alles mühsam zusammensuchen.
 Daher hier mal der Versuch einer kompletten Zusammenfassung des
 Themas. Das Ergebnis sieht in der Smartvisu am Ende so aus:
 
-![Screenshot](https://www.buchmann.ruhr/smarthome/screenshot.png)
+![Screenshot](https://www.harz-ferienhaus-mohnblume.de/smarthome/screenshot.png)
 
 
 Alle Knöpfe liefern die entsprechende Funktion an den RTR 
@@ -19,7 +19,7 @@ mit dem RTR an.
 ## Den RTR parametrieren:
 In der ETS vergibt man sechs Gruppenadressen wie in folgendem Bild:
 
-![Screenshot](https://www.buchmann.ruhr/smarthome/ets2.png)
+![Screenshot](https://www.harz-ferienhaus-mohnblume.de/smarthome/ets2.png)
 
 Temperaturmesswert ist die aktuell im Raume gemessene Temperatur. 
 Die Sollwertverschiebung bezeichnet die manuell (am RTR oder in der Visu)
@@ -46,7 +46,7 @@ den Status stets zurück. Das ist wichtig für die Anzeige in der Visu.
 Stellwert Heizen ist schliesslich der Wert welcher zum Ventil geht.
 Neben den Gruppenadressen sind folgende Parameter wichtig:
 
-![Screenshot](http://www.buchmann.ruhr/smarthome/ets1.png)
+![Screenshot](https://www.harz-ferienhaus-mohnblume.de/smarthome/ets1.png)
 
 Sollwertänderungen senden sorgt dafür das Änderungen welche durch die
 Tasten am RTR vorgenummen werden auch in der Visu sichtbar werden.
