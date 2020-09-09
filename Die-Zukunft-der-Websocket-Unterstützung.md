@@ -17,3 +17,22 @@ Der Websocket Support soll über ein Modul erfolgen. Dieses Modul soll
 - mehrere Nutzdaten Protokolle unterstützen (smartVISU, AdminGUI und weitere)
 - der Zugriff auf das AdminGUI Protokoll soll genau wie der Zugriff auf die AdminAPI über JWT abgesichert werden
 - da das Modul für die smartVISU ein 1-zu-1 Ersatz ist, wird das visu_smartvisu Plugin retired werden
+
+
+## Der Implementierungsstand
+
+**Das Modul ist noch nicht auf github verfügbar**
+
+Das Modul beherrscht bisher folgendes:
+- ws:// und wss://
+- Die Konfiguration kann über die AdminGUI erfolgen
+- während der Entwicklungs-/Testphase sind die Ports hierfür mit den default Werten 3434 und 3435 vorgelegt (in der AdminGUI änderbar)
+- Das smartVISU Protokoll ist bis auf folgende Requests/Befehle implementiert:
+  - 'list_items' (wird für den normalen Visu Betrieb nicht benötigt)
+  - 'list_logics' (wird für den normalen Visu Betrieb nicht benötigt)
+  - Befehl 'url' von SmartHomeNG an smartVISU um eine bestimmte Visu Seite zur Anzeige zu bringen
+  - Befehl 'dialog' von SmartHomeNG an smartVISU um einen Dialog zur Anzeige zu bringen
+- Die Requests zum triggern, bzw. zum Enable/Disable von Logiken sind noch nicht getestet
+- Das Update von **series** Daten ist zwar grundsätzlich implementiert, funktioniert jedoch noch nicht richtig
+
+Getestet wurde das Modul mit smartVISU 2.9.2 und dem aktuellen develop Branch.
