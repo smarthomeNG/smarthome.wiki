@@ -16,7 +16,7 @@ Der Websocket Support soll über ein Modul erfolgen. Dieses Modul soll
 - ws:// und wss:// Protokolle parallel unterstützen
 - mehrere Nutzdaten Protokolle unterstützen (smartVISU, AdminGUI und weitere)
 - der Zugriff auf das AdminGUI Protokoll soll genau wie der Zugriff auf die AdminAPI über JWT abgesichert werden
-- da das Modul für die smartVISU ein 1-zu-1 Ersatz ist, wird das visu_smartvisu Plugin retired werden
+- da das Modul für die smartVISU ein 1-zu-1 Ersatz ist für das Plugin ist, wird das visu_smartvisu Plugin retired werden
 - Für Einsatz Szenarien von SmartHomeNG bei denen keine smartVISU Kommunikation benötigt wird, kann das Nutzdaten Protokoll für die smartVISU disabled werden, um die Sicherheit zu erhöhen
 
 
