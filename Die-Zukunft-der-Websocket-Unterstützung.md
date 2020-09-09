@@ -13,7 +13,7 @@ Aktueller Status:
 ## Die Planung
 
 Der Websocket Support soll über ein Modul erfolgen. Dieses Modul soll
-- ws:// und wss:// parallel unterstützen
+- ws:// und wss:// Protokolle parallel unterstützen
 - mehrere Nutzdaten Protokolle unterstützen (smartVISU, AdminGUI und weitere)
 - der Zugriff auf das AdminGUI Protokoll soll genau wie der Zugriff auf die AdminAPI über JWT abgesichert werden
 - da das Modul für die smartVISU ein 1-zu-1 Ersatz ist, wird das visu_smartvisu Plugin retired werden
@@ -25,7 +25,7 @@ Der Websocket Support soll über ein Modul erfolgen. Dieses Modul soll
 **Das Modul ist noch nicht auf github verfügbar**
 
 Das Modul beherrscht bisher folgendes:
-- ws:// und wss://
+- ws:// und wss:// Protokolle
 - Die Konfiguration kann über die AdminGUI erfolgen
 - während der Entwicklungs-/Testphase sind die Ports hierfür mit den default Werten 3434 und 3435 vorgelegt (in der AdminGUI änderbar)
 - Das smartVISU Protokoll ist bis auf folgende Requests/Befehle implementiert:
