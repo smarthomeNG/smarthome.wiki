@@ -8,7 +8,13 @@ Diese Liste soll eine Sammlung von Beispielkonfigurationen verschiedenster Schni
 
 **TPUART USB Modul**
 
+Infos gibt es in folgenden Threads: 
+- https://knx-user-forum.de/forum/projektforen/knxd/1497671-knxd-und-rtc-onewire-tpuart-erweiterung-für-raspberry-pi-rot
+- https://knx-user-forum.de/forum/projektforen/knxd/1314835-knx-service-läuft-ab-und-zu-stoppt-aber-sofort-wieder-socket-läuft-durch
+
 **RTC-Onewire-TPUART Erweiterung für Raspberry Pi (ROT)**
+
+https://community.openhab.org/t/guide-to-setup-knxd-with-busware-rot-on-raspberry-3b-as-knx-ip-gateway/66359
 
 
 ## MDT
