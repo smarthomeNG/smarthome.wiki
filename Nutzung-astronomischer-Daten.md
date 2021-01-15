@@ -2,7 +2,7 @@
 
 ### Diese Seite wird nicht mehr weiter gepflegt
 
-Die Dokumentation unter www.smarthomeNG.de enthält die aktuellen Informationen. 
+Die Dokumentation unter www.smarthomeNG.de/user enthält die aktuellen Informationen. 
 
 #### &nbsp;
 
