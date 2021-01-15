@@ -4,6 +4,8 @@ Raffstores sollen flexibel und unabhängig gesteuert werden. Dabei sollen versch
 # Neue Lösung
 Mit einer Logik muss bei einer Steuerung der Raffstores vieles mehrfach berechnet/ermittelt werden. Ein Plugin hat diese Nachteile nicht und bietet zudem noch viele weitere Vorteile. Daher wurde die unten beschriebene Logik mittlerweile zu einem Plugin weiterentwickelt. Details zum Plugin finden sich unter https://github.com/i-am-offline/smarthome.plugin.autoblind
 
+Der Nachfolger bzw. die Weiterentwicklung des **autoblind** Plugins ist das **stateengine** Plugin, welches Bestandteil von SmartHomeNG ist.
+
 Die Logik-Lösung soll hier aber weiterhin stehen bleiben:
 
 # Alte Lösung
