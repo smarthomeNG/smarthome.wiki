@@ -8,7 +8,7 @@ Auf der SmartHomeNG Website [https://www.smarthomeNG.de](https://www.smarthomeng
 
 # Dokumentationsseiten im Web
 
-Unter https://www.smarthomeNG.de/user steht die aktuelle Anwender Dokumentation zur Verfügung. Entwickler finden eine ausführliche Dokumentation zur Entwicklung von Plugins und zur Weiterentwicklung von SmartHomeNG unter https://www.smarthomeNG.de/developer
+Unter https://www.smarthomeNG.de/user steht die aktuelle Anwender Dokumentation zur Verfügung. Entwickler finden eine ausführliche Dokumentation zur Entwicklung von Plugins und zur Weiterentwicklung von SmartHomeNG unter http://www.smarthomeng.de/dev/user/entwicklung/entwicklung.html
 
 
 # Einleitung
