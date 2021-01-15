@@ -3,7 +3,7 @@
 ### [[Entwickler Doku|http://www.smarthomeng.de/dev/user/entwicklung/entwicklung.html]]
 Die Entwickler Doku ist mit Release 1.8 als eigener Abschnitt in die Anwender Doku umgezogen.
 
-Ältere Artikel zu Items
+#### Ältere Artikel zu Items
    * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
 
 [[Ältere Logik Beispiele|Logik-Beispiele]]
