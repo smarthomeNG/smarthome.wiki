@@ -1,4 +1,4 @@
-# Ideen für neue Features für das Release 1.8 (und danach)
+# Ideen für neue Features für das Release 1.9 (und danach)
 
 Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features ihren Weg in diese SmartHomeNG Version finden. Einige Features schaffen es vielleicht erst in spätere Releases oder stellen sich als nicht umsetzbar heraus.
 
@@ -7,12 +7,12 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 * Core rework: Weitere Methoden von bin/smarthome in die entsprechenden libs (lib.item, lib.plugin, ...) verschieben
 * Neue Netzwerk Library (lib.network), API festlegen und Umstellen von Plugins
 * Items zur Laufzeit erstellbar, umbenennbar und löschbar machen
-* Schreibender Zugriff auf Konfigurationsdateien (yaml) - Bisher ist ein schreibender Zugriff nur für /etc/logic.yaml über das neue Logics-API implementiert.
 * Windows Kompatibilität für SmartHomeNG
   Dazu Erweiterung der plugin.yaml um bestimmte Plattformen auszuschliessen. 
   Beispiel: Ein Plugin das GPIO des Raspi nutzt, wird nicht auf einem normalen Linux, Mac oder Windows ohne GPIO laufen.
-* Reload Möglichkeit der Logging Konfiguration zur Laufzeit
-* Reload-Möglichkeit für Plugins zur Laufzeit
+* Evtl. eine Reload Möglichkeit der Logging Konfiguration zur Laufzeit (falls mit vertretbarem Aufwand machbar)
+* Start-/Stop-Möglichkeit in Plugins durchgängig implementieren. 
+  Das ist die Voraussetzung für eine spätere Reload-Möglichkeit für Plugins zur Laufzeit
 * Nutzung der [github Package Registry](https://github.com/features/package-registry) siehe auch 
   [Einführung](https://github.blog/2019-05-10-introducing-github-package-registry/) 
   zur Vereinfachung der Installation / des Updates für Anwender
@@ -26,8 +26,6 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
   * Items "abonnieren"
 * Logiken:
   * Anzeige- u. Editiermöglichkeit für User-Parameter
-* Plugins:
-  * Neues Websocket Plugin, welches nicht nur 1 Anfrage zur Zeit bearbeiten kann
 * Szenen:
   * Reload Möglichkeit für Szenen
   * Editor für Szenen Konfiguration
@@ -50,7 +48,7 @@ Müsste nach Test nur in Admin Interface überführt werden.
 
 ### mqtt
 
-* MQTT v5 Kompatibilität
+* MQTT v5 Kompatibilität - Kann erst erfolgen, wenn der paho Python Client (eclipse.org) MQTT v5 kompatibel ist.
 
 
 ### database
