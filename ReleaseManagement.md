@@ -122,7 +122,7 @@ Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu ba
   * als 'Release title' **SmartHomeNG Release v1.7** eintragen
   * als Beschreibung einen Hinweis auf die Release Notes eintragen: **Release notes are in the user documentation at https://www.smarthomeng.de/user/release/1_7.html**
 * Release/Tag für die Plugins
-  * Auf https://github.com/smarthomeNG/plugins auf 'releases' anschießend Button 'Draft a new Release' klicken 
+  * Auf https://github.com/smarthomeNG/plugins auf 'tags' klicken. Dort auf 'releases' anschießend Button 'Draft a new Release' klicken 
   * Als 'Tag version' die Version (z.B. **v1.7** @ Target: **master**) eintragen
   * als 'Release title' **Plugin Release for SmartHomeNG v1.7** eintragen
   * als Beschreibung einen Hinweis auf die Release Notes eintragen: **Release notes are in the user documentation at https://www.smarthomeng.de/user/release/1_7.html**
