@@ -53,7 +53,7 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
     * VCS/Git/Branches -> (local) origin/develop - > merge into current
     * pushen
     * eventuell Plugins entfernen, die noch nicht "Production- Ready" sind und nicht mit in das Release kommen sollen
-    * committen & pushen
+      * committen & pushen
 * develop branch auschecken
   * PyCharm
     * develop auschecken: VCS/Git/Branches -> (local) origin/develop -> checkout
