@@ -46,7 +46,7 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 * Commiten (& pushen)
 * master branch auschecken
   * PyCharm 
-    * master auschecken: VCS/Git/Branches -> (local) origin/master -> checkout
+    * master auschecken: Menü Git/Branches -> (local Branches) origin/master -> checkout
     * pullen
 * eventuell Plugins entfernen, die noch nicht "Production- Ready" sind und nicht mit in das Release kommen sollen
 * committen & pushen
