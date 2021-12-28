@@ -8,9 +8,6 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - Generisches REST API um andere Visu oder zusätzliche Programme einbinden zu können
 
   **Anmerkung** msinn: Ein REST API zur Anbindung einer Visu ist nicht sinnvoll, da SmartHomeNG darüber keine Änderungen an die Visu pushen kann.
-- Mehrere Instanzen
-
-  **Anmerkung** msinn: Es sind mehrere Instanzen von SmartHomeNG auf einem Rechner startbar (auf unterschiedliche Port Konfiguration achten)
 - Multihost Modus
 
   **Frage** msinn: Was genau bedeutet das? Mehrere SmartHomeNG Rechner die sich synchronisieren und bei denen einer einspringt, wenn der andere stehenbleibt?
@@ -24,7 +21,6 @@ Auf dieser Seite sollen Ideen für zukünftige Releases und Features von SmartHo
 - Item Attribut **autotimer**: eval Ausdrücker ermöglichen - Beispiel: autotimer: 5m = True if not sh.Zentral.Praesenz.age() > 299 else False
 
 ## Änderungen im Kern
-- Items während der Laufzeit ändern, neu erstellen oder löschen
 - Prioritäten im Scheduler ändern. Derzeit Standard Prio = 3, höchste Prio = 1. Besser wäre es den Standard zu verschieben auf eine höhere Zahl, so dass es feinere Abstufungen gibt. Dabei sollte sich höchsten Prio dem System selbst vorbehalten sein.
 
   **Frage** msinn: Ich sehe im Moment keinen Use-Case. Wobei kann/soll das helfen?
