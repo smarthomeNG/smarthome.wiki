@@ -1,11 +1,9 @@
-# Ideen für neue Features für das Release 1.9 (und danach)
+# Ideen für neue Features für das Release 1.10 (und danach)
 
 Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features ihren Weg in diese SmartHomeNG Version finden. Einige Features schaffen es vielleicht erst in spätere Releases oder stellen sich als nicht umsetzbar heraus.
 
 ## Core
 
-* Core rework: Weitere Methoden von bin/smarthome in die entsprechenden libs (lib.item, lib.plugin, ...) verschieben
-* Neue Netzwerk Library (lib.network), API festlegen und Umstellen von Plugins
 * Items zur Laufzeit erstellbar, umbenennbar und löschbar machen
 * Windows Kompatibilität für SmartHomeNG
   Dazu Erweiterung der plugin.yaml um bestimmte Plattformen auszuschliessen. 
@@ -26,10 +24,6 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
   * Items "abonnieren"
 * Logiken:
   * Anzeige- u. Editiermöglichkeit für User-Parameter
-* Szenen:
-  * Reload Möglichkeit für Szenen
-  * Editor für Szenen Konfiguration
-  * Anlegen und Löschen von Szenen
 * Logging:
   * Weitere Konfiguration des Loggings
 
@@ -66,4 +60,5 @@ Es handelt sich hier um Ideen. Es ist nicht garantiert, dass alle diese Features
 ## Core
 
 * Konfigurationen im `conf`-Format werden nicht mehr unterstützt, `yaml`-Format wird zwingend
+
 
