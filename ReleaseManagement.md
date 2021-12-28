@@ -27,8 +27,7 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 
 * Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
 * Bemerkungs-Block "Arbeitsstand" und Blöcke mit '...' entfernen
-* Release Notes für die Developer Dokumentation (Verweis auf Anwender Doku) erstellen und mit Datum versehen
-* Release Datum in den Release Notes (User- und Developer-Doku) setzen
+* Release Datum in den Release Notes setzen
 * Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen (Bild + Kategorien setzen)
   - Vorletzte Release Notes: "Wichtig" entfernen
 
@@ -44,19 +43,23 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
         return 'master'
   ```
 * Commiten (& pushen)
+  - Message: "Set repo version to 1.7.0-master"
 * master branch auschecken
   * PyCharm 
-    * master auschecken: Menü Git/Branches -> (local Branches) origin/master -> checkout
+    * master auschecken: 
+      - Menü Git/Branches... -> (local Branches) origin/master -> checkout
     * pullen
 * develop branch mergen
   * PyCharm
-    * VCS/Git/Branches -> (local) origin/develop - > merge into current
+    * Git/Branches -> (local) origin/develop - > merge develop into master
     * pushen
     * eventuell Plugins entfernen, die noch nicht "Production- Ready" sind und nicht mit in das Release kommen sollen
       * committen & pushen
+
 * develop branch auschecken
   * PyCharm
-    * develop auschecken: VCS/Git/Branches -> (local) origin/develop -> checkout
+    * develop auschecken: 
+      - Menu Git/Branches... -> (local) origin/develop -> checkout
 * Plugins repository (develop): In \_\_init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen:
   ```
     def plugin_release():
@@ -66,6 +69,7 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
         return 'develop'
   ```
 * committen & pushen
+  - Message: "Set repo version to post 1.7.0 release"
 
 
 Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch der Plugins bereits weiterentwickelt werden!
@@ -75,15 +79,19 @@ Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch de
 
 * Core repository (develop): In **bin/shngversion.py** Version auf die Release-Version & branch auf 'master' setzen:
     ```
-    # Update auf 1.6B wg. ÄNnderung bei RelativsPath Auflösung & Doku Änderungen
-
     # Update auf 1.7 wg. Release
 
     shNG_version = '1.7'
     shNG_branch = 'master'
     ```
+  * committen & pushen
+    - Message: "Set repo version to 1.7.0-master"
+
 * master branch auschecken
+  - Menü Git/Branches... -> (local Branches) origin/master -> checkout
 * develop branch mergen
+    * Git/Branches -> (local) origin/develop - > merge develop into master
+    * pushen
 * eventuell: Module und Libs entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
 * committen & pushen
 * develop branch auschecken
