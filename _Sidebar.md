@@ -19,7 +19,7 @@ Die aktuellen Release Notes und die Release Notes der zurückliegenden Versionen
 
 #### Work in Progress und Planungen
 
-* [[Ideen für v1.9 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
+* [[Ideen für v1.10 und danach|SmartHomeNG---Ideen-für-kommende-Releases]]
 * [[Wunschliste|Wunschliste]]
 
 ***
