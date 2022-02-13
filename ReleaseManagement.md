@@ -37,13 +37,13 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 * Plugins repository (develop): In \_\_init__.py Version auf die Release-Version & branch auf 'master' setzen:
   ```
     def plugin_release():
-        return '1.7'
+        return '1.9'
 
     def plugin_branch():
         return 'master'
   ```
 * Commiten (& pushen)
-  - Message: "Set repo version to 1.7.0-master"
+  - Message: "Set repo version to 1.9.0-master"
 * master branch auschecken
   * PyCharm 
     * master auschecken: 
@@ -63,13 +63,13 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 * Plugins repository (develop): In \_\_init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen:
   ```
     def plugin_release():
-        return '1.7a'
+        return '1.9.0.1'
 
     def plugin_branch():
         return 'develop'
   ```
 * committen & pushen
-  - Message: "Set repo version to post 1.7.0 release"
+  - Message: "Set repo version to post 1.9.0 release"
 
 
 Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch der Plugins bereits weiterentwickelt werden!
@@ -79,13 +79,13 @@ Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch de
 
 * Core repository (develop): In **bin/shngversion.py** Version auf die Release-Version & branch auf 'master' setzen:
     ```
-    # Update auf 1.7 wg. Release
+    # Update auf 1.9 wg. Release
 
-    shNG_version = '1.7'
+    shNG_version = '1.9'
     shNG_branch = 'master'
     ```
   * committen & pushen
-    - Message: "Set repo version to 1.7.0-master"
+    - Message: "Set repo version to 1.9.0-master"
 
 * master branch auschecken
   - Menü Git/Branches... -> (local Branches) origin/master -> checkout
@@ -97,15 +97,14 @@ Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch de
 * develop branch auschecken
 * Core repository (develop): In **bin/shngversion.py** Version auf 'nach Release' Version & branch auf 'develop' setzen:
     ```
-    # Update auf 1.6B wg. ÄNnderung bei RelativsPath Auflösung & Doku Änderungen
+    # Update auf 1.9 wg. Release
+    # Update auf 1.9.0.1 wg. Kennzeichnung des Stands als "nach dem v1.9 Release"
 
-    # Update auf 1.7 wg. Release
-    # Update auf 1.7a wg. Kennzeichnung des Stands als "nach dem v1.6 Release"
-
-    shNG_version = '1.7a'
+    shNG_version = '1.9.0.1'
     shNG_branch = 'develop'
     ```
 * committen & pushen
+  - Message: "Set repo version to post 1.9.0 release"
 
 
 Damit ist das Core Release erfolgt und anschließend kann im develop Branch des Core bereits weiterentwickelt werden!
@@ -126,14 +125,14 @@ Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu ba
 
 * Release/Tag für den Core
   * Auf https://github.com/smarthomeNG/smarthome auf 'tags' klicken. Dort auf 'releases' und den Button 'Draft a new Release' klicken 
-  * Als 'Tag version' die Version (z.B. **v1.7** @ Target: **master**) eintragen
-  * als 'Release title' **SmartHomeNG Release v1.7** eintragen
-  * als Beschreibung einen Hinweis auf die Release Notes eintragen: **Release notes are in the user documentation at https://www.smarthomeng.de/user/release/1_7.html**
+  * Als 'Tag version' die Version (z.B. **v1.9** @ Target: **master**) eintragen
+  * als 'Release title' **SmartHomeNG Release v1.9** eintragen
+  * als Beschreibung einen Hinweis auf die Release Notes eintragen: **Release notes are in the user documentation at https://www.smarthomeng.de/user/release/1_9.html**
 * Release/Tag für die Plugins
   * Auf https://github.com/smarthomeNG/plugins auf 'tags' klicken. Dort auf 'releases' anschießend Button 'Draft a new Release' klicken 
-  * Als 'Tag version' die Version (z.B. **v1.7** @ Target: **master**) eintragen
-  * als 'Release title' **Plugin Release for SmartHomeNG v1.7** eintragen
-  * als Beschreibung einen Hinweis auf die Release Notes eintragen: **Release notes are in the user documentation at https://www.smarthomeng.de/user/release/1_7.html**
+  * Als 'Tag version' die Version (z.B. **v1.9** @ Target: **master**) eintragen
+  * als 'Release title' **Plugin Release for SmartHomeNG v1.9** eintragen
+  * als Beschreibung einen Hinweis auf die Release Notes eintragen: **Release notes are in the user documentation at https://www.smarthomeng.de/user/release/1_9.html**
 
 
 ## Release Kommunikation
