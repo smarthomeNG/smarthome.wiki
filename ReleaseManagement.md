@@ -28,8 +28,6 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 * Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
 * Bemerkungs-Block "Arbeitsstand" und Blöcke mit '...' entfernen
 * Release Datum in den Release Notes setzen
-* Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen (Bild + Kategorien setzen)
-  - Vorletzte Release Notes: "Wichtig" entfernen
 
 
 ## Plugins Release von SmartHomeNG erzeugen
@@ -48,12 +46,12 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
   * PyCharm 
     * master auschecken: 
       - Menü Git/Branches... -> (local Branches) origin/master -> checkout
-    * pullen
 * develop branch mergen
   * PyCharm
     * Git/Branches -> (local) origin/develop - > merge develop into master
     * pushen
-    * eventuell Plugins entfernen, die noch nicht "Production- Ready" sind und nicht mit in das Release kommen sollen
+    * Optional:
+      * eventuell Plugins entfernen, die noch nicht "Production- Ready" sind und nicht mit in das Release kommen sollen
       * committen & pushen
 
 * develop branch auschecken
@@ -92,8 +90,9 @@ Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch de
 * develop branch mergen
     * Git/Branches -> (local) origin/develop - > merge develop into master
     * pushen
-* eventuell: Module und Libs entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
-* committen & pushen
+* Optional:
+  * eventuell Module und Libs entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
+  * committen & pushen
 * develop branch auschecken
 * Core repository (develop): In **bin/shngversion.py** Version auf 'nach Release' Version & branch auf 'develop' setzen:
     ```
@@ -137,7 +136,10 @@ Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu ba
 
 ## Release Kommunikation
 
-* Blog Artikel veröffentlichen/freischalten
+* Blog:
+  - Release Notes für das Blog (Verweis auf Anwender Doku) erstellen und mit Datum versehen (Bild + Kategorien setzen)
+  - Vorletzte Release Notes: "Wichtig" entfernen
+  - Blog Artikel veröffentlichen/freischalten
 * Kurzen Artikel für das Forum mit Hinweisen zum Update Prozess und Verweis auf die Release Notes erstellen
   * Artikel im Forum veröffentlichen (und "pinnen")
 * Release Info auf gitter posten
