@@ -1,7 +1,5 @@
 ### [[Übersicht|Home]]
-### [[Anwender Doku|https://www.smarthomeng.de/user]]
-### [[Entwickler Doku|http://www.smarthomeng.de/dev/user/entwicklung/entwicklung.html]]
-Die Entwickler Doku ist mit Release 1.8 als eigener Abschnitt in die Anwender Doku umgezogen.
+### [[Dokumentation (für Anwender und Entwickler)|https://www.smarthomeng.de/user]]
 
 #### Ältere Artikel zu Items
    * [[Beispiel: Astronomie|Nutzung-astronomischer-Daten]]
