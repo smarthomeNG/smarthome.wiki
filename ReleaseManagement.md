@@ -1,3 +1,5 @@
+<body class="no-sidebar">
+
 ## Release Management 
 
 Auf dieser Seite werden die notwendigen Schritte zur Erstellung eines neuen Releases von SmartHomeNG beschrieben. Diese Schritte setzen auf dem Git Workflow Git-flow auf. 
