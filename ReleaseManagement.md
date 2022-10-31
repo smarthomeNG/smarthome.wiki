@@ -30,6 +30,42 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 * Release Datum in den Release Notes setzen
 
 
+## CORE Release von SmartHomeNG erzeugen
+
+* Core repository (develop): In **bin/shngversion.py** Version auf die Release-Version & branch auf 'master' setzen:
+    ```
+    # Update auf 1.9 wg. Release
+
+    shNG_version = '1.9'
+    shNG_branch = 'master'
+    ```
+  * committen & pushen
+    - Message: "Set repo version to 1.9.0-master"
+
+* master branch auschecken
+  - Menü Git/Branches... -> (local Branches) origin/master -> checkout
+* develop branch mergen
+    * Git/Branches -> (local) origin/develop - > merge develop into master
+    * pushen
+* Optional:
+  * eventuell Module und Libs entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
+  * committen & pushen
+* develop branch auschecken
+* Core repository (develop): In **bin/shngversion.py** Version auf 'nach Release' Version & branch auf 'develop' setzen:
+    ```
+    # Update auf 1.9 wg. Release
+    # Update auf 1.9.0.1 wg. Kennzeichnung des Stands als "nach dem v1.9 Release"
+
+    shNG_version = '1.9.0.1'
+    shNG_branch = 'develop'
+    ```
+* committen & pushen
+  - Message: "Set repo version to post 1.9.0 release"
+
+
+Damit ist das Core Release erfolgt und anschließend kann im develop Branch des Core bereits weiterentwickelt werden!
+
+
 ## Plugins Release von SmartHomeNG erzeugen
 
 * Plugins repository (develop): In \_\_init__.py Version auf die Release-Version & branch auf 'master' setzen:
@@ -73,43 +109,10 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch der Plugins bereits weiterentwickelt werden!
 
 
-## CORE Release von SmartHomeNG erzeugen
-
-* Core repository (develop): In **bin/shngversion.py** Version auf die Release-Version & branch auf 'master' setzen:
-    ```
-    # Update auf 1.9 wg. Release
-
-    shNG_version = '1.9'
-    shNG_branch = 'master'
-    ```
-  * committen & pushen
-    - Message: "Set repo version to 1.9.0-master"
-
-* master branch auschecken
-  - Menü Git/Branches... -> (local Branches) origin/master -> checkout
-* develop branch mergen
-    * Git/Branches -> (local) origin/develop - > merge develop into master
-    * pushen
-* Optional:
-  * eventuell Module und Libs entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
-  * committen & pushen
-* develop branch auschecken
-* Core repository (develop): In **bin/shngversion.py** Version auf 'nach Release' Version & branch auf 'develop' setzen:
-    ```
-    # Update auf 1.9 wg. Release
-    # Update auf 1.9.0.1 wg. Kennzeichnung des Stands als "nach dem v1.9 Release"
-
-    shNG_version = '1.9.0.1'
-    shNG_branch = 'develop'
-    ```
-* committen & pushen
-  - Message: "Set repo version to post 1.9.0 release"
-
-
-Damit ist das Core Release erfolgt und anschließend kann im develop Branch des Core bereits weiterentwickelt werden!
-
-
 ## Neue Version der Dokumentation bauen
+
+**NEU**: Seit v1.9.3 wird die Dokumentation automatisch beim Commit der Änderungen aus dem develop in den master branch neu gebaut. Die Doku steht dann unter docs.smarthomeng.de zur Verfügung.
+
 
 Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu bauen und zu veröffentlichen. Dabei wird zwar keine der Änderungen an den Dokuemntationsseiten aus dem Core übernommen, es werden jedoch Veränderungen an den Plugin Dokumentationen (und neue Plugins) in die Dokumentation aufgenommen.
 
