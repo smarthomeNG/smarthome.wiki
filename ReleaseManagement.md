@@ -8,9 +8,9 @@ Bei einem Release sind die folgenden Schritte durchzuführen. Es sind grundsätz
 Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 
 - [Release Dokumentation vorbereiten](#Release-Dokumentation-vorbereiten)
-- [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
 - [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
-- [Neue Version der Dokumentation bauen](#Neue-Version-der-Dokumentation-bauen)
+- [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
+- [Neue Version der Dokumentation bauen - passiert automatisch](#Neue-Version-der-Dokumentation-bauen)
 - [Github Release/Tag erzeugen](#github-releasetag-erzeugen)
 - [Release Kommunikation](#Release-Kommunikation)
 
@@ -113,15 +113,6 @@ Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch de
 ## Neue Version der Dokumentation bauen
 
 **NEU**: Seit v1.9.3 wird die Dokumentation automatisch beim Commit der Änderungen aus dem develop in den master branch neu gebaut. Die Doku steht dann unter docs.smarthomeng.de zur Verfügung.
-
-
-Bei einem reinen Plugin Release ist es auch sinnvoll die Dokumentation neu zu bauen und zu veröffentlichen. Dabei wird zwar keine der Änderungen an den Dokuemntationsseiten aus dem Core übernommen, es werden jedoch Veränderungen an den Plugin Dokumentationen (und neue Plugins) in die Dokumentation aufgenommen.
-
-* Das Skript `build_doc.sh` aus /doc aus dem master Branch in ein leeres Verzeichnis kopieren
-* Das Skript `build_doc.sh` mit der Option -f -m (Doku aus dem Master Branch bauen, force checkout) starten
-* Dokumentation veröffentlichen (wichtig vor der Release Kommunikation, damit die Links zu den Release Notes nicht ins Leere laufen):
-  * Die Anwender Doku (das Verzeichnis **html**) aus work/user/build auf den Webserver kopieren und in **user** umbenennen
-  * bei Bedarf: Die Entwickler Doku (das Verzeichnis **html**) aus work/developer/build auf den Webserver kopieren und in **developer** umbenennen
 
 
 ## Github Release/Tag erzeugen
