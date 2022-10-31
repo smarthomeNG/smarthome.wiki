@@ -1,4 +1,3 @@
-<body class="no-sidebar">
 
 ## Release Management 
 
