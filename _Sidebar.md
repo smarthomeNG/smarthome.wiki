@@ -10,7 +10,7 @@
 
 ### Release Notes
 
-Die aktuellen Release Notes und die Release Notes der zurückliegenden Versionen sind in der Dokumentation im Abschnitt [[Release Notes|https://www.smarthomeng.de/user/release/release.html]] zu finden.
+Die aktuellen Release Notes und die Release Notes der zurückliegenden Versionen sind in der Dokumentation im Abschnitt [[Release Notes|https://docs.smarthomeng.de/release/release.html]] zu finden.
 
 ### Updates
 * [[Update Debian 9 auf 10|https://github.com/smarthomeNG/smarthome/wiki/Update-eines-Debian-9-(stretch)-auf-Debian-10-(buster)]]
