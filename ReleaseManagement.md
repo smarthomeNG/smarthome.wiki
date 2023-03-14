@@ -55,14 +55,14 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 * develop branch auschecken
 * Core repository (develop): In **bin/shngversion.py** Version auf 'nach Release' Version & branch auf 'develop' setzen:
     ```
-    # Update auf 1.9 wg. Release
-    # Update auf 1.9.0.1 wg. Kennzeichnung des Stands als "nach dem v1.9 Release"
+    # Update auf 1.9.4 wg. Release
+    # Update auf 1.9.4.1 wg. Kennzeichnung des Stands als "nach dem v1.9.4 Release"
 
-    shNG_version = '1.9.0.1'
+    shNG_version = '1.9.4.1'
     shNG_branch = 'develop'
     ```
 * committen & pushen
-  - Message: "Set repo version to post 1.9.0 release"
+  - Message: "Set repo version to post 1.9.4 release"
 
 
 Damit ist das Core Release erfolgt und anschließend kann im develop Branch des Core bereits weiterentwickelt werden!
@@ -73,13 +73,13 @@ Damit ist das Core Release erfolgt und anschließend kann im develop Branch des 
 * Plugins repository (develop): In \_\_init__.py Version auf die Release-Version & branch auf 'master' setzen:
   ```
     def plugin_release():
-        return '1.9'
+        return '1.9.4'
 
     def plugin_branch():
         return 'master'
   ```
 * Commiten (& pushen)
-  - Message: "Set repo version to 1.9.0-master"
+  - Message: "Set repo version to 1.9.4-master"
 * master branch auschecken
   * PyCharm 
     * master auschecken: 
@@ -99,13 +99,13 @@ Damit ist das Core Release erfolgt und anschließend kann im develop Branch des 
 * Plugins repository (develop): In \_\_init__.py Version auf 'nach Release' Version & branch auf 'develop' setzen:
   ```
     def plugin_release():
-        return '1.9.0.1'
+        return '1.9.4.1'
 
     def plugin_branch():
         return 'develop'
   ```
 * committen & pushen
-  - Message: "Set repo version to post 1.9.0 release"
+  - Message: "Set repo version to post 1.9.4 release"
 
 
 Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch der Plugins bereits weiterentwickelt werden!
