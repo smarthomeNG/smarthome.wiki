@@ -35,13 +35,14 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 
 * Core repository (develop): In **bin/shngversion.py** Version auf die Release-Version & branch auf 'master' setzen:
     ```
-    # Update auf 1.9 wg. Release
+    # Update auf 1.9.4    wg. Release
 
-    shNG_version = '1.9'
+    shNG_version = '1.9.4'
     shNG_branch = 'master'
+    shNG_releasedate = '14. März 2023'   # Muss beim Release für den master branch auf das Release Datum gesetzt werden
     ```
   * committen & pushen
-    - Message: "Set repo version to 1.9.0-master"
+    - Message: "Set repo version to 1.9.4-master"
 
 * master branch auschecken
   - Menü Git/Branches... -> (local Branches) origin/master -> checkout
