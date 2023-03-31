@@ -49,9 +49,6 @@ Mit **Release 1.7** kam ein vereinfachter Workflow zum Einsatz, der imp folgende
 * develop branch mergen
     * Git/Branches -> (local) origin/develop - > merge develop into master
     * pushen
-* Optional:
-  * eventuell Module und Libs entfernen, die noch nicht "Production-Ready" sind und nicht mit in das Release kommen sollen
-  * committen & pushen
 * develop branch auschecken
 * Core repository (develop): In **bin/shngversion.py** Version auf 'nach Release' Version & branch auf 'develop' setzen:
     ```
@@ -88,9 +85,6 @@ Damit ist das Core Release erfolgt und anschließend kann im develop Branch des 
   * PyCharm
     * Git/Branches -> (local) origin/develop - > merge develop into master
     * pushen
-    * Optional:
-      * eventuell Plugins entfernen, die noch nicht "Production- Ready" sind und nicht mit in das Release kommen sollen
-      * committen & pushen
 
 * develop branch auschecken
   * PyCharm
@@ -111,7 +105,7 @@ Damit ist das Core Release erfolgt und anschließend kann im develop Branch des 
 Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch der Plugins bereits weiterentwickelt werden!
 
 
-## Neue Version der Dokumentation bauen
+## Neue Version der Dokumentation bauen (erfolgt nun automatisch)
 
 **NEU**: Seit v1.9.3 wird die Dokumentation automatisch beim Commit der Änderungen aus dem develop in den master branch neu gebaut. Die Doku steht dann unter docs.smarthomeng.de zur Verfügung.
 
@@ -141,5 +135,4 @@ Damit ist das Plugin Release erfolgt und anschließend kann im develop Branch de
 * Kurzen Artikel für das Forum mit Hinweisen zum Update Prozess und Verweis auf die Release Notes erstellen
   * Artikel im Forum veröffentlichen (und "pinnen")
 * Release Info auf gitter posten
-* Im github Wiki in der Sidebar einen Link auf die Release Notes aus der Anwender Doku hinzufügen
 
