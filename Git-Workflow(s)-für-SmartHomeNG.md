@@ -1,3 +1,5 @@
+### Dieser Workflow wurde bis zum Release 1.6.1 genutzt!
+
 Diese Seite beschreibt den für SmartHomeNG verwendeten Workflow für
 
 * die "normale" Entwicklung
