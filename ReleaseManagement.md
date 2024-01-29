@@ -26,6 +26,7 @@ Ab **Release 1.7** kommt der im folgenden beschriebene vereinfachte Workflow zum
 * Release Notes für die Anwender Dokumentation schreiben/komplettieren (Text: Deutsch, Listen: Englisch)
 * Bemerkungs-Block "Arbeitsstand" und Blöcke mit '...' entfernen
 * Release Datum in den Release Notes setzen
+* release_notes Anker mit richtiger Version versehen: ``.. _releasenotes_1_10_x_updates_plugins:`` -> ``.. _releasenotes_1_10_1_updates_plugins:``
 
 
 ## CORE Release von SmartHomeNG erzeugen
