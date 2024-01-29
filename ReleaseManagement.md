@@ -7,6 +7,7 @@ Bei einem Release sind die folgenden Schritte durchzuführen. Es sind grundsätz
 
 Die Vergabeweise für Versionsnummern ist unter [[Versionsnummern]] beschrieben.
 
+Das Release wird in folgenden Schritten vorgenommen:
 - [Release Dokumentation vorbereiten](#Release-Dokumentation-vorbereiten)
 - [CORE Release von SmartHomeNG erzeugen](#CORE-Release-von-SmartHomeNG-erzeugen)
 - [Plugins Release von SmartHomeNG erzeugen](#Plugins-Release-von-SmartHomeNG-erzeugen)
@@ -37,8 +38,8 @@ Ab **Release 1.7** kommt der im folgenden beschriebene vereinfachte Workflow zum
     shNG_branch = 'master'
     shNG_releasedate = '14. März 2023'   # Muss beim Release für den master branch auf das Release Datum gesetzt werden
     ```
-  * committen & pushen
-    - Message: "Set repo version to 1.9.4-master"
+* committen & pushen
+  - Message: "Set repo version to 1.9.4-master"
 
 * master branch auschecken
   - Menü Git/Branches... -> (local Branches) origin/master -> checkout
@@ -80,7 +81,7 @@ Damit ist das Core Release erfolgt und anschließend kann im develop Branch des 
 * develop branch mergen
   * PyCharm
     * Git/Branches -> (local) origin/develop - > merge develop into master
-    * pushen
+  * pushen
 
 * develop branch auschecken
   * PyCharm
