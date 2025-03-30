@@ -48,6 +48,7 @@ Ab **Release 1.7** kommt der im folgenden beschriebene vereinfachte Workflow zum
     * Git/Branches -> (local) origin/develop - > merge develop into master
     * pushen
 * develop branch auschecken
+  - Menü Git/Branches... -> (local Branches) origin/develop -> checkout
 * Core repository (develop): In **bin/shngversion.py** Version auf 'nach Release' Version & branch auf 'develop' setzen:
     ```
     # Update auf 1.9.4 wg. Release
